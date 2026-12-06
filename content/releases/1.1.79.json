@@ -1,0 +1,312 @@
+{
+  "version": "1.1.79",
+  "date": "2026-12-06",
+  "copy": {
+    "en": {
+      "headline": "Qwen4 on your PC, and Stop that works on the first press",
+      "summary": "The local engine is updated, so Qwen4 models run on your PC. Stop ends the answer at once, and a message you queued waits until you send it.",
+      "sections": [
+        {
+          "title": "Qwen4 runs locally",
+          "body": "The local engine is updated, so Qwen4 models load and answer on your PC. The local models you already use keep working."
+        },
+        {
+          "title": "Stop on the first press",
+          "body": "Stop ends the answer at once, even right after you send. Nothing starts again on its own."
+        },
+        {
+          "title": "Queued messages wait",
+          "body": "A message you queued during an answer stays paused after Stop, until you choose to send it."
+        }
+      ]
+    },
+    "ro": {
+      "headline": "Qwen4 pe PC-ul tău și Stop care merge de la prima apăsare",
+      "summary": "Motorul local e actualizat, așa că modelele Qwen4 rulează pe PC-ul tău. Stop oprește răspunsul imediat, iar mesajul pus în coadă așteaptă până îl trimiți tu.",
+      "sections": [
+        {
+          "title": "Qwen4 rulează local",
+          "body": "Motorul local e actualizat, așa că modelele Qwen4 se încarcă și răspund pe PC-ul tău. Modelele locale pe care le folosești deja merg în continuare."
+        },
+        {
+          "title": "Stop de la prima apăsare",
+          "body": "Stop oprește răspunsul imediat, chiar și imediat după ce trimiți. Nimic nu repornește singur."
+        },
+        {
+          "title": "Mesajele din coadă așteaptă",
+          "body": "Un mesaj pus în coadă în timpul unui răspuns rămâne pe pauză după Stop, până alegi tu să-l trimiți."
+        }
+      ]
+    },
+    "de": {
+      "headline": "Qwen4 auf deinem PC und Stopp, der beim ersten Klick wirkt",
+      "summary": "Die lokale Engine ist aktualisiert, daher laufen Qwen4-Modelle auf deinem PC. Stopp beendet die Antwort sofort, und eine Nachricht in der Warteschlange wartet, bis du sie sendest.",
+      "sections": [
+        {
+          "title": "Qwen4 läuft lokal",
+          "body": "Die lokale Engine ist aktualisiert, daher laden und antworten Qwen4-Modelle auf deinem PC. Die lokalen Modelle, die du schon nutzt, funktionieren weiter."
+        },
+        {
+          "title": "Stopp beim ersten Klick",
+          "body": "Stopp beendet die Antwort sofort, auch direkt nach dem Senden. Nichts startet von selbst neu."
+        },
+        {
+          "title": "Nachrichten in der Warteschlange warten",
+          "body": "Eine Nachricht, die du während einer Antwort eingereiht hast, bleibt nach Stopp pausiert, bis du sie senden willst."
+        }
+      ]
+    },
+    "es": {
+      "headline": "Qwen4 en tu PC y Detener que funciona a la primera",
+      "summary": "El motor local está actualizado, así que los modelos Qwen4 funcionan en tu PC. Detener termina la respuesta al instante, y un mensaje en cola espera hasta que lo envíes.",
+      "sections": [
+        {
+          "title": "Qwen4 funciona en local",
+          "body": "El motor local está actualizado, así que los modelos Qwen4 se cargan y responden en tu PC. Los modelos locales que ya usas siguen funcionando."
+        },
+        {
+          "title": "Detener a la primera",
+          "body": "Detener termina la respuesta al instante, incluso justo después de enviar. Nada vuelve a empezar solo."
+        },
+        {
+          "title": "Los mensajes en cola esperan",
+          "body": "Un mensaje que pusiste en cola durante una respuesta queda en pausa tras Detener, hasta que decidas enviarlo."
+        }
+      ]
+    },
+    "fr": {
+      "headline": "Qwen4 sur votre PC, et Arrêter qui marche dès le premier clic",
+      "summary": "Le moteur local est mis à jour : les modèles Qwen4 tournent sur votre PC. Arrêter met fin à la réponse aussitôt, et un message en file attend que vous l'envoyiez.",
+      "sections": [
+        {
+          "title": "Qwen4 en local",
+          "body": "Le moteur local est mis à jour : les modèles Qwen4 se chargent et répondent sur votre PC. Les modèles locaux que vous utilisez déjà continuent de fonctionner."
+        },
+        {
+          "title": "Arrêter dès le premier clic",
+          "body": "Arrêter met fin à la réponse aussitôt, même juste après l'envoi. Rien ne redémarre tout seul."
+        },
+        {
+          "title": "Les messages en file attendent",
+          "body": "Un message mis en file pendant une réponse reste en pause après Arrêter, jusqu'à ce que vous choisissiez de l'envoyer."
+        }
+      ]
+    },
+    "it": {
+      "headline": "Qwen4 sul tuo PC e Interrompi che funziona al primo clic",
+      "summary": "Il motore locale è aggiornato, quindi i modelli Qwen4 girano sul tuo PC. Interrompi chiude subito la risposta e un messaggio in coda aspetta finché non lo invii.",
+      "sections": [
+        {
+          "title": "Qwen4 in locale",
+          "body": "Il motore locale è aggiornato, quindi i modelli Qwen4 si caricano e rispondono sul tuo PC. I modelli locali che usi già continuano a funzionare."
+        },
+        {
+          "title": "Interrompi al primo clic",
+          "body": "Interrompi chiude subito la risposta, anche appena dopo l'invio. Niente riparte da solo."
+        },
+        {
+          "title": "I messaggi in coda aspettano",
+          "body": "Un messaggio messo in coda durante una risposta resta in pausa dopo Interrompi, finché non scegli di inviarlo."
+        }
+      ]
+    },
+    "pt-BR": {
+      "headline": "Qwen4 no seu PC e Parar que funciona no primeiro clique",
+      "summary": "O motor local foi atualizado, então os modelos Qwen4 rodam no seu PC. Parar encerra a resposta na hora, e uma mensagem na fila espera até você enviá-la.",
+      "sections": [
+        {
+          "title": "Qwen4 roda localmente",
+          "body": "O motor local foi atualizado, então os modelos Qwen4 carregam e respondem no seu PC. Os modelos locais que você já usa continuam funcionando."
+        },
+        {
+          "title": "Parar no primeiro clique",
+          "body": "Parar encerra a resposta na hora, mesmo logo depois de enviar. Nada recomeça sozinho."
+        },
+        {
+          "title": "Mensagens na fila esperam",
+          "body": "Uma mensagem colocada na fila durante uma resposta fica pausada depois de Parar, até você escolher enviá-la."
+        }
+      ]
+    },
+    "id": {
+      "headline": "Qwen4 di PC Anda, dan Berhenti yang langsung berfungsi",
+      "summary": "Mesin lokal diperbarui, jadi model Qwen4 berjalan di PC Anda. Berhenti langsung mengakhiri jawaban, dan pesan dalam antrean menunggu sampai Anda mengirimnya.",
+      "sections": [
+        {
+          "title": "Qwen4 berjalan lokal",
+          "body": "Mesin lokal diperbarui, jadi model Qwen4 dimuat dan menjawab di PC Anda. Model lokal yang sudah Anda pakai tetap berfungsi."
+        },
+        {
+          "title": "Berhenti pada klik pertama",
+          "body": "Berhenti langsung mengakhiri jawaban, bahkan tepat setelah Anda mengirim. Tidak ada yang mulai lagi dengan sendirinya."
+        },
+        {
+          "title": "Pesan dalam antrean menunggu",
+          "body": "Pesan yang Anda antrekan selama jawaban tetap dijeda setelah Berhenti, sampai Anda memilih untuk mengirimnya."
+        }
+      ]
+    },
+    "tr": {
+      "headline": "Bilgisayarında Qwen4 ve ilk tıklamada çalışan Durdur",
+      "summary": "Yerel motor güncellendi, bu yüzden Qwen4 modelleri bilgisayarında çalışıyor. Durdur yanıtı hemen bitirir, sıradaki mesaj ise sen gönderene kadar bekler.",
+      "sections": [
+        {
+          "title": "Qwen4 yerelde çalışıyor",
+          "body": "Yerel motor güncellendi, bu yüzden Qwen4 modelleri bilgisayarında yüklenip yanıt veriyor. Zaten kullandığın yerel modeller çalışmaya devam ediyor."
+        },
+        {
+          "title": "İlk tıklamada Durdur",
+          "body": "Durdur yanıtı hemen bitirir, gönderdikten hemen sonra bile. Hiçbir şey kendiliğinden yeniden başlamaz."
+        },
+        {
+          "title": "Sıradaki mesajlar bekler",
+          "body": "Bir yanıt sırasında sıraya aldığın mesaj, Durdur'dan sonra sen göndermeyi seçene kadar duraklatılmış kalır."
+        }
+      ]
+    },
+    "ru": {
+      "headline": "Qwen4 на вашем ПК и «Стоп», который срабатывает с первого нажатия",
+      "summary": "Локальный движок обновлён, поэтому модели Qwen4 работают на вашем ПК. «Стоп» сразу завершает ответ, а сообщение в очереди ждёт, пока вы его не отправите.",
+      "sections": [
+        {
+          "title": "Qwen4 работает локально",
+          "body": "Локальный движок обновлён, поэтому модели Qwen4 загружаются и отвечают на вашем ПК. Локальные модели, которыми вы уже пользуетесь, продолжают работать."
+        },
+        {
+          "title": "«Стоп» с первого нажатия",
+          "body": "«Стоп» сразу завершает ответ, даже сразу после отправки. Ничто не запускается заново само."
+        },
+        {
+          "title": "Сообщения в очереди ждут",
+          "body": "Сообщение, поставленное в очередь во время ответа, остаётся на паузе после «Стоп», пока вы не решите его отправить."
+        }
+      ]
+    },
+    "ar": {
+      "headline": "Qwen4 على حاسوبك، وزر الإيقاف يعمل من أول نقرة",
+      "summary": "تم تحديث المحرك المحلي، لذا تعمل نماذج Qwen4 على حاسوبك. يُنهي الإيقاف الرد فورًا، وتنتظر الرسالة الموضوعة في قائمة الانتظار حتى ترسلها.",
+      "sections": [
+        {
+          "title": "Qwen4 يعمل محليًا",
+          "body": "تم تحديث المحرك المحلي، لذا تُحمَّل نماذج Qwen4 وتجيب على حاسوبك. وتستمر النماذج المحلية التي تستخدمها بالعمل."
+        },
+        {
+          "title": "الإيقاف من أول نقرة",
+          "body": "يُنهي الإيقاف الرد فورًا، حتى بعد الإرسال مباشرة. ولا يبدأ أي شيء من جديد من تلقاء نفسه."
+        },
+        {
+          "title": "الرسائل في قائمة الانتظار تنتظر",
+          "body": "تبقى الرسالة التي وضعتها في قائمة الانتظار أثناء الرد متوقفة مؤقتًا بعد الإيقاف، حتى تختار إرسالها."
+        }
+      ]
+    },
+    "hi": {
+      "headline": "आपके PC पर Qwen4, और पहली बार दबाने पर काम करने वाला Stop",
+      "summary": "लोकल इंजन अपडेट हो गया है, इसलिए Qwen4 मॉडल आपके PC पर चलते हैं। Stop जवाब को तुरंत रोक देता है, और कतार में रखा संदेश तब तक इंतज़ार करता है जब तक आप उसे न भेजें।",
+      "sections": [
+        {
+          "title": "Qwen4 लोकल चलता है",
+          "body": "लोकल इंजन अपडेट हो गया है, इसलिए Qwen4 मॉडल आपके PC पर लोड होकर जवाब देते हैं। जिन लोकल मॉडल का आप पहले से उपयोग करते हैं, वे काम करते रहते हैं।"
+        },
+        {
+          "title": "पहली बार में Stop",
+          "body": "Stop जवाब को तुरंत रोक देता है, भेजने के ठीक बाद भी। कुछ भी अपने-आप दोबारा शुरू नहीं होता।"
+        },
+        {
+          "title": "कतार के संदेश इंतज़ार करते हैं",
+          "body": "जवाब के दौरान कतार में रखा संदेश Stop के बाद रुका रहता है, जब तक आप उसे भेजना न चुनें।"
+        }
+      ]
+    },
+    "ja": {
+      "headline": "PCでQwen4、そして1回目で止まる停止ボタン",
+      "summary": "ローカルエンジンが更新され、Qwen4モデルがPCで動くようになりました。停止は応答をすぐに終わらせ、キューに入れたメッセージは送信するまで待機します。",
+      "sections": [
+        {
+          "title": "Qwen4がローカルで動作",
+          "body": "ローカルエンジンが更新され、Qwen4モデルがPCで読み込まれて応答します。すでに使っているローカルモデルも引き続き動作します。"
+        },
+        {
+          "title": "1回目で停止",
+          "body": "停止は、送信直後でも応答をすぐに終わらせます。何かが勝手に再開することはありません。"
+        },
+        {
+          "title": "キューのメッセージは待機",
+          "body": "応答中にキューに入れたメッセージは、停止後も一時停止のまま、送信を選ぶまで待ちます。"
+        }
+      ]
+    },
+    "ko": {
+      "headline": "PC에서 Qwen4, 그리고 첫 클릭에 작동하는 중지",
+      "summary": "로컬 엔진이 업데이트되어 Qwen4 모델이 PC에서 실행됩니다. 중지는 응답을 즉시 끝내고, 대기열에 넣은 메시지는 직접 보낼 때까지 기다립니다.",
+      "sections": [
+        {
+          "title": "Qwen4 로컬 실행",
+          "body": "로컬 엔진이 업데이트되어 Qwen4 모델이 PC에서 로드되고 응답합니다. 이미 쓰고 있는 로컬 모델도 계속 작동합니다."
+        },
+        {
+          "title": "첫 클릭에 중지",
+          "body": "중지는 보낸 직후에도 응답을 즉시 끝냅니다. 아무것도 저절로 다시 시작되지 않습니다."
+        },
+        {
+          "title": "대기열 메시지는 기다립니다",
+          "body": "응답 중에 대기열에 넣은 메시지는 중지 후에도 일시 정지된 채, 보내기로 선택할 때까지 기다립니다."
+        }
+      ]
+    },
+    "vi": {
+      "headline": "Qwen4 trên PC của bạn, và nút Dừng hoạt động ngay lần nhấn đầu",
+      "summary": "Bộ máy cục bộ đã được cập nhật, nên các mô hình Qwen4 chạy trên PC của bạn. Dừng kết thúc câu trả lời ngay lập tức, và tin nhắn trong hàng đợi sẽ chờ đến khi bạn gửi.",
+      "sections": [
+        {
+          "title": "Qwen4 chạy cục bộ",
+          "body": "Bộ máy cục bộ đã được cập nhật, nên các mô hình Qwen4 tải và trả lời trên PC của bạn. Các mô hình cục bộ bạn đang dùng vẫn hoạt động."
+        },
+        {
+          "title": "Dừng ngay lần nhấn đầu",
+          "body": "Dừng kết thúc câu trả lời ngay lập tức, kể cả ngay sau khi gửi. Không có gì tự bắt đầu lại."
+        },
+        {
+          "title": "Tin nhắn trong hàng đợi sẽ chờ",
+          "body": "Tin nhắn bạn xếp hàng trong lúc trả lời vẫn tạm dừng sau khi Dừng, cho đến khi bạn chọn gửi."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "headline": "在你的电脑上运行 Qwen4，停止按钮一按就停",
+      "summary": "本地引擎已更新，Qwen4 模型可以在你的电脑上运行。停止会立即结束回答，排队的消息会一直等到你发送。",
+      "sections": [
+        {
+          "title": "Qwen4 本地运行",
+          "body": "本地引擎已更新，Qwen4 模型可以在你的电脑上加载并回答。你已在使用的本地模型继续正常工作。"
+        },
+        {
+          "title": "一按就停",
+          "body": "停止会立即结束回答，即使刚刚发送也一样。不会有任何内容自行重新开始。"
+        },
+        {
+          "title": "排队的消息会等待",
+          "body": "回答过程中排队的消息在停止后保持暂停，直到你选择发送。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "headline": "在你的電腦上執行 Qwen4，停止按鈕一按就停",
+      "summary": "本機引擎已更新，Qwen4 模型可以在你的電腦上執行。停止會立即結束回答，排隊的訊息會一直等到你傳送。",
+      "sections": [
+        {
+          "title": "Qwen4 本機執行",
+          "body": "本機引擎已更新，Qwen4 模型可以在你的電腦上載入並回答。你已在使用的本機模型繼續正常運作。"
+        },
+        {
+          "title": "一按就停",
+          "body": "停止會立即結束回答，即使剛剛傳送也一樣。不會有任何內容自行重新開始。"
+        },
+        {
+          "title": "排隊的訊息會等待",
+          "body": "回答過程中排隊的訊息在停止後保持暫停，直到你選擇傳送。"
+        }
+      ]
+    }
+  }
+}
