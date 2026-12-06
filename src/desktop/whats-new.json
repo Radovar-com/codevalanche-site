@@ -2,447 +2,311 @@
   "schema": "codevalanche.desktop.whats-new@1",
   "notes": [
     {
-      "version": "1.1.78",
+      "version": "1.1.79",
       "copy": {
         "en": {
-          "headline": "Updates that check themselves, terminals that come back, and messages that wait for your sign-in",
-          "summary": "A new version is kept only once its main screen really works. Finished terminals return after a restart, and messages written while you were signed out leave after you sign in, in order.",
+          "headline": "Qwen4 on your PC, and Stop that works on the first press",
+          "summary": "The local engine is updated, so Qwen4 models run on your PC. Stop ends the answer at once, and a message you queued waits until you send it.",
           "sections": [
             {
-              "title": "Updates that check themselves",
-              "body": "After an update, the new version is kept only once its main screen really works. If the screen stays black and you close the window twice, the app goes back to the version you had."
+              "title": "Qwen4 runs locally",
+              "body": "The local engine is updated, so Qwen4 models load and answer on your PC. The local models you already use keep working."
             },
             {
-              "title": "Terminals come back",
-              "body": "Terminals that finished on their own come back after a restart, with their output and how they ended. A terminal you closed stays closed."
+              "title": "Stop on the first press",
+              "body": "Stop ends the answer at once, even right after you send. Nothing starts again on its own."
             },
             {
-              "title": "Messages leave after you sign in",
-              "body": "Messages waiting while you were signed out leave after you sign in, in order and each one once."
-            },
-            {
-              "title": "Drafts that last",
-              "body": "Text you have not sent yet and the model you chose are kept through restarts."
-            },
-            {
-              "title": "Clean recovery after a crash",
-              "body": "Reopening a task right after a crash runs it once, Stop says Stopping until the turn has really ended, and a working copy cut off during cleanup is finished the next time."
+              "title": "Queued messages wait",
+              "body": "A message you queued during an answer stays paused after Stop, until you choose to send it."
             }
           ]
         },
         "ro": {
-          "headline": "Actualizări care se verifică singure, terminale care revin și mesaje care te așteaptă să te conectezi",
-          "summary": "O versiune nouă rămâne doar după ce ecranul principal chiar merge. Terminalele terminate revin după o repornire, iar mesajele scrise cât nu erai conectat pleacă după ce te conectezi, în ordine.",
+          "headline": "Qwen4 pe PC-ul tău și Stop care merge de la prima apăsare",
+          "summary": "Motorul local e actualizat, așa că modelele Qwen4 rulează pe PC-ul tău. Stop oprește răspunsul imediat, iar mesajul pus în coadă așteaptă până îl trimiți tu.",
           "sections": [
             {
-              "title": "Actualizări care se verifică singure",
-              "body": "După o actualizare, versiunea nouă rămâne doar după ce ecranul principal chiar merge. Dacă ecranul rămâne negru și închizi fereastra de două ori, aplicația revine la versiunea pe care o aveai."
+              "title": "Qwen4 rulează local",
+              "body": "Motorul local e actualizat, așa că modelele Qwen4 se încarcă și răspund pe PC-ul tău. Modelele locale pe care le folosești deja merg în continuare."
             },
             {
-              "title": "Terminalele revin",
-              "body": "Terminalele care s-au terminat singure revin după o repornire, cu ce au afișat și cu felul în care s-au încheiat. Un terminal închis de tine rămâne închis."
+              "title": "Stop de la prima apăsare",
+              "body": "Stop oprește răspunsul imediat, chiar și imediat după ce trimiți. Nimic nu repornește singur."
             },
             {
-              "title": "Mesajele pleacă după ce te conectezi",
-              "body": "Mesajele care așteptau cât nu erai conectat pleacă după ce te conectezi, în ordine și fiecare o singură dată."
-            },
-            {
-              "title": "Ciorne care rămân",
-              "body": "Textul pe care nu l-ai trimis încă și modelul ales rămân și după repornire."
-            },
-            {
-              "title": "Revenire curată după o cădere",
-              "body": "O sarcină redeschisă imediat după o cădere rulează o singură dată, Oprește spune Se oprește până când tura chiar s-a încheiat, iar o copie de lucru întreruptă la curățare se termină data viitoare."
+              "title": "Mesajele din coadă așteaptă",
+              "body": "Un mesaj pus în coadă în timpul unui răspuns rămâne pe pauză după Stop, până alegi tu să-l trimiți."
             }
           ]
         },
         "de": {
-          "headline": "Updates, die sich selbst prüfen, Terminals, die zurückkommen, und Nachrichten, die auf deine Anmeldung warten",
-          "summary": "Eine neue Version bleibt nur, wenn ihr Hauptbildschirm wirklich funktioniert. Beendete Terminals kehren nach einem Neustart zurück, und Nachrichten aus der Zeit ohne Anmeldung gehen danach der Reihe nach raus.",
+          "headline": "Qwen4 auf deinem PC und Stopp, der beim ersten Klick wirkt",
+          "summary": "Die lokale Engine ist aktualisiert, daher laufen Qwen4-Modelle auf deinem PC. Stopp beendet die Antwort sofort, und eine Nachricht in der Warteschlange wartet, bis du sie sendest.",
           "sections": [
             {
-              "title": "Updates, die sich selbst prüfen",
-              "body": "Nach einem Update bleibt die neue Version nur, wenn ihr Hauptbildschirm wirklich funktioniert. Bleibt der Bildschirm schwarz und du schließt das Fenster zweimal, kehrt die App zu deiner vorherigen Version zurück."
+              "title": "Qwen4 läuft lokal",
+              "body": "Die lokale Engine ist aktualisiert, daher laden und antworten Qwen4-Modelle auf deinem PC. Die lokalen Modelle, die du schon nutzt, funktionieren weiter."
             },
             {
-              "title": "Terminals kommen zurück",
-              "body": "Terminals, die von selbst beendet wurden, kommen nach einem Neustart zurück, mit ihrer Ausgabe und wie sie endeten. Ein Terminal, das du geschlossen hast, bleibt geschlossen."
+              "title": "Stopp beim ersten Klick",
+              "body": "Stopp beendet die Antwort sofort, auch direkt nach dem Senden. Nichts startet von selbst neu."
             },
             {
-              "title": "Nachrichten gehen nach der Anmeldung raus",
-              "body": "Nachrichten, die warteten, während du abgemeldet warst, gehen nach der Anmeldung raus, der Reihe nach und jede nur einmal."
-            },
-            {
-              "title": "Entwürfe, die bleiben",
-              "body": "Noch nicht gesendeter Text und das gewählte Modell bleiben auch nach einem Neustart erhalten."
-            },
-            {
-              "title": "Saubere Wiederherstellung nach einem Absturz",
-              "body": "Eine direkt nach einem Absturz wieder geöffnete Aufgabe läuft genau einmal, Stopp zeigt Wird gestoppt, bis der Durchlauf wirklich beendet ist, und eine beim Aufräumen unterbrochene Arbeitskopie wird beim nächsten Mal fertig."
+              "title": "Nachrichten in der Warteschlange warten",
+              "body": "Eine Nachricht, die du während einer Antwort eingereiht hast, bleibt nach Stopp pausiert, bis du sie senden willst."
             }
           ]
         },
         "es": {
-          "headline": "Actualizaciones que se comprueban solas, terminales que vuelven y mensajes que esperan a que inicies sesión",
-          "summary": "Una versión nueva se queda solo cuando su pantalla principal funciona de verdad. Los terminales terminados vuelven tras reiniciar, y los mensajes escritos sin sesión salen al iniciarla, en orden.",
+          "headline": "Qwen4 en tu PC y Detener que funciona a la primera",
+          "summary": "El motor local está actualizado, así que los modelos Qwen4 funcionan en tu PC. Detener termina la respuesta al instante, y un mensaje en cola espera hasta que lo envíes.",
           "sections": [
             {
-              "title": "Actualizaciones que se comprueban solas",
-              "body": "Tras una actualización, la versión nueva se queda solo cuando su pantalla principal funciona de verdad. Si la pantalla sigue en negro y cierras la ventana dos veces, la app vuelve a la versión que tenías."
+              "title": "Qwen4 funciona en local",
+              "body": "El motor local está actualizado, así que los modelos Qwen4 se cargan y responden en tu PC. Los modelos locales que ya usas siguen funcionando."
             },
             {
-              "title": "Los terminales vuelven",
-              "body": "Los terminales que terminaron solos vuelven tras reiniciar, con su salida y cómo terminaron. Un terminal que cerraste sigue cerrado."
+              "title": "Detener a la primera",
+              "body": "Detener termina la respuesta al instante, incluso justo después de enviar. Nada vuelve a empezar solo."
             },
             {
-              "title": "Los mensajes salen al iniciar sesión",
-              "body": "Los mensajes que esperaban mientras no tenías sesión iniciada salen al iniciarla, en orden y cada uno una sola vez."
-            },
-            {
-              "title": "Borradores que se mantienen",
-              "body": "El texto que aún no has enviado y el modelo que elegiste se mantienen al reiniciar."
-            },
-            {
-              "title": "Recuperación limpia tras un fallo",
-              "body": "Una tarea reabierta justo después de un fallo se ejecuta una sola vez, Detener muestra Deteniendo hasta que el turno termina de verdad, y una copia de trabajo cortada durante la limpieza se completa la próxima vez."
+              "title": "Los mensajes en cola esperan",
+              "body": "Un mensaje que pusiste en cola durante una respuesta queda en pausa tras Detener, hasta que decidas enviarlo."
             }
           ]
         },
         "fr": {
-          "headline": "Des mises à jour qui se vérifient, des terminaux qui reviennent et des messages qui attendent ta connexion",
-          "summary": "Une nouvelle version n'est gardée que si son écran principal fonctionne vraiment. Les terminaux terminés reviennent après un redémarrage, et les messages écrits hors connexion partent après ta connexion, dans l'ordre.",
+          "headline": "Qwen4 sur votre PC, et Arrêter qui marche dès le premier clic",
+          "summary": "Le moteur local est mis à jour : les modèles Qwen4 tournent sur votre PC. Arrêter met fin à la réponse aussitôt, et un message en file attend que vous l'envoyiez.",
           "sections": [
             {
-              "title": "Des mises à jour qui se vérifient",
-              "body": "Après une mise à jour, la nouvelle version n'est gardée que si son écran principal fonctionne vraiment. Si l'écran reste noir et que tu fermes la fenêtre deux fois, l'app revient à la version que tu avais."
+              "title": "Qwen4 en local",
+              "body": "Le moteur local est mis à jour : les modèles Qwen4 se chargent et répondent sur votre PC. Les modèles locaux que vous utilisez déjà continuent de fonctionner."
             },
             {
-              "title": "Les terminaux reviennent",
-              "body": "Les terminaux qui se sont terminés seuls reviennent après un redémarrage, avec leur sortie et leur façon de se terminer. Un terminal que tu as fermé reste fermé."
+              "title": "Arrêter dès le premier clic",
+              "body": "Arrêter met fin à la réponse aussitôt, même juste après l'envoi. Rien ne redémarre tout seul."
             },
             {
-              "title": "Les messages partent après ta connexion",
-              "body": "Les messages en attente pendant que tu étais déconnecté partent après ta connexion, dans l'ordre et chacun une seule fois."
-            },
-            {
-              "title": "Des brouillons qui restent",
-              "body": "Le texte pas encore envoyé et le modèle choisi sont conservés après un redémarrage."
-            },
-            {
-              "title": "Une reprise propre après un plantage",
-              "body": "Une tâche rouverte juste après un plantage s'exécute une seule fois, Arrêter affiche Arrêt en cours jusqu'à la vraie fin du tour, et une copie de travail interrompue pendant le nettoyage est terminée la fois suivante."
+              "title": "Les messages en file attendent",
+              "body": "Un message mis en file pendant une réponse reste en pause après Arrêter, jusqu'à ce que vous choisissiez de l'envoyer."
             }
           ]
         },
         "it": {
-          "headline": "Aggiornamenti che si verificano da soli, terminali che tornano e messaggi che aspettano il tuo accesso",
-          "summary": "Una nuova versione resta solo quando la sua schermata principale funziona davvero. I terminali terminati tornano dopo un riavvio e i messaggi scritti senza accesso partono dopo l'accesso, in ordine.",
+          "headline": "Qwen4 sul tuo PC e Interrompi che funziona al primo clic",
+          "summary": "Il motore locale è aggiornato, quindi i modelli Qwen4 girano sul tuo PC. Interrompi chiude subito la risposta e un messaggio in coda aspetta finché non lo invii.",
           "sections": [
             {
-              "title": "Aggiornamenti che si verificano da soli",
-              "body": "Dopo un aggiornamento, la nuova versione resta solo quando la sua schermata principale funziona davvero. Se lo schermo resta nero e chiudi la finestra due volte, l'app torna alla versione che avevi."
+              "title": "Qwen4 in locale",
+              "body": "Il motore locale è aggiornato, quindi i modelli Qwen4 si caricano e rispondono sul tuo PC. I modelli locali che usi già continuano a funzionare."
             },
             {
-              "title": "I terminali tornano",
-              "body": "I terminali che si sono chiusi da soli tornano dopo un riavvio, con il loro output e il modo in cui sono finiti. Un terminale che hai chiuso resta chiuso."
+              "title": "Interrompi al primo clic",
+              "body": "Interrompi chiude subito la risposta, anche appena dopo l'invio. Niente riparte da solo."
             },
             {
-              "title": "I messaggi partono dopo l'accesso",
-              "body": "I messaggi in attesa mentre non avevi effettuato l'accesso partono dopo l'accesso, in ordine e ognuno una sola volta."
-            },
-            {
-              "title": "Bozze che restano",
-              "body": "Il testo non ancora inviato e il modello scelto restano anche dopo un riavvio."
-            },
-            {
-              "title": "Ripresa pulita dopo un arresto",
-              "body": "Un'attività riaperta subito dopo un arresto viene eseguita una sola volta, Ferma mostra Arresto in corso finché il turno non è davvero finito, e una copia di lavoro interrotta durante la pulizia viene completata la volta successiva."
+              "title": "I messaggi in coda aspettano",
+              "body": "Un messaggio messo in coda durante una risposta resta in pausa dopo Interrompi, finché non scegli di inviarlo."
             }
           ]
         },
         "pt-BR": {
-          "headline": "Atualizações que se verificam sozinhas, terminais que voltam e mensagens que esperam seu login",
-          "summary": "Uma versão nova só fica quando a tela principal funciona de verdade. Terminais encerrados voltam depois de reiniciar, e mensagens escritas sem login saem depois que você entra, em ordem.",
+          "headline": "Qwen4 no seu PC e Parar que funciona no primeiro clique",
+          "summary": "O motor local foi atualizado, então os modelos Qwen4 rodam no seu PC. Parar encerra a resposta na hora, e uma mensagem na fila espera até você enviá-la.",
           "sections": [
             {
-              "title": "Atualizações que se verificam sozinhas",
-              "body": "Depois de uma atualização, a versão nova só fica quando a tela principal funciona de verdade. Se a tela continuar preta e você fechar a janela duas vezes, o app volta para a versão que você tinha."
+              "title": "Qwen4 roda localmente",
+              "body": "O motor local foi atualizado, então os modelos Qwen4 carregam e respondem no seu PC. Os modelos locais que você já usa continuam funcionando."
             },
             {
-              "title": "Os terminais voltam",
-              "body": "Terminais que terminaram sozinhos voltam depois de reiniciar, com a saída e o jeito como terminaram. Um terminal que você fechou continua fechado."
+              "title": "Parar no primeiro clique",
+              "body": "Parar encerra a resposta na hora, mesmo logo depois de enviar. Nada recomeça sozinho."
             },
             {
-              "title": "Mensagens saem depois do login",
-              "body": "Mensagens que esperavam enquanto você estava sem login saem depois que você entra, em ordem e cada uma uma única vez."
-            },
-            {
-              "title": "Rascunhos que ficam",
-              "body": "O texto que você ainda não enviou e o modelo escolhido continuam lá depois de reiniciar."
-            },
-            {
-              "title": "Recuperação limpa depois de uma falha",
-              "body": "Uma tarefa reaberta logo após uma falha roda uma única vez, Parar mostra Parando até o turno terminar de verdade, e uma cópia de trabalho interrompida na limpeza é concluída na próxima vez."
+              "title": "Mensagens na fila esperam",
+              "body": "Uma mensagem colocada na fila durante uma resposta fica pausada depois de Parar, até você escolher enviá-la."
             }
           ]
         },
         "id": {
-          "headline": "Pembaruan yang memeriksa dirinya sendiri, terminal yang kembali, dan pesan yang menunggu kamu masuk",
-          "summary": "Versi baru hanya dipertahankan setelah layar utamanya benar-benar berfungsi. Terminal yang selesai kembali setelah mulai ulang, dan pesan yang ditulis saat kamu belum masuk terkirim setelah kamu masuk, berurutan.",
+          "headline": "Qwen4 di PC Anda, dan Berhenti yang langsung berfungsi",
+          "summary": "Mesin lokal diperbarui, jadi model Qwen4 berjalan di PC Anda. Berhenti langsung mengakhiri jawaban, dan pesan dalam antrean menunggu sampai Anda mengirimnya.",
           "sections": [
             {
-              "title": "Pembaruan yang memeriksa dirinya sendiri",
-              "body": "Setelah pembaruan, versi baru hanya dipertahankan setelah layar utamanya benar-benar berfungsi. Jika layar tetap hitam dan kamu menutup jendela dua kali, aplikasi kembali ke versi yang kamu miliki sebelumnya."
+              "title": "Qwen4 berjalan lokal",
+              "body": "Mesin lokal diperbarui, jadi model Qwen4 dimuat dan menjawab di PC Anda. Model lokal yang sudah Anda pakai tetap berfungsi."
             },
             {
-              "title": "Terminal kembali",
-              "body": "Terminal yang selesai dengan sendirinya kembali setelah mulai ulang, lengkap dengan keluarannya dan cara ia berakhir. Terminal yang kamu tutup tetap tertutup."
+              "title": "Berhenti pada klik pertama",
+              "body": "Berhenti langsung mengakhiri jawaban, bahkan tepat setelah Anda mengirim. Tidak ada yang mulai lagi dengan sendirinya."
             },
             {
-              "title": "Pesan terkirim setelah kamu masuk",
-              "body": "Pesan yang menunggu saat kamu belum masuk terkirim setelah kamu masuk, berurutan dan masing-masing hanya sekali."
-            },
-            {
-              "title": "Draf yang tetap ada",
-              "body": "Teks yang belum kamu kirim dan model yang kamu pilih tetap ada setelah mulai ulang."
-            },
-            {
-              "title": "Pemulihan bersih setelah crash",
-              "body": "Tugas yang dibuka lagi tepat setelah crash berjalan sekali saja, Hentikan menampilkan Menghentikan sampai giliran benar-benar selesai, dan salinan kerja yang terputus saat pembersihan diselesaikan di kesempatan berikutnya."
+              "title": "Pesan dalam antrean menunggu",
+              "body": "Pesan yang Anda antrekan selama jawaban tetap dijeda setelah Berhenti, sampai Anda memilih untuk mengirimnya."
             }
           ]
         },
         "tr": {
-          "headline": "Kendini kontrol eden güncellemeler, geri gelen terminaller ve oturum açmanı bekleyen mesajlar",
-          "summary": "Yeni bir sürüm, ana ekranı gerçekten çalıştığında korunur. Biten terminaller yeniden başlatmadan sonra geri gelir; oturum kapalıyken yazılan mesajlar oturum açınca sırayla gönderilir.",
+          "headline": "Bilgisayarında Qwen4 ve ilk tıklamada çalışan Durdur",
+          "summary": "Yerel motor güncellendi, bu yüzden Qwen4 modelleri bilgisayarında çalışıyor. Durdur yanıtı hemen bitirir, sıradaki mesaj ise sen gönderene kadar bekler.",
           "sections": [
             {
-              "title": "Kendini kontrol eden güncellemeler",
-              "body": "Bir güncellemeden sonra yeni sürüm, ana ekranı gerçekten çalıştığında korunur. Ekran siyah kalır ve pencereyi iki kez kapatırsan uygulama önceki sürümüne döner."
+              "title": "Qwen4 yerelde çalışıyor",
+              "body": "Yerel motor güncellendi, bu yüzden Qwen4 modelleri bilgisayarında yüklenip yanıt veriyor. Zaten kullandığın yerel modeller çalışmaya devam ediyor."
             },
             {
-              "title": "Terminaller geri gelir",
-              "body": "Kendiliğinden biten terminaller, çıktıları ve nasıl bittikleriyle birlikte yeniden başlatmadan sonra geri gelir. Senin kapattığın bir terminal kapalı kalır."
+              "title": "İlk tıklamada Durdur",
+              "body": "Durdur yanıtı hemen bitirir, gönderdikten hemen sonra bile. Hiçbir şey kendiliğinden yeniden başlamaz."
             },
             {
-              "title": "Mesajlar oturum açınca gider",
-              "body": "Oturumun kapalıyken bekleyen mesajlar, oturum açtıktan sonra sırayla ve her biri yalnızca bir kez gönderilir."
-            },
-            {
-              "title": "Kalıcı taslaklar",
-              "body": "Henüz göndermediğin metin ve seçtiğin model yeniden başlatmadan sonra da korunur."
-            },
-            {
-              "title": "Çökmeden sonra temiz kurtarma",
-              "body": "Çökmeden hemen sonra yeniden açılan bir görev yalnızca bir kez çalışır, Durdur tur gerçekten bitene kadar Durduruluyor gösterir ve temizlik sırasında yarıda kalan bir çalışma kopyası bir sonraki sefer tamamlanır."
+              "title": "Sıradaki mesajlar bekler",
+              "body": "Bir yanıt sırasında sıraya aldığın mesaj, Durdur'dan sonra sen göndermeyi seçene kadar duraklatılmış kalır."
             }
           ]
         },
         "ru": {
-          "headline": "Обновления, которые проверяют себя, терминалы, которые возвращаются, и сообщения, которые ждут вашего входа",
-          "summary": "Новая версия остаётся, только когда её главный экран действительно работает. Завершённые терминалы возвращаются после перезапуска, а сообщения, написанные без входа, уходят после входа по порядку.",
+          "headline": "Qwen4 на вашем ПК и «Стоп», который срабатывает с первого нажатия",
+          "summary": "Локальный движок обновлён, поэтому модели Qwen4 работают на вашем ПК. «Стоп» сразу завершает ответ, а сообщение в очереди ждёт, пока вы его не отправите.",
           "sections": [
             {
-              "title": "Обновления, которые проверяют себя",
-              "body": "После обновления новая версия остаётся, только когда её главный экран действительно работает. Если экран остаётся чёрным и вы дважды закрываете окно, приложение возвращается к прежней версии."
+              "title": "Qwen4 работает локально",
+              "body": "Локальный движок обновлён, поэтому модели Qwen4 загружаются и отвечают на вашем ПК. Локальные модели, которыми вы уже пользуетесь, продолжают работать."
             },
             {
-              "title": "Терминалы возвращаются",
-              "body": "Терминалы, которые завершились сами, возвращаются после перезапуска вместе с выводом и тем, как они закончились. Терминал, который вы закрыли, остаётся закрытым."
+              "title": "«Стоп» с первого нажатия",
+              "body": "«Стоп» сразу завершает ответ, даже сразу после отправки. Ничто не запускается заново само."
             },
             {
-              "title": "Сообщения уходят после входа",
-              "body": "Сообщения, которые ждали, пока вы не вошли, уходят после входа, по порядку и каждое только один раз."
-            },
-            {
-              "title": "Черновики сохраняются",
-              "body": "Ещё не отправленный текст и выбранная модель сохраняются после перезапуска."
-            },
-            {
-              "title": "Чистое восстановление после сбоя",
-              "body": "Задача, открытая сразу после сбоя, выполняется один раз, кнопка Стоп показывает Останавливается, пока ход действительно не закончится, а рабочая копия, прерванная во время очистки, доделывается в следующий раз."
+              "title": "Сообщения в очереди ждут",
+              "body": "Сообщение, поставленное в очередь во время ответа, остаётся на паузе после «Стоп», пока вы не решите его отправить."
             }
           ]
         },
         "ar": {
-          "headline": "تحديثات تتحقق من نفسها، وطرفيات تعود، ورسائل تنتظر تسجيل دخولك",
-          "summary": "لا يُحتفظ بالإصدار الجديد إلا عندما تعمل شاشته الرئيسية فعلًا. تعود الطرفيات المنتهية بعد إعادة التشغيل، وتُرسل الرسائل المكتوبة أثناء خروجك بعد تسجيل الدخول، بالترتيب.",
+          "headline": "Qwen4 على حاسوبك، وزر الإيقاف يعمل من أول نقرة",
+          "summary": "تم تحديث المحرك المحلي، لذا تعمل نماذج Qwen4 على حاسوبك. يُنهي الإيقاف الرد فورًا، وتنتظر الرسالة الموضوعة في قائمة الانتظار حتى ترسلها.",
           "sections": [
             {
-              "title": "تحديثات تتحقق من نفسها",
-              "body": "بعد التحديث، لا يُحتفظ بالإصدار الجديد إلا عندما تعمل شاشته الرئيسية فعلًا. إذا بقيت الشاشة سوداء وأغلقت النافذة مرتين، يعود التطبيق إلى الإصدار الذي كان لديك."
+              "title": "Qwen4 يعمل محليًا",
+              "body": "تم تحديث المحرك المحلي، لذا تُحمَّل نماذج Qwen4 وتجيب على حاسوبك. وتستمر النماذج المحلية التي تستخدمها بالعمل."
             },
             {
-              "title": "الطرفيات تعود",
-              "body": "تعود الطرفيات التي انتهت من تلقاء نفسها بعد إعادة التشغيل، مع مخرجاتها وطريقة انتهائها. أما الطرفية التي أغلقتها فتبقى مغلقة."
+              "title": "الإيقاف من أول نقرة",
+              "body": "يُنهي الإيقاف الرد فورًا، حتى بعد الإرسال مباشرة. ولا يبدأ أي شيء من جديد من تلقاء نفسه."
             },
             {
-              "title": "الرسائل تُرسل بعد تسجيل الدخول",
-              "body": "الرسائل التي كانت تنتظر أثناء خروجك تُرسل بعد تسجيل الدخول، بالترتيب وكل واحدة مرة واحدة فقط."
-            },
-            {
-              "title": "مسودات تبقى",
-              "body": "يبقى النص الذي لم ترسله بعد والنموذج الذي اخترته بعد إعادة التشغيل."
-            },
-            {
-              "title": "استعادة نظيفة بعد التعطل",
-              "body": "المهمة التي تُعاد فتحها مباشرة بعد تعطل تعمل مرة واحدة فقط، ويعرض زر الإيقاف جارٍ الإيقاف حتى تنتهي الجولة فعلًا، وتُستكمل نسخة العمل التي انقطعت أثناء التنظيف في المرة التالية."
+              "title": "الرسائل في قائمة الانتظار تنتظر",
+              "body": "تبقى الرسالة التي وضعتها في قائمة الانتظار أثناء الرد متوقفة مؤقتًا بعد الإيقاف، حتى تختار إرسالها."
             }
           ]
         },
         "hi": {
-          "headline": "खुद जांचने वाले अपडेट, लौटने वाले टर्मिनल और आपके साइन इन का इंतज़ार करने वाले संदेश",
-          "summary": "नया वर्शन तभी रहता है जब उसकी मुख्य स्क्रीन सच में काम करे। खत्म हुए टर्मिनल रीस्टार्ट के बाद लौटते हैं, और साइन आउट रहते लिखे संदेश साइन इन के बाद क्रम से जाते हैं।",
+          "headline": "आपके PC पर Qwen4, और पहली बार दबाने पर काम करने वाला Stop",
+          "summary": "लोकल इंजन अपडेट हो गया है, इसलिए Qwen4 मॉडल आपके PC पर चलते हैं। Stop जवाब को तुरंत रोक देता है, और कतार में रखा संदेश तब तक इंतज़ार करता है जब तक आप उसे न भेजें।",
           "sections": [
             {
-              "title": "खुद जांचने वाले अपडेट",
-              "body": "अपडेट के बाद नया वर्शन तभी रहता है जब उसकी मुख्य स्क्रीन सच में काम करे। अगर स्क्रीन काली रहे और आप विंडो दो बार बंद करें, तो ऐप आपके पिछले वर्शन पर लौट जाता है।"
+              "title": "Qwen4 लोकल चलता है",
+              "body": "लोकल इंजन अपडेट हो गया है, इसलिए Qwen4 मॉडल आपके PC पर लोड होकर जवाब देते हैं। जिन लोकल मॉडल का आप पहले से उपयोग करते हैं, वे काम करते रहते हैं।"
             },
             {
-              "title": "टर्मिनल लौट आते हैं",
-              "body": "जो टर्मिनल अपने आप खत्म हुए, वे रीस्टार्ट के बाद अपने आउटपुट और खत्म होने के तरीके के साथ लौट आते हैं। आपका बंद किया टर्मिनल बंद ही रहता है।"
+              "title": "पहली बार में Stop",
+              "body": "Stop जवाब को तुरंत रोक देता है, भेजने के ठीक बाद भी। कुछ भी अपने-आप दोबारा शुरू नहीं होता।"
             },
             {
-              "title": "साइन इन के बाद संदेश जाते हैं",
-              "body": "साइन आउट रहते इंतज़ार कर रहे संदेश साइन इन के बाद जाते हैं, क्रम से और हर एक सिर्फ एक बार।"
-            },
-            {
-              "title": "ड्राफ्ट जो बने रहते हैं",
-              "body": "जो टेक्स्ट आपने अभी नहीं भेजा और जो मॉडल आपने चुना, वे रीस्टार्ट के बाद भी बने रहते हैं।"
-            },
-            {
-              "title": "क्रैश के बाद साफ़ वापसी",
-              "body": "क्रैश के तुरंत बाद दोबारा खोला गया काम सिर्फ एक बार चलता है, रोकें तब तक रोका जा रहा है दिखाता है जब तक टर्न सच में खत्म न हो, और सफ़ाई के दौरान रुकी वर्किंग कॉपी अगली बार पूरी हो जाती है।"
+              "title": "कतार के संदेश इंतज़ार करते हैं",
+              "body": "जवाब के दौरान कतार में रखा संदेश Stop के बाद रुका रहता है, जब तक आप उसे भेजना न चुनें।"
             }
           ]
         },
         "ja": {
-          "headline": "自分で確かめるアップデート、戻ってくるターミナル、サインインを待つメッセージ",
-          "summary": "新しいバージョンは、メイン画面が実際に動いたときだけ残ります。終了したターミナルは再起動後に戻り、サインアウト中に書いたメッセージはサインイン後に順番に送られます。",
+          "headline": "PCでQwen4、そして1回目で止まる停止ボタン",
+          "summary": "ローカルエンジンが更新され、Qwen4モデルがPCで動くようになりました。停止は応答をすぐに終わらせ、キューに入れたメッセージは送信するまで待機します。",
           "sections": [
             {
-              "title": "自分で確かめるアップデート",
-              "body": "アップデート後、新しいバージョンはメイン画面が実際に動いたときだけ残ります。画面が黒いままでウィンドウを2回閉じると、アプリは以前のバージョンに戻ります。"
+              "title": "Qwen4がローカルで動作",
+              "body": "ローカルエンジンが更新され、Qwen4モデルがPCで読み込まれて応答します。すでに使っているローカルモデルも引き続き動作します。"
             },
             {
-              "title": "ターミナルが戻ってくる",
-              "body": "自然に終了したターミナルは、出力と終了の仕方と一緒に再起動後に戻ります。あなたが閉じたターミナルは閉じたままです。"
+              "title": "1回目で停止",
+              "body": "停止は、送信直後でも応答をすぐに終わらせます。何かが勝手に再開することはありません。"
             },
             {
-              "title": "サインイン後にメッセージを送信",
-              "body": "サインアウト中に待っていたメッセージは、サインイン後に順番に、それぞれ一度だけ送られます。"
-            },
-            {
-              "title": "残る下書き",
-              "body": "まだ送っていないテキストと選んだモデルは、再起動後も残ります。"
-            },
-            {
-              "title": "クラッシュ後のきれいな復帰",
-              "body": "クラッシュ直後に開き直したタスクは一度だけ実行され、停止はターンが本当に終わるまで停止中と表示し、片付け中に中断された作業コピーは次回に完了します。"
+              "title": "キューのメッセージは待機",
+              "body": "応答中にキューに入れたメッセージは、停止後も一時停止のまま、送信を選ぶまで待ちます。"
             }
           ]
         },
         "ko": {
-          "headline": "스스로 확인하는 업데이트, 돌아오는 터미널, 로그인을 기다리는 메시지",
-          "summary": "새 버전은 메인 화면이 실제로 작동할 때만 유지됩니다. 끝난 터미널은 다시 시작한 뒤 돌아오고, 로그아웃 상태에서 쓴 메시지는 로그인 후 순서대로 전송됩니다.",
+          "headline": "PC에서 Qwen4, 그리고 첫 클릭에 작동하는 중지",
+          "summary": "로컬 엔진이 업데이트되어 Qwen4 모델이 PC에서 실행됩니다. 중지는 응답을 즉시 끝내고, 대기열에 넣은 메시지는 직접 보낼 때까지 기다립니다.",
           "sections": [
             {
-              "title": "스스로 확인하는 업데이트",
-              "body": "업데이트 후 새 버전은 메인 화면이 실제로 작동할 때만 유지됩니다. 화면이 검게 남아 있고 창을 두 번 닫으면 앱이 이전 버전으로 돌아갑니다."
+              "title": "Qwen4 로컬 실행",
+              "body": "로컬 엔진이 업데이트되어 Qwen4 모델이 PC에서 로드되고 응답합니다. 이미 쓰고 있는 로컬 모델도 계속 작동합니다."
             },
             {
-              "title": "터미널이 돌아옵니다",
-              "body": "스스로 끝난 터미널은 출력과 끝난 방식과 함께 다시 시작한 뒤 돌아옵니다. 직접 닫은 터미널은 닫힌 채로 남습니다."
+              "title": "첫 클릭에 중지",
+              "body": "중지는 보낸 직후에도 응답을 즉시 끝냅니다. 아무것도 저절로 다시 시작되지 않습니다."
             },
             {
-              "title": "로그인 후 메시지 전송",
-              "body": "로그아웃 상태에서 기다리던 메시지는 로그인 후 순서대로, 각각 한 번만 전송됩니다."
-            },
-            {
-              "title": "남아 있는 초안",
-              "body": "아직 보내지 않은 텍스트와 선택한 모델은 다시 시작한 뒤에도 남아 있습니다."
-            },
-            {
-              "title": "충돌 후 깔끔한 복구",
-              "body": "충돌 직후 다시 연 작업은 한 번만 실행되고, 중지는 턴이 실제로 끝날 때까지 중지 중으로 표시되며, 정리 중에 끊긴 작업 사본은 다음번에 마무리됩니다."
+              "title": "대기열 메시지는 기다립니다",
+              "body": "응답 중에 대기열에 넣은 메시지는 중지 후에도 일시 정지된 채, 보내기로 선택할 때까지 기다립니다."
             }
           ]
         },
         "vi": {
-          "headline": "Bản cập nhật tự kiểm tra, terminal quay lại và tin nhắn chờ bạn đăng nhập",
-          "summary": "Phiên bản mới chỉ được giữ khi màn hình chính thực sự hoạt động. Terminal đã kết thúc quay lại sau khi khởi động lại, và tin nhắn viết lúc chưa đăng nhập được gửi sau khi bạn đăng nhập, theo thứ tự.",
+          "headline": "Qwen4 trên PC của bạn, và nút Dừng hoạt động ngay lần nhấn đầu",
+          "summary": "Bộ máy cục bộ đã được cập nhật, nên các mô hình Qwen4 chạy trên PC của bạn. Dừng kết thúc câu trả lời ngay lập tức, và tin nhắn trong hàng đợi sẽ chờ đến khi bạn gửi.",
           "sections": [
             {
-              "title": "Bản cập nhật tự kiểm tra",
-              "body": "Sau khi cập nhật, phiên bản mới chỉ được giữ khi màn hình chính thực sự hoạt động. Nếu màn hình vẫn đen và bạn đóng cửa sổ hai lần, ứng dụng quay về phiên bản bạn đã có."
+              "title": "Qwen4 chạy cục bộ",
+              "body": "Bộ máy cục bộ đã được cập nhật, nên các mô hình Qwen4 tải và trả lời trên PC của bạn. Các mô hình cục bộ bạn đang dùng vẫn hoạt động."
             },
             {
-              "title": "Terminal quay lại",
-              "body": "Các terminal tự kết thúc sẽ quay lại sau khi khởi động lại, kèm đầu ra và cách chúng kết thúc. Terminal bạn đã đóng vẫn đóng."
+              "title": "Dừng ngay lần nhấn đầu",
+              "body": "Dừng kết thúc câu trả lời ngay lập tức, kể cả ngay sau khi gửi. Không có gì tự bắt đầu lại."
             },
             {
-              "title": "Tin nhắn được gửi sau khi đăng nhập",
-              "body": "Tin nhắn chờ trong lúc bạn chưa đăng nhập được gửi sau khi bạn đăng nhập, theo thứ tự và mỗi tin chỉ một lần."
-            },
-            {
-              "title": "Bản nháp được giữ lại",
-              "body": "Văn bản bạn chưa gửi và mô hình bạn đã chọn vẫn còn sau khi khởi động lại."
-            },
-            {
-              "title": "Khôi phục gọn gàng sau sự cố",
-              "body": "Tác vụ mở lại ngay sau sự cố chỉ chạy một lần, Dừng hiển thị Đang dừng cho đến khi lượt thực sự kết thúc, và bản sao làm việc bị ngắt khi dọn dẹp sẽ được hoàn tất vào lần sau."
+              "title": "Tin nhắn trong hàng đợi sẽ chờ",
+              "body": "Tin nhắn bạn xếp hàng trong lúc trả lời vẫn tạm dừng sau khi Dừng, cho đến khi bạn chọn gửi."
             }
           ]
         },
         "zh-Hans": {
-          "headline": "会自我检查的更新、会回来的终端，以及等你登录的消息",
-          "summary": "新版本只有在主界面真正可用时才会保留。已结束的终端在重启后回来，未登录时写下的消息会在你登录后按顺序发出。",
+          "headline": "在你的电脑上运行 Qwen4，停止按钮一按就停",
+          "summary": "本地引擎已更新，Qwen4 模型可以在你的电脑上运行。停止会立即结束回答，排队的消息会一直等到你发送。",
           "sections": [
             {
-              "title": "会自我检查的更新",
-              "body": "更新后，新版本只有在主界面真正可用时才会保留。如果屏幕一直是黑的，而你关闭了两次窗口，应用会回到你原来的版本。"
+              "title": "Qwen4 本地运行",
+              "body": "本地引擎已更新，Qwen4 模型可以在你的电脑上加载并回答。你已在使用的本地模型继续正常工作。"
             },
             {
-              "title": "终端会回来",
-              "body": "自行结束的终端会在重启后回来，带着输出内容和结束方式。你关闭的终端会保持关闭。"
+              "title": "一按就停",
+              "body": "停止会立即结束回答，即使刚刚发送也一样。不会有任何内容自行重新开始。"
             },
             {
-              "title": "登录后发出消息",
-              "body": "未登录期间等待的消息会在你登录后按顺序发出，每条只发一次。"
-            },
-            {
-              "title": "保留的草稿",
-              "body": "尚未发送的文字和你选择的模型在重启后依然保留。"
-            },
-            {
-              "title": "崩溃后干净恢复",
-              "body": "崩溃后立即重新打开的任务只运行一次，停止会一直显示正在停止，直到本轮真正结束，清理过程中被中断的工作副本会在下次完成。"
+              "title": "排队的消息会等待",
+              "body": "回答过程中排队的消息在停止后保持暂停，直到你选择发送。"
             }
           ]
         },
         "zh-Hant": {
-          "headline": "會自我檢查的更新、會回來的終端機，以及等你登入的訊息",
-          "summary": "新版本只有在主畫面真正可用時才會保留。已結束的終端機在重新啟動後回來，未登入時寫下的訊息會在你登入後依序送出。",
+          "headline": "在你的電腦上執行 Qwen4，停止按鈕一按就停",
+          "summary": "本機引擎已更新，Qwen4 模型可以在你的電腦上執行。停止會立即結束回答，排隊的訊息會一直等到你傳送。",
           "sections": [
             {
-              "title": "會自我檢查的更新",
-              "body": "更新後，新版本只有在主畫面真正可用時才會保留。如果畫面一直是黑的，而你關閉了兩次視窗，應用程式會回到你原本的版本。"
+              "title": "Qwen4 本機執行",
+              "body": "本機引擎已更新，Qwen4 模型可以在你的電腦上載入並回答。你已在使用的本機模型繼續正常運作。"
             },
             {
-              "title": "終端機會回來",
-              "body": "自行結束的終端機會在重新啟動後回來，帶著輸出內容和結束方式。你關閉的終端機會保持關閉。"
+              "title": "一按就停",
+              "body": "停止會立即結束回答，即使剛剛傳送也一樣。不會有任何內容自行重新開始。"
             },
             {
-              "title": "登入後送出訊息",
-              "body": "未登入期間等待的訊息會在你登入後依序送出，每則只送一次。"
-            },
-            {
-              "title": "保留的草稿",
-              "body": "尚未送出的文字和你選擇的模型在重新啟動後依然保留。"
-            },
-            {
-              "title": "當機後乾淨復原",
-              "body": "當機後立即重新開啟的工作只會執行一次，停止會一直顯示正在停止，直到本輪真正結束，清理過程中被中斷的工作副本會在下次完成。"
+              "title": "排隊的訊息會等待",
+              "body": "回答過程中排隊的訊息在停止後保持暫停，直到你選擇傳送。"
             }
           ]
         }
