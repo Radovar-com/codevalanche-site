@@ -9,15 +9,15 @@
       "siteId": "codevalanche",
       "platform": "windows",
       "architecture": "x64",
-      "releaseId": "1.1.79",
+      "releaseId": "1.1.80",
       "artifactId": "windows-x64-setup",
       "qualified": true,
-      "targetUrl": "https://github.com/Radovar-com/codevalanche-desktop-releases/releases/download/v1.1.79/Codevalanche-Setup-1.1.79.exe",
+      "targetUrl": "https://github.com/Radovar-com/codevalanche-desktop-releases/releases/download/v1.1.80/Codevalanche-Setup-1.1.80.exe",
       "display": {
-        "version": "1.1.79",
-        "fileName": "Codevalanche-Setup-1.1.79.exe",
-        "sizeBytes": 364084051,
-        "sha256": "9bfb3566744dea62744c07d2fee0bef0c553694f4b4be45bdec664fe23152770"
+        "version": "1.1.80",
+        "fileName": "Codevalanche-Setup-1.1.80.exe",
+        "sizeBytes": 364070730,
+        "sha256": "61ad051eb470bdc6515b0954030d8a5bea80a4726b13e0add3203cce42795273"
       }
     }
   ]

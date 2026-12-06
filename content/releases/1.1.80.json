@@ -1,0 +1,244 @@
+{
+  "version": "1.1.80",
+  "date": "2026-12-06",
+  "copy": {
+    "en": {
+      "headline": "Local models update themselves, and local chats can run longer",
+      "summary": "After the update, the local engine brings itself up to date the first time you use a local model, with nothing to click. Local models keep twice as much of a conversation.",
+      "sections": [
+        {
+          "title": "The local engine updates itself",
+          "body": "After the update, the first local model you start brings the engine up to date on its own. There is nothing to click in Settings."
+        },
+        {
+          "title": "Longer local chats",
+          "body": "Local models now keep twice as much of a conversation by default, so long chats on your PC keep going."
+        }
+      ]
+    },
+    "ro": {
+      "headline": "Modelele locale se actualizează singure, iar conversațiile locale pot fi mai lungi",
+      "summary": "După actualizare, motorul local se aduce singur la zi prima dată când folosești un model local, fără niciun clic. Modelele locale păstrează de două ori mai mult dintr-o conversație.",
+      "sections": [
+        {
+          "title": "Motorul local se actualizează singur",
+          "body": "După actualizare, primul model local pe care îl pornești aduce singur motorul la zi. Nu trebuie să apeși nimic în Setări."
+        },
+        {
+          "title": "Conversații locale mai lungi",
+          "body": "Modelele locale păstrează acum implicit de două ori mai mult dintr-o conversație, așa că discuțiile lungi pe PC-ul tău merg mai departe."
+        }
+      ]
+    },
+    "de": {
+      "headline": "Lokale Modelle aktualisieren sich selbst, und lokale Chats können länger laufen",
+      "summary": "Nach dem Update bringt sich die lokale Engine beim ersten Einsatz eines lokalen Modells selbst auf den neuesten Stand, ohne einen Klick. Lokale Modelle behalten doppelt so viel von einem Gespräch.",
+      "sections": [
+        {
+          "title": "Die lokale Engine aktualisiert sich selbst",
+          "body": "Nach dem Update bringt das erste lokale Modell, das du startest, die Engine selbst auf den neuesten Stand. In den Einstellungen musst du nichts anklicken."
+        },
+        {
+          "title": "Längere lokale Chats",
+          "body": "Lokale Modelle behalten jetzt standardmäßig doppelt so viel von einem Gespräch, sodass lange Chats auf deinem PC weiterlaufen."
+        }
+      ]
+    },
+    "es": {
+      "headline": "Los modelos locales se actualizan solos y los chats locales pueden durar más",
+      "summary": "Tras la actualización, el motor local se pone al día solo la primera vez que usas un modelo local, sin hacer clic en nada. Los modelos locales guardan el doble de una conversación.",
+      "sections": [
+        {
+          "title": "El motor local se actualiza solo",
+          "body": "Tras la actualización, el primer modelo local que inicias pone el motor al día por sí solo. No hay que hacer clic en nada en Ajustes."
+        },
+        {
+          "title": "Chats locales más largos",
+          "body": "Los modelos locales ahora guardan por defecto el doble de una conversación, así que los chats largos en tu PC siguen adelante."
+        }
+      ]
+    },
+    "fr": {
+      "headline": "Les modèles locaux se mettent à jour seuls, et les discussions locales peuvent durer plus longtemps",
+      "summary": "Après la mise à jour, le moteur local se met à jour tout seul la première fois que vous utilisez un modèle local, sans aucun clic. Les modèles locaux gardent deux fois plus d'une conversation.",
+      "sections": [
+        {
+          "title": "Le moteur local se met à jour seul",
+          "body": "Après la mise à jour, le premier modèle local que vous lancez met le moteur à jour tout seul. Rien à cliquer dans les Réglages."
+        },
+        {
+          "title": "Des discussions locales plus longues",
+          "body": "Les modèles locaux gardent désormais par défaut deux fois plus d'une conversation, pour que les longues discussions sur votre PC continuent."
+        }
+      ]
+    },
+    "it": {
+      "headline": "I modelli locali si aggiornano da soli e le chat locali possono durare di più",
+      "summary": "Dopo l'aggiornamento, il motore locale si aggiorna da solo la prima volta che usi un modello locale, senza alcun clic. I modelli locali conservano il doppio di una conversazione.",
+      "sections": [
+        {
+          "title": "Il motore locale si aggiorna da solo",
+          "body": "Dopo l'aggiornamento, il primo modello locale che avvii aggiorna il motore da solo. Non devi cliccare nulla nelle Impostazioni."
+        },
+        {
+          "title": "Chat locali più lunghe",
+          "body": "I modelli locali ora conservano per impostazione predefinita il doppio di una conversazione, così le chat lunghe sul tuo PC continuano."
+        }
+      ]
+    },
+    "pt-BR": {
+      "headline": "Os modelos locais se atualizam sozinhos e as conversas locais podem durar mais",
+      "summary": "Depois da atualização, o motor local se atualiza sozinho na primeira vez que você usa um modelo local, sem nenhum clique. Os modelos locais guardam o dobro de uma conversa.",
+      "sections": [
+        {
+          "title": "O motor local se atualiza sozinho",
+          "body": "Depois da atualização, o primeiro modelo local que você inicia atualiza o motor sozinho. Não é preciso clicar em nada nas Configurações."
+        },
+        {
+          "title": "Conversas locais mais longas",
+          "body": "Os modelos locais agora guardam por padrão o dobro de uma conversa, então as conversas longas no seu PC continuam."
+        }
+      ]
+    },
+    "id": {
+      "headline": "Model lokal memperbarui dirinya sendiri, dan obrolan lokal bisa lebih panjang",
+      "summary": "Setelah pembaruan, mesin lokal memperbarui dirinya sendiri saat pertama kali kamu memakai model lokal, tanpa perlu klik apa pun. Model lokal menyimpan dua kali lebih banyak isi percakapan.",
+      "sections": [
+        {
+          "title": "Mesin lokal memperbarui dirinya sendiri",
+          "body": "Setelah pembaruan, model lokal pertama yang kamu jalankan memperbarui mesin dengan sendirinya. Tidak ada yang perlu diklik di Pengaturan."
+        },
+        {
+          "title": "Obrolan lokal lebih panjang",
+          "body": "Model lokal kini secara bawaan menyimpan dua kali lebih banyak isi percakapan, jadi obrolan panjang di PC-mu tetap berjalan."
+        }
+      ]
+    },
+    "tr": {
+      "headline": "Yerel modeller kendini günceller, yerel sohbetler daha uzun sürebilir",
+      "summary": "Güncellemeden sonra yerel motor, bir yerel modeli ilk kullandığında hiçbir şeye tıklamadan kendini günceller. Yerel modeller bir sohbetin iki katını tutar.",
+      "sections": [
+        {
+          "title": "Yerel motor kendini günceller",
+          "body": "Güncellemeden sonra başlattığın ilk yerel model motoru kendiliğinden günceller. Ayarlar'da hiçbir şeye tıklaman gerekmez."
+        },
+        {
+          "title": "Daha uzun yerel sohbetler",
+          "body": "Yerel modeller artık varsayılan olarak bir sohbetin iki katını tutar, böylece bilgisayarındaki uzun sohbetler devam eder."
+        }
+      ]
+    },
+    "ru": {
+      "headline": "Локальные модели обновляются сами, а локальные чаты могут быть длиннее",
+      "summary": "После обновления локальный движок сам обновляется при первом запуске локальной модели, без единого щелчка. Локальные модели помнят вдвое больше разговора.",
+      "sections": [
+        {
+          "title": "Локальный движок обновляется сам",
+          "body": "После обновления первая запущенная локальная модель сама обновляет движок. В Настройках ничего нажимать не нужно."
+        },
+        {
+          "title": "Более длинные локальные чаты",
+          "body": "Теперь локальные модели по умолчанию помнят вдвое больше разговора, поэтому длинные чаты на вашем ПК продолжаются."
+        }
+      ]
+    },
+    "ar": {
+      "headline": "النماذج المحلية تحدّث نفسها، ويمكن أن تطول المحادثات المحلية",
+      "summary": "بعد التحديث، يحدّث المحرك المحلي نفسه في أول مرة تستخدم فيها نموذجًا محليًا، دون أي نقرة. تحتفظ النماذج المحلية بضعف ما كانت تحتفظ به من المحادثة.",
+      "sections": [
+        {
+          "title": "المحرك المحلي يحدّث نفسه",
+          "body": "بعد التحديث، يحدّث أول نموذج محلي تشغّله المحرك من تلقاء نفسه. لا حاجة للنقر على أي شيء في الإعدادات."
+        },
+        {
+          "title": "محادثات محلية أطول",
+          "body": "تحتفظ النماذج المحلية الآن افتراضيًا بضعف ما كانت تحتفظ به من المحادثة، فتستمر المحادثات الطويلة على جهازك."
+        }
+      ]
+    },
+    "hi": {
+      "headline": "लोकल मॉडल खुद अपडेट होते हैं, और लोकल चैट लंबी चल सकती हैं",
+      "summary": "अपडेट के बाद, जब आप पहली बार कोई लोकल मॉडल इस्तेमाल करते हैं तो लोकल इंजन बिना किसी क्लिक के खुद अपडेट हो जाता है। लोकल मॉडल बातचीत का दोगुना हिस्सा याद रखते हैं।",
+      "sections": [
+        {
+          "title": "लोकल इंजन खुद अपडेट होता है",
+          "body": "अपडेट के बाद, आप जो पहला लोकल मॉडल शुरू करते हैं वह इंजन को खुद अपडेट कर देता है। सेटिंग्स में कुछ भी क्लिक नहीं करना पड़ता।"
+        },
+        {
+          "title": "लंबी लोकल चैट",
+          "body": "लोकल मॉडल अब डिफ़ॉल्ट रूप से बातचीत का दोगुना हिस्सा याद रखते हैं, इसलिए आपके PC पर लंबी चैट चलती रहती हैं।"
+        }
+      ]
+    },
+    "ja": {
+      "headline": "ローカルモデルが自動で更新され、ローカルの会話をより長く続けられます",
+      "summary": "アップデート後、ローカルモデルを初めて使うときにローカルエンジンがクリック不要で自動的に最新になります。ローカルモデルは会話を2倍まで保持できます。",
+      "sections": [
+        {
+          "title": "ローカルエンジンが自動で更新",
+          "body": "アップデート後、最初に起動したローカルモデルがエンジンを自動的に最新にします。設定で何かをクリックする必要はありません。"
+        },
+        {
+          "title": "より長いローカルの会話",
+          "body": "ローカルモデルは標準で会話を2倍まで保持するようになり、PC上の長い会話もそのまま続けられます。"
+        }
+      ]
+    },
+    "ko": {
+      "headline": "로컬 모델이 스스로 업데이트되고, 로컬 대화를 더 길게 이어갈 수 있습니다",
+      "summary": "업데이트 후 로컬 모델을 처음 사용할 때 로컬 엔진이 클릭 없이 스스로 최신 상태가 됩니다. 로컬 모델은 대화를 두 배 더 기억합니다.",
+      "sections": [
+        {
+          "title": "로컬 엔진이 스스로 업데이트",
+          "body": "업데이트 후 처음 시작하는 로컬 모델이 엔진을 알아서 최신 상태로 만듭니다. 설정에서 아무것도 클릭할 필요가 없습니다."
+        },
+        {
+          "title": "더 긴 로컬 대화",
+          "body": "이제 로컬 모델은 기본적으로 대화를 두 배 더 기억하므로 PC에서의 긴 대화가 계속 이어집니다."
+        }
+      ]
+    },
+    "vi": {
+      "headline": "Mô hình cục bộ tự cập nhật, và cuộc trò chuyện cục bộ có thể dài hơn",
+      "summary": "Sau khi cập nhật, công cụ cục bộ tự cập nhật lần đầu bạn dùng một mô hình cục bộ, không cần bấm gì. Mô hình cục bộ giữ được gấp đôi nội dung cuộc trò chuyện.",
+      "sections": [
+        {
+          "title": "Công cụ cục bộ tự cập nhật",
+          "body": "Sau khi cập nhật, mô hình cục bộ đầu tiên bạn khởi động sẽ tự đưa công cụ lên bản mới. Không cần bấm gì trong Cài đặt."
+        },
+        {
+          "title": "Trò chuyện cục bộ dài hơn",
+          "body": "Giờ đây mô hình cục bộ mặc định giữ gấp đôi nội dung cuộc trò chuyện, nên các cuộc trò chuyện dài trên PC của bạn vẫn tiếp tục."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "headline": "本地模型自动更新，本地对话可以更长",
+      "summary": "更新后，你第一次使用本地模型时，本地引擎会自动更新到最新，无需任何点击。本地模型能保留两倍的对话内容。",
+      "sections": [
+        {
+          "title": "本地引擎自动更新",
+          "body": "更新后，你启动的第一个本地模型会自动把引擎更新到最新。无需在设置中点击任何内容。"
+        },
+        {
+          "title": "更长的本地对话",
+          "body": "本地模型现在默认保留两倍的对话内容，你电脑上的长对话可以继续进行。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "headline": "本機模型自動更新，本機對話可以更長",
+      "summary": "更新後，你第一次使用本機模型時，本機引擎會自動更新到最新，無需任何點擊。本機模型能保留兩倍的對話內容。",
+      "sections": [
+        {
+          "title": "本機引擎自動更新",
+          "body": "更新後，你啟動的第一個本機模型會自動把引擎更新到最新。無需在設定中點擊任何內容。"
+        },
+        {
+          "title": "更長的本機對話",
+          "body": "本機模型現在預設保留兩倍的對話內容，你電腦上的長對話可以繼續進行。"
+        }
+      ]
+    }
+  }
+}
