@@ -2,243 +2,311 @@
   "schema": "codevalanche.desktop.whats-new@1",
   "notes": [
     {
-      "version": "1.1.80",
+      "version": "1.1.81",
       "copy": {
         "en": {
-          "headline": "Local models update themselves, and local chats can run longer",
-          "summary": "After the update, the local engine brings itself up to date the first time you use a local model, with nothing to click. Local models keep twice as much of a conversation.",
+          "headline": "See your agent's plan right in the chat",
+          "summary": "While an agent works, its plan shows up in the chat as a checklist, with one clear line that says what it is doing. You can write to it at any time, and Send always sends.",
           "sections": [
             {
-              "title": "The local engine updates itself",
-              "body": "After the update, the first local model you start brings the engine up to date on its own. There is nothing to click in Settings."
+              "title": "The plan, in the chat",
+              "body": "While an agent works, its plan appears as a checklist and one line shows the step it is on. When it is done you see how long it worked and how many steps it finished, and the answer stays in view. Click the line to see every step."
             },
             {
-              "title": "Longer local chats",
-              "body": "Local models now keep twice as much of a conversation by default, so long chats on your PC keep going."
+              "title": "Write while it works",
+              "body": "Send a message while the agent is busy: the line tells you it will read your message next, and steps it adds or changes because of it are marked."
+            },
+            {
+              "title": "Send always sends",
+              "body": "Long conversations no longer stop you with a warning bar. Send works every time and the conversation is compacted on its own."
             }
           ]
         },
         "ro": {
-          "headline": "Modelele locale se actualizează singure, iar conversațiile locale pot fi mai lungi",
-          "summary": "După actualizare, motorul local se aduce singur la zi prima dată când folosești un model local, fără niciun clic. Modelele locale păstrează de două ori mai mult dintr-o conversație.",
+          "headline": "Vezi planul agentului direct în chat",
+          "summary": "Cât lucrează un agent, planul lui apare în chat ca o listă cu bife, cu o singură linie clară care spune ce face. Îi poți scrie oricând, iar Trimite trimite mereu.",
           "sections": [
             {
-              "title": "Motorul local se actualizează singur",
-              "body": "După actualizare, primul model local pe care îl pornești aduce singur motorul la zi. Nu trebuie să apeși nimic în Setări."
+              "title": "Planul, în chat",
+              "body": "Cât lucrează un agent, planul lui apare ca o listă cu bife, iar o linie arată pasul la care a ajuns. La final vezi cât a lucrat și câți pași a terminat, iar răspunsul rămâne la vedere. Un clic pe linie arată toți pașii."
             },
             {
-              "title": "Conversații locale mai lungi",
-              "body": "Modelele locale păstrează acum implicit de două ori mai mult dintr-o conversație, așa că discuțiile lungi pe PC-ul tău merg mai departe."
+              "title": "Scrie-i cât lucrează",
+              "body": "Trimite un mesaj cât agentul e ocupat: linia îți spune că urmează să-l citească, iar pașii pe care îi adaugă sau îi schimbă din cauza lui sunt marcați."
+            },
+            {
+              "title": "Trimite merge mereu",
+              "body": "Conversațiile lungi nu te mai opresc cu o bară de avertizare. Trimite merge de fiecare dată, iar conversația se compactează singură."
             }
           ]
         },
         "de": {
-          "headline": "Lokale Modelle aktualisieren sich selbst, und lokale Chats können länger laufen",
-          "summary": "Nach dem Update bringt sich die lokale Engine beim ersten Einsatz eines lokalen Modells selbst auf den neuesten Stand, ohne einen Klick. Lokale Modelle behalten doppelt so viel von einem Gespräch.",
+          "headline": "Sieh den Plan deines Agenten direkt im Chat",
+          "summary": "Während ein Agent arbeitet, erscheint sein Plan im Chat als Checkliste, mit einer klaren Zeile, die sagt, was er gerade tut. Du kannst ihm jederzeit schreiben, und Senden sendet immer.",
           "sections": [
             {
-              "title": "Die lokale Engine aktualisiert sich selbst",
-              "body": "Nach dem Update bringt das erste lokale Modell, das du startest, die Engine selbst auf den neuesten Stand. In den Einstellungen musst du nichts anklicken."
+              "title": "Der Plan, im Chat",
+              "body": "Während ein Agent arbeitet, erscheint sein Plan als Checkliste, und eine Zeile zeigt den aktuellen Schritt. Am Ende siehst du, wie lange er gearbeitet und wie viele Schritte er erledigt hat, und die Antwort bleibt sichtbar. Ein Klick auf die Zeile zeigt alle Schritte."
             },
             {
-              "title": "Längere lokale Chats",
-              "body": "Lokale Modelle behalten jetzt standardmäßig doppelt so viel von einem Gespräch, sodass lange Chats auf deinem PC weiterlaufen."
+              "title": "Schreib ihm, während er arbeitet",
+              "body": "Schick eine Nachricht, während der Agent beschäftigt ist: Die Zeile sagt dir, dass er sie als Nächstes liest, und Schritte, die er deshalb hinzufügt oder ändert, werden markiert."
+            },
+            {
+              "title": "Senden sendet immer",
+              "body": "Lange Unterhaltungen halten dich nicht mehr mit einer Warnleiste auf. Senden funktioniert jedes Mal, und die Unterhaltung wird von selbst verdichtet."
             }
           ]
         },
         "es": {
-          "headline": "Los modelos locales se actualizan solos y los chats locales pueden durar más",
-          "summary": "Tras la actualización, el motor local se pone al día solo la primera vez que usas un modelo local, sin hacer clic en nada. Los modelos locales guardan el doble de una conversación.",
+          "headline": "Ve el plan de tu agente directamente en el chat",
+          "summary": "Mientras un agente trabaja, su plan aparece en el chat como una lista de tareas, con una sola línea clara que dice qué está haciendo. Puedes escribirle en cualquier momento, y Enviar siempre envía.",
           "sections": [
             {
-              "title": "El motor local se actualiza solo",
-              "body": "Tras la actualización, el primer modelo local que inicias pone el motor al día por sí solo. No hay que hacer clic en nada en Ajustes."
+              "title": "El plan, en el chat",
+              "body": "Mientras un agente trabaja, su plan aparece como una lista de tareas y una línea muestra el paso en el que está. Al terminar ves cuánto trabajó y cuántos pasos completó, y la respuesta sigue a la vista. Haz clic en la línea para ver todos los pasos."
             },
             {
-              "title": "Chats locales más largos",
-              "body": "Los modelos locales ahora guardan por defecto el doble de una conversación, así que los chats largos en tu PC siguen adelante."
+              "title": "Escríbele mientras trabaja",
+              "body": "Envía un mensaje mientras el agente está ocupado: la línea te dice que lo leerá a continuación, y los pasos que añade o cambia por él quedan marcados."
+            },
+            {
+              "title": "Enviar siempre envía",
+              "body": "Las conversaciones largas ya no te detienen con una barra de aviso. Enviar funciona siempre y la conversación se compacta sola."
             }
           ]
         },
         "fr": {
-          "headline": "Les modèles locaux se mettent à jour seuls, et les discussions locales peuvent durer plus longtemps",
-          "summary": "Après la mise à jour, le moteur local se met à jour tout seul la première fois que vous utilisez un modèle local, sans aucun clic. Les modèles locaux gardent deux fois plus d'une conversation.",
+          "headline": "Voyez le plan de votre agent directement dans la discussion",
+          "summary": "Pendant qu'un agent travaille, son plan apparaît dans la discussion sous forme de liste à cocher, avec une seule ligne claire qui dit ce qu'il fait. Vous pouvez lui écrire à tout moment, et Envoyer envoie toujours.",
           "sections": [
             {
-              "title": "Le moteur local se met à jour seul",
-              "body": "Après la mise à jour, le premier modèle local que vous lancez met le moteur à jour tout seul. Rien à cliquer dans les Réglages."
+              "title": "Le plan, dans la discussion",
+              "body": "Pendant qu'un agent travaille, son plan apparaît sous forme de liste à cocher et une ligne indique l'étape en cours. À la fin, vous voyez combien de temps il a travaillé et combien d'étapes il a terminées, et la réponse reste visible. Cliquez sur la ligne pour voir toutes les étapes."
             },
             {
-              "title": "Des discussions locales plus longues",
-              "body": "Les modèles locaux gardent désormais par défaut deux fois plus d'une conversation, pour que les longues discussions sur votre PC continuent."
+              "title": "Écrivez-lui pendant qu'il travaille",
+              "body": "Envoyez un message pendant que l'agent est occupé : la ligne vous indique qu'il le lira ensuite, et les étapes qu'il ajoute ou modifie à cause de lui sont signalées."
+            },
+            {
+              "title": "Envoyer envoie toujours",
+              "body": "Les longues discussions ne vous arrêtent plus avec une barre d'avertissement. Envoyer fonctionne à chaque fois et la discussion se compacte toute seule."
             }
           ]
         },
         "it": {
-          "headline": "I modelli locali si aggiornano da soli e le chat locali possono durare di più",
-          "summary": "Dopo l'aggiornamento, il motore locale si aggiorna da solo la prima volta che usi un modello locale, senza alcun clic. I modelli locali conservano il doppio di una conversazione.",
+          "headline": "Guarda il piano del tuo agente direttamente nella chat",
+          "summary": "Mentre un agente lavora, il suo piano compare nella chat come una checklist, con una sola riga chiara che dice cosa sta facendo. Puoi scrivergli in qualsiasi momento, e Invia invia sempre.",
           "sections": [
             {
-              "title": "Il motore locale si aggiorna da solo",
-              "body": "Dopo l'aggiornamento, il primo modello locale che avvii aggiorna il motore da solo. Non devi cliccare nulla nelle Impostazioni."
+              "title": "Il piano, nella chat",
+              "body": "Mentre un agente lavora, il suo piano compare come una checklist e una riga mostra il passaggio in corso. Alla fine vedi quanto ha lavorato e quanti passaggi ha completato, e la risposta resta in vista. Fai clic sulla riga per vedere tutti i passaggi."
             },
             {
-              "title": "Chat locali più lunghe",
-              "body": "I modelli locali ora conservano per impostazione predefinita il doppio di una conversazione, così le chat lunghe sul tuo PC continuano."
+              "title": "Scrivigli mentre lavora",
+              "body": "Invia un messaggio mentre l'agente è occupato: la riga ti dice che lo leggerà subito dopo, e i passaggi che aggiunge o cambia per via del messaggio vengono segnalati."
+            },
+            {
+              "title": "Invia invia sempre",
+              "body": "Le conversazioni lunghe non ti fermano più con una barra di avviso. Invia funziona ogni volta e la conversazione si compatta da sola."
             }
           ]
         },
         "pt-BR": {
-          "headline": "Os modelos locais se atualizam sozinhos e as conversas locais podem durar mais",
-          "summary": "Depois da atualização, o motor local se atualiza sozinho na primeira vez que você usa um modelo local, sem nenhum clique. Os modelos locais guardam o dobro de uma conversa.",
+          "headline": "Veja o plano do seu agente direto no chat",
+          "summary": "Enquanto um agente trabalha, o plano dele aparece no chat como uma lista de tarefas, com uma única linha clara dizendo o que ele está fazendo. Você pode escrever para ele a qualquer momento, e Enviar sempre envia.",
           "sections": [
             {
-              "title": "O motor local se atualiza sozinho",
-              "body": "Depois da atualização, o primeiro modelo local que você inicia atualiza o motor sozinho. Não é preciso clicar em nada nas Configurações."
+              "title": "O plano, no chat",
+              "body": "Enquanto um agente trabalha, o plano dele aparece como uma lista de tarefas e uma linha mostra a etapa atual. No fim você vê quanto tempo ele trabalhou e quantas etapas concluiu, e a resposta continua à vista. Clique na linha para ver todas as etapas."
             },
             {
-              "title": "Conversas locais mais longas",
-              "body": "Os modelos locais agora guardam por padrão o dobro de uma conversa, então as conversas longas no seu PC continuam."
+              "title": "Escreva enquanto ele trabalha",
+              "body": "Envie uma mensagem enquanto o agente está ocupado: a linha avisa que ele vai lê-la em seguida, e as etapas que ele adiciona ou muda por causa dela ficam marcadas."
+            },
+            {
+              "title": "Enviar sempre envia",
+              "body": "Conversas longas não te param mais com uma barra de aviso. Enviar funciona sempre e a conversa é compactada sozinha."
             }
           ]
         },
         "id": {
-          "headline": "Model lokal memperbarui dirinya sendiri, dan obrolan lokal bisa lebih panjang",
-          "summary": "Setelah pembaruan, mesin lokal memperbarui dirinya sendiri saat pertama kali kamu memakai model lokal, tanpa perlu klik apa pun. Model lokal menyimpan dua kali lebih banyak isi percakapan.",
+          "headline": "Lihat rencana agen Anda langsung di obrolan",
+          "summary": "Saat agen bekerja, rencananya muncul di obrolan sebagai daftar centang, dengan satu baris jelas yang menunjukkan apa yang sedang dikerjakan. Anda bisa menulis kepadanya kapan saja, dan Kirim selalu mengirim.",
           "sections": [
             {
-              "title": "Mesin lokal memperbarui dirinya sendiri",
-              "body": "Setelah pembaruan, model lokal pertama yang kamu jalankan memperbarui mesin dengan sendirinya. Tidak ada yang perlu diklik di Pengaturan."
+              "title": "Rencana, di obrolan",
+              "body": "Saat agen bekerja, rencananya muncul sebagai daftar centang dan satu baris menunjukkan langkah yang sedang dikerjakan. Setelah selesai, Anda melihat berapa lama ia bekerja dan berapa langkah yang diselesaikan, dan jawabannya tetap terlihat. Klik baris itu untuk melihat semua langkah."
             },
             {
-              "title": "Obrolan lokal lebih panjang",
-              "body": "Model lokal kini secara bawaan menyimpan dua kali lebih banyak isi percakapan, jadi obrolan panjang di PC-mu tetap berjalan."
+              "title": "Tulis saat ia bekerja",
+              "body": "Kirim pesan saat agen sedang sibuk: baris itu memberi tahu bahwa ia akan membaca pesan Anda berikutnya, dan langkah yang ditambahkan atau diubah karenanya ditandai."
+            },
+            {
+              "title": "Kirim selalu mengirim",
+              "body": "Percakapan panjang tidak lagi menghentikan Anda dengan bilah peringatan. Kirim selalu berfungsi dan percakapan dipadatkan dengan sendirinya."
             }
           ]
         },
         "tr": {
-          "headline": "Yerel modeller kendini günceller, yerel sohbetler daha uzun sürebilir",
-          "summary": "Güncellemeden sonra yerel motor, bir yerel modeli ilk kullandığında hiçbir şeye tıklamadan kendini günceller. Yerel modeller bir sohbetin iki katını tutar.",
+          "headline": "Ajanınızın planını doğrudan sohbette görün",
+          "summary": "Bir ajan çalışırken planı sohbette bir yapılacaklar listesi olarak görünür ve tek bir net satır ne yaptığını söyler. Ona istediğiniz zaman yazabilirsiniz ve Gönder her zaman gönderir.",
           "sections": [
             {
-              "title": "Yerel motor kendini günceller",
-              "body": "Güncellemeden sonra başlattığın ilk yerel model motoru kendiliğinden günceller. Ayarlar'da hiçbir şeye tıklaman gerekmez."
+              "title": "Plan, sohbette",
+              "body": "Bir ajan çalışırken planı bir yapılacaklar listesi olarak görünür ve bir satır bulunduğu adımı gösterir. Bitince ne kadar çalıştığını ve kaç adımı tamamladığını görürsünüz; yanıt görünür kalır. Tüm adımları görmek için satıra tıklayın."
             },
             {
-              "title": "Daha uzun yerel sohbetler",
-              "body": "Yerel modeller artık varsayılan olarak bir sohbetin iki katını tutar, böylece bilgisayarındaki uzun sohbetler devam eder."
+              "title": "Çalışırken ona yazın",
+              "body": "Ajan meşgulken bir mesaj gönderin: satır mesajınızı sıradaki olarak okuyacağını söyler, bu yüzden eklediği veya değiştirdiği adımlar işaretlenir."
+            },
+            {
+              "title": "Gönder her zaman gönderir",
+              "body": "Uzun sohbetler artık sizi bir uyarı çubuğuyla durdurmuyor. Gönder her seferinde çalışır ve sohbet kendiliğinden sıkıştırılır."
             }
           ]
         },
         "ru": {
-          "headline": "Локальные модели обновляются сами, а локальные чаты могут быть длиннее",
-          "summary": "После обновления локальный движок сам обновляется при первом запуске локальной модели, без единого щелчка. Локальные модели помнят вдвое больше разговора.",
+          "headline": "Смотрите план агента прямо в чате",
+          "summary": "Пока агент работает, его план появляется в чате в виде списка с галочками, а одна понятная строка говорит, что он делает. Вы можете написать ему в любой момент, и кнопка «Отправить» всегда отправляет.",
           "sections": [
             {
-              "title": "Локальный движок обновляется сам",
-              "body": "После обновления первая запущенная локальная модель сама обновляет движок. В Настройках ничего нажимать не нужно."
+              "title": "План — в чате",
+              "body": "Пока агент работает, его план появляется в виде списка с галочками, а строка показывает текущий шаг. В конце видно, сколько он работал и сколько шагов выполнил, а ответ остаётся на виду. Нажмите на строку, чтобы увидеть все шаги."
             },
             {
-              "title": "Более длинные локальные чаты",
-              "body": "Теперь локальные модели по умолчанию помнят вдвое больше разговора, поэтому длинные чаты на вашем ПК продолжаются."
+              "title": "Пишите, пока он работает",
+              "body": "Отправьте сообщение, пока агент занят: строка подскажет, что он прочитает его следующим, а шаги, которые он из-за него добавит или изменит, будут отмечены."
+            },
+            {
+              "title": "«Отправить» всегда отправляет",
+              "body": "Длинные разговоры больше не останавливают вас полосой предупреждения. «Отправить» работает каждый раз, а разговор сжимается сам."
             }
           ]
         },
         "ar": {
-          "headline": "النماذج المحلية تحدّث نفسها، ويمكن أن تطول المحادثات المحلية",
-          "summary": "بعد التحديث، يحدّث المحرك المحلي نفسه في أول مرة تستخدم فيها نموذجًا محليًا، دون أي نقرة. تحتفظ النماذج المحلية بضعف ما كانت تحتفظ به من المحادثة.",
+          "headline": "شاهد خطة وكيلك مباشرةً في المحادثة",
+          "summary": "بينما يعمل الوكيل، تظهر خطته في المحادثة كقائمة مهام، مع سطر واحد واضح يوضح ما يفعله. يمكنك مراسلته في أي وقت، وزر الإرسال يرسل دائمًا.",
           "sections": [
             {
-              "title": "المحرك المحلي يحدّث نفسه",
-              "body": "بعد التحديث، يحدّث أول نموذج محلي تشغّله المحرك من تلقاء نفسه. لا حاجة للنقر على أي شيء في الإعدادات."
+              "title": "الخطة في المحادثة",
+              "body": "بينما يعمل الوكيل، تظهر خطته كقائمة مهام ويعرض سطر واحد الخطوة الحالية. عند الانتهاء ترى كم عمل وكم خطوة أنجز، وتبقى الإجابة ظاهرة. انقر على السطر لرؤية كل الخطوات."
             },
             {
-              "title": "محادثات محلية أطول",
-              "body": "تحتفظ النماذج المحلية الآن افتراضيًا بضعف ما كانت تحتفظ به من المحادثة، فتستمر المحادثات الطويلة على جهازك."
+              "title": "راسله أثناء عمله",
+              "body": "أرسل رسالة بينما الوكيل مشغول: يخبرك السطر أنه سيقرأ رسالتك تاليًا، وتُميَّز الخطوات التي يضيفها أو يغيّرها بسببها."
+            },
+            {
+              "title": "الإرسال يرسل دائمًا",
+              "body": "لم تعد المحادثات الطويلة توقفك بشريط تحذير. يعمل الإرسال في كل مرة، وتُضغط المحادثة تلقائيًا."
             }
           ]
         },
         "hi": {
-          "headline": "लोकल मॉडल खुद अपडेट होते हैं, और लोकल चैट लंबी चल सकती हैं",
-          "summary": "अपडेट के बाद, जब आप पहली बार कोई लोकल मॉडल इस्तेमाल करते हैं तो लोकल इंजन बिना किसी क्लिक के खुद अपडेट हो जाता है। लोकल मॉडल बातचीत का दोगुना हिस्सा याद रखते हैं।",
+          "headline": "अपने एजेंट की योजना सीधे चैट में देखें",
+          "summary": "जब कोई एजेंट काम करता है, तो उसकी योजना चैट में एक चेकलिस्ट के रूप में दिखती है, और एक साफ़ लाइन बताती है कि वह क्या कर रहा है। आप उसे कभी भी लिख सकते हैं, और भेजें हमेशा भेजता है।",
           "sections": [
             {
-              "title": "लोकल इंजन खुद अपडेट होता है",
-              "body": "अपडेट के बाद, आप जो पहला लोकल मॉडल शुरू करते हैं वह इंजन को खुद अपडेट कर देता है। सेटिंग्स में कुछ भी क्लिक नहीं करना पड़ता।"
+              "title": "योजना, चैट में",
+              "body": "जब कोई एजेंट काम करता है, तो उसकी योजना एक चेकलिस्ट के रूप में दिखती है और एक लाइन मौजूदा चरण बताती है। काम पूरा होने पर आप देखते हैं कि उसने कितनी देर काम किया और कितने चरण पूरे किए, और जवाब सामने रहता है। सभी चरण देखने के लिए लाइन पर क्लिक करें।"
             },
             {
-              "title": "लंबी लोकल चैट",
-              "body": "लोकल मॉडल अब डिफ़ॉल्ट रूप से बातचीत का दोगुना हिस्सा याद रखते हैं, इसलिए आपके PC पर लंबी चैट चलती रहती हैं।"
+              "title": "काम के दौरान लिखें",
+              "body": "एजेंट व्यस्त हो तब संदेश भेजें: लाइन बताती है कि वह आगे आपका संदेश पढ़ेगा, और उसकी वजह से जोड़े या बदले गए चरण चिह्नित होते हैं।"
+            },
+            {
+              "title": "भेजें हमेशा भेजता है",
+              "body": "लंबी बातचीत अब आपको चेतावनी पट्टी से नहीं रोकती। भेजें हर बार काम करता है और बातचीत अपने आप संक्षिप्त हो जाती है।"
             }
           ]
         },
         "ja": {
-          "headline": "ローカルモデルが自動で更新され、ローカルの会話をより長く続けられます",
-          "summary": "アップデート後、ローカルモデルを初めて使うときにローカルエンジンがクリック不要で自動的に最新になります。ローカルモデルは会話を2倍まで保持できます。",
+          "headline": "エージェントの計画をチャットで直接確認",
+          "summary": "エージェントが作業している間、その計画がチェックリストとしてチャットに表示され、今何をしているかを1行ではっきり示します。いつでもメッセージを送れて、送信は必ず送られます。",
           "sections": [
             {
-              "title": "ローカルエンジンが自動で更新",
-              "body": "アップデート後、最初に起動したローカルモデルがエンジンを自動的に最新にします。設定で何かをクリックする必要はありません。"
+              "title": "計画をチャットに",
+              "body": "エージェントの作業中、計画がチェックリストとして表示され、1行で現在のステップを示します。完了すると、作業時間と終えたステップ数が表示され、回答はそのまま見えます。行をクリックするとすべてのステップを確認できます。"
             },
             {
-              "title": "より長いローカルの会話",
-              "body": "ローカルモデルは標準で会話を2倍まで保持するようになり、PC上の長い会話もそのまま続けられます。"
+              "title": "作業中でも送れる",
+              "body": "エージェントが作業中でもメッセージを送れます。次にそれを読むことが行に表示され、そのために追加・変更されたステップには印が付きます。"
+            },
+            {
+              "title": "送信は必ず送られる",
+              "body": "長い会話でも警告バーで止められることはなくなりました。送信は毎回機能し、会話は自動的に圧縮されます。"
             }
           ]
         },
         "ko": {
-          "headline": "로컬 모델이 스스로 업데이트되고, 로컬 대화를 더 길게 이어갈 수 있습니다",
-          "summary": "업데이트 후 로컬 모델을 처음 사용할 때 로컬 엔진이 클릭 없이 스스로 최신 상태가 됩니다. 로컬 모델은 대화를 두 배 더 기억합니다.",
+          "headline": "에이전트의 계획을 채팅에서 바로 확인하세요",
+          "summary": "에이전트가 작업하는 동안 계획이 채팅에 체크리스트로 표시되고, 지금 무엇을 하는지 한 줄로 명확하게 알려 줍니다. 언제든 메시지를 보낼 수 있으며, 보내기는 항상 전송됩니다.",
           "sections": [
             {
-              "title": "로컬 엔진이 스스로 업데이트",
-              "body": "업데이트 후 처음 시작하는 로컬 모델이 엔진을 알아서 최신 상태로 만듭니다. 설정에서 아무것도 클릭할 필요가 없습니다."
+              "title": "계획을 채팅에서",
+              "body": "에이전트가 작업하는 동안 계획이 체크리스트로 표시되고 한 줄이 현재 단계를 보여 줍니다. 끝나면 얼마나 작업했는지, 몇 단계를 마쳤는지 보이며 답변은 그대로 보입니다. 줄을 클릭하면 모든 단계를 볼 수 있습니다."
             },
             {
-              "title": "더 긴 로컬 대화",
-              "body": "이제 로컬 모델은 기본적으로 대화를 두 배 더 기억하므로 PC에서의 긴 대화가 계속 이어집니다."
+              "title": "작업 중에도 보내기",
+              "body": "에이전트가 바쁠 때 메시지를 보내면, 다음에 그 메시지를 읽을 것이라고 줄에 표시되고 그 때문에 추가되거나 바뀐 단계에는 표시가 붙습니다."
+            },
+            {
+              "title": "보내기는 항상 전송",
+              "body": "긴 대화에서도 더 이상 경고 막대로 멈추지 않습니다. 보내기는 매번 작동하고 대화는 알아서 압축됩니다."
             }
           ]
         },
         "vi": {
-          "headline": "Mô hình cục bộ tự cập nhật, và cuộc trò chuyện cục bộ có thể dài hơn",
-          "summary": "Sau khi cập nhật, công cụ cục bộ tự cập nhật lần đầu bạn dùng một mô hình cục bộ, không cần bấm gì. Mô hình cục bộ giữ được gấp đôi nội dung cuộc trò chuyện.",
+          "headline": "Xem kế hoạch của tác tử ngay trong cuộc trò chuyện",
+          "summary": "Khi tác tử làm việc, kế hoạch của nó hiện trong cuộc trò chuyện dưới dạng danh sách đánh dấu, kèm một dòng rõ ràng cho biết nó đang làm gì. Bạn có thể nhắn cho nó bất cứ lúc nào, và nút Gửi luôn gửi.",
           "sections": [
             {
-              "title": "Công cụ cục bộ tự cập nhật",
-              "body": "Sau khi cập nhật, mô hình cục bộ đầu tiên bạn khởi động sẽ tự đưa công cụ lên bản mới. Không cần bấm gì trong Cài đặt."
+              "title": "Kế hoạch, ngay trong cuộc trò chuyện",
+              "body": "Khi tác tử làm việc, kế hoạch hiện dưới dạng danh sách đánh dấu và một dòng cho biết bước hiện tại. Khi xong, bạn thấy nó đã làm bao lâu và hoàn thành bao nhiêu bước, còn câu trả lời vẫn hiển thị. Nhấp vào dòng để xem mọi bước."
             },
             {
-              "title": "Trò chuyện cục bộ dài hơn",
-              "body": "Giờ đây mô hình cục bộ mặc định giữ gấp đôi nội dung cuộc trò chuyện, nên các cuộc trò chuyện dài trên PC của bạn vẫn tiếp tục."
+              "title": "Nhắn khi nó đang làm",
+              "body": "Gửi tin nhắn khi tác tử đang bận: dòng trạng thái cho biết nó sẽ đọc tin của bạn tiếp theo, và các bước nó thêm hoặc đổi vì tin đó được đánh dấu."
+            },
+            {
+              "title": "Gửi luôn gửi",
+              "body": "Các cuộc trò chuyện dài không còn chặn bạn bằng thanh cảnh báo. Gửi luôn hoạt động và cuộc trò chuyện tự được thu gọn."
             }
           ]
         },
         "zh-Hans": {
-          "headline": "本地模型自动更新，本地对话可以更长",
-          "summary": "更新后，你第一次使用本地模型时，本地引擎会自动更新到最新，无需任何点击。本地模型能保留两倍的对话内容。",
+          "headline": "在聊天中直接查看智能体的计划",
+          "summary": "智能体工作时，它的计划会以清单形式出现在聊天中，并用一行清楚说明它正在做什么。你可以随时给它发消息，发送总能发出。",
           "sections": [
             {
-              "title": "本地引擎自动更新",
-              "body": "更新后，你启动的第一个本地模型会自动把引擎更新到最新。无需在设置中点击任何内容。"
+              "title": "计划就在聊天里",
+              "body": "智能体工作时，计划以清单形式显示，一行文字说明当前步骤。完成后你能看到它工作了多久、完成了几个步骤，回答依然可见。点击这一行即可查看所有步骤。"
             },
             {
-              "title": "更长的本地对话",
-              "body": "本地模型现在默认保留两倍的对话内容，你电脑上的长对话可以继续进行。"
+              "title": "工作时也能发消息",
+              "body": "在智能体忙碌时发送消息：状态行会告诉你它接下来会读你的消息，因此新增或修改的步骤会被标出。"
+            },
+            {
+              "title": "发送总能发出",
+              "body": "长对话不再用警告栏拦住你。每次都能发送，对话会自动压缩。"
             }
           ]
         },
         "zh-Hant": {
-          "headline": "本機模型自動更新，本機對話可以更長",
-          "summary": "更新後，你第一次使用本機模型時，本機引擎會自動更新到最新，無需任何點擊。本機模型能保留兩倍的對話內容。",
+          "headline": "在聊天中直接查看智慧代理的計畫",
+          "summary": "智慧代理工作時，它的計畫會以清單形式出現在聊天中，並用一行清楚說明它正在做什麼。你可以隨時傳訊息給它，傳送一定會送出。",
           "sections": [
             {
-              "title": "本機引擎自動更新",
-              "body": "更新後，你啟動的第一個本機模型會自動把引擎更新到最新。無需在設定中點擊任何內容。"
+              "title": "計畫就在聊天裡",
+              "body": "智慧代理工作時，計畫以清單形式顯示，一行文字說明目前的步驟。完成後你能看到它工作了多久、完成了幾個步驟，回答仍然可見。點擊這一行即可查看所有步驟。"
             },
             {
-              "title": "更長的本機對話",
-              "body": "本機模型現在預設保留兩倍的對話內容，你電腦上的長對話可以繼續進行。"
+              "title": "工作時也能傳訊息",
+              "body": "在智慧代理忙碌時傳送訊息：狀態列會告訴你它接下來會讀你的訊息，因此新增或修改的步驟會被標出。"
+            },
+            {
+              "title": "傳送一定會送出",
+              "body": "長對話不再用警告列擋住你。每次都能傳送，對話會自動壓縮。"
             }
           ]
         }
