@@ -3,8 +3,8 @@
   "date": "2026-10-20",
   "copy": {
     "en": {
-      "headline": "Know what changed after every update",
-      "summary": "A short note after each update, and a clearer update check.",
+      "headline": "Every update now tells you what it brought",
+      "summary": "After each update, a short card shows what changed, so no improvement passes you by. Long answers stay smooth, and Stop always works.",
       "sections": [
         {
           "title": "What's new, after every update",
@@ -34,8 +34,8 @@
       ]
     },
     "ar": {
-      "headline": "اعرف ما الذي تغيّر بعد كل تحديث",
-      "summary": "ملاحظة قصيرة بعد كل تحديث، وفحص تحديثات أوضح.",
+      "headline": "كل تحديث يخبرك الآن بما جاء به",
+      "summary": "بعد كل تحديث، تعرض بطاقة قصيرة ما الذي تغيّر، حتى لا يفوتك أي تحسين. الإجابات الطويلة تبقى سلسة، والإيقاف يعمل دائمًا.",
       "sections": [
         {
           "title": "الجديد بعد كل تحديث",
@@ -65,8 +65,8 @@
       ]
     },
     "de": {
-      "headline": "Nach jedem Update sehen, was sich geändert hat",
-      "summary": "Eine kurze Notiz nach jedem Update und eine klarere Update-Prüfung.",
+      "headline": "Jedes Update sagt dir jetzt, was es gebracht hat",
+      "summary": "Nach jedem Update zeigt eine kurze Karte, was sich geändert hat, damit dir keine Verbesserung entgeht. Lange Antworten bleiben flüssig, und Stopp reagiert immer.",
       "sections": [
         {
           "title": "Neuigkeiten nach jedem Update",
@@ -96,8 +96,8 @@
       ]
     },
     "es": {
-      "headline": "Descubre qué ha cambiado tras cada actualización",
-      "summary": "Una nota breve tras cada actualización y una comprobación más clara.",
+      "headline": "Cada actualización te cuenta ahora lo que trae",
+      "summary": "Tras cada actualización, una tarjeta breve muestra qué ha cambiado, para que no se te escape ninguna mejora. Las respuestas largas siguen fluidas y Detener siempre responde.",
       "sections": [
         {
           "title": "Novedades tras cada actualización",
@@ -127,8 +127,8 @@
       ]
     },
     "fr": {
-      "headline": "Découvrez ce qui change à chaque mise à jour",
-      "summary": "Une courte note après chaque mise à jour et une vérification plus claire.",
+      "headline": "Chaque mise à jour vous dit désormais ce qu'elle apporte",
+      "summary": "Après chaque mise à jour, une courte carte montre ce qui a changé, pour qu'aucune amélioration ne vous échappe. Les réponses longues restent fluides, et Arrêter répond toujours.",
       "sections": [
         {
           "title": "Les nouveautés après chaque mise à jour",
@@ -158,8 +158,8 @@
       ]
     },
     "hi": {
-      "headline": "हर अपडेट के बाद जानें क्या बदला",
-      "summary": "हर अपडेट के बाद एक छोटा नोट, और अपडेट की ज़्यादा साफ़ जाँच।",
+      "headline": "अब हर अपडेट बताता है कि वह क्या लाया",
+      "summary": "हर अपडेट के बाद एक छोटा कार्ड दिखाता है कि क्या बदला, ताकि कोई सुधार आपसे छूट न जाए। लंबे जवाब सहज रहते हैं, और रोकें हमेशा काम करता है।",
       "sections": [
         {
           "title": "हर अपडेट के बाद नया क्या है",
@@ -189,8 +189,8 @@
       ]
     },
     "id": {
-      "headline": "Ketahui apa yang berubah setelah setiap pembaruan",
-      "summary": "Catatan singkat setelah setiap pembaruan, dan pemeriksaan pembaruan yang lebih jelas.",
+      "headline": "Setiap pembaruan kini memberi tahu apa yang dibawanya",
+      "summary": "Setelah setiap pembaruan, sebuah kartu singkat menunjukkan apa yang berubah, sehingga tidak ada peningkatan yang terlewat. Jawaban panjang tetap lancar, dan Hentikan selalu berfungsi.",
       "sections": [
         {
           "title": "Yang baru, setelah setiap pembaruan",
@@ -220,8 +220,8 @@
       ]
     },
     "it": {
-      "headline": "Scopri cosa cambia dopo ogni aggiornamento",
-      "summary": "Una breve nota dopo ogni aggiornamento e un controllo più chiaro.",
+      "headline": "Ogni aggiornamento ora ti dice cosa ha portato",
+      "summary": "Dopo ogni aggiornamento, una breve scheda mostra cosa è cambiato, così non ti sfugge nessun miglioramento. Le risposte lunghe restano fluide e Interrompi funziona sempre.",
       "sections": [
         {
           "title": "Le novità dopo ogni aggiornamento",
@@ -251,8 +251,8 @@
       ]
     },
     "ja": {
-      "headline": "アップデートのたびに変更点がわかります",
-      "summary": "アップデート後に短いお知らせを表示し、更新の確認もわかりやすくなりました。",
+      "headline": "アップデートのたびに、何が新しくなったかがわかります",
+      "summary": "アップデートのあとに短いカードで変更点を表示するので、改善を見逃しません。長い回答もなめらかなままで、停止はいつでも効きます。",
       "sections": [
         {
           "title": "アップデートのたびに新機能をお知らせ",
@@ -282,8 +282,8 @@
       ]
     },
     "ko": {
-      "headline": "업데이트할 때마다 무엇이 바뀌었는지 알 수 있습니다",
-      "summary": "업데이트 후 짧은 안내를 보여 주고, 업데이트 확인도 더 명확해졌습니다.",
+      "headline": "이제 업데이트할 때마다 무엇이 새로워졌는지 알려 줍니다",
+      "summary": "업데이트 후 짧은 카드가 바뀐 점을 보여 주어 어떤 개선도 놓치지 않습니다. 긴 답변도 매끄럽고, 중지는 언제나 작동합니다.",
       "sections": [
         {
           "title": "업데이트할 때마다 새로운 기능 안내",
@@ -313,8 +313,8 @@
       ]
     },
     "pt-BR": {
-      "headline": "Saiba o que mudou a cada atualização",
-      "summary": "Uma nota curta após cada atualização e uma verificação mais clara.",
+      "headline": "Cada atualização agora conta o que trouxe",
+      "summary": "Depois de cada atualização, um cartão curto mostra o que mudou, para que nenhuma melhoria passe despercebida. As respostas longas continuam fluidas, e Parar sempre funciona.",
       "sections": [
         {
           "title": "Novidades a cada atualização",
@@ -344,8 +344,8 @@
       ]
     },
     "ro": {
-      "headline": "Afli ce s-a schimbat după fiecare actualizare",
-      "summary": "O notă scurtă după fiecare actualizare și o verificare mai clară.",
+      "headline": "Fiecare actualizare îți spune acum ce a adus",
+      "summary": "După fiecare actualizare, un card scurt îți arată ce s-a schimbat, ca nicio îmbunătățire să nu treacă pe lângă tine. Răspunsurile lungi curg fără sacadări, iar Stop merge mereu.",
       "sections": [
         {
           "title": "Noutățile, după fiecare actualizare",
@@ -375,8 +375,8 @@
       ]
     },
     "ru": {
-      "headline": "Узнавайте, что изменилось, после каждого обновления",
-      "summary": "Короткая заметка после каждого обновления и более понятная проверка обновлений.",
+      "headline": "Теперь каждое обновление рассказывает, что оно принесло",
+      "summary": "После каждого обновления короткая карточка показывает, что изменилось, чтобы ни одно улучшение не прошло мимо вас. Длинные ответы остаются плавными, а «Стоп» работает всегда.",
       "sections": [
         {
           "title": "Что нового — после каждого обновления",
@@ -406,8 +406,8 @@
       ]
     },
     "tr": {
-      "headline": "Her güncellemeden sonra nelerin değiştiğini öğrenin",
-      "summary": "Her güncellemeden sonra kısa bir not ve daha anlaşılır bir güncelleme denetimi.",
+      "headline": "Her güncelleme artık ne getirdiğini söylüyor",
+      "summary": "Her güncellemeden sonra kısa bir kart nelerin değiştiğini gösterir, böylece hiçbir iyileştirme gözünüzden kaçmaz. Uzun yanıtlar akıcı kalır ve Durdur her zaman çalışır.",
       "sections": [
         {
           "title": "Her güncellemeden sonra yenilikler",
@@ -437,8 +437,8 @@
       ]
     },
     "vi": {
-      "headline": "Biết ngay điều gì đã thay đổi sau mỗi bản cập nhật",
-      "summary": "Một ghi chú ngắn sau mỗi bản cập nhật và việc kiểm tra cập nhật rõ ràng hơn.",
+      "headline": "Giờ đây mỗi bản cập nhật đều cho bạn biết nó mang lại gì",
+      "summary": "Sau mỗi bản cập nhật, một thẻ ngắn cho thấy điều gì đã thay đổi, để bạn không bỏ lỡ cải tiến nào. Câu trả lời dài vẫn mượt mà, và nút Dừng luôn hoạt động.",
       "sections": [
         {
           "title": "Có gì mới sau mỗi bản cập nhật",
@@ -468,8 +468,8 @@
       ]
     },
     "zh-Hans": {
-      "headline": "每次更新后，都能了解变化",
-      "summary": "每次更新后显示简短说明，检查更新的提示也更清楚。",
+      "headline": "现在，每次更新都会告诉你带来了什么",
+      "summary": "每次更新后，一张简短的卡片会显示有哪些变化，不让你错过任何改进。长回答依然流畅，停止随时有效。",
       "sections": [
         {
           "title": "每次更新后的新功能",
@@ -499,8 +499,8 @@
       ]
     },
     "zh-Hant": {
-      "headline": "每次更新後，都能了解變化",
-      "summary": "每次更新後顯示簡短說明，檢查更新的提示也更清楚。",
+      "headline": "現在，每次更新都會告訴你帶來了什麼",
+      "summary": "每次更新後，一張簡短的卡片會顯示有哪些變化，不讓你錯過任何改進。長回答依然流暢，停止隨時有效。",
       "sections": [
         {
           "title": "每次更新後的新功能",

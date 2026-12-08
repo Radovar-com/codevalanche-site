@@ -3,8 +3,8 @@
   "date": "2026-11-25",
   "copy": {
     "en": {
-      "headline": "One window for new work, voice that asks first, and a fuller Delete chat",
-      "summary": "New project and New task share one window, voice asks before it goes to a cloud provider, Delete chat clears more of what a chat leaves behind, and many fixes make messages and agents steadier.",
+      "headline": "Your voice and your chats stay under your control",
+      "summary": "Voice asks before anything goes to a cloud provider, and Delete chat clears more of what a chat leaves on your computer. New project and New task share one window, and messages and agents are steadier.",
       "sections": [
         {
           "title": "One window for new work",
@@ -33,8 +33,8 @@
       ]
     },
     "ar": {
-      "headline": "نافذة واحدة للعمل الجديد، وصوت يسأل أولًا، وحذف محادثة أشمل",
-      "summary": "يتشارك مشروع جديد ومهمة جديدة نافذة واحدة، ويسأل الصوت قبل أن يذهب إلى مزوّد سحابي، ويمسح حذف المحادثة المزيد مما تتركه المحادثة، وتجعل إصلاحات كثيرة الرسائل والوكلاء أكثر ثباتًا.",
+      "headline": "صوتك ومحادثاتك تبقى تحت تحكمك",
+      "summary": "يسأل الصوت قبل أن يذهب أي شيء إلى مزوّد سحابي، ويمسح حذف المحادثة المزيد مما تتركه المحادثة على حاسوبك. يتشارك مشروع جديد ومهمة جديدة نافذة واحدة، وأصبحت الرسائل والوكلاء أكثر ثباتًا.",
       "sections": [
         {
           "title": "نافذة واحدة للعمل الجديد",
@@ -63,8 +63,8 @@
       ]
     },
     "de": {
-      "headline": "Ein Fenster für neue Arbeit, Sprache, die zuerst fragt, und ein gründlicheres Chat löschen",
-      "summary": "Neues Projekt und Neue Aufgabe teilen sich ein Fenster, die Sprache fragt, bevor sie an einen Cloud-Anbieter geht, Chat löschen räumt mehr von dem auf, was ein Chat hinterlässt, und viele Korrekturen machen Nachrichten und Agenten stabiler.",
+      "headline": "Deine Stimme und deine Chats bleiben unter deiner Kontrolle",
+      "summary": "Die Sprache fragt, bevor etwas an einen Cloud-Anbieter geht, und Chat löschen räumt mehr von dem auf, was ein Chat auf deinem Computer hinterlässt. Neues Projekt und Neue Aufgabe teilen sich ein Fenster, und Nachrichten und Agenten sind stabiler.",
       "sections": [
         {
           "title": "Ein Fenster für neue Arbeit",
@@ -93,8 +93,8 @@
       ]
     },
     "es": {
-      "headline": "Una sola ventana para el trabajo nuevo, una voz que pregunta primero y un Eliminar chat más completo",
-      "summary": "Nuevo proyecto y Nueva tarea comparten una ventana, la voz pregunta antes de ir a un proveedor en la nube, Eliminar chat limpia más de lo que deja un chat y muchas correcciones hacen más estables los mensajes y los agentes.",
+      "headline": "Tu voz y tus chats siguen bajo tu control",
+      "summary": "La voz pregunta antes de que algo vaya a un proveedor en la nube, y Eliminar chat limpia más de lo que un chat deja en tu ordenador. Nuevo proyecto y Nueva tarea comparten una ventana, y los mensajes y los agentes son más estables.",
       "sections": [
         {
           "title": "Una sola ventana para el trabajo nuevo",
@@ -123,8 +123,8 @@
       ]
     },
     "fr": {
-      "headline": "Une seule fenêtre pour le nouveau travail, une voix qui demande d’abord et un Supprimer la discussion plus complet",
-      "summary": "Nouveau projet et Nouvelle tâche partagent une fenêtre, la voix demande avant d’aller vers le cloud, Supprimer la discussion efface davantage, et de nombreux correctifs stabilisent messages et agents.",
+      "headline": "Votre voix et vos discussions restent sous votre contrôle",
+      "summary": "La voix demande avant que quoi que ce soit parte vers un fournisseur cloud, et Supprimer la discussion efface davantage de ce qu'une discussion laisse sur votre ordinateur. Nouveau projet et Nouvelle tâche partagent une fenêtre, et les messages et les agents sont plus stables.",
       "sections": [
         {
           "title": "Une seule fenêtre pour le nouveau travail",
@@ -153,8 +153,8 @@
       ]
     },
     "hi": {
-      "headline": "नए काम के लिए एक विंडो, पहले पूछने वाली आवाज़ और ज़्यादा पूरा चैट हटाना",
-      "summary": "नया प्रोजेक्ट और नया टास्क एक ही विंडो इस्तेमाल करते हैं, आवाज़ क्लाउड प्रदाता तक जाने से पहले पूछती है, चैट हटाएँ किसी चैट के छोड़े निशान ज़्यादा साफ़ करता है, और कई सुधार संदेशों और एजेंटों को ज़्यादा स्थिर बनाते हैं।",
+      "headline": "आपकी आवाज़ और आपकी चैट आपके नियंत्रण में रहती हैं",
+      "summary": "कुछ भी क्लाउड प्रदाता तक जाने से पहले आवाज़ पूछती है, और चैट हटाएँ आपके कंप्यूटर पर किसी चैट के छोड़े निशान ज़्यादा साफ़ करता है। नया प्रोजेक्ट और नया टास्क एक ही विंडो इस्तेमाल करते हैं, और संदेश व एजेंट ज़्यादा स्थिर हैं।",
       "sections": [
         {
           "title": "नए काम के लिए एक विंडो",
@@ -183,8 +183,8 @@
       ]
     },
     "id": {
-      "headline": "Satu jendela untuk pekerjaan baru, suara yang bertanya dulu, dan Hapus chat yang lebih menyeluruh",
-      "summary": "Proyek baru dan Tugas baru memakai satu jendela, suara bertanya sebelum dikirim ke penyedia cloud, Hapus chat membersihkan lebih banyak sisa sebuah chat, dan banyak perbaikan membuat pesan serta agen lebih stabil.",
+      "headline": "Suara dan chat Anda tetap dalam kendali Anda",
+      "summary": "Suara bertanya sebelum ada yang dikirim ke penyedia cloud, dan Hapus chat membersihkan lebih banyak sisa sebuah chat di komputer Anda. Proyek baru dan Tugas baru memakai satu jendela, serta pesan dan agen lebih stabil.",
       "sections": [
         {
           "title": "Satu jendela untuk pekerjaan baru",
@@ -213,8 +213,8 @@
       ]
     },
     "it": {
-      "headline": "Una sola finestra per il nuovo lavoro, una voce che chiede prima e un Elimina chat più completo",
-      "summary": "Nuovo progetto e Nuova attività condividono una finestra, la voce chiede prima di andare a un fornitore cloud, Elimina chat ripulisce di più ciò che una chat lascia dietro di sé e molte correzioni rendono messaggi e agenti più stabili.",
+      "headline": "La tua voce e le tue chat restano sotto il tuo controllo",
+      "summary": "La voce chiede prima che qualcosa vada a un fornitore cloud, ed Elimina chat ripulisce di più ciò che una chat lascia sul tuo computer. Nuovo progetto e Nuova attività condividono una finestra, e messaggi e agenti sono più stabili.",
       "sections": [
         {
           "title": "Una sola finestra per il nuovo lavoro",
@@ -243,8 +243,8 @@
       ]
     },
     "ja": {
-      "headline": "新しい作業は 1 つのウィンドウで、音声はまず確認、チャットの削除はより徹底的に",
-      "summary": "新しいプロジェクトと新しいタスクが同じウィンドウを使い、音声はクラウドのプロバイダーに送る前に確認し、チャットの削除はチャットが残すものをより多く消し、多くの修正でメッセージとエージェントがより安定しました。",
+      "headline": "あなたの声もチャットも、あなたの管理下に",
+      "summary": "音声は、クラウドのプロバイダーに何かを送る前に確認します。チャットの削除は、チャットがコンピューターに残すものをより多く消します。新しいプロジェクトと新しいタスクは同じウィンドウを使い、メッセージとエージェントもより安定しました。",
       "sections": [
         {
           "title": "新しい作業は 1 つのウィンドウで",
@@ -273,8 +273,8 @@
       ]
     },
     "ko": {
-      "headline": "새 작업은 하나의 창에서, 먼저 묻는 음성, 더 철저한 채팅 삭제",
-      "summary": "새 프로젝트와 새 작업이 같은 창을 쓰고, 음성은 클라우드 제공업체로 가기 전에 묻고, 채팅 삭제는 채팅이 남긴 것을 더 많이 지우며, 많은 수정으로 메시지와 에이전트가 더 안정적입니다.",
+      "headline": "내 음성과 채팅은 내가 통제합니다",
+      "summary": "음성은 무엇이든 클라우드 제공업체로 가기 전에 먼저 묻고, 채팅 삭제는 채팅이 컴퓨터에 남긴 것을 더 많이 지웁니다. 새 프로젝트와 새 작업이 같은 창을 쓰고, 메시지와 에이전트도 더 안정적입니다.",
       "sections": [
         {
           "title": "새 작업은 하나의 창에서",
@@ -303,8 +303,8 @@
       ]
     },
     "pt-BR": {
-      "headline": "Uma só janela para trabalho novo, voz que pergunta primeiro e um Excluir chat mais completo",
-      "summary": "Novo projeto e Nova tarefa compartilham uma janela, a voz pergunta antes de ir para um provedor em nuvem, Excluir chat limpa mais do que um chat deixa para trás e muitas correções deixam mensagens e agentes mais estáveis.",
+      "headline": "Sua voz e seus chats continuam sob o seu controle",
+      "summary": "A voz pergunta antes que qualquer coisa vá para um provedor em nuvem, e Excluir chat limpa mais do que um chat deixa no seu computador. Novo projeto e Nova tarefa compartilham uma janela, e mensagens e agentes estão mais estáveis.",
       "sections": [
         {
           "title": "Uma só janela para trabalho novo",
@@ -333,8 +333,8 @@
       ]
     },
     "ro": {
-      "headline": "O singură fereastră pentru lucru nou, vocea care întreabă întâi și o ștergere de chat mai completă",
-      "summary": "Proiect nou și Sarcină nouă folosesc aceeași fereastră, vocea întreabă înainte să ajungă la un furnizor cloud, Șterge chatul curăță mai mult din ce lasă un chat în urmă, iar multe corecturi fac mesajele și agenții mai stabili.",
+      "headline": "Vocea ta și conversațiile tale rămân sub controlul tău",
+      "summary": "Vocea întreabă înainte ca ceva să ajungă la un furnizor cloud, iar Șterge chatul curăță mai mult din ce lasă un chat pe calculatorul tău. Proiect nou și Sarcină nouă folosesc aceeași fereastră, iar mesajele și agenții sunt mai stabili.",
       "sections": [
         {
           "title": "O singură fereastră pentru lucru nou",
@@ -363,8 +363,8 @@
       ]
     },
     "ru": {
-      "headline": "Одно окно для новой работы, голос, который сначала спрашивает, и более полное удаление чата",
-      "summary": "Новый проект и Новая задача открывают одно окно, голос спрашивает, прежде чем уйти облачному провайдеру, Удалить чат стирает больше следов чата, а многие исправления делают сообщения и агентов стабильнее.",
+      "headline": "Ваш голос и ваши чаты остаются под вашим контролем",
+      "summary": "Голос спрашивает, прежде чем что-либо уйдёт облачному провайдеру, а Удалить чат стирает больше следов чата на вашем компьютере. Новый проект и Новая задача открывают одно окно, а сообщения и агенты стали стабильнее.",
       "sections": [
         {
           "title": "Одно окно для новой работы",
@@ -393,8 +393,8 @@
       ]
     },
     "tr": {
-      "headline": "Yeni işler için tek pencere, önce soran ses ve daha kapsamlı Sohbeti sil",
-      "summary": "Yeni proje ve Yeni görev aynı pencereyi kullanır, ses bir bulut sağlayıcısına gitmeden önce sorar, Sohbeti sil bir sohbetin geride bıraktıklarının daha fazlasını temizler ve birçok düzeltme mesajları ve ajanları daha kararlı hâle getirir.",
+      "headline": "Sesiniz ve sohbetleriniz sizin denetiminizde kalır",
+      "summary": "Ses, bir bulut sağlayıcısına herhangi bir şey gitmeden önce sorar ve Sohbeti sil, bir sohbetin bilgisayarınızda bıraktıklarının daha fazlasını temizler. Yeni proje ve Yeni görev aynı pencereyi kullanır; mesajlar ve ajanlar da daha kararlıdır.",
       "sections": [
         {
           "title": "Yeni işler için tek pencere",
@@ -423,8 +423,8 @@
       ]
     },
     "vi": {
-      "headline": "Một cửa sổ cho việc mới, giọng nói hỏi trước và Xóa cuộc trò chuyện đầy đủ hơn",
-      "summary": "Dự án mới và Tác vụ mới dùng chung một cửa sổ, giọng nói hỏi trước khi gửi tới nhà cung cấp đám mây, Xóa cuộc trò chuyện dọn sạch hơn những gì cuộc trò chuyện để lại, và nhiều bản sửa giúp tin nhắn và tác tử ổn định hơn.",
+      "headline": "Giọng nói và các cuộc trò chuyện của bạn luôn trong tầm kiểm soát của bạn",
+      "summary": "Giọng nói hỏi trước khi bất cứ thứ gì được gửi tới nhà cung cấp đám mây, và Xóa cuộc trò chuyện dọn sạch hơn những gì cuộc trò chuyện để lại trên máy tính của bạn. Dự án mới và Tác vụ mới dùng chung một cửa sổ, tin nhắn và tác tử cũng ổn định hơn.",
       "sections": [
         {
           "title": "Một cửa sổ cho việc mới",
@@ -453,8 +453,8 @@
       ]
     },
     "zh-Hans": {
-      "headline": "新工作只用一个窗口，语音先询问，删除聊天更彻底",
-      "summary": "新建项目和新建任务共用一个窗口，语音在发送给云服务提供商前会先询问，删除聊天会清除更多聊天留下的内容，大量修复让消息和代理更稳定。",
+      "headline": "你的语音和聊天，始终由你掌控",
+      "summary": "语音在任何内容发送给云服务提供商之前都会先询问，删除聊天会清除更多聊天留在你电脑上的内容。新建项目和新建任务共用一个窗口，消息和代理也更稳定。",
       "sections": [
         {
           "title": "新工作只用一个窗口",
@@ -483,8 +483,8 @@
       ]
     },
     "zh-Hant": {
-      "headline": "新工作只用一個視窗，語音先詢問，刪除聊天更徹底",
-      "summary": "新增專案和新增任務共用一個視窗，語音在傳送給雲端供應商前會先詢問，刪除聊天會清除更多聊天留下的內容，大量修正讓訊息和代理更穩定。",
+      "headline": "你的語音和聊天，始終由你掌控",
+      "summary": "語音在任何內容傳送給雲端供應商之前都會先詢問，刪除聊天會清除更多聊天留在你電腦上的內容。新增專案和新增任務共用一個視窗，訊息和代理也更穩定。",
       "sections": [
         {
           "title": "新工作只用一個視窗",

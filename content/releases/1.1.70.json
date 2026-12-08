@@ -3,8 +3,8 @@
   "date": "2026-11-17",
   "copy": {
     "en": {
-      "headline": "Agents work side by side, and the Coordinator gets a permission level",
-      "summary": "Each agent in a project works on its own copy, the Coordinator gets the same permission chip as agents, and Stop and restarts behave the way you expect.",
+      "headline": "Several agents on one project at once, each on its own copy",
+      "summary": "The Coordinator gives every agent its own copy of the project, so agents work at the same time and their work comes back as a merge you can undo. Stop and restarts behave the way you expect.",
       "sections": [
         {
           "title": "Agents side by side",
@@ -41,8 +41,8 @@
       ]
     },
     "ar": {
-      "headline": "الوكلاء يعملون جنبًا إلى جنب، وللمنسّق مستوى أذونات",
-      "summary": "يعمل كل وكيل في المشروع على نسخته الخاصة، وأصبح للمنسّق مفتاح الأذونات نفسه الذي للوكلاء، ويعمل الإيقاف وإعادة التشغيل كما تتوقع.",
+      "headline": "عدة وكلاء على المشروع نفسه في الوقت نفسه، كلٌّ على نسخته الخاصة",
+      "summary": "يعطي المنسّق كل وكيل نسخته الخاصة من المشروع، فيعمل الوكلاء في الوقت نفسه ويعود عملهم كدمج يمكنك التراجع عنه. ويعمل الإيقاف وإعادة التشغيل كما تتوقع.",
       "sections": [
         {
           "title": "وكلاء جنبًا إلى جنب",
@@ -79,8 +79,8 @@
       ]
     },
     "de": {
-      "headline": "Agenten arbeiten parallel, und der Koordinator bekommt eine Berechtigungsstufe",
-      "summary": "Jeder Agent in einem Projekt arbeitet an seiner eigenen Kopie, der Koordinator bekommt denselben Berechtigungs-Chip wie Agenten, und Stopp und Neustarts verhalten sich so, wie du es erwartest.",
+      "headline": "Mehrere Agenten gleichzeitig an einem Projekt, jeder mit eigener Kopie",
+      "summary": "Der Koordinator gibt jedem Agenten eine eigene Kopie des Projekts, sodass Agenten gleichzeitig arbeiten und ihre Arbeit als Zusammenführung zurückkommt, die du rückgängig machen kannst. Stopp und Neustarts verhalten sich so, wie du es erwartest.",
       "sections": [
         {
           "title": "Agenten parallel",
@@ -117,8 +117,8 @@
       ]
     },
     "es": {
-      "headline": "Los agentes trabajan en paralelo y el Coordinador tiene un nivel de permisos",
-      "summary": "Cada agente de un proyecto trabaja en su propia copia, el Coordinador tiene el mismo selector de permisos que los agentes, y Detener y los reinicios funcionan como esperas.",
+      "headline": "Varios agentes en un mismo proyecto a la vez, cada uno en su propia copia",
+      "summary": "El Coordinador da a cada agente su propia copia del proyecto, así los agentes trabajan a la vez y su trabajo vuelve como una fusión que puedes deshacer. Detener y los reinicios funcionan como esperas.",
       "sections": [
         {
           "title": "Agentes en paralelo",
@@ -155,8 +155,8 @@
       ]
     },
     "fr": {
-      "headline": "Les agents travaillent en parallèle, et le Coordinateur a un niveau d'autorisations",
-      "summary": "Chaque agent d'un projet travaille sur sa propre copie, le Coordinateur a le même sélecteur d'autorisations que les agents, et Arrêter et les redémarrages se comportent comme prévu.",
+      "headline": "Plusieurs agents sur un même projet en même temps, chacun sur sa propre copie",
+      "summary": "Le Coordinateur donne à chaque agent sa propre copie du projet : les agents travaillent en même temps et leur travail revient sous forme de fusion que vous pouvez annuler. Arrêter et les redémarrages se comportent comme prévu.",
       "sections": [
         {
           "title": "Agents en parallèle",
@@ -193,8 +193,8 @@
       ]
     },
     "hi": {
-      "headline": "एजेंट साथ-साथ काम करते हैं, और कोऑर्डिनेटर को अनुमति स्तर मिला",
-      "summary": "प्रोजेक्ट का हर एजेंट अपनी अलग कॉपी पर काम करता है, कोऑर्डिनेटर को एजेंटों जैसी ही अनुमति चिप मिली है, और रोकना व रीस्टार्ट वैसे ही चलते हैं जैसी आप उम्मीद करते हैं।",
+      "headline": "एक ही प्रोजेक्ट पर एक साथ कई एजेंट, हर एक अपनी कॉपी पर",
+      "summary": "कोऑर्डिनेटर हर एजेंट को प्रोजेक्ट की अपनी कॉपी देता है, इसलिए एजेंट एक साथ काम करते हैं और उनका काम एक ऐसे मर्ज के रूप में लौटता है जिसे आप वापस ले सकते हैं। रोकना और रीस्टार्ट वैसे ही चलते हैं जैसी आप उम्मीद करते हैं।",
       "sections": [
         {
           "title": "साथ-साथ एजेंट",
@@ -231,8 +231,8 @@
       ]
     },
     "id": {
-      "headline": "Agen bekerja berdampingan, dan Koordinator punya tingkat izin",
-      "summary": "Setiap agen dalam proyek bekerja di salinannya sendiri, Koordinator punya pemilih izin yang sama dengan agen, serta Hentikan dan mulai ulang berjalan seperti yang Anda harapkan.",
+      "headline": "Beberapa agen di satu proyek sekaligus, masing-masing di salinannya sendiri",
+      "summary": "Koordinator memberi setiap agen salinan proyeknya sendiri, sehingga agen bekerja bersamaan dan hasil kerja mereka kembali sebagai penggabungan yang bisa Anda batalkan. Hentikan dan mulai ulang berjalan seperti yang Anda harapkan.",
       "sections": [
         {
           "title": "Agen berdampingan",
@@ -269,8 +269,8 @@
       ]
     },
     "it": {
-      "headline": "Gli agenti lavorano in parallelo e il Coordinatore ha un livello di autorizzazioni",
-      "summary": "Ogni agente di un progetto lavora sulla propria copia, il Coordinatore ha lo stesso selettore di autorizzazioni degli agenti, e Interrompi e i riavvii si comportano come ti aspetti.",
+      "headline": "Più agenti sullo stesso progetto allo stesso tempo, ognuno sulla propria copia",
+      "summary": "Il Coordinatore dà a ogni agente la propria copia del progetto, così gli agenti lavorano insieme e il loro lavoro torna come un'unione che puoi annullare. Interrompi e i riavvii si comportano come ti aspetti.",
       "sections": [
         {
           "title": "Agenti in parallelo",
@@ -307,8 +307,8 @@
       ]
     },
     "ja": {
-      "headline": "エージェントが並行して作業し、コーディネーターに権限レベルが追加",
-      "summary": "プロジェクトの各エージェントが自分専用のコピーで作業し、コーディネーターにもエージェントと同じ権限チップが付き、停止と再起動が期待どおりに動作します。",
+      "headline": "ひとつのプロジェクトで複数のエージェントが同時に作業、それぞれ専用のコピーで",
+      "summary": "コーディネーターが各エージェントにプロジェクトの専用コピーを渡すため、エージェントは同時に作業でき、結果は元に戻せるマージとして戻ってきます。停止と再起動も期待どおりに動作します。",
       "sections": [
         {
           "title": "並行して動くエージェント",
@@ -345,8 +345,8 @@
       ]
     },
     "ko": {
-      "headline": "에이전트가 나란히 작업하고, 코디네이터에 권한 수준이 생겼습니다",
-      "summary": "프로젝트의 각 에이전트가 자신만의 사본에서 작업하고, 코디네이터에 에이전트와 같은 권한 칩이 생겼으며, 중지와 재시작이 예상대로 동작합니다.",
+      "headline": "하나의 프로젝트에서 여러 에이전트가 동시에, 각자 자신의 사본으로",
+      "summary": "코디네이터가 각 에이전트에게 프로젝트의 자체 사본을 주므로 에이전트들이 동시에 작업하고, 작업 결과는 되돌릴 수 있는 병합으로 돌아옵니다. 중지와 재시작도 예상대로 동작합니다.",
       "sections": [
         {
           "title": "나란히 일하는 에이전트",
@@ -383,8 +383,8 @@
       ]
     },
     "pt-BR": {
-      "headline": "Os agentes trabalham em paralelo e o Coordenador ganha um nível de permissões",
-      "summary": "Cada agente de um projeto trabalha na própria cópia, o Coordenador tem o mesmo seletor de permissões dos agentes, e Parar e as reinicializações funcionam como você espera.",
+      "headline": "Vários agentes no mesmo projeto ao mesmo tempo, cada um na própria cópia",
+      "summary": "O Coordenador dá a cada agente sua própria cópia do projeto, então os agentes trabalham ao mesmo tempo e o trabalho deles volta como uma mesclagem que você pode desfazer. Parar e as reinicializações funcionam como você espera.",
       "sections": [
         {
           "title": "Agentes em paralelo",
@@ -421,8 +421,8 @@
       ]
     },
     "ro": {
-      "headline": "Agenții lucrează în paralel, iar Coordonatorul are un nivel de permisiuni",
-      "summary": "Fiecare agent dintr-un proiect lucrează pe propria copie, Coordonatorul are același selector de permisiuni ca agenții, iar Stop și repornirile se comportă cum te aștepți.",
+      "headline": "Mai mulți agenți pe același proiect în același timp, fiecare pe copia lui",
+      "summary": "Coordonatorul dă fiecărui agent propria copie a proiectului, așa că agenții lucrează în același timp, iar munca lor revine ca o îmbinare pe care o poți anula. Stop și repornirile se comportă cum te aștepți.",
       "sections": [
         {
           "title": "Agenți în paralel",
@@ -459,8 +459,8 @@
       ]
     },
     "ru": {
-      "headline": "Агенты работают параллельно, а у Координатора появился уровень разрешений",
-      "summary": "Каждый агент в проекте работает со своей копией, у Координатора тот же переключатель разрешений, что и у агентов, а Остановка и перезапуски работают так, как вы ожидаете.",
+      "headline": "Несколько агентов в одном проекте одновременно, каждый со своей копией",
+      "summary": "Координатор даёт каждому агенту собственную копию проекта, поэтому агенты работают одновременно, а их работа возвращается в виде слияния, которое можно отменить. Остановка и перезапуски работают так, как вы ожидаете.",
       "sections": [
         {
           "title": "Агенты параллельно",
@@ -497,8 +497,8 @@
       ]
     },
     "tr": {
-      "headline": "Ajanlar yan yana çalışıyor ve Koordinatörün bir izin düzeyi var",
-      "summary": "Projedeki her ajan kendi kopyasında çalışıyor, Koordinatör ajanlarla aynı izin seçicisine sahip, Durdur ve yeniden başlatmalar beklediğiniz gibi davranıyor.",
+      "headline": "Aynı projede aynı anda birkaç ajan, her biri kendi kopyasında",
+      "summary": "Koordinatör her ajana projenin kendi kopyasını verir; böylece ajanlar aynı anda çalışır ve çalışmaları, geri alabileceğiniz bir birleştirme olarak geri gelir. Durdur ve yeniden başlatmalar beklediğiniz gibi davranır.",
       "sections": [
         {
           "title": "Yan yana ajanlar",
@@ -535,8 +535,8 @@
       ]
     },
     "vi": {
-      "headline": "Các tác nhân làm việc song song, và Điều phối viên có mức quyền",
-      "summary": "Mỗi tác nhân trong dự án làm việc trên bản sao riêng, Điều phối viên có cùng nút chọn quyền như các tác nhân, còn Dừng và khởi động lại hoạt động đúng như bạn mong đợi.",
+      "headline": "Nhiều tác nhân cùng lúc trên một dự án, mỗi tác nhân một bản sao riêng",
+      "summary": "Điều phối viên cho mỗi tác nhân một bản sao riêng của dự án, nên các tác nhân làm việc cùng lúc và kết quả quay về dưới dạng một lần hợp nhất mà bạn có thể hoàn tác. Dừng và khởi động lại hoạt động đúng như bạn mong đợi.",
       "sections": [
         {
           "title": "Tác nhân song song",
@@ -573,8 +573,8 @@
       ]
     },
     "zh-Hans": {
-      "headline": "智能体并行工作，协调者也有了权限级别",
-      "summary": "项目中的每个智能体都在自己的副本上工作，协调者有了与智能体相同的权限标签，停止和重启也按预期运行。",
+      "headline": "多个智能体同时处理同一个项目，各用各的副本",
+      "summary": "协调者为每个智能体提供一份独立的项目副本，因此智能体可以同时工作，它们的工作会以可撤销的合并形式返回。停止和重启也按预期运行。",
       "sections": [
         {
           "title": "智能体并行工作",
@@ -611,8 +611,8 @@
       ]
     },
     "zh-Hant": {
-      "headline": "代理並行工作，協調者也有了權限等級",
-      "summary": "專案中的每個代理都在自己的副本上工作，協調者有了與代理相同的權限標籤，停止和重新啟動也照預期運作。",
+      "headline": "多個代理同時處理同一個專案，各用各的副本",
+      "summary": "協調者會給每個代理一份獨立的專案副本，因此代理可以同時工作，它們的工作會以可復原的合併形式回來。停止和重新啟動也照預期運作。",
       "sections": [
         {
           "title": "代理並行工作",
