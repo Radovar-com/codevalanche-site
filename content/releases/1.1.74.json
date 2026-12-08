@@ -3,8 +3,8 @@
   "date": "2026-11-23",
   "copy": {
     "en": {
-      "headline": "Antigravity on Google's terms, Commit & PR in Activity, and steadier agents",
-      "summary": "Antigravity follows Google's terms for personal accounts, Commit & PR is a row in Activity, and a round of fixes makes everyday work smoother.",
+      "headline": "Follow the Coordinator's agents live, with messages that never go out twice",
+      "summary": "Agents started by the Coordinator show their text and a Stop button while they work. Commit & PR sits in the Activity panel next to your changes, projects on the same folder stay apart, and Antigravity follows Google's terms for personal accounts.",
       "sections": [
         {
           "title": "Antigravity on Google's terms",
@@ -33,8 +33,8 @@
       ]
     },
     "ar": {
-      "headline": "Antigravity وفق شروط Google، وCommit & PR في النشاط، ووكلاء أكثر ثباتًا",
-      "summary": "يتبع Antigravity شروط Google للحسابات الشخصية، وأصبح Commit & PR صفًا في النشاط، ومجموعة من الإصلاحات تجعل العمل اليومي أكثر سلاسة.",
+      "headline": "تابع وكلاء المنسّق مباشرة، مع رسائل لا تُرسل مرتين أبدًا",
+      "summary": "الوكلاء الذين يشغّلهم المنسّق يعرضون نصّهم وزر إيقاف أثناء عملهم. Commit & PR موجود في النشاط بجانب تغييراتك، والمشاريع على المجلد نفسه تبقى منفصلة، ويتبع Antigravity شروط Google للحسابات الشخصية.",
       "sections": [
         {
           "title": "Antigravity وفق شروط Google",
@@ -63,8 +63,8 @@
       ]
     },
     "de": {
-      "headline": "Antigravity nach Googles Bedingungen, Commit & PR in Aktivität und stabilere Agenten",
-      "summary": "Antigravity folgt Googles Bedingungen für private Konten, Commit & PR ist eine Zeile in Aktivität, und eine Reihe von Korrekturen macht die tägliche Arbeit ruhiger.",
+      "headline": "Verfolge die Agenten des Koordinators live, und keine Nachricht geht zweimal raus",
+      "summary": "Agenten, die der Koordinator startet, zeigen ihren Text und eine Stopp-Schaltfläche, während sie arbeiten. Commit & PR steht in Aktivität neben deinen Änderungen, Projekte im selben Ordner bleiben getrennt, und Antigravity folgt Googles Bedingungen für private Konten.",
       "sections": [
         {
           "title": "Antigravity nach Googles Bedingungen",
@@ -93,8 +93,8 @@
       ]
     },
     "es": {
-      "headline": "Antigravity según los términos de Google, Commit & PR en Actividad y agentes más estables",
-      "summary": "Antigravity sigue los términos de Google para cuentas personales, Commit & PR es una fila en Actividad y una serie de correcciones hace el trabajo diario más fluido.",
+      "headline": "Sigue en directo a los agentes del Coordinador, con mensajes que nunca salen dos veces",
+      "summary": "Los agentes iniciados por el Coordinador muestran su texto y un botón Detener mientras trabajan. Commit & PR está en Actividad junto a tus cambios, los proyectos de una misma carpeta se mantienen separados y Antigravity sigue los términos de Google para cuentas personales.",
       "sections": [
         {
           "title": "Antigravity según los términos de Google",
@@ -123,8 +123,8 @@
       ]
     },
     "fr": {
-      "headline": "Antigravity selon les conditions de Google, Commit & PR dans Activité et des agents plus stables",
-      "summary": "Antigravity suit les conditions de Google pour les comptes personnels, Commit & PR devient une ligne dans Activité, et une série de corrections rend le travail quotidien plus fluide.",
+      "headline": "Suivez en direct les agents du Coordinateur, avec des messages qui ne partent jamais deux fois",
+      "summary": "Les agents lancés par le Coordinateur affichent leur texte et un bouton Arrêter pendant qu'ils travaillent. Commit & PR se trouve dans Activité à côté de vos modifications, les projets d'un même dossier restent séparés, et Antigravity suit les conditions de Google pour les comptes personnels.",
       "sections": [
         {
           "title": "Antigravity selon les conditions de Google",
@@ -153,8 +153,8 @@
       ]
     },
     "hi": {
-      "headline": "Google की शर्तों पर Antigravity, गतिविधि में Commit & PR और ज़्यादा स्थिर एजेंट",
-      "summary": "Antigravity निजी खातों के लिए Google की शर्तों का पालन करता है, Commit & PR गतिविधि में एक पंक्ति है, और कई सुधार रोज़ के काम को आसान बनाते हैं।",
+      "headline": "कोऑर्डिनेटर के एजेंटों को लाइव देखें, और संदेश कभी दो बार नहीं जाते",
+      "summary": "कोऑर्डिनेटर के शुरू किए एजेंट काम करते समय अपना टेक्स्ट और एक रोकें बटन दिखाते हैं। Commit & PR गतिविधि में आपके बदलावों के पास है, एक ही फ़ोल्डर पर बने प्रोजेक्ट अलग रहते हैं, और Antigravity निजी खातों के लिए Google की शर्तों का पालन करता है।",
       "sections": [
         {
           "title": "Google की शर्तों पर Antigravity",
@@ -183,8 +183,8 @@
       ]
     },
     "id": {
-      "headline": "Antigravity sesuai ketentuan Google, Commit & PR di Aktivitas, dan agen yang lebih stabil",
-      "summary": "Antigravity mengikuti ketentuan Google untuk akun pribadi, Commit & PR menjadi baris di Aktivitas, dan serangkaian perbaikan membuat kerja harian lebih lancar.",
+      "headline": "Ikuti agen Koordinator secara langsung, dengan pesan yang tidak pernah terkirim dua kali",
+      "summary": "Agen yang dijalankan Koordinator menampilkan teksnya dan tombol Hentikan selagi bekerja. Commit & PR berada di Aktivitas di samping perubahan Anda, proyek di folder yang sama tetap terpisah, dan Antigravity mengikuti ketentuan Google untuk akun pribadi.",
       "sections": [
         {
           "title": "Antigravity sesuai ketentuan Google",
@@ -213,8 +213,8 @@
       ]
     },
     "it": {
-      "headline": "Antigravity secondo i termini di Google, Commit & PR in Attività e agenti più stabili",
-      "summary": "Antigravity segue i termini di Google per gli account personali, Commit & PR è una riga in Attività e una serie di correzioni rende il lavoro quotidiano più scorrevole.",
+      "headline": "Segui dal vivo gli agenti del Coordinatore, con messaggi che non partono mai due volte",
+      "summary": "Gli agenti avviati dal Coordinatore mostrano il loro testo e un pulsante Interrompi mentre lavorano. Commit & PR si trova in Attività accanto alle tue modifiche, i progetti sulla stessa cartella restano separati e Antigravity segue i termini di Google per gli account personali.",
       "sections": [
         {
           "title": "Antigravity secondo i termini di Google",
@@ -243,8 +243,8 @@
       ]
     },
     "ja": {
-      "headline": "Google の規約に沿った Antigravity、アクティビティの Commit & PR、より安定したエージェント",
-      "summary": "Antigravity は個人アカウント向けの Google の規約に沿い、Commit & PR はアクティビティの1行になり、一連の修正で日々の作業がよりスムーズになりました。",
+      "headline": "コーディネーターのエージェントをリアルタイムで確認、メッセージの二重送信もなし",
+      "summary": "コーディネーターが開始したエージェントは、作業中にテキストと停止ボタンを表示します。Commit & PR はアクティビティの変更内容の横に並び、同じフォルダーのプロジェクトは互いに分かれたままで、Antigravity は個人アカウント向けの Google の規約に沿います。",
       "sections": [
         {
           "title": "Google の規約に沿った Antigravity",
@@ -273,8 +273,8 @@
       ]
     },
     "ko": {
-      "headline": "Google 약관을 따르는 Antigravity, 활동 패널의 Commit & PR, 더 안정적인 에이전트",
-      "summary": "Antigravity는 개인 계정용 Google 약관을 따르고, Commit & PR은 활동 패널의 한 줄이 되었으며, 여러 수정으로 매일의 작업이 더 매끄러워졌습니다.",
+      "headline": "코디네이터의 에이전트를 실시간으로 지켜보고, 메시지는 절대 두 번 전송되지 않습니다",
+      "summary": "코디네이터가 시작한 에이전트는 작업하는 동안 텍스트와 중지 버튼을 보여 줍니다. Commit & PR은 활동 패널에서 변경 사항 옆에 있고, 같은 폴더의 프로젝트는 서로 분리되며, Antigravity는 개인 계정용 Google 약관을 따릅니다.",
       "sections": [
         {
           "title": "Google 약관을 따르는 Antigravity",
@@ -303,8 +303,8 @@
       ]
     },
     "pt-BR": {
-      "headline": "Antigravity nos termos do Google, Commit & PR em Atividade e agentes mais estáveis",
-      "summary": "O Antigravity segue os termos do Google para contas pessoais, Commit & PR é uma linha em Atividade e uma série de correções deixa o trabalho diário mais tranquilo.",
+      "headline": "Acompanhe ao vivo os agentes do Coordenador, com mensagens que nunca saem duas vezes",
+      "summary": "Os agentes iniciados pelo Coordenador mostram o texto deles e um botão Parar enquanto trabalham. Commit & PR fica em Atividade ao lado das suas alterações, projetos na mesma pasta ficam separados e o Antigravity segue os termos do Google para contas pessoais.",
       "sections": [
         {
           "title": "Antigravity nos termos do Google",
@@ -333,8 +333,8 @@
       ]
     },
     "ro": {
-      "headline": "Antigravity după regulile Google, Commit & PR în Activitate și agenți mai stabili",
-      "summary": "Antigravity respectă regulile Google pentru conturile personale, Commit & PR e un rând în Activitate, iar o serie de reparații face lucrul de zi cu zi mai lin.",
+      "headline": "Urmărești pe viu agenții Coordonatorului, iar mesajele nu pleacă niciodată de două ori",
+      "summary": "Agenții porniți de Coordonator își arată textul și un buton Stop cât lucrează. Commit & PR stă în panoul Activitate, lângă modificările tale, proiectele de pe același folder rămân separate, iar Antigravity respectă regulile Google pentru conturile personale.",
       "sections": [
         {
           "title": "Antigravity după regulile Google",
@@ -363,8 +363,8 @@
       ]
     },
     "ru": {
-      "headline": "Antigravity по условиям Google, Commit & PR в «Активности» и более стабильные агенты",
-      "summary": "Antigravity следует условиям Google для личных аккаунтов, Commit & PR стал строкой в «Активности», а набор исправлений делает ежедневную работу ровнее.",
+      "headline": "Следите за агентами Координатора вживую, а сообщения никогда не уходят дважды",
+      "summary": "Агенты, запущенные Координатором, показывают свой текст и кнопку остановки, пока работают. Commit & PR находится в «Активности» рядом с вашими изменениями, проекты в одной папке остаются раздельными, а Antigravity следует условиям Google для личных аккаунтов.",
       "sections": [
         {
           "title": "Antigravity по условиям Google",
@@ -393,8 +393,8 @@
       ]
     },
     "tr": {
-      "headline": "Google koşullarıyla Antigravity, Etkinlik'te Commit & PR ve daha kararlı ajanlar",
-      "summary": "Antigravity kişisel hesaplar için Google koşullarına uyuyor, Commit & PR Etkinlik'te bir satır oldu ve bir dizi düzeltme günlük işi daha akıcı hâle getiriyor.",
+      "headline": "Koordinatörün ajanlarını canlı izleyin; mesajlar asla iki kez gitmez",
+      "summary": "Koordinatörün başlattığı ajanlar çalışırken metinlerini ve bir Durdur düğmesini gösterir. Commit & PR, Etkinlik'te değişikliklerinizin yanında durur, aynı klasördeki projeler birbirinden ayrı kalır ve Antigravity kişisel hesaplar için Google koşullarına uyar.",
       "sections": [
         {
           "title": "Google koşullarıyla Antigravity",
@@ -423,8 +423,8 @@
       ]
     },
     "vi": {
-      "headline": "Antigravity theo điều khoản của Google, Commit & PR trong Hoạt động và các agent ổn định hơn",
-      "summary": "Antigravity tuân theo điều khoản của Google cho tài khoản cá nhân, Commit & PR thành một hàng trong Hoạt động, và loạt bản sửa lỗi giúp công việc hằng ngày trơn tru hơn.",
+      "headline": "Theo dõi trực tiếp các agent của Điều phối viên, và tin nhắn không bao giờ gửi hai lần",
+      "summary": "Các agent do Điều phối viên khởi chạy hiển thị nội dung của chúng và nút Dừng trong khi làm việc. Commit & PR nằm trong Hoạt động, cạnh các thay đổi của bạn, các dự án trên cùng một thư mục được tách riêng, và Antigravity tuân theo điều khoản của Google cho tài khoản cá nhân.",
       "sections": [
         {
           "title": "Antigravity theo điều khoản của Google",
@@ -453,8 +453,8 @@
       ]
     },
     "zh-Hans": {
-      "headline": "遵循 Google 条款的 Antigravity、活动面板中的 Commit & PR，以及更稳定的代理",
-      "summary": "Antigravity 遵循 Google 针对个人账号的条款，Commit & PR 成为活动面板中的一行，一系列修复让日常工作更顺畅。",
+      "headline": "实时跟进协调者的代理，消息绝不重复发送",
+      "summary": "协调者启动的代理在工作时会显示它们的文字和停止按钮。Commit & PR 位于活动面板中，就在你的更改旁边；同一文件夹上的项目彼此分开；Antigravity 遵循 Google 针对个人账号的条款。",
       "sections": [
         {
           "title": "遵循 Google 条款的 Antigravity",
@@ -483,8 +483,8 @@
       ]
     },
     "zh-Hant": {
-      "headline": "遵循 Google 條款的 Antigravity、活動面板中的 Commit & PR，以及更穩定的代理",
-      "summary": "Antigravity 遵循 Google 針對個人帳號的條款，Commit & PR 成為活動面板中的一列，一系列修正讓日常工作更順暢。",
+      "headline": "即時跟進協調者的代理，訊息絕不重複送出",
+      "summary": "協調者啟動的代理在工作時會顯示它們的文字和停止按鈕。Commit & PR 位於活動面板中，就在你的變更旁邊；同一資料夾上的專案彼此分開；Antigravity 遵循 Google 針對個人帳號的條款。",
       "sections": [
         {
           "title": "遵循 Google 條款的 Antigravity",

@@ -3,8 +3,8 @@
   "date": "2026-12-04",
   "copy": {
     "en": {
-      "headline": "Updates that check themselves, terminals that come back, and messages that wait for your sign-in",
-      "summary": "A new version is kept only once its main screen really works. Finished terminals return after a restart, and messages written while you were signed out leave after you sign in, in order.",
+      "headline": "Updates that cannot leave you stuck, and work that survives a restart",
+      "summary": "A new version is kept only once its main screen really works, and the app can go back to the version you had. Finished terminals and unsent drafts come back after a restart, and messages written while signed out leave after sign-in, in order.",
       "sections": [
         {
           "title": "Updates that check themselves",
@@ -29,8 +29,8 @@
       ]
     },
     "ro": {
-      "headline": "Actualizări care se verifică singure, terminale care revin și mesaje care te așteaptă să te conectezi",
-      "summary": "O versiune nouă rămâne doar după ce ecranul principal chiar merge. Terminalele terminate revin după o repornire, iar mesajele scrise cât nu erai conectat pleacă după ce te conectezi, în ordine.",
+      "headline": "Actualizări care nu te pot lăsa blocat și muncă ce rezistă unei reporniri",
+      "summary": "O versiune nouă rămâne doar după ce ecranul ei principal chiar merge, iar aplicația se poate întoarce la versiunea pe care o aveai. Terminalele terminate și textele netrimise revin după o repornire, iar mesajele scrise cât nu erai conectat pleacă după conectare, în ordine.",
       "sections": [
         {
           "title": "Actualizări care se verifică singure",
@@ -55,8 +55,8 @@
       ]
     },
     "de": {
-      "headline": "Updates, die sich selbst prüfen, Terminals, die zurückkommen, und Nachrichten, die auf deine Anmeldung warten",
-      "summary": "Eine neue Version bleibt nur, wenn ihr Hauptbildschirm wirklich funktioniert. Beendete Terminals kehren nach einem Neustart zurück, und Nachrichten aus der Zeit ohne Anmeldung gehen danach der Reihe nach raus.",
+      "headline": "Updates, die dich nicht hängen lassen, und Arbeit, die einen Neustart übersteht",
+      "summary": "Eine neue Version bleibt nur, wenn ihr Hauptbildschirm wirklich funktioniert, und die App kann zu der Version zurückkehren, die du hattest. Beendete Terminals und ungesendete Entwürfe kommen nach einem Neustart zurück, und Nachrichten aus der Zeit ohne Anmeldung gehen nach der Anmeldung der Reihe nach raus.",
       "sections": [
         {
           "title": "Updates, die sich selbst prüfen",
@@ -81,8 +81,8 @@
       ]
     },
     "es": {
-      "headline": "Actualizaciones que se comprueban solas, terminales que vuelven y mensajes que esperan a que inicies sesión",
-      "summary": "Una versión nueva se queda solo cuando su pantalla principal funciona de verdad. Los terminales terminados vuelven tras reiniciar, y los mensajes escritos sin sesión salen al iniciarla, en orden.",
+      "headline": "Actualizaciones que no pueden dejarte atascado y trabajo que sobrevive a un reinicio",
+      "summary": "Una versión nueva se queda solo cuando su pantalla principal funciona de verdad, y la app puede volver a la versión que tenías. Los terminales terminados y los borradores sin enviar vuelven tras reiniciar, y los mensajes escritos sin sesión salen al iniciarla, en orden.",
       "sections": [
         {
           "title": "Actualizaciones que se comprueban solas",
@@ -107,8 +107,8 @@
       ]
     },
     "fr": {
-      "headline": "Des mises à jour qui se vérifient, des terminaux qui reviennent et des messages qui attendent ta connexion",
-      "summary": "Une nouvelle version n'est gardée que si son écran principal fonctionne vraiment. Les terminaux terminés reviennent après un redémarrage, et les messages écrits hors connexion partent après ta connexion, dans l'ordre.",
+      "headline": "Des mises à jour qui ne peuvent pas bloquer l'application, et un travail qui survit à un redémarrage",
+      "summary": "Une nouvelle version n'est gardée que si son écran principal fonctionne vraiment, et l'application peut revenir à la version précédente. Les terminaux terminés et les brouillons non envoyés reviennent après un redémarrage, et les messages écrits hors connexion partent après la connexion, dans l'ordre.",
       "sections": [
         {
           "title": "Des mises à jour qui se vérifient",
@@ -133,8 +133,8 @@
       ]
     },
     "it": {
-      "headline": "Aggiornamenti che si verificano da soli, terminali che tornano e messaggi che aspettano il tuo accesso",
-      "summary": "Una nuova versione resta solo quando la sua schermata principale funziona davvero. I terminali terminati tornano dopo un riavvio e i messaggi scritti senza accesso partono dopo l'accesso, in ordine.",
+      "headline": "Aggiornamenti che non possono lasciarti bloccato e lavoro che supera un riavvio",
+      "summary": "Una nuova versione resta solo quando la sua schermata principale funziona davvero, e l'app può tornare alla versione che avevi. I terminali terminati e le bozze non inviate tornano dopo un riavvio, e i messaggi scritti senza accesso partono dopo l'accesso, in ordine.",
       "sections": [
         {
           "title": "Aggiornamenti che si verificano da soli",
@@ -159,8 +159,8 @@
       ]
     },
     "pt-BR": {
-      "headline": "Atualizações que se verificam sozinhas, terminais que voltam e mensagens que esperam seu login",
-      "summary": "Uma versão nova só fica quando a tela principal funciona de verdade. Terminais encerrados voltam depois de reiniciar, e mensagens escritas sem login saem depois que você entra, em ordem.",
+      "headline": "Atualizações que não deixam você travado e trabalho que resiste a um reinício",
+      "summary": "Uma versão nova só fica quando a tela principal funciona de verdade, e o app pode voltar para a versão que você tinha. Terminais encerrados e rascunhos não enviados voltam depois de reiniciar, e mensagens escritas sem login saem depois do login, em ordem.",
       "sections": [
         {
           "title": "Atualizações que se verificam sozinhas",
@@ -185,8 +185,8 @@
       ]
     },
     "id": {
-      "headline": "Pembaruan yang memeriksa dirinya sendiri, terminal yang kembali, dan pesan yang menunggu kamu masuk",
-      "summary": "Versi baru hanya dipertahankan setelah layar utamanya benar-benar berfungsi. Terminal yang selesai kembali setelah mulai ulang, dan pesan yang ditulis saat kamu belum masuk terkirim setelah kamu masuk, berurutan.",
+      "headline": "Pembaruan yang tidak bisa membuat aplikasi macet, dan pekerjaan yang bertahan setelah mulai ulang",
+      "summary": "Versi baru hanya dipertahankan setelah layar utamanya benar-benar berfungsi, dan aplikasi bisa kembali ke versi sebelumnya. Terminal yang selesai dan draf yang belum terkirim kembali setelah mulai ulang, dan pesan yang ditulis saat belum masuk terkirim setelah masuk, berurutan.",
       "sections": [
         {
           "title": "Pembaruan yang memeriksa dirinya sendiri",
@@ -211,8 +211,8 @@
       ]
     },
     "tr": {
-      "headline": "Kendini kontrol eden güncellemeler, geri gelen terminaller ve oturum açmanı bekleyen mesajlar",
-      "summary": "Yeni bir sürüm, ana ekranı gerçekten çalıştığında korunur. Biten terminaller yeniden başlatmadan sonra geri gelir; oturum kapalıyken yazılan mesajlar oturum açınca sırayla gönderilir.",
+      "headline": "Yarı yolda bırakmayan güncellemeler ve yeniden başlatmaya dayanan çalışma",
+      "summary": "Yeni bir sürüm, ana ekranı gerçekten çalıştığında korunur ve uygulama önceki sürüme geri dönebilir. Biten terminaller ve gönderilmemiş taslaklar yeniden başlatmadan sonra geri gelir; oturum kapalıyken yazılan mesajlar oturum açınca sırayla gönderilir.",
       "sections": [
         {
           "title": "Kendini kontrol eden güncellemeler",
@@ -237,8 +237,8 @@
       ]
     },
     "ru": {
-      "headline": "Обновления, которые проверяют себя, терминалы, которые возвращаются, и сообщения, которые ждут вашего входа",
-      "summary": "Новая версия остаётся, только когда её главный экран действительно работает. Завершённые терминалы возвращаются после перезапуска, а сообщения, написанные без входа, уходят после входа по порядку.",
+      "headline": "Обновления, которые не оставят вас без приложения, и работа, которая переживает перезапуск",
+      "summary": "Новая версия остаётся, только когда её главный экран действительно работает, а приложение может вернуться к версии, которая у вас была. Завершённые терминалы и неотправленные черновики возвращаются после перезапуска, а сообщения, написанные без входа, уходят после входа по порядку.",
       "sections": [
         {
           "title": "Обновления, которые проверяют себя",
@@ -263,8 +263,8 @@
       ]
     },
     "ar": {
-      "headline": "تحديثات تتحقق من نفسها، وطرفيات تعود، ورسائل تنتظر تسجيل دخولك",
-      "summary": "لا يُحتفظ بالإصدار الجديد إلا عندما تعمل شاشته الرئيسية فعلًا. تعود الطرفيات المنتهية بعد إعادة التشغيل، وتُرسل الرسائل المكتوبة أثناء خروجك بعد تسجيل الدخول، بالترتيب.",
+      "headline": "تحديثات لا يمكن أن تتركك عالقًا، وعمل يصمد بعد إعادة التشغيل",
+      "summary": "لا يُحتفظ بالإصدار الجديد إلا عندما تعمل شاشته الرئيسية فعلًا، ويستطيع التطبيق العودة إلى الإصدار الذي كان لديك. تعود الطرفيات المنتهية والمسودات غير المرسلة بعد إعادة التشغيل، وتُرسل الرسائل المكتوبة أثناء خروجك بعد تسجيل الدخول، بالترتيب.",
       "sections": [
         {
           "title": "تحديثات تتحقق من نفسها",
@@ -289,8 +289,8 @@
       ]
     },
     "hi": {
-      "headline": "खुद जांचने वाले अपडेट, लौटने वाले टर्मिनल और आपके साइन इन का इंतज़ार करने वाले संदेश",
-      "summary": "नया वर्शन तभी रहता है जब उसकी मुख्य स्क्रीन सच में काम करे। खत्म हुए टर्मिनल रीस्टार्ट के बाद लौटते हैं, और साइन आउट रहते लिखे संदेश साइन इन के बाद क्रम से जाते हैं।",
+      "headline": "ऐसे अपडेट जो आपको अटका नहीं छोड़ते, और काम जो रीस्टार्ट के बाद भी बना रहता है",
+      "summary": "नया वर्शन तभी रहता है जब उसकी मुख्य स्क्रीन सच में काम करे, और ऐप आपके पिछले वर्शन पर लौट सकता है। खत्म हुए टर्मिनल और बिना भेजे ड्राफ़्ट रीस्टार्ट के बाद लौटते हैं, और साइन आउट रहते लिखे संदेश साइन इन के बाद क्रम से जाते हैं।",
       "sections": [
         {
           "title": "खुद जांचने वाले अपडेट",
@@ -315,8 +315,8 @@
       ]
     },
     "ja": {
-      "headline": "自分で確かめるアップデート、戻ってくるターミナル、サインインを待つメッセージ",
-      "summary": "新しいバージョンは、メイン画面が実際に動いたときだけ残ります。終了したターミナルは再起動後に戻り、サインアウト中に書いたメッセージはサインイン後に順番に送られます。",
+      "headline": "アップデートで行き詰まらない、再起動しても作業が残る",
+      "summary": "新しいバージョンは、メイン画面が実際に動いたときだけ残り、アプリは以前のバージョンに戻ることもできます。終了したターミナルと未送信の下書きは再起動後に戻り、サインアウト中に書いたメッセージはサインイン後に順番に送られます。",
       "sections": [
         {
           "title": "自分で確かめるアップデート",
@@ -341,8 +341,8 @@
       ]
     },
     "ko": {
-      "headline": "스스로 확인하는 업데이트, 돌아오는 터미널, 로그인을 기다리는 메시지",
-      "summary": "새 버전은 메인 화면이 실제로 작동할 때만 유지됩니다. 끝난 터미널은 다시 시작한 뒤 돌아오고, 로그아웃 상태에서 쓴 메시지는 로그인 후 순서대로 전송됩니다.",
+      "headline": "업데이트 때문에 막히지 않고, 재시작해도 작업이 남습니다",
+      "summary": "새 버전은 메인 화면이 실제로 작동할 때만 유지되며, 앱은 이전 버전으로 돌아갈 수 있습니다. 끝난 터미널과 보내지 않은 초안은 다시 시작한 뒤 돌아오고, 로그아웃 상태에서 쓴 메시지는 로그인 후 순서대로 전송됩니다.",
       "sections": [
         {
           "title": "스스로 확인하는 업데이트",
@@ -367,8 +367,8 @@
       ]
     },
     "vi": {
-      "headline": "Bản cập nhật tự kiểm tra, terminal quay lại và tin nhắn chờ bạn đăng nhập",
-      "summary": "Phiên bản mới chỉ được giữ khi màn hình chính thực sự hoạt động. Terminal đã kết thúc quay lại sau khi khởi động lại, và tin nhắn viết lúc chưa đăng nhập được gửi sau khi bạn đăng nhập, theo thứ tự.",
+      "headline": "Bản cập nhật không thể khiến bạn mắc kẹt, và công việc vẫn còn sau khi khởi động lại",
+      "summary": "Phiên bản mới chỉ được giữ khi màn hình chính thực sự hoạt động, và ứng dụng có thể quay về phiên bản bạn đã dùng. Terminal đã kết thúc và bản nháp chưa gửi quay lại sau khi khởi động lại, còn tin nhắn viết lúc chưa đăng nhập được gửi sau khi bạn đăng nhập, theo thứ tự.",
       "sections": [
         {
           "title": "Bản cập nhật tự kiểm tra",
@@ -393,8 +393,8 @@
       ]
     },
     "zh-Hans": {
-      "headline": "会自我检查的更新、会回来的终端，以及等你登录的消息",
-      "summary": "新版本只有在主界面真正可用时才会保留。已结束的终端在重启后回来，未登录时写下的消息会在你登录后按顺序发出。",
+      "headline": "更新不会把你卡住，重启后工作都还在",
+      "summary": "新版本只有在主界面真正可用时才会保留，应用还可以退回你之前的版本。已结束的终端和未发送的草稿在重启后回来，未登录时写下的消息会在你登录后按顺序发出。",
       "sections": [
         {
           "title": "会自我检查的更新",
@@ -419,8 +419,8 @@
       ]
     },
     "zh-Hant": {
-      "headline": "會自我檢查的更新、會回來的終端機，以及等你登入的訊息",
-      "summary": "新版本只有在主畫面真正可用時才會保留。已結束的終端機在重新啟動後回來，未登入時寫下的訊息會在你登入後依序送出。",
+      "headline": "更新不會把你卡住，重新啟動後工作都還在",
+      "summary": "新版本只有在主畫面真正可用時才會保留，應用程式還可以退回你之前的版本。已結束的終端機和未送出的草稿在重新啟動後回來，未登入時寫下的訊息會在你登入後依序送出。",
       "sections": [
         {
           "title": "會自我檢查的更新",

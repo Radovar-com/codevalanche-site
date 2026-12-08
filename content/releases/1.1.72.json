@@ -3,8 +3,8 @@
   "date": "2026-11-20",
   "copy": {
     "en": {
-      "headline": "A message goes out once, and Stop then a new message just works",
-      "summary": "Your messages are sent once and survive a restart, the agent works in the folder you chose, the terminal and Preview need fewer clicks, and the app is lighter.",
+      "headline": "One message, one answer: sending you can rely on",
+      "summary": "Messages go out exactly once and survive a restart. The agent works in the folder you chose, the terminal and Preview need fewer clicks, and the app is lighter on your PC.",
       "sections": [
         {
           "title": "Each message, once",
@@ -33,8 +33,8 @@
       ]
     },
     "ar": {
-      "headline": "تُرسل الرسالة مرة واحدة، وبعد الإيقاف تعمل الرسالة التالية",
-      "summary": "تُرسل الرسائل مرة واحدة وتصمد بعد إعادة التشغيل، ويعمل الوكيل في المجلد الذي اخترته، ويحتاج الطرفية والمعاينة إلى نقرات أقل، وأصبح التطبيق أخف.",
+      "headline": "رسالة واحدة، إجابة واحدة: إرسال يمكنك الاعتماد عليه",
+      "summary": "تُرسل الرسائل مرة واحدة بالضبط وتصمد بعد إعادة التشغيل. يعمل الوكيل في المجلد الذي اخترته، وتحتاج الطرفية والمعاينة إلى نقرات أقل، وأصبح التطبيق أخف على جهازك.",
       "sections": [
         {
           "title": "كل رسالة مرة واحدة",
@@ -63,8 +63,8 @@
       ]
     },
     "de": {
-      "headline": "Eine Nachricht geht nur einmal raus, und nach Stopp klappt die nächste",
-      "summary": "Nachrichten werden nur einmal gesendet und überstehen einen Neustart, der Agent arbeitet im gewählten Ordner, Terminal und Vorschau brauchen weniger Klicks, und die App ist schlanker.",
+      "headline": "Eine Nachricht, eine Antwort: Senden, auf das Verlass ist",
+      "summary": "Nachrichten gehen genau einmal raus und überstehen einen Neustart. Der Agent arbeitet im gewählten Ordner, Terminal und Vorschau brauchen weniger Klicks, und die App belastet den PC weniger.",
       "sections": [
         {
           "title": "Jede Nachricht nur einmal",
@@ -93,8 +93,8 @@
       ]
     },
     "es": {
-      "headline": "Cada mensaje sale una sola vez, y tras Detener el siguiente funciona",
-      "summary": "Los mensajes se envían una sola vez y sobreviven a un reinicio, el agente trabaja en la carpeta que elegiste, la terminal y la vista previa piden menos clics y la app es más ligera.",
+      "headline": "Un mensaje, una respuesta: un envío en el que puedes confiar",
+      "summary": "Los mensajes salen exactamente una vez y sobreviven a un reinicio. El agente trabaja en la carpeta que elegiste, la terminal y la vista previa piden menos clics y la app es más ligera para tu PC.",
       "sections": [
         {
           "title": "Cada mensaje, una vez",
@@ -123,8 +123,8 @@
       ]
     },
     "fr": {
-      "headline": "Un message part une seule fois, et après Stop le suivant fonctionne",
-      "summary": "Les messages partent une seule fois et survivent à un redémarrage, l'agent travaille dans le dossier choisi, le terminal et l'aperçu demandent moins de clics, et l'application est plus légère.",
+      "headline": "Un message, une réponse : un envoi sur lequel compter",
+      "summary": "Les messages partent exactement une fois et survivent à un redémarrage. L'agent travaille dans le dossier choisi, le terminal et l'aperçu demandent moins de clics, et l'application est plus légère pour le PC.",
       "sections": [
         {
           "title": "Chaque message, une seule fois",
@@ -153,8 +153,8 @@
       ]
     },
     "hi": {
-      "headline": "संदेश एक ही बार जाता है, और Stop के बाद अगला संदेश चलता है",
-      "summary": "संदेश एक ही बार भेजे जाते हैं और रीस्टार्ट के बाद भी बने रहते हैं, एजेंट आपके चुने फ़ोल्डर में काम करता है, टर्मिनल और प्रीव्यू में कम क्लिक लगते हैं, और ऐप हल्का हो गया है।",
+      "headline": "एक संदेश, एक जवाब: भेजना जिस पर आप भरोसा कर सकते हैं",
+      "summary": "संदेश ठीक एक बार जाते हैं और रीस्टार्ट के बाद भी बने रहते हैं। एजेंट आपके चुने फ़ोल्डर में काम करता है, टर्मिनल और प्रीव्यू में कम क्लिक लगते हैं, और ऐप आपके PC पर हल्का चलता है।",
       "sections": [
         {
           "title": "हर संदेश, एक बार",
@@ -183,8 +183,8 @@
       ]
     },
     "id": {
-      "headline": "Pesan terkirim sekali saja, dan setelah Stop pesan berikutnya berjalan",
-      "summary": "Pesan dikirim sekali saja dan tetap aman setelah mulai ulang, agen bekerja di folder pilihan Anda, terminal dan pratinjau butuh lebih sedikit klik, dan aplikasinya lebih ringan.",
+      "headline": "Satu pesan, satu jawaban: pengiriman yang bisa diandalkan",
+      "summary": "Pesan terkirim tepat satu kali dan tetap aman setelah mulai ulang. Agen bekerja di folder pilihan Anda, terminal dan pratinjau butuh lebih sedikit klik, dan aplikasinya lebih ringan untuk PC Anda.",
       "sections": [
         {
           "title": "Setiap pesan, sekali",
@@ -213,8 +213,8 @@
       ]
     },
     "it": {
-      "headline": "Un messaggio parte una sola volta, e dopo Stop il successivo funziona",
-      "summary": "I messaggi partono una sola volta e superano un riavvio, l'agente lavora nella cartella che hai scelto, terminale e anteprima richiedono meno clic e l'app è più leggera.",
+      "headline": "Un messaggio, una risposta: un invio su cui contare",
+      "summary": "I messaggi partono esattamente una volta e superano un riavvio. L'agente lavora nella cartella che hai scelto, terminale e anteprima richiedono meno clic e l'app è più leggera per il tuo PC.",
       "sections": [
         {
           "title": "Ogni messaggio, una volta",
@@ -243,8 +243,8 @@
       ]
     },
     "ja": {
-      "headline": "メッセージは一度だけ送信、停止のあとも次のメッセージがそのまま動く",
-      "summary": "メッセージは一度だけ送信され再起動後も残ります。エージェントは選んだフォルダーで作業し、ターミナルとプレビューはクリックが減り、アプリも軽くなりました。",
+      "headline": "1 つのメッセージに 1 つの回答：安心して送信できます",
+      "summary": "メッセージは必ず一度だけ送信され、再起動後も残ります。エージェントは選んだフォルダーで作業し、ターミナルとプレビューはクリックが減り、アプリも PC に負担をかけにくくなりました。",
       "sections": [
         {
           "title": "メッセージは一度だけ",
@@ -273,8 +273,8 @@
       ]
     },
     "ko": {
-      "headline": "메시지는 한 번만 전송되고, 중지 후 다음 메시지도 바로 작동합니다",
-      "summary": "메시지는 한 번만 전송되고 재시작 후에도 남으며, 에이전트는 선택한 폴더에서 작업하고, 터미널과 미리 보기는 클릭이 줄었으며, 앱이 더 가벼워졌습니다.",
+      "headline": "메시지 하나에 답변 하나: 믿고 보낼 수 있습니다",
+      "summary": "메시지는 정확히 한 번만 전송되고 재시작 후에도 남습니다. 에이전트는 선택한 폴더에서 작업하고, 터미널과 미리 보기는 클릭이 줄었으며, 앱이 PC에 주는 부담도 줄었습니다.",
       "sections": [
         {
           "title": "메시지는 한 번만",
@@ -303,8 +303,8 @@
       ]
     },
     "pt-BR": {
-      "headline": "Cada mensagem sai uma vez só, e depois de Parar a próxima funciona",
-      "summary": "As mensagens são enviadas uma vez só e resistem a um reinício, o agente trabalha na pasta que você escolheu, o terminal e a pré-visualização pedem menos cliques e o app ficou mais leve.",
+      "headline": "Uma mensagem, uma resposta: um envio em que dá para confiar",
+      "summary": "As mensagens saem exatamente uma vez e resistem a um reinício. O agente trabalha na pasta que você escolheu, o terminal e a pré-visualização pedem menos cliques e o app ficou mais leve para o seu PC.",
       "sections": [
         {
           "title": "Cada mensagem, uma vez",
@@ -333,8 +333,8 @@
       ]
     },
     "ro": {
-      "headline": "Un mesaj pleacă o singură dată, iar după Stop următorul mesaj merge",
-      "summary": "Mesajele se trimit o singură dată și rezistă unei reporniri, agentul lucrează în folderul ales de tine, terminalul și Previzualizarea cer mai puține clicuri, iar aplicația e mai ușoară.",
+      "headline": "Un mesaj, un răspuns: o trimitere pe care te poți baza",
+      "summary": "Mesajele pleacă exact o dată și rezistă unei reporniri. Agentul lucrează în folderul ales de tine, terminalul și Previzualizarea cer mai puține clicuri, iar aplicația e mai ușoară pentru PC-ul tău.",
       "sections": [
         {
           "title": "Fiecare mesaj, o singură dată",
@@ -363,8 +363,8 @@
       ]
     },
     "ru": {
-      "headline": "Сообщение уходит один раз, а после «Стоп» следующее работает",
-      "summary": "Сообщения отправляются один раз и переживают перезапуск, агент работает в выбранной вами папке, терминал и предпросмотр требуют меньше кликов, а приложение стало легче.",
+      "headline": "Одно сообщение, один ответ: отправка, на которую можно положиться",
+      "summary": "Сообщения уходят ровно один раз и переживают перезапуск. Агент работает в выбранной вами папке, терминал и предпросмотр требуют меньше кликов, а приложение меньше нагружает ваш ПК.",
       "sections": [
         {
           "title": "Каждое сообщение — один раз",
@@ -393,8 +393,8 @@
       ]
     },
     "tr": {
-      "headline": "Bir mesaj yalnızca bir kez gider, Durdur'dan sonra yenisi çalışır",
-      "summary": "Mesajlar bir kez gönderilir ve yeniden başlatmaya dayanır, ajan seçtiğin klasörde çalışır, terminal ve önizleme daha az tıklama ister, uygulama da daha hafif.",
+      "headline": "Bir mesaj, bir yanıt: güvenilir gönderim",
+      "summary": "Mesajlar tam olarak bir kez gider ve yeniden başlatmaya dayanır. Ajan seçtiğin klasörde çalışır, terminal ve önizleme daha az tıklama ister, uygulama da bilgisayarını daha az yorar.",
       "sections": [
         {
           "title": "Her mesaj bir kez",
@@ -423,8 +423,8 @@
       ]
     },
     "vi": {
-      "headline": "Tin nhắn chỉ gửi một lần, và sau khi Dừng tin tiếp theo vẫn chạy",
-      "summary": "Tin nhắn chỉ gửi một lần và vẫn còn sau khi khởi động lại, tác tử làm việc trong thư mục bạn chọn, terminal và bản xem trước cần ít lần nhấp hơn, và ứng dụng nhẹ hơn.",
+      "headline": "Một tin nhắn, một câu trả lời: gửi đi là yên tâm",
+      "summary": "Tin nhắn được gửi đúng một lần và vẫn còn sau khi khởi động lại. Tác tử làm việc trong thư mục bạn chọn, terminal và bản xem trước cần ít lần nhấp hơn, và ứng dụng nhẹ hơn cho PC của bạn.",
       "sections": [
         {
           "title": "Mỗi tin nhắn, một lần",
@@ -453,8 +453,8 @@
       ]
     },
     "zh-Hans": {
-      "headline": "消息只发送一次，停止后下一条消息照常工作",
-      "summary": "消息只发送一次，重启后也不会丢失；智能体在你选择的文件夹中工作；终端和预览需要的点击更少；应用也更轻了。",
+      "headline": "一条消息，一个回答：发送更可靠",
+      "summary": "消息只会发送一次，重启后也不会丢失。智能体在你选择的文件夹中工作，终端和预览需要的点击更少，应用对电脑的负担也更轻。",
       "sections": [
         {
           "title": "每条消息只发一次",
@@ -483,8 +483,8 @@
       ]
     },
     "zh-Hant": {
-      "headline": "訊息只送出一次，停止後下一則訊息照常運作",
-      "summary": "訊息只送出一次，重新啟動後也不會遺失；代理程式在你選擇的資料夾中工作；終端機和預覽需要的點擊更少；應用程式也更輕了。",
+      "headline": "一則訊息，一個回答：傳送更可靠",
+      "summary": "訊息只會送出一次，重新啟動後也不會遺失。代理程式在你選擇的資料夾中工作，終端機和預覽需要的點擊更少，應用程式對電腦的負擔也更輕。",
       "sections": [
         {
           "title": "每則訊息只送一次",
