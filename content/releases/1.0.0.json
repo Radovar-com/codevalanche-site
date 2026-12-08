@@ -3,8 +3,8 @@
   "date": "2026-10-20",
   "copy": {
     "en": {
-      "headline": "The first public version of Codevalanche for Windows",
-      "summary": "Your coding agents and local models in one app, in early access.",
+      "headline": "Codevalanche for Windows is here: your coding agents in one app",
+      "summary": "Claude Code, Codex and models that run on your own PC work side by side in one window. Talk to them, let them work in your desktop apps, and keep your keys and sign-ins encrypted on your computer. Early access.",
       "sections": [
         {
           "title": "Before you install",
@@ -43,8 +43,8 @@
       ]
     },
     "ar": {
-      "headline": "أول إصدار علني من ⁦Codevalanche⁩ لنظام ⁦Windows⁩",
-      "summary": "وكلاء البرمجة والنماذج المحلية في تطبيق واحد، ضمن الوصول المبكر.",
+      "headline": "⁦Codevalanche⁩ لنظام ⁦Windows⁩ وصل: وكلاء البرمجة لديك في تطبيق واحد",
+      "summary": "⁦Claude Code⁩ و⁦Codex⁩ والنماذج التي تعمل على جهازك تعمل جنبًا إلى جنب في نافذة واحدة. تحدّث إليها، ودعها تعمل في تطبيقات سطح المكتب لديك، واحتفظ بمفاتيحك وتسجيلات دخولك مشفّرة على حاسوبك. وصول مبكر.",
       "sections": [
         {
           "title": "قبل التثبيت",
@@ -83,8 +83,8 @@
       ]
     },
     "de": {
-      "headline": "Die erste öffentliche Version von Codevalanche für Windows",
-      "summary": "Deine Coding-Agenten und lokalen Modelle in einer App, im Early Access.",
+      "headline": "Codevalanche für Windows ist da: deine Coding-Agenten in einer App",
+      "summary": "Claude Code, Codex und Modelle, die auf deinem eigenen PC laufen, arbeiten nebeneinander in einem Fenster. Sprich mit ihnen, lass sie in deinen Desktop-Apps arbeiten und behalte deine Schlüssel und Anmeldungen verschlüsselt auf deinem Computer. Early Access.",
       "sections": [
         {
           "title": "Vor der Installation",
@@ -123,8 +123,8 @@
       ]
     },
     "es": {
-      "headline": "La primera versión pública de Codevalanche para Windows",
-      "summary": "Tus agentes de programación y modelos locales en una sola app, en acceso anticipado.",
+      "headline": "Codevalanche para Windows ya está aquí: tus agentes de programación en una sola app",
+      "summary": "Claude Code, Codex y los modelos que se ejecutan en tu propio PC trabajan lado a lado en una sola ventana. Háblales, deja que trabajen en tus aplicaciones de escritorio y guarda tus claves e inicios de sesión cifrados en tu ordenador. Acceso anticipado.",
       "sections": [
         {
           "title": "Antes de instalar",
@@ -163,8 +163,8 @@
       ]
     },
     "fr": {
-      "headline": "La première version publique de Codevalanche pour Windows",
-      "summary": "Vos agents de code et vos modèles locaux dans une seule application, en accès anticipé.",
+      "headline": "Codevalanche pour Windows est là : vos agents de code dans une seule application",
+      "summary": "Claude Code, Codex et les modèles qui tournent sur votre propre PC travaillent côte à côte dans une seule fenêtre. Parlez-leur, laissez-les travailler dans vos applications de bureau et gardez vos clés et vos connexions chiffrées sur votre ordinateur. Accès anticipé.",
       "sections": [
         {
           "title": "Avant d’installer",
@@ -203,8 +203,8 @@
       ]
     },
     "hi": {
-      "headline": "Windows के लिए Codevalanche का पहला सार्वजनिक संस्करण",
-      "summary": "आपके कोडिंग एजेंट और लोकल मॉडल एक ही ऐप में, अर्ली एक्सेस में।",
+      "headline": "Windows के लिए Codevalanche आ गया: आपके कोडिंग एजेंट एक ही ऐप में",
+      "summary": "Claude Code, Codex और आपके अपने PC पर चलने वाले मॉडल एक ही विंडो में साथ-साथ काम करते हैं। उनसे बात करें, उन्हें अपने डेस्कटॉप ऐप्स में काम करने दें, और अपनी कुंजियाँ व साइन-इन अपने कंप्यूटर पर एन्क्रिप्टेड रखें। अर्ली एक्सेस।",
       "sections": [
         {
           "title": "इंस्टॉल करने से पहले",
@@ -243,8 +243,8 @@
       ]
     },
     "id": {
-      "headline": "Versi publik pertama Codevalanche untuk Windows",
-      "summary": "Agen coding dan model lokal Anda dalam satu aplikasi, dalam akses awal.",
+      "headline": "Codevalanche untuk Windows sudah hadir: agen coding Anda dalam satu aplikasi",
+      "summary": "Claude Code, Codex, dan model yang berjalan di PC Anda sendiri bekerja berdampingan dalam satu jendela. Bicaralah dengan mereka, biarkan mereka bekerja di aplikasi desktop Anda, dan simpan kunci serta sesi masuk Anda terenkripsi di komputer Anda. Akses awal.",
       "sections": [
         {
           "title": "Sebelum memasang",
@@ -283,8 +283,8 @@
       ]
     },
     "it": {
-      "headline": "La prima versione pubblica di Codevalanche per Windows",
-      "summary": "I tuoi agenti di programmazione e i modelli locali in un’unica app, in accesso anticipato.",
+      "headline": "Codevalanche per Windows è arrivato: i tuoi agenti di programmazione in un'unica app",
+      "summary": "Claude Code, Codex e i modelli che girano sul tuo PC lavorano fianco a fianco in un'unica finestra. Parla con loro, lasciali lavorare nelle tue app desktop e tieni chiavi e accessi cifrati sul tuo computer. Accesso anticipato.",
       "sections": [
         {
           "title": "Prima di installare",
@@ -323,8 +323,8 @@
       ]
     },
     "ja": {
-      "headline": "Windows 版 Codevalanche、最初の公開バージョン",
-      "summary": "コーディングエージェントとローカルモデルをひとつのアプリで。早期アクセス版です。",
+      "headline": "Windows 版 Codevalanche が登場：コーディングエージェントをひとつのアプリに",
+      "summary": "Claude Code、Codex、そして自分の PC で動くモデルが、ひとつのウィンドウで並んで作業します。話しかけたり、デスクトップアプリで作業させたりでき、キーとサインイン情報は暗号化されてあなたのコンピューターに保存されます。早期アクセス版です。",
       "sections": [
         {
           "title": "インストールの前に",
@@ -363,8 +363,8 @@
       ]
     },
     "ko": {
-      "headline": "Windows용 Codevalanche 첫 공개 버전",
-      "summary": "코딩 에이전트와 로컬 모델을 하나의 앱에서. 얼리 액세스입니다.",
+      "headline": "Windows용 Codevalanche 출시: 코딩 에이전트를 하나의 앱에서",
+      "summary": "Claude Code, Codex, 그리고 내 PC에서 실행되는 모델이 하나의 창에서 나란히 작업합니다. 말로 대화하고, 데스크톱 앱에서 작업하게 하고, 키와 로그인 정보는 내 컴퓨터에 암호화해 보관하세요. 얼리 액세스입니다.",
       "sections": [
         {
           "title": "설치 전에",
@@ -403,8 +403,8 @@
       ]
     },
     "pt-BR": {
-      "headline": "A primeira versão pública do Codevalanche para Windows",
-      "summary": "Seus agentes de programação e modelos locais em um só app, em acesso antecipado.",
+      "headline": "O Codevalanche para Windows chegou: seus agentes de programação em um só app",
+      "summary": "Claude Code, Codex e modelos que rodam no seu próprio PC trabalham lado a lado em uma só janela. Fale com eles, deixe que trabalhem nos seus apps de desktop e mantenha suas chaves e logins criptografados no seu computador. Acesso antecipado.",
       "sections": [
         {
           "title": "Antes de instalar",
@@ -443,8 +443,8 @@
       ]
     },
     "ro": {
-      "headline": "Prima versiune publică a Codevalanche pentru Windows",
-      "summary": "Agenții tăi de programare și modelele locale într-o singură aplicație, în acces timpuriu.",
+      "headline": "Codevalanche pentru Windows a sosit: agenții tăi de programare într-o singură aplicație",
+      "summary": "Claude Code, Codex și modelele care rulează pe PC-ul tău lucrează unul lângă altul, într-o singură fereastră. Vorbește cu ei, lasă-i să lucreze în aplicațiile tale de pe desktop și păstrează-ți cheile și conectările criptate pe calculatorul tău. Acces timpuriu.",
       "sections": [
         {
           "title": "Înainte să instalezi",
@@ -483,8 +483,8 @@
       ]
     },
     "ru": {
-      "headline": "Первая публичная версия Codevalanche для Windows",
-      "summary": "Ваши агенты для программирования и локальные модели в одном приложении, в раннем доступе.",
+      "headline": "Codevalanche для Windows уже здесь: ваши агенты для программирования в одном приложении",
+      "summary": "Claude Code, Codex и модели, которые работают на вашем собственном ПК, трудятся бок о бок в одном окне. Говорите с ними, позвольте им работать в ваших настольных приложениях и храните ключи и входы зашифрованными на своём компьютере. Ранний доступ.",
       "sections": [
         {
           "title": "Перед установкой",
@@ -523,8 +523,8 @@
       ]
     },
     "tr": {
-      "headline": "Windows için Codevalanche'ın ilk herkese açık sürümü",
-      "summary": "Kodlama ajanların ve yerel modellerin tek bir uygulamada, erken erişimde.",
+      "headline": "Windows için Codevalanche geldi: kodlama ajanların tek bir uygulamada",
+      "summary": "Claude Code, Codex ve kendi bilgisayarında çalışan modeller tek bir pencerede yan yana çalışır. Onlarla konuş, masaüstü uygulamalarında çalışmalarına izin ver, anahtarlarını ve oturumlarını bilgisayarında şifreli tut. Erken erişim.",
       "sections": [
         {
           "title": "Yüklemeden önce",
@@ -563,8 +563,8 @@
       ]
     },
     "vi": {
-      "headline": "Phiên bản công khai đầu tiên của Codevalanche cho Windows",
-      "summary": "Các tác tử lập trình và mô hình cục bộ của bạn trong một ứng dụng, ở giai đoạn truy cập sớm.",
+      "headline": "Codevalanche cho Windows đã có mặt: các tác tử lập trình của bạn trong một ứng dụng",
+      "summary": "Claude Code, Codex và các mô hình chạy trên chính PC của bạn làm việc cạnh nhau trong một cửa sổ. Hãy trò chuyện với chúng, để chúng làm việc trong các ứng dụng trên máy tính của bạn, và giữ khóa cùng thông tin đăng nhập được mã hóa trên máy của bạn. Truy cập sớm.",
       "sections": [
         {
           "title": "Trước khi cài đặt",
@@ -603,8 +603,8 @@
       ]
     },
     "zh-Hans": {
-      "headline": "Codevalanche Windows 版首个公开版本",
-      "summary": "你的编程智能体和本地模型集中在一个应用中，现为抢先体验版。",
+      "headline": "Codevalanche Windows 版来了：你的编程智能体，尽在一个应用",
+      "summary": "Claude Code、Codex 和在你自己电脑上运行的模型，在同一个窗口里并肩工作。你可以和它们对话，让它们在桌面应用中工作，密钥和登录信息则加密保存在你的电脑上。现为抢先体验版。",
       "sections": [
         {
           "title": "安装之前",
@@ -643,8 +643,8 @@
       ]
     },
     "zh-Hant": {
-      "headline": "Codevalanche Windows 版首個公開版本",
-      "summary": "你的程式設計代理和本機模型集中在一個應用程式中，目前為搶先體驗版。",
+      "headline": "Codevalanche Windows 版來了：你的程式設計代理，盡在一個應用程式",
+      "summary": "Claude Code、Codex 和在你自己電腦上執行的模型，在同一個視窗裡並肩工作。你可以和它們對話，讓它們在桌面應用程式中工作，金鑰和登入資訊則加密保存在你的電腦上。目前為搶先體驗版。",
       "sections": [
         {
           "title": "安裝之前",
