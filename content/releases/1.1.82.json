@@ -1,0 +1,516 @@
+{
+  "version": "1.1.82",
+  "date": "2026-12-08",
+  "copy": {
+    "en": {
+      "headline": "A Coordinator that reads like a chat and goes easier on your limits",
+      "summary": "The Coordinator's conversation is now a plain conversation: no result boxes, no permission level to pick, and one line at the end that says how long the work took. Leading the same project also uses less of your Claude or Codex limits.",
+      "sections": [
+        {
+          "title": "Just a conversation",
+          "body": "The box with verification counts under the Coordinator's answer is gone. What the Coordinator writes is the result, and its conversation ends with one plain line: how long the work took and how many agents worked on it."
+        },
+        {
+          "title": "No permission level to pick",
+          "body": "The Coordinator and the agents it starts no longer show a permission chip. They work with the access you gave the project, and the Coordinator can no longer get stuck waiting for an approval that never showed. Chats you open yourself keep their chip."
+        },
+        {
+          "title": "Easier on your limits",
+          "body": "The Coordinator's instructions are shorter, and each time it wakes it gets only what changed. In our tests, leading the same task used 9% to 21% less of the limit. A Coordinator caught in a loop of retries is now stopped by the app."
+        },
+        {
+          "title": "The agent's plan keeps up",
+          "body": "An agent's plan shows in the chat as soon as the agent writes it and ticks within a second or two, also in the window of an agent the Coordinator started. A finished turn no longer leaves an empty box under it."
+        },
+        {
+          "title": "Stop holds, and your chats stay yours",
+          "body": "An agent you stopped stays stopped: the Coordinator can no longer start it again on its own. The Coordinator also sees the chats you opened yourself in the project, but only reads them."
+        },
+        {
+          "title": "Steadier local models",
+          "body": "Long chats on a local model no longer hang for minutes while the conversation is being shortened, and a local model reuses what it has already read from one message to the next. If you attach an image to a model that reads only text, the app tells you."
+        }
+      ]
+    },
+    "ro": {
+      "headline": "Un Coordonator care se citește ca un chat și îți consumă mai puțin din limite",
+      "summary": "Conversația Coordonatorului e acum o conversație simplă: fără casete cu rezultate, fără nivel de permisiuni de ales și cu o singură linie la final, care spune cât a durat munca. Iar același proiect condus consumă mai puțin din limitele tale Claude sau Codex.",
+      "sections": [
+        {
+          "title": "Doar o conversație",
+          "body": "Caseta cu numărul de verificări de sub răspunsul Coordonatorului a dispărut. Ce scrie Coordonatorul este rezultatul, iar conversația lui se încheie cu o linie simplă: cât a durat munca și câți agenți au lucrat."
+        },
+        {
+          "title": "Niciun nivel de permisiuni de ales",
+          "body": "Coordonatorul și agenții porniți de el nu mai arată selectorul de permisiuni. Lucrează cu accesul pe care l-ai dat proiectului, iar Coordonatorul nu mai poate rămâne blocat așteptând o aprobare care nu apărea. Conversațiile pe care le deschizi tu își păstrează selectorul."
+        },
+        {
+          "title": "Mai blând cu limitele tale",
+          "body": "Instrucțiunile Coordonatorului sunt mai scurte, iar la fiecare trezire primește doar ce s-a schimbat. În testele noastre, aceeași sarcină condusă a consumat cu 9% până la 21% mai puțin din limită. Un Coordonator prins într-o buclă de reîncercări este acum oprit de aplicație."
+        },
+        {
+          "title": "Planul agentului ține pasul",
+          "body": "Planul unui agent apare în chat imediat ce agentul îl scrie și se bifează în una-două secunde, și în fereastra unui agent pornit de Coordonator. O tură încheiată nu mai lasă o casetă goală sub ea."
+        },
+        {
+          "title": "Oprirea ține, iar conversațiile tale rămân ale tale",
+          "body": "Un agent pe care l-ai oprit rămâne oprit: Coordonatorul nu-l mai poate porni din nou de unul singur. Coordonatorul vede și conversațiile pe care le-ai deschis tu în proiect, dar doar le citește."
+        },
+        {
+          "title": "Modele locale mai stabile",
+          "body": "Conversațiile lungi cu un model local nu mai rămân blocate minute întregi cât se scurtează conversația, iar modelul local refolosește de la un mesaj la altul ce a citit deja. Dacă atașezi o imagine la un model care citește doar text, aplicația îți spune."
+        }
+      ]
+    },
+    "de": {
+      "headline": "Ein Koordinator, der sich wie ein Chat liest und deine Limits schont",
+      "summary": "Die Unterhaltung des Koordinators ist jetzt eine schlichte Unterhaltung: keine Ergebnisboxen, keine Berechtigungsstufe zum Auswählen und am Ende eine Zeile, die sagt, wie lange die Arbeit gedauert hat. Dasselbe Projekt zu leiten verbraucht außerdem weniger von deinen Claude- oder Codex-Limits.",
+      "sections": [
+        {
+          "title": "Einfach eine Unterhaltung",
+          "body": "Die Box mit den Prüfzahlen unter der Antwort des Koordinators ist weg. Was der Koordinator schreibt, ist das Ergebnis, und seine Unterhaltung endet mit einer schlichten Zeile: wie lange die Arbeit gedauert hat und wie viele Agenten daran gearbeitet haben."
+        },
+        {
+          "title": "Keine Berechtigungsstufe zum Auswählen",
+          "body": "Der Koordinator und die Agenten, die er startet, zeigen keinen Berechtigungs-Chip mehr. Sie arbeiten mit dem Zugriff, den du dem Projekt gegeben hast, und der Koordinator kann nicht mehr hängen bleiben, weil er auf eine Freigabe wartet, die nie angezeigt wurde. Chats, die du selbst öffnest, behalten ihren Chip."
+        },
+        {
+          "title": "Schont deine Limits",
+          "body": "Die Anweisungen des Koordinators sind kürzer, und bei jedem Aufwachen bekommt er nur, was sich geändert hat. In unseren Tests verbrauchte dieselbe geleitete Aufgabe 9 % bis 21 % weniger vom Limit. Ein Koordinator, der in einer Schleife aus Wiederholungen festhängt, wird jetzt von der App gestoppt."
+        },
+        {
+          "title": "Der Plan des Agenten hält Schritt",
+          "body": "Der Plan eines Agenten erscheint im Chat, sobald der Agent ihn schreibt, und wird innerhalb von ein bis zwei Sekunden abgehakt, auch im Fenster eines Agenten, den der Koordinator gestartet hat. Ein beendeter Durchgang lässt keine leere Box mehr unter sich zurück."
+        },
+        {
+          "title": "Stopp hält, und deine Chats bleiben deine",
+          "body": "Ein Agent, den du gestoppt hast, bleibt gestoppt: Der Koordinator kann ihn nicht mehr von sich aus neu starten. Der Koordinator sieht außerdem die Chats, die du selbst im Projekt geöffnet hast, liest sie aber nur."
+        },
+        {
+          "title": "Stabilere lokale Modelle",
+          "body": "Lange Chats mit einem lokalen Modell hängen nicht mehr minutenlang, während die Unterhaltung gekürzt wird, und ein lokales Modell verwendet von einer Nachricht zur nächsten wieder, was es schon gelesen hat. Wenn du einem Modell, das nur Text liest, ein Bild anhängst, sagt dir die App das."
+        }
+      ]
+    },
+    "es": {
+      "headline": "Un Coordinador que se lee como un chat y gasta menos de tus límites",
+      "summary": "La conversación del Coordinador es ahora una conversación sencilla: sin cuadros de resultados, sin nivel de permisos que elegir y con una sola línea al final que dice cuánto duró el trabajo. Además, dirigir el mismo proyecto gasta menos de tus límites de Claude o Codex.",
+      "sections": [
+        {
+          "title": "Solo una conversación",
+          "body": "El cuadro con el recuento de verificaciones bajo la respuesta del Coordinador ha desaparecido. Lo que escribe el Coordinador es el resultado, y su conversación termina con una línea sencilla: cuánto duró el trabajo y cuántos agentes trabajaron en él."
+        },
+        {
+          "title": "Ningún nivel de permisos que elegir",
+          "body": "El Coordinador y los agentes que inicia ya no muestran el selector de permisos. Trabajan con el acceso que diste al proyecto, y el Coordinador ya no puede quedarse atascado esperando una aprobación que nunca aparecía. Los chats que abres tú conservan su selector."
+        },
+        {
+          "title": "Gasta menos de tus límites",
+          "body": "Las instrucciones del Coordinador son más cortas, y cada vez que se despierta recibe solo lo que ha cambiado. En nuestras pruebas, dirigir la misma tarea gastó entre un 9 % y un 21 % menos del límite. Un Coordinador atrapado en un bucle de reintentos ahora es detenido por la app."
+        },
+        {
+          "title": "El plan del agente va al día",
+          "body": "El plan de un agente aparece en el chat en cuanto el agente lo escribe y se marca en uno o dos segundos, también en la ventana de un agente iniciado por el Coordinador. Un turno terminado ya no deja un cuadro vacío debajo."
+        },
+        {
+          "title": "Detener se mantiene, y tus chats siguen siendo tuyos",
+          "body": "Un agente que detuviste sigue detenido: el Coordinador ya no puede volver a iniciarlo por su cuenta. El Coordinador también ve los chats que abriste tú en el proyecto, pero solo los lee."
+        },
+        {
+          "title": "Modelos locales más estables",
+          "body": "Los chats largos con un modelo local ya no se quedan colgados durante minutos mientras se acorta la conversación, y un modelo local reutiliza de un mensaje al siguiente lo que ya ha leído. Si adjuntas una imagen a un modelo que solo lee texto, la app te lo dice."
+        }
+      ]
+    },
+    "fr": {
+      "headline": "Un Coordinateur qui se lit comme une discussion et ménage vos limites",
+      "summary": "La discussion du Coordinateur est désormais une simple discussion : pas d'encadrés de résultats, pas de niveau d'autorisations à choisir, et une seule ligne à la fin qui dit combien de temps le travail a duré. Diriger le même projet consomme aussi moins de vos limites Claude ou Codex.",
+      "sections": [
+        {
+          "title": "Juste une discussion",
+          "body": "L'encadré avec le décompte des vérifications sous la réponse du Coordinateur a disparu. Ce que le Coordinateur écrit est le résultat, et sa discussion se termine par une ligne simple : combien de temps le travail a duré et combien d'agents y ont travaillé."
+        },
+        {
+          "title": "Aucun niveau d'autorisations à choisir",
+          "body": "Le Coordinateur et les agents qu'il lance n'affichent plus le sélecteur d'autorisations. Ils travaillent avec l'accès que vous avez donné au projet, et le Coordinateur ne peut plus rester bloqué à attendre une approbation qui ne s'affichait jamais. Les discussions que vous ouvrez vous-même gardent leur sélecteur."
+        },
+        {
+          "title": "Ménage vos limites",
+          "body": "Les instructions du Coordinateur sont plus courtes, et à chaque réveil il ne reçoit que ce qui a changé. Dans nos tests, diriger la même tâche a consommé 9 % à 21 % de moins de la limite. Un Coordinateur pris dans une boucle de nouvelles tentatives est désormais arrêté par l'application."
+        },
+        {
+          "title": "Le plan de l'agent suit le rythme",
+          "body": "Le plan d'un agent apparaît dans la discussion dès que l'agent l'écrit et se coche en une à deux secondes, y compris dans la fenêtre d'un agent lancé par le Coordinateur. Un tour terminé ne laisse plus d'encadré vide sous lui."
+        },
+        {
+          "title": "L'arrêt tient, et vos discussions restent les vôtres",
+          "body": "Un agent que vous avez arrêté reste arrêté : le Coordinateur ne peut plus le relancer de lui-même. Le Coordinateur voit aussi les discussions que vous avez ouvertes vous-même dans le projet, mais il se contente de les lire."
+        },
+        {
+          "title": "Des modèles locaux plus stables",
+          "body": "Les longues discussions avec un modèle local ne restent plus bloquées pendant des minutes pendant que la discussion est raccourcie, et un modèle local réutilise d'un message à l'autre ce qu'il a déjà lu. Si vous joignez une image à un modèle qui ne lit que du texte, l'application vous le dit."
+        }
+      ]
+    },
+    "it": {
+      "headline": "Un Coordinatore che si legge come una chat e consuma meno dei tuoi limiti",
+      "summary": "La conversazione del Coordinatore è ora una semplice conversazione: niente riquadri dei risultati, nessun livello di autorizzazioni da scegliere e una sola riga alla fine che dice quanto è durato il lavoro. Guidare lo stesso progetto consuma anche meno dei tuoi limiti Claude o Codex.",
+      "sections": [
+        {
+          "title": "Solo una conversazione",
+          "body": "Il riquadro con il conteggio delle verifiche sotto la risposta del Coordinatore non c'è più. Ciò che scrive il Coordinatore è il risultato, e la sua conversazione si chiude con una riga semplice: quanto è durato il lavoro e quanti agenti ci hanno lavorato."
+        },
+        {
+          "title": "Nessun livello di autorizzazioni da scegliere",
+          "body": "Il Coordinatore e gli agenti che avvia non mostrano più il selettore di autorizzazioni. Lavorano con l'accesso che hai dato al progetto, e il Coordinatore non può più restare bloccato in attesa di un'approvazione che non compariva mai. Le chat che apri tu mantengono il selettore."
+        },
+        {
+          "title": "Consuma meno dei tuoi limiti",
+          "body": "Le istruzioni del Coordinatore sono più brevi, e a ogni risveglio riceve solo ciò che è cambiato. Nei nostri test, guidare la stessa attività ha consumato dal 9% al 21% in meno del limite. Un Coordinatore finito in un ciclo di nuovi tentativi ora viene fermato dall'app."
+        },
+        {
+          "title": "Il piano dell'agente tiene il passo",
+          "body": "Il piano di un agente compare nella chat appena l'agente lo scrive e si spunta in uno o due secondi, anche nella finestra di un agente avviato dal Coordinatore. Un turno concluso non lascia più un riquadro vuoto sotto di sé."
+        },
+        {
+          "title": "Ferma tiene, e le tue chat restano tue",
+          "body": "Un agente che hai fermato resta fermo: il Coordinatore non può più riavviarlo da solo. Il Coordinatore vede anche le chat che hai aperto tu nel progetto, ma si limita a leggerle."
+        },
+        {
+          "title": "Modelli locali più stabili",
+          "body": "Le chat lunghe con un modello locale non restano più bloccate per minuti mentre la conversazione viene accorciata, e un modello locale riutilizza da un messaggio all'altro ciò che ha già letto. Se alleghi un'immagine a un modello che legge solo testo, l'app te lo dice."
+        }
+      ]
+    },
+    "pt-BR": {
+      "headline": "Um Coordenador que se lê como um chat e gasta menos dos seus limites",
+      "summary": "A conversa do Coordenador agora é uma conversa simples: sem caixas de resultado, sem nível de permissões para escolher e com uma única linha no fim dizendo quanto tempo o trabalho levou. Conduzir o mesmo projeto também gasta menos dos seus limites do Claude ou do Codex.",
+      "sections": [
+        {
+          "title": "Só uma conversa",
+          "body": "A caixa com a contagem de verificações abaixo da resposta do Coordenador não existe mais. O que o Coordenador escreve é o resultado, e a conversa dele termina com uma linha simples: quanto tempo o trabalho levou e quantos agentes trabalharam nele."
+        },
+        {
+          "title": "Nenhum nível de permissões para escolher",
+          "body": "O Coordenador e os agentes que ele inicia não mostram mais o seletor de permissões. Eles trabalham com o acesso que você deu ao projeto, e o Coordenador não pode mais ficar preso esperando uma aprovação que nunca aparecia. Os chats que você mesmo abre mantêm o seletor."
+        },
+        {
+          "title": "Gasta menos dos seus limites",
+          "body": "As instruções do Coordenador estão mais curtas, e a cada vez que ele acorda recebe só o que mudou. Nos nossos testes, conduzir a mesma tarefa gastou de 9% a 21% menos do limite. Um Coordenador preso em um ciclo de novas tentativas agora é parado pelo app."
+        },
+        {
+          "title": "O plano do agente acompanha",
+          "body": "O plano de um agente aparece no chat assim que o agente o escreve e é marcado em um ou dois segundos, também na janela de um agente iniciado pelo Coordenador. Um turno concluído não deixa mais uma caixa vazia embaixo dele."
+        },
+        {
+          "title": "Parar se mantém, e seus chats continuam seus",
+          "body": "Um agente que você parou continua parado: o Coordenador não pode mais iniciá-lo de novo por conta própria. O Coordenador também vê os chats que você mesmo abriu no projeto, mas apenas os lê."
+        },
+        {
+          "title": "Modelos locais mais estáveis",
+          "body": "Conversas longas com um modelo local não ficam mais travadas por minutos enquanto a conversa é encurtada, e um modelo local reaproveita de uma mensagem para a outra o que já leu. Se você anexa uma imagem a um modelo que só lê texto, o app avisa."
+        }
+      ]
+    },
+    "id": {
+      "headline": "Koordinator yang terbaca seperti obrolan dan lebih hemat batas Anda",
+      "summary": "Percakapan Koordinator kini menjadi percakapan biasa: tanpa kotak hasil, tanpa tingkat izin yang harus dipilih, dan satu baris di akhir yang menyebut berapa lama pekerjaan berlangsung. Memimpin proyek yang sama juga memakai lebih sedikit batas Claude atau Codex Anda.",
+      "sections": [
+        {
+          "title": "Cukup sebuah percakapan",
+          "body": "Kotak berisi jumlah verifikasi di bawah jawaban Koordinator sudah tidak ada. Apa yang ditulis Koordinator adalah hasilnya, dan percakapannya berakhir dengan satu baris sederhana: berapa lama pekerjaan berlangsung dan berapa agen yang mengerjakannya."
+        },
+        {
+          "title": "Tidak ada tingkat izin yang harus dipilih",
+          "body": "Koordinator dan agen yang dijalankannya tidak lagi menampilkan pemilih izin. Mereka bekerja dengan akses yang Anda berikan ke proyek, dan Koordinator tidak bisa lagi macet menunggu persetujuan yang tidak pernah muncul. Obrolan yang Anda buka sendiri tetap memiliki pemilihnya."
+        },
+        {
+          "title": "Lebih hemat batas Anda",
+          "body": "Instruksi Koordinator lebih pendek, dan setiap kali bangun ia hanya menerima apa yang berubah. Dalam pengujian kami, memimpin tugas yang sama memakai 9% hingga 21% lebih sedikit dari batas. Koordinator yang terjebak dalam putaran percobaan ulang kini dihentikan oleh aplikasi."
+        },
+        {
+          "title": "Rencana agen selalu mengikuti",
+          "body": "Rencana agen muncul di obrolan begitu agen menulisnya dan dicentang dalam satu atau dua detik, juga di jendela agen yang dijalankan Koordinator. Giliran yang sudah selesai tidak lagi meninggalkan kotak kosong di bawahnya."
+        },
+        {
+          "title": "Hentikan tetap berlaku, dan obrolan Anda tetap milik Anda",
+          "body": "Agen yang Anda hentikan tetap berhenti: Koordinator tidak bisa lagi menjalankannya kembali atas kemauannya sendiri. Koordinator juga melihat obrolan yang Anda buka sendiri di proyek, tetapi hanya membacanya."
+        },
+        {
+          "title": "Model lokal lebih stabil",
+          "body": "Obrolan panjang dengan model lokal tidak lagi macet bermenit-menit saat percakapan dipersingkat, dan model lokal memakai kembali apa yang sudah dibacanya dari satu pesan ke pesan berikutnya. Jika Anda melampirkan gambar ke model yang hanya membaca teks, aplikasi memberi tahu Anda."
+        }
+      ]
+    },
+    "tr": {
+      "headline": "Sohbet gibi okunan ve limitlerinizi daha az harcayan bir Koordinatör",
+      "summary": "Koordinatörün konuşması artık sade bir konuşma: sonuç kutuları yok, seçilecek izin düzeyi yok ve sonunda işin ne kadar sürdüğünü söyleyen tek bir satır var. Aynı projeyi yönetmek Claude veya Codex limitlerinizden de daha az harcıyor.",
+      "sections": [
+        {
+          "title": "Yalnızca bir konuşma",
+          "body": "Koordinatörün yanıtının altındaki doğrulama sayılarını gösteren kutu kaldırıldı. Koordinatörün yazdığı şey sonucun kendisidir ve konuşması sade bir satırla biter: iş ne kadar sürdü ve üzerinde kaç ajan çalıştı."
+        },
+        {
+          "title": "Seçilecek izin düzeyi yok",
+          "body": "Koordinatör ve başlattığı ajanlar artık izin seçicisini göstermiyor. Projeye verdiğiniz erişimle çalışırlar ve Koordinatör, hiç görünmeyen bir onayı beklerken artık takılı kalamaz. Kendi açtığınız sohbetler seçicisini korur."
+        },
+        {
+          "title": "Limitlerinizi daha az harcar",
+          "body": "Koordinatörün yönergeleri daha kısa ve her uyandığında yalnızca değişenleri alıyor. Testlerimizde aynı görevi yönetmek limitten %9 ile %21 arasında daha az harcadı. Yeniden deneme döngüsüne giren bir Koordinatörü artık uygulama durduruyor."
+        },
+        {
+          "title": "Ajanın planı ayak uyduruyor",
+          "body": "Bir ajanın planı, ajan onu yazar yazmaz sohbette görünür ve bir iki saniye içinde işaretlenir; Koordinatörün başlattığı bir ajanın penceresinde de. Biten bir tur artık altında boş bir kutu bırakmıyor."
+        },
+        {
+          "title": "Durdur kalıcı, sohbetleriniz de sizin",
+          "body": "Durdurduğunuz bir ajan durmuş olarak kalır: Koordinatör onu artık kendi başına yeniden başlatamaz. Koordinatör projede kendi açtığınız sohbetleri de görür, ama yalnızca okur."
+        },
+        {
+          "title": "Daha kararlı yerel modeller",
+          "body": "Yerel bir modelle uzun sohbetler, konuşma kısaltılırken artık dakikalarca takılı kalmıyor ve yerel model daha önce okuduklarını bir mesajdan diğerine yeniden kullanıyor. Yalnızca metin okuyan bir modele görsel eklerseniz uygulama bunu size söyler."
+        }
+      ]
+    },
+    "ru": {
+      "headline": "Координатор, который читается как чат и бережёт ваши лимиты",
+      "summary": "Разговор Координатора теперь выглядит как обычный разговор: без блоков с результатами, без выбора уровня разрешений и с одной строкой в конце, которая говорит, сколько длилась работа. А ведение того же проекта расходует меньше ваших лимитов Claude или Codex.",
+      "sections": [
+        {
+          "title": "Просто разговор",
+          "body": "Блок со счётчиком проверок под ответом Координатора исчез. То, что пишет Координатор, и есть результат, а его разговор заканчивается одной простой строкой: сколько длилась работа и сколько агентов над ней работало."
+        },
+        {
+          "title": "Уровень разрешений выбирать не нужно",
+          "body": "Координатор и агенты, которых он запускает, больше не показывают переключатель разрешений. Они работают с тем доступом, который вы дали проекту, и Координатор больше не может зависнуть в ожидании подтверждения, которое так и не появлялось. В чатах, которые вы открываете сами, переключатель остаётся."
+        },
+        {
+          "title": "Бережёт ваши лимиты",
+          "body": "Инструкции Координатора стали короче, и при каждом пробуждении он получает только то, что изменилось. В наших тестах ведение той же задачи расходовало на 9–21 % меньше лимита. Координатора, попавшего в цикл повторных попыток, теперь останавливает приложение."
+        },
+        {
+          "title": "План агента не отстаёт",
+          "body": "План агента появляется в чате, как только агент его написал, и отмечается за одну-две секунды, в том числе в окне агента, запущенного Координатором. Завершённый ход больше не оставляет под собой пустой блок."
+        },
+        {
+          "title": "Остановка держится, а ваши чаты остаются вашими",
+          "body": "Агент, которого вы остановили, остаётся остановленным: Координатор больше не может сам запустить его снова. Координатор также видит чаты, которые вы сами открыли в проекте, но только читает их."
+        },
+        {
+          "title": "Более стабильные локальные модели",
+          "body": "Длинные чаты с локальной моделью больше не зависают на минуты, пока разговор сокращается, а локальная модель от сообщения к сообщению повторно использует уже прочитанное. Если вы прикрепляете изображение к модели, которая читает только текст, приложение скажет об этом."
+        }
+      ]
+    },
+    "ar": {
+      "headline": "منسّق يُقرأ كمحادثة ويستهلك أقل من حدودك",
+      "summary": "محادثة المنسّق أصبحت الآن محادثة بسيطة: بلا مربعات نتائج، وبلا مستوى أذونات تختاره، وبسطر واحد في النهاية يذكر كم استغرق العمل. وقيادة المشروع نفسه تستهلك أيضًا أقل من حدودك في ⁦Claude⁩ أو ⁦Codex⁩.",
+      "sections": [
+        {
+          "title": "مجرد محادثة",
+          "body": "اختفى المربع الذي يعرض عدد عمليات التحقق تحت إجابة المنسّق. ما يكتبه المنسّق هو النتيجة، وتنتهي محادثته بسطر بسيط: كم استغرق العمل وكم وكيلًا عمل عليه."
+        },
+        {
+          "title": "لا مستوى أذونات تختاره",
+          "body": "لم يعد المنسّق والوكلاء الذين يشغّلهم يعرضون مفتاح الأذونات. يعملون بالوصول الذي منحته للمشروع، ولم يعد المنسّق يعلق في انتظار موافقة لم تكن تظهر أبدًا. المحادثات التي تفتحها بنفسك تحتفظ بمفتاحها."
+        },
+        {
+          "title": "يستهلك أقل من حدودك",
+          "body": "تعليمات المنسّق أصبحت أقصر، وفي كل مرة يستيقظ يحصل فقط على ما تغيّر. في اختباراتنا، استهلكت قيادة المهمة نفسها أقل من الحد بنسبة 9% إلى 21%. والمنسّق العالق في حلقة من إعادة المحاولات يوقفه التطبيق الآن."
+        },
+        {
+          "title": "خطة الوكيل تواكب العمل",
+          "body": "تظهر خطة الوكيل في المحادثة فور أن يكتبها، وتُعلَّم خطواتها خلال ثانية أو ثانيتين، وكذلك في نافذة وكيل شغّله المنسّق. والدور المنتهي لم يعد يترك مربعًا فارغًا تحته."
+        },
+        {
+          "title": "الإيقاف يثبت، ومحادثاتك تبقى لك",
+          "body": "الوكيل الذي أوقفته يبقى متوقفًا: لم يعد المنسّق قادرًا على تشغيله من جديد من تلقاء نفسه. ويرى المنسّق أيضًا المحادثات التي فتحتها بنفسك في المشروع، لكنه يقرؤها فقط."
+        },
+        {
+          "title": "نماذج محلية أكثر ثباتًا",
+          "body": "المحادثات الطويلة مع نموذج محلي لم تعد تعلق لدقائق أثناء اختصار المحادثة، والنموذج المحلي يعيد استخدام ما قرأه من رسالة إلى أخرى. وإذا أرفقت صورة بنموذج يقرأ النص فقط، يخبرك التطبيق بذلك."
+        }
+      ]
+    },
+    "hi": {
+      "headline": "चैट की तरह पढ़ा जाने वाला कोऑर्डिनेटर, जो आपकी सीमाएँ कम खर्च करता है",
+      "summary": "कोऑर्डिनेटर की बातचीत अब एक सीधी-सादी बातचीत है: कोई नतीजों का बॉक्स नहीं, चुनने के लिए कोई अनुमति स्तर नहीं, और अंत में एक लाइन जो बताती है कि काम में कितना समय लगा। वही प्रोजेक्ट चलाने में आपकी Claude या Codex सीमाएँ भी कम खर्च होती हैं।",
+      "sections": [
+        {
+          "title": "बस एक बातचीत",
+          "body": "कोऑर्डिनेटर के जवाब के नीचे सत्यापन की गिनती वाला बॉक्स हट गया है। कोऑर्डिनेटर जो लिखता है वही नतीजा है, और उसकी बातचीत एक सादी लाइन पर खत्म होती है: काम में कितना समय लगा और कितने एजेंटों ने उस पर काम किया।"
+        },
+        {
+          "title": "चुनने के लिए कोई अनुमति स्तर नहीं",
+          "body": "कोऑर्डिनेटर और उसके शुरू किए एजेंट अब अनुमति चिप नहीं दिखाते। वे उसी पहुँच के साथ काम करते हैं जो आपने प्रोजेक्ट को दी है, और कोऑर्डिनेटर अब ऐसी मंज़ूरी के इंतज़ार में अटक नहीं सकता जो कभी दिखती ही नहीं थी। जो चैट आप खुद खोलते हैं, उनमें चिप बनी रहती है।"
+        },
+        {
+          "title": "आपकी सीमाएँ कम खर्च",
+          "body": "कोऑर्डिनेटर के निर्देश छोटे हो गए हैं, और हर बार जागने पर उसे सिर्फ़ वही मिलता है जो बदला है। हमारे परीक्षणों में वही काम चलाने में सीमा का 9% से 21% कम हिस्सा खर्च हुआ। दोबारा कोशिशों के चक्कर में फँसे कोऑर्डिनेटर को अब ऐप रोक देता है।"
+        },
+        {
+          "title": "एजेंट की योजना साथ-साथ चलती है",
+          "body": "एजेंट की योजना चैट में तभी दिख जाती है जब एजेंट उसे लिखता है और एक-दो सेकंड में टिक हो जाती है, कोऑर्डिनेटर के शुरू किए एजेंट की विंडो में भी। पूरा हो चुका टर्न अब अपने नीचे खाली बॉक्स नहीं छोड़ता।"
+        },
+        {
+          "title": "रोकें टिकता है, और आपकी चैट आपकी ही रहती हैं",
+          "body": "जिस एजेंट को आपने रोका है वह रुका रहता है: कोऑर्डिनेटर अब उसे अपने आप दोबारा शुरू नहीं कर सकता। कोऑर्डिनेटर प्रोजेक्ट में आपकी खुद खोली हुई चैट भी देखता है, लेकिन उन्हें सिर्फ़ पढ़ता है।"
+        },
+        {
+          "title": "ज़्यादा स्थिर लोकल मॉडल",
+          "body": "लोकल मॉडल के साथ लंबी चैट अब बातचीत छोटी किए जाने के दौरान मिनटों तक अटकी नहीं रहतीं, और लोकल मॉडल एक संदेश से अगले संदेश तक पहले से पढ़ी हुई चीज़ें दोबारा इस्तेमाल करता है। अगर आप सिर्फ़ टेक्स्ट पढ़ने वाले मॉडल में कोई इमेज जोड़ते हैं, तो ऐप आपको बता देता है।"
+        }
+      ]
+    },
+    "ja": {
+      "headline": "チャットのように読めて、利用上限にもやさしいコーディネーター",
+      "summary": "コーディネーターの会話が、ふつうの会話になりました。結果のボックスも、選ぶ権限レベルもなく、最後に作業時間を伝える1行があるだけです。同じプロジェクトを進めても、Claude や Codex の利用上限の消費が少なくなります。",
+      "sections": [
+        {
+          "title": "ただの会話に",
+          "body": "コーディネーターの回答の下にあった検証件数のボックスはなくなりました。コーディネーターが書く内容がそのまま結果で、会話は作業時間と作業したエージェント数を伝えるシンプルな1行で終わります。"
+        },
+        {
+          "title": "権限レベルを選ぶ必要なし",
+          "body": "コーディネーターと、コーディネーターが開始したエージェントには権限チップが表示されなくなりました。プロジェクトに与えたアクセスで作業し、表示されない承認を待ってコーディネーターが止まることもなくなりました。自分で開いたチャットにはチップがそのまま残ります。"
+        },
+        {
+          "title": "利用上限にやさしく",
+          "body": "コーディネーターへの指示が短くなり、起動のたびに変わった点だけを受け取ります。当社のテストでは、同じタスクを進めるための上限の消費が 9%〜21% 減りました。再試行のループに入ったコーディネーターは、アプリが停止します。"
+        },
+        {
+          "title": "エージェントの計画が遅れない",
+          "body": "エージェントの計画は書かれた時点でチャットに表示され、1〜2秒でチェックが付きます。コーディネーターが開始したエージェントのウィンドウでも同じです。完了したターンの下に空のボックスが残ることもなくなりました。"
+        },
+        {
+          "title": "停止は保たれ、あなたのチャットはあなたのもの",
+          "body": "停止したエージェントは停止したままです。コーディネーターが勝手に再開することはできなくなりました。また、コーディネーターはプロジェクト内であなたが開いたチャットも見えますが、読むだけです。"
+        },
+        {
+          "title": "より安定したローカルモデル",
+          "body": "ローカルモデルとの長い会話が、会話を短くまとめる間に何分も止まることがなくなり、ローカルモデルはすでに読んだ内容を次のメッセージでも再利用します。テキストしか読めないモデルに画像を添付すると、アプリが知らせます。"
+        }
+      ]
+    },
+    "ko": {
+      "headline": "채팅처럼 읽히고 한도를 덜 쓰는 코디네이터",
+      "summary": "코디네이터의 대화가 이제 평범한 대화가 되었습니다. 결과 상자도, 골라야 할 권한 수준도 없고, 끝에 작업이 얼마나 걸렸는지 알려 주는 한 줄만 있습니다. 같은 프로젝트를 이끌어도 Claude나 Codex 한도를 덜 씁니다.",
+      "sections": [
+        {
+          "title": "그냥 대화",
+          "body": "코디네이터 답변 아래에 있던 검증 개수 상자가 사라졌습니다. 코디네이터가 쓰는 내용이 곧 결과이며, 대화는 작업이 얼마나 걸렸고 몇 개의 에이전트가 작업했는지 알려 주는 간단한 한 줄로 끝납니다."
+        },
+        {
+          "title": "고를 권한 수준이 없습니다",
+          "body": "코디네이터와 코디네이터가 시작한 에이전트에는 더 이상 권한 칩이 표시되지 않습니다. 프로젝트에 준 액세스로 작업하며, 코디네이터가 화면에 나타나지 않는 승인을 기다리다 멈춰 있는 일도 없습니다. 직접 연 채팅에는 칩이 그대로 있습니다."
+        },
+        {
+          "title": "한도를 덜 씁니다",
+          "body": "코디네이터의 지시문이 짧아졌고, 깨어날 때마다 바뀐 내용만 받습니다. 자체 테스트에서 같은 작업을 이끄는 데 한도를 9%~21% 덜 썼습니다. 재시도 반복에 빠진 코디네이터는 이제 앱이 중지합니다."
+        },
+        {
+          "title": "에이전트의 계획이 바로 따라옵니다",
+          "body": "에이전트의 계획은 에이전트가 쓰는 즉시 채팅에 나타나고 1~2초 안에 체크됩니다. 코디네이터가 시작한 에이전트의 창에서도 마찬가지입니다. 끝난 턴 아래에 빈 상자가 남지 않습니다."
+        },
+        {
+          "title": "중지는 유지되고, 내 채팅은 내 것으로 남습니다",
+          "body": "중지한 에이전트는 중지된 상태로 남습니다. 코디네이터가 스스로 다시 시작할 수 없습니다. 또한 코디네이터는 프로젝트에서 직접 연 채팅도 보지만 읽기만 합니다."
+        },
+        {
+          "title": "더 안정적인 로컬 모델",
+          "body": "로컬 모델과의 긴 대화가 대화를 줄이는 동안 몇 분씩 멈추지 않으며, 로컬 모델은 이미 읽은 내용을 다음 메시지에서도 다시 사용합니다. 텍스트만 읽는 모델에 이미지를 첨부하면 앱이 알려 줍니다."
+        }
+      ]
+    },
+    "vi": {
+      "headline": "Điều phối viên đọc như một cuộc trò chuyện và tốn ít hạn mức của bạn hơn",
+      "summary": "Cuộc trò chuyện của Điều phối viên giờ là một cuộc trò chuyện đơn giản: không có ô kết quả, không phải chọn mức quyền, và một dòng ở cuối cho biết công việc kéo dài bao lâu. Dẫn dắt cùng một dự án cũng tốn ít hạn mức Claude hoặc Codex của bạn hơn.",
+      "sections": [
+        {
+          "title": "Chỉ là một cuộc trò chuyện",
+          "body": "Ô đếm số lần xác minh bên dưới câu trả lời của Điều phối viên đã biến mất. Điều Điều phối viên viết chính là kết quả, và cuộc trò chuyện của nó kết thúc bằng một dòng đơn giản: công việc kéo dài bao lâu và có bao nhiêu tác tử đã làm."
+        },
+        {
+          "title": "Không phải chọn mức quyền",
+          "body": "Điều phối viên và các tác tử do nó khởi chạy không còn hiển thị nút chọn quyền. Chúng làm việc với quyền truy cập bạn đã cấp cho dự án, và Điều phối viên không còn có thể bị kẹt khi chờ một yêu cầu phê duyệt không bao giờ hiện ra. Các cuộc trò chuyện do chính bạn mở vẫn giữ nút chọn."
+        },
+        {
+          "title": "Tốn ít hạn mức của bạn hơn",
+          "body": "Hướng dẫn của Điều phối viên ngắn hơn, và mỗi lần thức dậy nó chỉ nhận những gì đã thay đổi. Trong các thử nghiệm của chúng tôi, dẫn dắt cùng một tác vụ tốn ít hơn 9% đến 21% hạn mức. Một Điều phối viên mắc vào vòng lặp thử lại giờ sẽ được ứng dụng dừng lại."
+        },
+        {
+          "title": "Kế hoạch của tác tử luôn theo kịp",
+          "body": "Kế hoạch của tác tử hiện trong cuộc trò chuyện ngay khi tác tử viết ra và được đánh dấu trong một hai giây, kể cả trong cửa sổ của tác tử do Điều phối viên khởi chạy. Một lượt đã xong không còn để lại ô trống bên dưới."
+        },
+        {
+          "title": "Dừng là dừng hẳn, và các cuộc trò chuyện của bạn vẫn là của bạn",
+          "body": "Tác tử bạn đã dừng vẫn dừng: Điều phối viên không còn có thể tự khởi chạy lại nó. Điều phối viên cũng thấy các cuộc trò chuyện do chính bạn mở trong dự án, nhưng chỉ đọc chúng."
+        },
+        {
+          "title": "Mô hình cục bộ ổn định hơn",
+          "body": "Các cuộc trò chuyện dài với mô hình cục bộ không còn bị treo nhiều phút trong khi cuộc trò chuyện được rút gọn, và mô hình cục bộ dùng lại những gì đã đọc từ tin nhắn này sang tin nhắn tiếp theo. Nếu bạn đính kèm hình ảnh vào một mô hình chỉ đọc văn bản, ứng dụng sẽ báo cho bạn."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "headline": "读起来像聊天、更省额度的协调者",
+      "summary": "协调者的对话现在就是一段普通对话：没有结果框，不用选择权限级别，结尾只有一行文字说明工作用了多久。带领同一个项目，消耗的 Claude 或 Codex 额度也更少。",
+      "sections": [
+        {
+          "title": "就是一段对话",
+          "body": "协调者回答下方显示验证数量的框已经移除。协调者写下的内容就是结果，对话以简单的一行结束：工作用了多久、有多少个智能体参与。"
+        },
+        {
+          "title": "不用选择权限级别",
+          "body": "协调者和它启动的智能体不再显示权限标签。它们使用你授予项目的访问权限工作，协调者也不会再因为等待一个始终没有显示的批准而卡住。你自己打开的聊天仍保留权限标签。"
+        },
+        {
+          "title": "更省额度",
+          "body": "协调者的指令更短了，每次被唤醒时只收到发生变化的内容。在我们的测试中，带领同一个任务所消耗的额度减少了 9% 到 21%。陷入反复重试的协调者现在会被应用停止。"
+        },
+        {
+          "title": "智能体的计划及时跟上",
+          "body": "智能体一写下计划，计划就会出现在聊天里，并在一两秒内打上勾，在协调者启动的智能体的窗口里也一样。已结束的一轮下方不再留下空框。"
+        },
+        {
+          "title": "停止会保持，你的聊天仍归你",
+          "body": "你停止的智能体会保持停止：协调者不能再自行重新启动它。协调者也能看到你自己在项目中打开的聊天，但只会阅读。"
+        },
+        {
+          "title": "更稳定的本地模型",
+          "body": "与本地模型的长对话不会再在压缩对话时卡住好几分钟，本地模型也会在一条条消息之间重复利用已经读过的内容。如果你给只能读取文本的模型附加图片，应用会提醒你。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "headline": "讀起來像聊天、更省額度的協調者",
+      "summary": "協調者的對話現在就是一段普通對話：沒有結果框，不用選擇權限等級，結尾只有一行文字說明工作花了多久。帶領同一個專案，消耗的 Claude 或 Codex 額度也更少。",
+      "sections": [
+        {
+          "title": "就是一段對話",
+          "body": "協調者回答下方顯示驗證數量的框已經移除。協調者寫下的內容就是結果，對話以簡單的一行結束：工作花了多久、有多少個智慧代理參與。"
+        },
+        {
+          "title": "不用選擇權限等級",
+          "body": "協調者和它啟動的智慧代理不再顯示權限標籤。它們使用你授予專案的存取權限工作，協調者也不會再因為等待一個始終沒有顯示的核准而卡住。你自己開啟的聊天仍保留權限標籤。"
+        },
+        {
+          "title": "更省額度",
+          "body": "協調者的指示更短了，每次被喚醒時只收到有變動的內容。在我們的測試中，帶領同一個任務所消耗的額度減少了 9% 到 21%。陷入反覆重試的協調者現在會被應用程式停止。"
+        },
+        {
+          "title": "智慧代理的計畫即時跟上",
+          "body": "智慧代理一寫下計畫，計畫就會出現在聊天裡，並在一兩秒內打勾，在協調者啟動的智慧代理的視窗裡也一樣。已結束的一輪下方不再留下空框。"
+        },
+        {
+          "title": "停止會保持，你的聊天仍歸你",
+          "body": "你停止的智慧代理會保持停止：協調者不能再自行重新啟動它。協調者也能看到你自己在專案中開啟的聊天，但只會閱讀。"
+        },
+        {
+          "title": "更穩定的本機模型",
+          "body": "與本機模型的長對話不會再在壓縮對話時卡住好幾分鐘，本機模型也會在一則則訊息之間重複利用已經讀過的內容。如果你為只能讀取文字的模型附加圖片，應用程式會提醒你。"
+        }
+      ]
+    }
+  }
+}
