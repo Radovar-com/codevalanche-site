@@ -1,0 +1,380 @@
+{
+  "version": "1.1.83",
+  "date": "2026-12-10",
+  "copy": {
+    "en": {
+      "headline": "Local models that see your images",
+      "summary": "A local model that can read images now sees the pictures you attach in the chat, Gemma 4 included, and so do the models you installed before. The Coordinator follows your lead more closely, and the app got much lighter inside.",
+      "sections": [
+        {
+          "title": "Local models see your images",
+          "body": "When a local model can read images, the app now downloads the small vision file it needs next to the model and passes your pictures to it, both the ones you attach and the ones an agent opens while it works. Models you installed earlier get that file in the background, once. A model that reads only text still tells you so."
+        },
+        {
+          "title": "A Coordinator that follows your lead",
+          "body": "Each time the Coordinator wakes up, the app now tells it what happened instead of what to do next. It decides from your words and the facts, so it pushes less and asks you less."
+        },
+        {
+          "title": "Small fixes",
+          "body": "When you open Decisions, you can see where the keyboard focus lands. A panel that runs into an error now shows it on its own instead of taking the whole window down. Every build now checks that PDF previews in the chat are included."
+        },
+        {
+          "title": "Lighter inside",
+          "body": "We removed about 45,000 lines of code that nothing used anymore. You won't see it, but it keeps the app easier to keep fast and steady."
+        }
+      ]
+    },
+    "ro": {
+      "headline": "Modele locale care îți văd imaginile",
+      "summary": "Un model local care știe să citească imagini vede acum pozele pe care le atașezi în chat, inclusiv Gemma 4, la fel și modelele instalate mai demult. Coordonatorul te urmează mai atent, iar aplicația s-a ușurat mult pe dinăuntru.",
+      "sections": [
+        {
+          "title": "Modelele locale îți văd imaginile",
+          "body": "Când un model local știe să citească imagini, aplicația descarcă acum fișierul mic de vedere de care are nevoie, lângă model, și îi trimite pozele tale, atât pe cele pe care le atașezi, cât și pe cele pe care le deschide un agent în timp ce lucrează. Modelele instalate mai devreme primesc acest fișier în fundal, o singură dată. Un model care citește doar text îți spune în continuare asta."
+        },
+        {
+          "title": "Un Coordonator care te urmează",
+          "body": "De fiecare dată când Coordonatorul se trezește, aplicația îi spune acum ce s-a întâmplat, nu ce să facă mai departe. Hotărăște din cuvintele tale și din fapte, așa că insistă mai puțin și te întreabă mai rar."
+        },
+        {
+          "title": "Reparații mici",
+          "body": "Când deschizi Decizii, vezi unde ajunge focusul tastaturii. Un panou care dă de o eroare o arată acum doar pe el, fără să închidă toată fereastra. Fiecare versiune verifică acum că previzualizările PDF din chat sunt incluse."
+        },
+        {
+          "title": "Mai ușoară pe dinăuntru",
+          "body": "Am scos aproximativ 45.000 de rânduri de cod pe care nu le mai folosea nimic. Nu se vede, dar aplicația rămâne mai ușor de ținut rapidă și stabilă."
+        }
+      ]
+    },
+    "de": {
+      "headline": "Lokale Modelle, die deine Bilder sehen",
+      "summary": "Ein lokales Modell, das Bilder lesen kann, sieht jetzt die Bilder, die du im Chat anhängst, auch Gemma 4, und ebenso die Modelle, die du früher installiert hast. Der Koordinator folgt deiner Führung genauer, und die App ist innen deutlich leichter geworden.",
+      "sections": [
+        {
+          "title": "Lokale Modelle sehen deine Bilder",
+          "body": "Wenn ein lokales Modell Bilder lesen kann, lädt die App jetzt die kleine Bilddatei, die es dafür braucht, neben dem Modell herunter und gibt deine Bilder an das Modell weiter, sowohl die, die du anhängst, als auch die, die ein Agent bei der Arbeit öffnet. Modelle, die du früher installiert hast, bekommen diese Datei einmalig im Hintergrund. Ein Modell, das nur Text liest, sagt dir das weiterhin."
+        },
+        {
+          "title": "Ein Koordinator, der dir folgt",
+          "body": "Jedes Mal, wenn der Koordinator aufwacht, sagt die App ihm jetzt, was passiert ist, statt was er als Nächstes tun soll. Er entscheidet anhand deiner Worte und der Fakten, drängt also weniger und fragt dich seltener."
+        },
+        {
+          "title": "Kleine Korrekturen",
+          "body": "Wenn du Entscheidungen öffnest, siehst du, wo der Tastaturfokus landet. Ein Bereich, der auf einen Fehler stößt, zeigt ihn jetzt nur bei sich an, statt das ganze Fenster mitzureißen. Jeder Build prüft jetzt, dass die PDF-Vorschauen im Chat enthalten sind."
+        },
+        {
+          "title": "Innen leichter",
+          "body": "Wir haben etwa 45.000 Codezeilen entfernt, die nichts mehr benutzt hat. Du siehst es nicht, aber so lässt sich die App leichter schnell und stabil halten."
+        }
+      ]
+    },
+    "es": {
+      "headline": "Modelos locales que ven tus imágenes",
+      "summary": "Un modelo local que sabe leer imágenes ahora ve las fotos que adjuntas en el chat, incluido Gemma 4, y lo mismo ocurre con los modelos que instalaste antes. El Coordinador sigue más de cerca tu dirección, y la aplicación quedó mucho más ligera por dentro.",
+      "sections": [
+        {
+          "title": "Los modelos locales ven tus imágenes",
+          "body": "Cuando un modelo local sabe leer imágenes, la aplicación ahora descarga junto al modelo el pequeño archivo de visión que necesita y le pasa tus fotos, tanto las que adjuntas como las que un agente abre mientras trabaja. Los modelos que instalaste antes reciben ese archivo en segundo plano, una sola vez. Un modelo que solo lee texto te lo sigue diciendo."
+        },
+        {
+          "title": "Un Coordinador que te sigue",
+          "body": "Cada vez que el Coordinador despierta, la aplicación ahora le cuenta lo que pasó en lugar de lo que debe hacer después. Decide a partir de tus palabras y de los hechos, así que insiste menos y te pregunta menos."
+        },
+        {
+          "title": "Pequeñas correcciones",
+          "body": "Al abrir Decisiones, puedes ver dónde cae el foco del teclado. Un panel que se topa con un error ahora lo muestra solo en sí mismo, sin tumbar toda la ventana. Cada versión comprueba ahora que las vistas previas de PDF en el chat estén incluidas."
+        },
+        {
+          "title": "Más ligera por dentro",
+          "body": "Quitamos unas 45.000 líneas de código que ya no usaba nada. No se ve, pero así es más fácil mantener la aplicación rápida y estable."
+        }
+      ]
+    },
+    "fr": {
+      "headline": "Des modèles locaux qui voient vos images",
+      "summary": "Un modèle local capable de lire des images voit désormais les images que vous joignez dans la discussion, Gemma 4 compris, et il en va de même pour les modèles que vous avez installés avant. Le Coordinateur suit mieux votre cap, et l'application est devenue bien plus légère à l'intérieur.",
+      "sections": [
+        {
+          "title": "Les modèles locaux voient vos images",
+          "body": "Quand un modèle local sait lire les images, l'application télécharge désormais à côté du modèle le petit fichier de vision dont il a besoin et lui transmet vos images, aussi bien celles que vous joignez que celles qu'un agent ouvre pendant son travail. Les modèles installés plus tôt reçoivent ce fichier en arrière-plan, une seule fois. Un modèle qui ne lit que du texte vous le dit toujours."
+        },
+        {
+          "title": "Un Coordinateur qui vous suit",
+          "body": "À chaque réveil du Coordinateur, l'application lui dit désormais ce qui s'est passé plutôt que ce qu'il doit faire ensuite. Il décide à partir de vos mots et des faits, donc il insiste moins et vous pose moins de questions."
+        },
+        {
+          "title": "Petites corrections",
+          "body": "Quand vous ouvrez Décisions, vous voyez où arrive le focus du clavier. Un panneau qui rencontre une erreur l'affiche désormais seul, sans faire tomber toute la fenêtre. Chaque version vérifie maintenant que les aperçus PDF dans la discussion sont bien inclus."
+        },
+        {
+          "title": "Plus légère à l'intérieur",
+          "body": "Nous avons retiré environ 45 000 lignes de code que plus rien n'utilisait. Cela ne se voit pas, mais l'application reste ainsi plus facile à garder rapide et stable."
+        }
+      ]
+    },
+    "it": {
+      "headline": "Modelli locali che vedono le tue immagini",
+      "summary": "Un modello locale che sa leggere le immagini ora vede le foto che allegati nella chat, Gemma 4 compreso, e lo stesso vale per i modelli che hai installato prima. Il Coordinatore segue più da vicino la tua guida, e l'app è diventata molto più leggera dentro.",
+      "sections": [
+        {
+          "title": "I modelli locali vedono le tue immagini",
+          "body": "Quando un modello locale sa leggere le immagini, l'app ora scarica accanto al modello il piccolo file di visione di cui ha bisogno e gli passa le tue foto, sia quelle che allegati sia quelle che un agente apre mentre lavora. I modelli installati prima ricevono quel file in background, una sola volta. Un modello che legge solo testo continua a dirtelo."
+        },
+        {
+          "title": "Un Coordinatore che ti segue",
+          "body": "Ogni volta che il Coordinatore si risveglia, l'app ora gli dice che cosa è successo invece di che cosa fare dopo. Decide in base alle tue parole e ai fatti, quindi insiste meno e ti fa meno domande."
+        },
+        {
+          "title": "Piccole correzioni",
+          "body": "Quando apri Decisioni, vedi dove arriva il focus della tastiera. Un pannello che incontra un errore ora lo mostra solo al suo interno, senza far cadere l'intera finestra. Ogni versione ora controlla che le anteprime PDF nella chat siano incluse."
+        },
+        {
+          "title": "Più leggera dentro",
+          "body": "Abbiamo tolto circa 45.000 righe di codice che non usava più nulla. Non si vede, ma così è più facile mantenere l'app veloce e stabile."
+        }
+      ]
+    },
+    "pt-BR": {
+      "headline": "Modelos locais que veem suas imagens",
+      "summary": "Um modelo local que sabe ler imagens agora vê as fotos que você anexa no chat, incluindo o Gemma 4, e o mesmo vale para os modelos que você instalou antes. O Coordenador segue mais de perto a sua direção, e o app ficou bem mais leve por dentro.",
+      "sections": [
+        {
+          "title": "Modelos locais veem suas imagens",
+          "body": "Quando um modelo local sabe ler imagens, o app agora baixa, junto do modelo, o pequeno arquivo de visão de que ele precisa e passa suas fotos para ele, tanto as que você anexa quanto as que um agente abre enquanto trabalha. Os modelos instalados antes recebem esse arquivo em segundo plano, uma única vez. Um modelo que lê apenas texto continua avisando você."
+        },
+        {
+          "title": "Um Coordenador que segue você",
+          "body": "Cada vez que o Coordenador acorda, o app agora conta a ele o que aconteceu, em vez do que fazer em seguida. Ele decide a partir das suas palavras e dos fatos, então insiste menos e pergunta menos a você."
+        },
+        {
+          "title": "Pequenas correções",
+          "body": "Ao abrir Decisões, você vê onde o foco do teclado vai parar. Um painel que encontra um erro agora o mostra só nele, sem derrubar a janela inteira. Cada versão agora confere que as prévias de PDF no chat estão incluídas."
+        },
+        {
+          "title": "Mais leve por dentro",
+          "body": "Removemos cerca de 45.000 linhas de código que nada mais usava. Você não vê, mas isso facilita manter o app rápido e estável."
+        }
+      ]
+    },
+    "id": {
+      "headline": "Model lokal yang melihat gambar Anda",
+      "summary": "Model lokal yang bisa membaca gambar kini melihat foto yang Anda lampirkan di obrolan, termasuk Gemma 4, begitu pula model yang Anda pasang sebelumnya. Koordinator mengikuti arahan Anda lebih dekat, dan aplikasi menjadi jauh lebih ringan di dalam.",
+      "sections": [
+        {
+          "title": "Model lokal melihat gambar Anda",
+          "body": "Saat model lokal bisa membaca gambar, aplikasi kini mengunduh file penglihatan kecil yang dibutuhkannya di samping model, lalu meneruskan foto Anda kepadanya, baik yang Anda lampirkan maupun yang dibuka agen saat bekerja. Model yang Anda pasang sebelumnya mendapat file itu di latar belakang, sekali saja. Model yang hanya membaca teks tetap memberi tahu Anda."
+        },
+        {
+          "title": "Koordinator yang mengikuti arahan Anda",
+          "body": "Setiap kali Koordinator bangun, aplikasi kini memberi tahu apa yang terjadi, bukan apa yang harus dilakukan berikutnya. Ia memutuskan dari kata-kata Anda dan fakta, sehingga lebih jarang mendesak dan lebih jarang bertanya kepada Anda."
+        },
+        {
+          "title": "Perbaikan kecil",
+          "body": "Saat Anda membuka Keputusan, Anda bisa melihat ke mana fokus keyboard mendarat. Panel yang mengalami galat kini menampilkannya sendiri, tidak lagi menjatuhkan seluruh jendela. Setiap versi kini memeriksa bahwa pratinjau PDF di obrolan disertakan."
+        },
+        {
+          "title": "Lebih ringan di dalam",
+          "body": "Kami menghapus sekitar 45.000 baris kode yang tidak lagi dipakai apa pun. Anda tidak akan melihatnya, tetapi ini membuat aplikasi lebih mudah dijaga tetap cepat dan stabil."
+        }
+      ]
+    },
+    "tr": {
+      "headline": "Görsellerinizi gören yerel modeller",
+      "summary": "Görsel okuyabilen bir yerel model artık sohbete eklediğiniz resimleri görüyor, Gemma 4 dahil; daha önce kurduğunuz modeller de öyle. Koordinatör yönlendirmenizi daha yakından izliyor ve uygulama içeriden çok daha hafif oldu.",
+      "sections": [
+        {
+          "title": "Yerel modeller görsellerinizi görür",
+          "body": "Bir yerel model görsel okuyabiliyorsa uygulama artık ihtiyaç duyduğu küçük görüş dosyasını modelin yanına indiriyor ve resimlerinizi ona iletiyor; hem sizin eklediklerinizi hem de bir ajanın çalışırken açtıklarını. Daha önce kurduğunuz modeller bu dosyayı arka planda, yalnızca bir kez alır. Yalnızca metin okuyan bir model bunu size söylemeye devam eder."
+        },
+        {
+          "title": "Sizi izleyen bir Koordinatör",
+          "body": "Koordinatör her uyandığında uygulama artık ona bundan sonra ne yapacağını değil, ne olduğunu söylüyor. Sözlerinize ve gerçeklere bakarak karar veriyor; bu yüzden daha az ısrar ediyor ve size daha az soruyor."
+        },
+        {
+          "title": "Küçük düzeltmeler",
+          "body": "Kararlar'ı açtığınızda klavye odağının nereye düştüğünü görebilirsiniz. Hata ile karşılaşan bir panel artık hatayı yalnızca kendi içinde gösteriyor, tüm pencereyi çökertmiyor. Her sürüm artık sohbetteki PDF önizlemelerinin dahil olduğunu denetliyor."
+        },
+        {
+          "title": "İçeriden daha hafif",
+          "body": "Artık hiçbir şeyin kullanmadığı yaklaşık 45.000 satır kodu kaldırdık. Bunu görmezsiniz ama uygulamayı hızlı ve kararlı tutmayı kolaylaştırır."
+        }
+      ]
+    },
+    "ru": {
+      "headline": "Локальные модели, которые видят ваши изображения",
+      "summary": "Локальная модель, умеющая читать изображения, теперь видит картинки, которые вы прикрепляете в чате, в том числе Gemma 4, как и модели, установленные раньше. Координатор точнее следует вашим указаниям, а приложение стало заметно легче внутри.",
+      "sections": [
+        {
+          "title": "Локальные модели видят ваши изображения",
+          "body": "Когда локальная модель умеет читать изображения, приложение теперь скачивает рядом с ней небольшой файл зрения и передаёт ей ваши картинки, и те, что вы прикрепляете, и те, что агент открывает по ходу работы. Модели, установленные раньше, получают этот файл в фоне, один раз. Модель, читающая только текст, по-прежнему сообщает вам об этом."
+        },
+        {
+          "title": "Координатор, который следует за вами",
+          "body": "Каждый раз, когда Координатор просыпается, приложение теперь рассказывает ему, что произошло, а не что делать дальше. Он решает по вашим словам и фактам, поэтому меньше настаивает и реже спрашивает вас."
+        },
+        {
+          "title": "Мелкие исправления",
+          "body": "Когда вы открываете «Решения», видно, куда попадает фокус клавиатуры. Панель, в которой возникла ошибка, теперь показывает её у себя, а не роняет всё окно. Каждая сборка теперь проверяет, что предпросмотр PDF в чате включён."
+        },
+        {
+          "title": "Легче внутри",
+          "body": "Мы убрали около 45 000 строк кода, которыми больше ничто не пользовалось. Этого не видно, но так приложение проще держать быстрым и стабильным."
+        }
+      ]
+    },
+    "ar": {
+      "headline": "نماذج محلية ترى صورك",
+      "summary": "النموذج المحلي القادر على قراءة الصور يرى الآن الصور التي ترفقها في المحادثة، ومنها Gemma 4، وكذلك النماذج التي ثبّتها من قبل. يتبع المنسّق توجيهك عن كثب أكثر، وأصبح التطبيق أخفّ بكثير من الداخل.",
+      "sections": [
+        {
+          "title": "النماذج المحلية ترى صورك",
+          "body": "عندما يستطيع نموذج محلي قراءة الصور، ينزّل التطبيق الآن ملف الرؤية الصغير الذي يحتاجه بجانب النموذج ويمرّر إليه صورك، سواء التي ترفقها أو التي يفتحها وكيل أثناء عمله. النماذج التي ثبّتها سابقًا تحصل على هذا الملف في الخلفية مرة واحدة. أما النموذج الذي يقرأ النص فقط فما زال يخبرك بذلك."
+        },
+        {
+          "title": "منسّق يتبع توجيهك",
+          "body": "في كل مرة يستيقظ فيها المنسّق، يخبره التطبيق الآن بما حدث بدل ما عليه فعله لاحقًا. فهو يقرّر بناءً على كلماتك وعلى الوقائع، فيُلحّ أقل ويسألك أقل."
+        },
+        {
+          "title": "إصلاحات صغيرة",
+          "body": "عند فتح القرارات، ترى أين يستقر تركيز لوحة المفاتيح. واللوحة التي تصادف خطأ تعرضه الآن في مكانها فقط بدل أن تُسقط النافذة كلها. وكل إصدار يتحقق الآن من تضمين معاينات PDF في المحادثة."
+        },
+        {
+          "title": "أخف من الداخل",
+          "body": "أزلنا نحو 45,000 سطر من الشيفرة لم يعد شيء يستخدمها. لن تلاحظ ذلك، لكنه يسهّل إبقاء التطبيق سريعًا ومستقرًا."
+        }
+      ]
+    },
+    "hi": {
+      "headline": "लोकल मॉडल जो आपकी तस्वीरें देखते हैं",
+      "summary": "तस्वीरें पढ़ सकने वाला लोकल मॉडल अब चैट में आपकी जोड़ी गई तस्वीरें देखता है, Gemma 4 भी, और पहले से इंस्टॉल किए मॉडल भी। कोऑर्डिनेटर आपके निर्देश का ज़्यादा ध्यान से पालन करता है, और ऐप अंदर से काफ़ी हल्का हो गया है।",
+      "sections": [
+        {
+          "title": "लोकल मॉडल आपकी तस्वीरें देखते हैं",
+          "body": "जब कोई लोकल मॉडल तस्वीरें पढ़ सकता है, तो ऐप अब उसके लिए ज़रूरी छोटी विज़न फ़ाइल मॉडल के साथ डाउनलोड करता है और आपकी तस्वीरें उसे देता है, चाहे वे आपकी जोड़ी हुई हों या किसी एजेंट ने काम करते समय खोली हों। पहले इंस्टॉल किए मॉडलों को यह फ़ाइल बैकग्राउंड में, सिर्फ़ एक बार मिलती है। जो मॉडल सिर्फ़ टेक्स्ट पढ़ता है, वह अब भी आपको यह बता देता है।"
+        },
+        {
+          "title": "आपके निर्देश पर चलने वाला कोऑर्डिनेटर",
+          "body": "कोऑर्डिनेटर जब भी जागता है, ऐप अब उसे बताता है कि क्या हुआ, यह नहीं कि आगे क्या करना है। वह आपके शब्दों और तथ्यों से तय करता है, इसलिए कम ज़ोर देता है और आपसे कम पूछता है।"
+        },
+        {
+          "title": "छोटे सुधार",
+          "body": "निर्णय खोलने पर आप देख सकते हैं कि कीबोर्ड फ़ोकस कहाँ जाता है। जिस पैनल में त्रुटि आती है, वह अब उसे अपने अंदर ही दिखाता है, पूरी विंडो को गिराए बिना। हर बिल्ड अब जाँचता है कि चैट में PDF प्रीव्यू शामिल हैं।"
+        },
+        {
+          "title": "अंदर से हल्का",
+          "body": "हमने लगभग 45,000 पंक्तियों का कोड हटाया, जिसे अब कुछ भी इस्तेमाल नहीं करता था। यह आपको दिखेगा नहीं, पर इससे ऐप को तेज़ और स्थिर रखना आसान रहता है।"
+        }
+      ]
+    },
+    "ja": {
+      "headline": "画像が見えるローカルモデル",
+      "summary": "画像を読めるローカルモデルが、チャットに添付した画像を見られるようになりました。Gemma 4 も、以前にインストールしたモデルも同じです。コーディネーターはあなたの指示により忠実に従い、アプリは内部がとても軽くなりました。",
+      "sections": [
+        {
+          "title": "ローカルモデルが画像を見る",
+          "body": "ローカルモデルが画像を読める場合、アプリは必要な小さな視覚ファイルをモデルの隣にダウンロードし、添付した画像も、エージェントが作業中に開いた画像も、そのモデルに渡します。以前にインストールしたモデルは、このファイルをバックグラウンドで一度だけ受け取ります。テキストしか読めないモデルは、これまでどおりそのことをお知らせします。"
+        },
+        {
+          "title": "あなたに付いてくるコーディネーター",
+          "body": "コーディネーターが起きるたびに、アプリは次に何をするかではなく、何が起きたかを伝えるようになりました。あなたの言葉と事実から判断するので、押しつけが減り、質問も減ります。"
+        },
+        {
+          "title": "小さな修正",
+          "body": "「決定」を開くと、キーボードのフォーカスがどこに移るかが分かります。エラーに遭遇したパネルは、ウィンドウ全体を巻き込まず、そのパネルだけにエラーを表示します。すべてのビルドで、チャットの PDF プレビューが含まれているかを確認するようになりました。"
+        },
+        {
+          "title": "内部がより軽く",
+          "body": "何からも使われなくなったコード約45,000行を削除しました。見た目には分かりませんが、アプリを速く安定した状態に保ちやすくなります。"
+        }
+      ]
+    },
+    "ko": {
+      "headline": "이미지를 보는 로컬 모델",
+      "summary": "이미지를 읽을 수 있는 로컬 모델이 이제 채팅에 첨부한 사진을 봅니다. Gemma 4도, 이전에 설치한 모델도 마찬가지입니다. 코디네이터는 당신의 뜻을 더 가까이 따르고, 앱은 내부가 훨씬 가벼워졌습니다.",
+      "sections": [
+        {
+          "title": "로컬 모델이 이미지를 봅니다",
+          "body": "로컬 모델이 이미지를 읽을 수 있으면, 앱이 이제 필요한 작은 비전 파일을 모델 옆에 내려받고 당신이 첨부한 사진과 에이전트가 작업 중에 연 사진을 모델에 전달합니다. 이전에 설치한 모델은 이 파일을 백그라운드에서 한 번만 받습니다. 텍스트만 읽는 모델은 지금처럼 그 사실을 알려 줍니다."
+        },
+        {
+          "title": "당신을 따르는 코디네이터",
+          "body": "코디네이터가 깨어날 때마다 앱은 이제 다음에 무엇을 할지가 아니라 무슨 일이 있었는지를 알려 줍니다. 코디네이터는 당신의 말과 사실을 바탕으로 판단하므로 덜 재촉하고 덜 묻습니다."
+        },
+        {
+          "title": "작은 수정",
+          "body": "결정을 열면 키보드 포커스가 어디에 놓이는지 볼 수 있습니다. 오류를 만난 패널은 이제 창 전체를 멈추지 않고 그 패널에서만 오류를 보여 줍니다. 이제 모든 빌드가 채팅의 PDF 미리보기가 포함되어 있는지 확인합니다."
+        },
+        {
+          "title": "내부가 더 가벼워졌습니다",
+          "body": "더 이상 아무것도 쓰지 않는 코드 약 45,000줄을 없앴습니다. 눈에 보이지는 않지만, 앱을 빠르고 안정적으로 유지하기가 더 쉬워집니다."
+        }
+      ]
+    },
+    "vi": {
+      "headline": "Mô hình cục bộ nhìn thấy hình ảnh của bạn",
+      "summary": "Mô hình cục bộ có thể đọc hình ảnh giờ đây nhìn thấy những bức ảnh bạn đính kèm trong cuộc trò chuyện, kể cả Gemma 4, và các mô hình bạn đã cài trước đó cũng vậy. Điều phối viên bám sát chỉ dẫn của bạn hơn, và ứng dụng nhẹ đi nhiều bên trong.",
+      "sections": [
+        {
+          "title": "Mô hình cục bộ nhìn thấy hình ảnh của bạn",
+          "body": "Khi một mô hình cục bộ đọc được hình ảnh, ứng dụng giờ đây tải tệp thị giác nhỏ mà nó cần về cạnh mô hình và chuyển ảnh của bạn cho nó, cả ảnh bạn đính kèm lẫn ảnh mà một tác nhân mở khi đang làm việc. Các mô hình cài trước đó nhận tệp này ở nền, chỉ một lần. Mô hình chỉ đọc văn bản vẫn báo cho bạn biết điều đó."
+        },
+        {
+          "title": "Một Điều phối viên đi theo chỉ dẫn của bạn",
+          "body": "Mỗi lần Điều phối viên thức dậy, ứng dụng giờ đây cho nó biết điều gì đã xảy ra thay vì phải làm gì tiếp theo. Nó quyết định dựa trên lời bạn nói và các sự việc, nên ít thúc ép hơn và ít hỏi bạn hơn."
+        },
+        {
+          "title": "Sửa lỗi nhỏ",
+          "body": "Khi bạn mở Quyết định, bạn thấy tiêu điểm bàn phím rơi vào đâu. Một bảng gặp lỗi giờ đây chỉ hiển thị lỗi trong chính nó thay vì làm sập cả cửa sổ. Mỗi bản dựng giờ đây kiểm tra rằng bản xem trước PDF trong cuộc trò chuyện đã được đưa vào."
+        },
+        {
+          "title": "Nhẹ hơn bên trong",
+          "body": "Chúng tôi đã gỡ khoảng 45.000 dòng mã mà không còn gì sử dụng. Bạn sẽ không thấy điều đó, nhưng nó giúp giữ ứng dụng nhanh và ổn định dễ hơn."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "headline": "能看见你图片的本地模型",
+      "summary": "能读图片的本地模型现在可以看到你在聊天中附加的图片，包括 Gemma 4，你之前安装的模型也一样。协调者更紧密地跟随你的指引，应用内部也轻了很多。",
+      "sections": [
+        {
+          "title": "本地模型看得见你的图片",
+          "body": "当本地模型能读图片时，应用现在会在模型旁下载它需要的小型视觉文件，并把你的图片交给它，既包括你附加的图片，也包括智能体工作时打开的图片。你之前安装的模型会在后台获得这个文件，仅一次。只能读文字的模型仍会告诉你这一点。"
+        },
+        {
+          "title": "跟随你指引的协调者",
+          "body": "协调者每次醒来，应用现在告诉它发生了什么，而不是下一步该做什么。它根据你的话和事实来决定，所以催得更少，也更少向你提问。"
+        },
+        {
+          "title": "小修复",
+          "body": "打开“决策”时，你能看到键盘焦点落在哪里。遇到错误的面板现在只在自己里面显示错误，不会让整个窗口崩掉。现在每个构建都会检查聊天中的 PDF 预览是否已包含。"
+        },
+        {
+          "title": "内部更轻",
+          "body": "我们移除了约 45,000 行不再被任何东西使用的代码。你看不到它，但这让应用更容易保持快速和稳定。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "headline": "能看見你圖片的本機模型",
+      "summary": "能讀圖片的本機模型現在可以看到你在聊天中附加的圖片，包括 Gemma 4，你之前安裝的模型也一樣。協調者更緊密地跟隨你的指引，應用程式內部也輕了很多。",
+      "sections": [
+        {
+          "title": "本機模型看得見你的圖片",
+          "body": "當本機模型能讀圖片時，應用程式現在會在模型旁下載它需要的小型視覺檔案，並把你的圖片交給它，既包括你附加的圖片，也包括智慧代理工作時開啟的圖片。你之前安裝的模型會在背景取得這個檔案，僅一次。只能讀文字的模型仍會告訴你這一點。"
+        },
+        {
+          "title": "跟隨你指引的協調者",
+          "body": "協調者每次醒來，應用程式現在告訴它發生了什麼，而不是下一步該做什麼。它根據你的話和事實來決定，所以催得更少，也更少向你提問。"
+        },
+        {
+          "title": "小修復",
+          "body": "開啟「決策」時，你能看到鍵盤焦點落在哪裡。遇到錯誤的面板現在只在自己裡面顯示錯誤，不會讓整個視窗崩潰。現在每個建置都會檢查聊天中的 PDF 預覽是否已包含。"
+        },
+        {
+          "title": "內部更輕",
+          "body": "我們移除了約 45,000 行不再被任何東西使用的程式碼。你看不到它，但這讓應用程式更容易保持快速和穩定。"
+        }
+      ]
+    }
+  }
+}
