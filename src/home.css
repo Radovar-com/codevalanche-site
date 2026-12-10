@@ -374,26 +374,66 @@
 .cvx .nt-limits .nt-shot .shot-real{border-radius:10px;border-bottom:1px solid rgba(255,255,255,.12)}
 .cvx .fg.fg-shot:has(img[src*="app-team"]){max-width:320px}
 
-/* Hero demo: tabs above the real app window, one clickable spot per capture. Without JS only the capture shows. */
-.cvx .demo-tabs,.cvx .demo-steps,.cvx .demo-hot{display:none}
+/* Hero demo: the real app window plays itself over real captures; a camera moves in on the action. Without JS only the first capture shows. */
+.cvx .demo-bar,.cvx .demo-steps,.cvx .demo-hot,.cvx .demo-note,.cvx .demo-cursor,.cvx .demo-hint,.cvx .demo-pause{display:none}
 .cvx .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.js .cvx .demo-tabs{display:flex;justify-content:center;gap:6px;margin:44px auto 0;max-width:100%;padding:4px;position:relative;z-index:1}
-.js .cvx .demo-tabs:has(button:only-child){display:none}
-.js .cvx .demo:has(.demo-tabs button:only-child) .winwrap{margin-top:52px}
-.cvx .demo-tabs button{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line-2);background:rgba(255,255,255,.03);color:var(--soft);font-size:15px;font-weight:500;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
-.cvx .demo-tabs button:hover{color:var(--ink);border-color:rgba(255,255,255,.22)}
-.cvx .demo-tabs button[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#0a0b0c}
-.js .cvx .demo .winwrap{margin-top:18px}
 .cvx .demo .winwrap::before{pointer-events:none}
 .cvx .demo .win{position:relative}
-.cvx .demo .shot-real.swap{animation:demo-fade .15s ease-out}
-@keyframes demo-fade{from{opacity:.35}}
-.js .cvx .demo-hot:not([hidden]){display:block;position:absolute;transform:translate(-50%,-50%);border:0;padding:0;background:none;border-radius:12px;cursor:pointer}
-.cvx .demo-hot::after{content:"";position:absolute;inset:-3px;border-radius:14px;border:2px solid var(--mint);box-shadow:0 0 0 0 rgba(110,231,208,.5);animation:demo-ring 1.8s ease-out infinite}
-@keyframes demo-ring{to{box-shadow:0 0 0 14px rgba(110,231,208,0)}}
-.js .cvx .demo-steps{display:block;list-style:none;margin:16px auto 0;padding:0;max-width:1060px}
-.cvx .demo-steps li:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 14px;min-height:44px}
-.cvx .demo-steps p{margin:0 6px 0 0;color:var(--soft);font-size:15px;text-align:center}
-@media (max-width:720px){.js .cvx .demo-tabs{flex-wrap:wrap;margin-top:36px}.cvx .demo-tabs button{padding:0 14px;font-size:14px}}
-@media (pointer:coarse){.cvx .demo-hot{min-width:44px;min-height:44px}}
-@media (prefers-reduced-motion:reduce){.cvx .demo .shot-real.swap,.cvx .demo-hot::after{animation:none}}
+.cvx .demo-cam{position:relative;overflow:hidden;aspect-ratio:3/2;direction:ltr}
+.cvx .demo-film{position:absolute;left:0;top:0;width:100%;aspect-ratio:3/2;transform-origin:0 0;--z:1}
+.cvx .demo-film img{position:absolute;inset:0;width:100%;height:100%}
+.cvx .demo-film .demo-in{opacity:0;transition:opacity .4s ease}
+.cvx .demo-film .demo-in.on{opacity:1}
+.js .cvx .demo{--demo-w:min(1060px,max(600px,calc((100vh - 190px)*1.5)))}
+@supports (height:100svh){.js .cvx .demo{--demo-w:min(1060px,max(600px,calc((100svh - 190px)*1.5)))}}
+.js .cvx .demo .winwrap{margin-top:14px;max-width:var(--demo-w,1060px)}
+.js .cvx .demo-cam{cursor:pointer}
+.js .cvx .demo-film{transition:transform 1.1s cubic-bezier(.45,0,.15,1);will-change:transform}
+.js .cvx .demo-bar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end;margin:44px auto 0;max-width:var(--demo-w,1060px);position:relative;z-index:1}
+.cvx .demo-chap{display:flex;flex-direction:column;justify-content:flex-end;gap:9px;min-height:44px;padding:0;border:0;background:none;color:var(--dim);font-size:14px;font-weight:500;text-align:start;cursor:pointer;transition:color .2s}
+.cvx .demo-chap span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cvx .demo-chap i{display:block;position:relative;height:3px;border-radius:3px;background:rgba(255,255,255,.14);overflow:hidden}
+.cvx .demo-chap i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--mint),var(--blue));transform-origin:0 50%;transform:scaleX(var(--p,0));transition:transform .5s ease}
+[dir="rtl"] .cvx .demo-chap i::after{transform-origin:100% 50%}
+.cvx .demo-chap:hover,.cvx .demo-chap[aria-current]{color:var(--ink)}
+.js .cvx .demo-pause{display:block;flex:none;position:relative;width:30px;height:30px;padding:0;border-radius:999px;border:1px solid var(--line-2);background:rgba(255,255,255,.03);cursor:pointer;transition:border-color .2s}
+.cvx .demo-pause:hover{border-color:rgba(255,255,255,.35)}
+.cvx .demo-pause::after{content:"";position:absolute;inset:-7px}
+.cvx .demo-pause::before{content:"";position:absolute;left:50%;top:50%;width:10px;height:11px;margin:-5.5px 0 0 -5px;border-inline:3px solid var(--soft);box-sizing:border-box}
+.cvx .demo-pause.off::before{width:0;height:0;margin:-6px 0 0 -3.5px;border:6px solid transparent;border-inline-start:10px solid var(--soft);border-inline-end:0}
+.js .cvx .demo-hot:not([hidden]){display:block;position:absolute;z-index:2;transform:translate(-50%,-50%);border:0;padding:0;background:none;border-radius:calc(12px/var(--z));cursor:pointer}
+.cvx .demo-hot::after{content:"";position:absolute;inset:calc(-3px/var(--z));border-radius:calc(14px/var(--z));border:calc(2px/var(--z)) solid var(--mint);box-shadow:0 0 0 0 rgba(110,231,208,.55);animation:demo-ring 1.8s ease-out infinite}
+@keyframes demo-ring{to{box-shadow:0 0 0 calc(14px/var(--z)) rgba(110,231,208,0)}}
+.cvx .demo-hot.tap::after{animation:none;background:rgba(110,231,208,.3)}
+.cvx .demo-hot:focus-visible{outline:calc(3px/var(--z)) solid #fff;outline-offset:calc(5px/var(--z))}
+.js .cvx .demo-note{display:block;position:absolute;left:0;top:0;z-index:3;box-sizing:border-box;width:max-content;max-width:min(340px,calc(100% - 20px));padding:13px 16px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.18);background:rgba(13,15,17,.92);box-shadow:0 18px 50px -12px rgba(0,0,0,.85),0 0 40px -10px rgba(110,231,208,.25);text-align:start;pointer-events:none;opacity:0;transition:transform .9s cubic-bezier(.45,0,.15,1)}
+[dir="rtl"] .cvx .demo-note{direction:rtl}
+.cvx .demo-note.in{animation:demo-note .45s .3s ease both}
+@keyframes demo-note{from{opacity:0}to{opacity:1}}
+.cvx .demo-note b{display:block;color:var(--ink);font-size:17px;font-weight:600;line-height:1.25;letter-spacing:-.01em}
+.cvx .demo-note span{display:block;margin-top:4px;color:var(--soft);font-size:14px;line-height:1.4}
+.cvx .demo-note::after{content:"";position:absolute;left:var(--ax,50%);top:-6px;width:10px;height:10px;margin-left:-5px;background:#0d0f11;border:solid rgba(255,255,255,.18);border-width:1px 0 0 1px;transform:rotate(45deg)}
+.cvx .demo-note.up::after{top:auto;bottom:-6px;transform:rotate(225deg)}
+.cvx .demo-note.dock::after{display:none}
+.js .cvx .demo-cursor{display:block;position:absolute;left:0;top:0;z-index:4;width:22px;height:26px;margin:-2px 0 0 -3px;pointer-events:none;opacity:0;filter:drop-shadow(0 0 1px #000) drop-shadow(0 0 1px #000) drop-shadow(0 4px 8px rgba(0,0,0,.6));transition:transform .9s cubic-bezier(.3,.1,.2,1),opacity .25s}
+.cvx .demo-cursor::after{content:"";position:absolute;inset:0;background:#fff;clip-path:polygon(0 0,0 80%,24% 61%,41% 98%,56% 91%,39% 55%,70% 55%);transform-origin:0 0;transition:transform .12s}
+.cvx .demo-cursor.on{opacity:1}
+.cvx .demo-cursor.down::after{transform:scale(.8)}
+.js .cvx .demo-hint{display:flex;align-items:center;justify-content:center;gap:12px;margin:14px auto 0;max-width:var(--demo-w,1060px);color:var(--dim);font-size:13px;text-align:start}
+.cvx .demo-hint span{min-width:0}
+@media (max-width:720px){
+  .js .cvx .demo-cam{aspect-ratio:4/3}
+  .js .cvx .demo-bar{gap:6px;margin-top:36px}
+  .cvx .demo-chap{min-height:44px}
+  .cvx .demo-chap span{position:absolute;inset-inline-start:0;top:4px;max-width:100%;font-size:15px;color:var(--ink);pointer-events:none}
+  .cvx .demo-chap:not([aria-current]) span{width:1px;height:1px;clip-path:inset(50%)}
+  /* on a phone the text sits under the picture, like a caption; every step shares one cell so the page never jumps */
+  .js .cvx .demo-note{display:none}
+  .js .cvx .demo-steps{display:grid;list-style:none;margin:0;padding:14px 16px 16px;border-top:1px solid var(--line-2);background:#0d0f11;text-align:start;cursor:pointer}
+  .js .cvx .demo-steps li{display:block;grid-area:1/1;visibility:hidden;opacity:0;transition:opacity .35s ease}
+  .js .cvx .demo-steps li.on{visibility:visible;opacity:1}
+  .cvx .demo-steps .demo-alt,.cvx .demo-steps .demo-do{display:none}
+  .cvx .demo-steps b{display:block;color:var(--ink);font-size:17px;font-weight:600;line-height:1.25;letter-spacing:-.01em}
+  .cvx .demo-steps p{margin:4px 0 0;color:var(--soft);font-size:14.5px;line-height:1.4}
+}
+@media (prefers-reduced-motion:reduce){.js .cvx .demo-film,.cvx .demo-film .demo-in,.cvx .demo-note,.js .cvx .demo-steps li{transition:none}.cvx .demo-note.in{animation:none;opacity:1}.cvx .demo-hot::after{animation:none}.js .cvx .demo-cursor,.js .cvx .demo-pause{display:none}}
