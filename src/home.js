@@ -38,24 +38,57 @@
     $$('[data-pick-mode]',box).forEach(function(b){b.addEventListener('click',function(){box.setAttribute('data-theme-mode',b.getAttribute('data-pick-mode'));show()})});
     show()});
 
-  // hero demo: tabs above the real app window; each capture has one clickable spot over the real button
-  (function(){var box=$('#demo'); if(!box) return; var img=$('img',box), hot=$('#demo-hot'), live=$('#demo-live'), tabs=$$('[role=tab]',box), cur, ready;
-    function ahead(){ready=1; $$('button',cur).forEach(function(b){warm(b.dataset.to)})}
-    function set(el,name){var b='/assets/shots/'+name; el.sizes=img.sizes; el.srcset=b+'-800.webp 800w, '+b+'-1440.webp 1440w, '+b+'.webp 2400w'; el.src=b+'.webp'}
+  // hero demo: the real app window plays itself. A camera moves over real captures, a pointer presses the real buttons, and any click in the window moves the story on.
+  (function(){var box=$('#demo'); if(!box) return;
+    var cam=$('#demo-cam'), film=$('#demo-film'), img=$('img',film), hot=$('#demo-hot'), note=$('#demo-note'), ptr=$('#demo-cursor'), live=$('#demo-live'), pause=$('#demo-pause'),
+        chaps=$$('.demo-chap',box), steps=$$('#demo-steps li'), small=matchMedia('(max-width:720px)'), timers=[], step, shot, v={}, playing=motion, seen=false, held=false;
+    function later(f,ms){timers.push(setTimeout(f,ms))}
+    function halt(){timers.forEach(clearTimeout); timers=[]; ptr.classList.remove('on')}
+    function nums(t){return (t||'').split(' ').map(Number)}
+    function set(el,name){var b='/assets/shots/'+name; el.sizes=Math.round(cam.clientWidth*(small.matches?3.2:1.85))+'px'; el.srcset=b+'-800.webp 800w, '+b+'-1440.webp 1440w, '+b+'.webp 2400w'; el.src=b+'.webp'}
     function warm(id){var li=$('#demo-'+id); if(li&&!li.warm){li.warm=1; set(new Image(),li.dataset.shot)}}
-    function go(id,focus){var li=$('#demo-'+id), flow=id.split('-')[0], next=$('button',li), h=(li.dataset.hot||'').split(' ');
-      if(cur) cur.hidden=true; li.hidden=false;
-      if(cur){set(img,li.dataset.shot); img.classList.remove('swap'); void img.offsetWidth; img.classList.add('swap')}
-      cur=li; img.alt=$('.demo-alt',li).textContent; live.textContent=$('p',li).textContent;
-      tabs.forEach(function(t){var on=t.dataset.flow===flow; t.setAttribute('aria-selected',on); t.tabIndex=on?0:-1});
-      hot.hidden=!h[3]; if(h[3]){hot.style.left=h[0]+'%'; hot.style.top=h[1]+'%'; hot.style.width=h[2]+'%'; hot.style.height=h[3]+'%'; hot.setAttribute('aria-label',next.textContent); hot.dataset.to=next.dataset.to}
-      if(ready) ahead();
-      if(focus==='hot'&&!hot.hidden) hot.focus(); else if(focus) next.focus()}
-    box.addEventListener('click',function(e){var b=e.target.closest('[data-to]'); if(b) go(b.dataset.to,b===hot?'hot':'bar')});
-    tabs.forEach(function(t,i){var id=t.dataset.flow+'-1';
-      t.addEventListener('click',function(){go(id)}); t.addEventListener('pointerenter',function(){warm(id)}); t.addEventListener('focus',function(){warm(id)});
-      t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0; if(d){e.preventDefault(); tabs[(i+d+tabs.length)%tabs.length].focus()}})});
-    go(tabs[0].dataset.flow+'-1'); box.addEventListener('pointerenter',ahead,{once:true}); box.addEventListener('focusin',ahead,{once:true})})();
+    function ahead(){[step.dataset.to,step.dataset.auto,after()].forEach(function(id){if(id) warm(id)})}
+    function after(){var i=steps.indexOf(step)+1, flow=step.id.split('-')[1]; while(steps[i]&&steps[i].id.split('-')[1]===flow) i++; return (steps[i]||steps[0]).id.slice(5)}
+    // camera: c = [x%, y%, zoom] of the capture, kept inside the frame
+    function frame(n){var c=nums(small.matches?step.dataset.camM:step.dataset.cam).slice(n*3,n*3+3), W=cam.clientWidth, H=cam.clientHeight, z=Math.max(c[2],H/(W*2/3)), fh=W*2/3*z;
+      v={n:n,z:z,W:W,H:H,x:Math.min(0,Math.max(W-W*z,W/2-c[0]/100*W*z)),y:Math.min(0,Math.max(H-fh,H/2-c[1]/100*fh))};
+      film.style.transform='translate('+v.x+'px,'+v.y+'px) scale('+z+')'; film.style.setProperty('--z',z); place()}
+    function at(p){return [v.x+p[0]/100*v.W*v.z, v.y+p[1]/100*v.W*2/3*v.z]}
+    // the note sits next to the thing it talks about, above or below it, inside the frame
+    function place(){var h=nums(step.dataset.hot), pin=step.dataset.pin, p=at(pin?nums(pin):h.length>1?h:[50,50]), gap=(h[3]&&!pin?h[3]/200*v.W*2/3*v.z:0)+16,
+        w=note.offsetWidth, nh=note.offsetHeight, off=p[0]<6||p[0]>v.W-6||p[1]<6||p[1]>v.H-6, side=step.dataset.side, up=side?side==='up':p[1]>v.H*.5, x=Math.min(v.W-w-10,Math.max(10,p[0]-w/2)), y=up?p[1]-gap-nh:p[1]+gap;
+      if(off){x=10; y=v.H} y=Math.min(v.H-nh-10,Math.max(10,y)); note.classList.toggle('up',up); note.classList.toggle('dock',off);
+      note.style.transform='translate('+Math.round(x)+'px,'+Math.round(y)+'px)'; note.style.setProperty('--ax',Math.min(w-22,Math.max(22,p[0]-x))+'px');
+      if(h[3]){var min=4400/(v.z*v.W); hot.style.width=Math.max(h[2],min)+'%'; hot.style.height=Math.max(h[3],min*1.5)+'%'}}
+    function show(name){if(shot===name) return; shot=name; var old=img, n=old.cloneNode(); n.className='shot-real demo-in'; n.removeAttribute('fetchpriority'); set(n,name); film.insertBefore(n,hot); img=n;
+      var on=function(){n.classList.add('on'); setTimeout(function(){old.remove()},450)}; n.decode?n.decode().then(on,on):on()}
+    function go(id,focus){var li=$('#demo-'+id), flow=id.split('-')[0], h=nums(li.dataset.hot), k=steps.filter(function(s){return s.id.indexOf('demo-'+flow+'-')===0}), on=false;
+      halt(); if(step) step.classList.remove('on'); step=li; li.classList.add('on'); show(li.dataset.shot); img.alt=$('.demo-alt',li).textContent;
+      $('b',note).textContent=$('b',li).textContent; $('span',note).textContent=$('p',li).textContent; live.textContent=$('b',li).textContent+' \u2013 '+$('p',li).textContent;
+      note.classList.remove('in'); void note.offsetWidth; note.classList.add('in');
+      chaps.forEach(function(c){var me=c.dataset.flow===flow; if(me){on=true; c.setAttribute('aria-current','true')} else c.removeAttribute('aria-current'); $('i',c).style.setProperty('--p',me?(k.indexOf(li)+1)/k.length:on?0:1)});
+      hot.hidden=!h[3]; if(h[3]){hot.style.left=h[0]+'%'; hot.style.top=h[1]+'%'; hot.setAttribute('aria-label',$('.demo-do',li).textContent)}
+      hot.classList.remove('tap'); frame(playing?0:h[3]?1:0); if(seen) ahead();
+      if(focus) (hot.hidden?chaps.filter(function(c){return c.dataset.flow===flow})[0]:hot).focus({preventScroll:true});
+      run()}
+    // one step of the story: look, move in, point, press
+    function press(fast){var p=at(nums(step.dataset.hot)), to=step.dataset.to; if(!ptr.style.transform){ptr.style.transitionDuration='0s'; ptr.style.transform='translate('+v.W*.62+'px,'+(v.H+20)+'px)'; void ptr.offsetWidth} ptr.style.transitionDuration=fast?'.35s':''; ptr.classList.add('on'); ptr.style.transform='translate('+p[0]+'px,'+p[1]+'px)';
+      later(function(){hot.classList.add('tap'); ptr.classList.add('down'); later(function(){ptr.classList.remove('down'); go(to)},260)},fast?380:900)}
+    function run(){if(!playing||!seen||held||document.hidden) return; var d=step.dataset;
+      later(function(){frame(1); if(d.auto) later(function(){go(d.auto)},3800); else if(d.to) later(press,1400); else later(function(){go(after())},3400)},2300)}
+    function next(){var d=step.dataset; halt(); if(d.auto) go(d.auto); else if(d.to){if(motion){frame(1); press(true)} else go(d.to)} else go(after())}
+    function play(on){playing=on; pause.classList.toggle('off',!on); $$('span',pause).forEach(function(s,i){s.hidden=i===0?!on:on}); halt(); if(on) run(); else if(step.dataset.to) frame(1)}
+    $('#win').addEventListener('click',function(e){if(e.target===hot){halt(); hot.classList.add('tap'); go(step.dataset.to,e.detail?0:1)} else next()});
+    chaps.forEach(function(c){var id=c.dataset.flow+'-1'; c.addEventListener('click',function(){go(id)}); c.addEventListener('pointerenter',function(){warm(id)})});
+    pause.addEventListener('click',function(){play(!playing)});
+    // keyboard users are never surprised: while focus is inside, the story waits for them
+    box.addEventListener('focusin',function(e){if(e.target.matches(':focus-visible')&&!held){held=true; halt(); if(step.dataset.to) frame(1)}});
+    box.addEventListener('focusout',function(e){if(held&&!box.contains(e.relatedTarget)){held=false; run()}});
+    document.addEventListener('visibilitychange',function(){halt(); run()});
+    addEventListener('resize',function(){if(step) frame(v.n||0)});
+    shot=steps[0].dataset.shot; go(steps[0].id.slice(5));
+    if('IntersectionObserver' in window) new IntersectionObserver(function(e){var now=e[0].isIntersecting; if(now===seen) return; seen=now; halt(); if(now){ahead(); run()}},{threshold:.75}).observe($('#win')); else {seen=true; ahead()}
+  })();
 
   // final orbit
   (function(){var o=$('#orbit'), tpl=$('#chips'); if(!o||!tpl) return; var ns='http://www.w3.org/2000/svg', svg=document.createElementNS(ns,'svg'); svg.setAttribute('viewBox','0 0 100 100'); svg.setAttribute('preserveAspectRatio','none'); o.appendChild(svg);
