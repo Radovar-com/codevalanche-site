@@ -373,3 +373,27 @@
 .cvx .nt-limits .nt-shot{padding-bottom:22px}
 .cvx .nt-limits .nt-shot .shot-real{border-radius:10px;border-bottom:1px solid rgba(255,255,255,.12)}
 .cvx .fg.fg-shot:has(img[src*="app-team"]){max-width:320px}
+
+/* Hero demo: tabs above the real app window, one clickable spot per capture. Without JS only the capture shows. */
+.cvx .demo-tabs,.cvx .demo-steps,.cvx .demo-hot{display:none}
+.cvx .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.js .cvx .demo-tabs{display:flex;justify-content:center;gap:6px;margin:44px auto 0;max-width:100%;padding:4px;position:relative;z-index:1}
+.js .cvx .demo-tabs:has(button:only-child){display:none}
+.js .cvx .demo:has(.demo-tabs button:only-child) .winwrap{margin-top:52px}
+.cvx .demo-tabs button{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line-2);background:rgba(255,255,255,.03);color:var(--soft);font-size:15px;font-weight:500;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
+.cvx .demo-tabs button:hover{color:var(--ink);border-color:rgba(255,255,255,.22)}
+.cvx .demo-tabs button[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#0a0b0c}
+.js .cvx .demo .winwrap{margin-top:18px}
+.cvx .demo .winwrap::before{pointer-events:none}
+.cvx .demo .win{position:relative}
+.cvx .demo .shot-real.swap{animation:demo-fade .15s ease-out}
+@keyframes demo-fade{from{opacity:.35}}
+.js .cvx .demo-hot:not([hidden]){display:block;position:absolute;transform:translate(-50%,-50%);border:0;padding:0;background:none;border-radius:12px;cursor:pointer}
+.cvx .demo-hot::after{content:"";position:absolute;inset:-3px;border-radius:14px;border:2px solid var(--mint);box-shadow:0 0 0 0 rgba(110,231,208,.5);animation:demo-ring 1.8s ease-out infinite}
+@keyframes demo-ring{to{box-shadow:0 0 0 14px rgba(110,231,208,0)}}
+.js .cvx .demo-steps{display:block;list-style:none;margin:16px auto 0;padding:0;max-width:1060px}
+.cvx .demo-steps li:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 14px;min-height:44px}
+.cvx .demo-steps p{margin:0 6px 0 0;color:var(--soft);font-size:15px;text-align:center}
+@media (max-width:720px){.js .cvx .demo-tabs{flex-wrap:wrap;margin-top:36px}.cvx .demo-tabs button{padding:0 14px;font-size:14px}}
+@media (pointer:coarse){.cvx .demo-hot{min-width:44px;min-height:44px}}
+@media (prefers-reduced-motion:reduce){.cvx .demo .shot-real.swap,.cvx .demo-hot::after{animation:none}}
