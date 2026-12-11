@@ -1,5 +1,5 @@
-// The app demo in the homepage hero: it plays itself, every click in the window moves it on, the button to press is
-// always on screen, and it works by mouse, touch and keyboard at desktop and phone width.
+// The app window in the homepage hero is a mock built in the page, filled with sample projects. This drives it the way a
+// visitor would, at desktop and phone width: projects, tasks, sending, stopping, approvals, questions, menus, panes, boards.
 // Run after `npm run build`: node scripts/home-demo-browser-test.mjs
 import { chromium } from 'playwright';
 import { createServer } from 'node:http';
@@ -21,148 +21,214 @@ await new Promise(resolve => server.once('listening', resolve));
 const origin = `http://127.0.0.1:${server.address().port}`;
 const browser = await chromium.launch({ headless: true });
 let checks = 0;
+const ok = (value, message) => { assert.ok(value, message); checks += 1; };
+const same = (a, b, message) => { assert.equal(a, b, message); checks += 1; };
 
-async function open(width, options = {}) {
+async function open(width, options = {}, pathname = '/') {
   const context = await browser.newContext({ viewport: { width, height: width > 900 ? 800 : 844 }, hasTouch: width < 900, isMobile: width < 900, ...options });
   await context.addCookies([{ name: 'codevalanche_consent', value: 'declined', url: origin }]);
   const page = await context.newPage();
-  const errors = [], shots = [];
+  const errors = [];
   await page.route('https://**/*', route => route.abort());
   page.on('pageerror', error => errors.push(error.message));
   page.on('console', message => { if (message.type() === 'error' && !/ERR_FAILED|Failed to load resource|delivered via a <meta> element/.test(message.text())) errors.push(message.text()); });
-  page.on('request', request => { const name = /\/assets\/shots\/(demo-[a-z]+-\d)/.exec(request.url()); if (name) shots.push(name[1]); });
-  await page.goto(origin, { waitUntil: 'load' });
-  return { context, page, errors, shots };
+  await page.goto(origin + pathname, { waitUntil: 'load' });
+  await page.evaluate(() => scrollTo(0, document.querySelector('#cvm').getBoundingClientRect().top + scrollY - 76));
+  return { context, page, errors };
 }
-const current = page => page.evaluate(() => document.querySelector('#demo-steps li.on')?.id.slice(5));
-const waitFor = (page, id, timeout = 4000) => page.waitForFunction(step => document.querySelector('#demo-steps li.on')?.id === `demo-${step}`, id, { timeout });
-const toView = page => page.evaluate(() => scrollTo(0, document.querySelector('#demo').getBoundingClientRect().top + scrollY - 70));
-const pause = page => page.locator('#demo-pause').click();
-async function shown(page, id, label) {
-  await waitFor(page, id);
-  await page.waitForFunction(shot => { const img = document.querySelector('#demo-film img:last-of-type'); return img.currentSrc.includes(shot) && img.complete && img.naturalWidth > 0; }, `demo-${id}`);
-  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, `${label}: no sideways scroll`);
-  assert.match(await page.locator('#demo-live').textContent(), new RegExp(escape(await page.locator(`#demo-${id} b`).textContent())), `${label}: step announced`);
-  checks++;
-}
-const escape = text => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-// The spot to press is a real button with a name, at least 44px on touch, and fully inside the picture and the screen.
-async function pressable(page, id, label, touch) {
-  const hot = page.locator('#demo-hot');
-  await page.waitForTimeout(1250); // the camera has arrived
-  assert.equal(await hot.getAttribute('aria-label'), await page.locator(`#demo-${id} .demo-do`).textContent(), `${label}: the spot is named after the app button`);
-  const box = await hot.boundingBox(), frame = await page.locator('#demo-cam').boundingBox(), view = page.viewportSize();
-  assert.ok(box.x >= frame.x - 1 && box.y >= frame.y - 1 && box.x + box.width <= frame.x + frame.width + 8 && box.y + box.height <= frame.y + frame.height + 8, `${label}: the spot is inside the picture ${JSON.stringify(box)} ${JSON.stringify(frame)}`);
-  assert.ok(box.y >= 0 && box.y + box.height <= view.height, `${label}: the spot is on screen without scrolling further`);
-  if (touch) assert.ok(box.width >= 43.5 && box.height >= 43.5, `${label}: touch target is ${box.width}x${box.height}`);
+const state = (page, id) => page.evaluate(conv => document.querySelector(`.cvm-conv[data-conv="${conv}"]`).dataset.s, id);
+const until = (page, id, s, timeout = 25000) => page.waitForFunction(([conv, want]) => document.querySelector(`.cvm-conv[data-conv="${conv}"]`).dataset.s === want, [id, s], { timeout });
+const shown = (page, selector) => page.evaluate(sel => { const el = document.querySelector(sel); return !!el && el.offsetParent !== null && getComputedStyle(el).visibility !== 'hidden'; }, selector);
+const tap = (page, selector) => page.locator(selector).first().click();
+const phone = width => width < 900;
+async function openTask(page, width, id) {
+  if (phone(width) && !(await shown(page, `.cvm-side:not([hidden]) .cvm-task[data-open="${id}"]`))) await tap(page, '#cvm-burger');
+  if (phone(width)) await page.waitForTimeout(260);
+  await tap(page, `.cvm-side:not([hidden]) .cvm-task[data-open="${id}"]`);
 }
 
 for (const width of [1280, 390]) {
-  const touch = width < 900;
-  // Loading the page asks for one demo capture, and nothing moves while the demo is off screen.
-  let { context, page, errors, shots } = await open(width);
-  const flows = await page.evaluate(() => [...document.querySelectorAll('#demo .demo-chap')].map(chip => {
-    const steps = []; let id = `${chip.dataset.flow}-1`;
-    while (id) { steps.push(id); id = document.querySelector(`#demo-${id}`)?.dataset.to; }
-    return [chip.dataset.flow, steps];
-  }));
-  assert.equal(flows.length, 4, 'the demo has four chapters');
-  const [firstFlow, firstSteps] = flows[0];
-  await page.waitForTimeout(3200);
-  assert.deepEqual([...new Set(shots)], [`demo-${firstFlow}-1`], `${width}: one demo capture on load`);
-  await shown(page, `${firstFlow}-1`, `${width} load`);
+  const { context, page, errors } = await open(width);
+  const at = `${width}px`;
 
-  // The whole window fits on the screen, so nothing to press can sit below the edge.
-  await toView(page);
-  const win = await page.locator('#win').boundingBox();
-  assert.ok(win.y >= 0 && win.y + win.height <= page.viewportSize().height, `${width}: the window fits the screen (${Math.round(win.y)}..${Math.round(win.y + win.height)})`);
+  // the window is full from the first look: three projects, a Coordinator and seven tasks, a conversation on screen
+  same(await page.locator('#cvm .cvm-tab').count(), 3, `${at}: three project tabs`);
+  same(await page.locator('#cvm .cvm-side:not([hidden]) .cvm-task').count(), 8, `${at}: Coordinator and seven tasks in the first project`);
+  ok((await page.locator('#cvm .cvm-conv:not([hidden])').innerText()).length > 300, `${at}: the first conversation is full`);
+  const thin = await page.evaluate(() => [...document.querySelectorAll('#cvm .cvm-conv')].filter(c => [...c.children].filter(n => !n.hidden && !n.matches('.cvm-live,.cvm-stopped,i')).length < 1).map(c => c.dataset.conv));
+  same(thin.join(), '', `${at}: no conversation starts empty`);
+  ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${at}: the page does not scroll sideways`);
+  if (!phone(width)) {
+    const ys = await page.evaluate(() => [...document.querySelectorAll('#cvm .cvm-rrail button')].map(b => b.getBoundingClientRect().top));
+    ok(ys.length === 6 && ys.every((y, i) => !i || Math.abs(y - ys[i - 1] - 38) <= 2), `${at}: the six pane buttons sit 38 px apart, as in the app`);
+  }
 
-  // On screen it plays itself: the pointer presses the real button and the next screen comes.
-  await waitFor(page, firstSteps[1], 9000);
-  assert.equal(await page.locator(`.demo-chap[data-flow="${firstFlow}"]`).getAttribute('aria-current'), 'true');
-  checks++;
-
-  // Pause holds it; Play lets it go on.
-  await pause(page);
-  assert.equal(await page.locator('#demo-pause span:not([hidden])').textContent(), 'Play the demo');
-  const held = await current(page);
-  await page.waitForTimeout(6500);
-  assert.equal(await current(page), held, `${width}: paused, the story waits`);
-  await pause(page);
-  assert.equal(await page.locator('#demo-pause span:not([hidden])').textContent(), 'Pause the demo');
-  await page.waitForFunction(step => document.querySelector('#demo-steps li.on')?.id !== `demo-${step}`, held, { timeout: 9000 });
-  await pause(page);
-  checks++;
-
-  // Every chapter, by pressing the real button on each screen.
-  const height = await page.evaluate(() => document.documentElement.scrollHeight);
-  for (const [flow, steps] of flows) {
-    await page.locator(`.demo-chap[data-flow="${flow}"]`).click();
-    for (let index = 0; index < steps.length; index++) {
-      const id = steps[index], label = `${width} ${id}`;
-      await shown(page, id, label);
-      assert.equal(await page.evaluate(() => document.documentElement.scrollHeight), height, `${label}: the page does not jump`);
-      if (touch) assert.equal(await page.locator(`#demo-${id} b`).isVisible(), true, `${label}: the caption shows under the picture`);
-      else assert.equal(await page.locator('#demo-note b').textContent(), await page.locator(`#demo-${id} b`).textContent(), `${label}: the note shows the step`);
-      if (index < steps.length - 1) { await pressable(page, id, label, touch); await page.locator('#demo-hot').click(); }
-      else assert.equal(await page.locator('#demo-hot').isHidden(), true, `${label}: the last screen has nothing to press`);
+  // every task of every project opens a filled conversation
+  for (const proj of ['trail', 'lumen', 'meridian']) {
+    await tap(page, `#cvm .cvm-tab[data-proj="${proj}"]`);
+    same(await page.locator(`#cvm .cvm-tab[data-proj="${proj}"]`).getAttribute('aria-pressed'), 'true', `${at}: ${proj} tab is selected`);
+    const ids = await page.evaluate(() => [...document.querySelectorAll('#cvm .cvm-side:not([hidden]) .cvm-task')].map(t => t.dataset.open));
+    ok(ids.length >= 7, `${at}: ${proj} lists its tasks`);
+    for (const id of ids) {
+      await openTask(page, width, id);
+      const text = await page.locator('#cvm-col .cvm-conv:not([hidden])').innerText();
+      same(await page.locator('#cvm-col .cvm-conv:not([hidden])').getAttribute('data-conv'), id, `${at}: ${id} is on screen`);
+      ok(text.trim().length > 120, `${at}: ${id} shows content at once`);
     }
   }
+  await tap(page, '#cvm .cvm-tab[data-proj="trail"]');
 
-  // A click anywhere else in the window also moves on: the pointer presses the button for you.
-  await page.locator(`.demo-chap[data-flow="${firstFlow}"]`).click();
-  await shown(page, firstSteps[0], `${width} anywhere`);
-  await page.locator('#demo-cam').click({ position: { x: 30, y: 30 } });
-  await shown(page, firstSteps[1], `${width} anywhere, next`);
-  // The agent can be left to finish instead of being stopped.
-  await page.locator('.demo-chap[data-flow="chat"]').click();
-  await page.locator('#demo-hot').click();
-  await shown(page, 'chat-2', `${width} working`);
-  await page.locator('#demo-cam').click({ position: { x: 30, y: 30 } });
-  await shown(page, 'chat-4', `${width} finished`);
-  // From a last screen a click opens the next chapter.
-  await page.locator('#demo-cam').click({ position: { x: 30, y: 30 } });
-  await shown(page, `${flows[2][0]}-1`, `${width} next chapter`);
+  // an approval: Allow once lets the agent finish, and the Coordinator that waited for it wraps up
+  await openTask(page, width, 't-banner');
+  same(await state(page, 't-banner'), 'ok', `${at}: the banner task waits for an approval`);
+  ok(await shown(page, '.cvm-conv[data-conv="t-banner"] .cvm-approve'), `${at}: the approval card is on screen`);
+  await tap(page, '.cvm-conv[data-conv="t-banner"] [data-allow="once"]');
+  same(await state(page, 't-banner'), 'run', `${at}: the agent runs after Allow once`);
+  await until(page, 't-banner', 'ver', 40000); checks += 1;
+  await until(page, 't-coord', 'ver', 40000); checks += 1;
+  same(await page.locator('.cvm-side .cvm-task[data-open="t-coord"] .cb samp').textContent(), '3/3', `${at}: the Coordinator card counts three verified agents`);
 
-  // Keyboard only: Enter on a chapter, Tab to the spot, Enter through the screens; the story waits while focus is inside.
-  await page.reload({ waitUntil: 'load' });
-  await toView(page);
-  const [lastFlow, lastSteps] = flows[flows.length - 1];
-  await page.locator(`.demo-chap[data-flow="${lastFlow}"]`).focus();
-  await page.keyboard.press('Enter');
-  await shown(page, lastSteps[0], `${width} keyboard`);
-  await page.waitForTimeout(6000);
-  assert.equal(await current(page), lastSteps[0], `${width}: with keyboard focus inside, nothing moves by itself`);
-  await page.keyboard.press('Tab');
-  for (let index = 1; index < lastSteps.length; index++) {
-    assert.equal(await page.evaluate(() => document.activeElement.id), 'demo-hot', `${width}: focus is on the spot`);
-    await page.keyboard.press('Enter');
-    await shown(page, lastSteps[index], `${width} keyboard ${lastSteps[index]}`);
+  // a question: one tap answers it and the agent goes on
+  await openTask(page, width, 't-es');
+  same(await state(page, 't-es'), 'ask', `${at}: the translation task asks a question`);
+  await tap(page, '.cvm-conv[data-conv="t-es"] [data-answer]');
+  await until(page, 't-es', 'done'); checks += 1;
+
+  // Send with the prepared follow-up, then Stop and continue
+  await openTask(page, width, 't-chart');
+  ok((await page.inputValue('#cvm-in')).length > 5, `${at}: a follow-up is ready in the composer`);
+  same(await page.locator('#cvm-send').getAttribute('data-mode'), 'send', `${at}: the round button sends`);
+  await tap(page, '#cvm-send');
+  same(await state(page, 't-chart'), 'run', `${at}: the agent works after Send`);
+  await page.waitForFunction(() => document.querySelector('#cvm-send').dataset.mode === 'stop'); checks += 1;
+  await tap(page, '#cvm-send');
+  same(await state(page, 't-chart'), 'stop', `${at}: Stop stops the agent`);
+  ok(await shown(page, '.cvm-conv[data-conv="t-chart"] .cvm-stopped'), `${at}: the conversation says it was stopped`);
+  await page.locator('#cvm-in').press('Enter');
+  same(await state(page, 't-chart'), 'run', `${at}: Enter continues the work`);
+  await until(page, 't-chart', 'done'); checks += 1;
+
+  // a message of the visitor's own gets an honest answer
+  await page.fill('#cvm-in', 'Add a dark theme');
+  await page.locator('#cvm-in').press('Enter');
+  await page.waitForSelector('.cvm-conv[data-conv="t-chart"] .cvm-p.note'); checks += 1;
+  ok((await page.locator('.cvm-conv[data-conv="t-chart"] .cvm-user').last().innerText()).includes('Add a dark theme'), `${at}: the visitor's message is in the conversation`);
+
+  // model and permission menus
+  await tap(page, '#cvm-model');
+  ok(await shown(page, '#cvm-models'), `${at}: the model menu opens`);
+  await page.fill('#cvm-q', 'gpt');
+  same(await page.locator('#cvm-models [data-model]:not([hidden])').count(), 3, `${at}: the search keeps the three GPT models`);
+  await tap(page, '#cvm-models [data-model="GPT-6-Sol"]');
+  same(await page.locator('#cvm-model samp').innerText(), 'GPT-6-Sol', `${at}: the composer shows the chosen model`);
+  same(await page.locator('.cvm-side .cvm-task[data-open="t-chart"] .md samp').textContent(), 'GPT-6-Sol', `${at}: the task card shows the chosen model`);
+  await tap(page, '#cvm-perm');
+  ok(await shown(page, '#cvm-perms'), `${at}: the permission menu opens`);
+  await tap(page, '#cvm-perms .pg:not([hidden]) [data-perm="Full access"]');
+  same(await page.locator('#cvm-perm samp').innerText(), 'Full access', `${at}: the composer shows the chosen permission`);
+  await page.keyboard.press('Escape');
+
+  // the six panes of the right rail
+  for (const kind of ['files', 'changes', 'browser', 'terminal', 'chat', 'artifacts']) {
+    await tap(page, `#cvm .cvm-rrail [data-pane="${kind}"]`);
+    ok(await shown(page, `#cvm-aside .cvm-pn[data-kind="${kind}"][data-proj="trail"]`), `${at}: the ${kind} pane opens`);
+    ok((await page.locator(`#cvm-aside .cvm-pn[data-kind="${kind}"][data-proj="trail"]`).textContent()).trim().length > 60, `${at}: the ${kind} pane has content`);
   }
-  assert.equal(await page.evaluate(() => document.activeElement.dataset.flow), lastFlow, `${width}: at the end focus rests on the chapter`);
-  assert.deepEqual(errors, [], `${width}: no page errors`);
-  await context.close();
+  await tap(page, '#cvm .cvm-rrail [data-pane="files"]');
+  await tap(page, '#cvm-aside .cvm-pn[data-kind="files"][data-proj="trail"] [data-file="pkgfile"]');
+  ok((await page.locator('#cvm-aside .cvm-pn[data-kind="files"][data-proj="trail"] .fb:not([hidden])').innerText()).includes('trailhead'), `${at}: another file opens`);
+  await tap(page, '#cvm .cvm-rrail [data-pane="changes"]');
+  await tap(page, '#cvm-aside .cvm-pn[data-kind="changes"][data-proj="trail"] [data-commit]');
+  same(await page.locator('#cvm .cvm-rrail .bdg').innerText(), '', `${at}: Commit clears the changes badge`);
+  await tap(page, '#cvm .cvm-rrail [data-pane="chat"]');
+  await page.fill('#cvm-aside .cvm-pn[data-kind="chat"][data-proj="trail"] .cvm-sin', 'Where are the tests?');
+  await page.locator('#cvm-aside .cvm-pn[data-kind="chat"][data-proj="trail"] .cvm-sin').press('Enter');
+  await page.waitForSelector('#cvm-aside .cvm-pn[data-kind="chat"][data-proj="trail"] .cvm-p.note'); checks += 1;
+  await tap(page, '#cvm-aside-x');
+  ok(!(await shown(page, '#cvm-aside')), `${at}: the pane closes`);
 
-  // Reduced motion: nothing plays by itself, there is no pause button, and pressing still works.
-  ({ context, page, errors } = await open(width, { reducedMotion: 'reduce' }));
-  await toView(page);
-  await page.waitForTimeout(6000);
-  assert.equal(await current(page), firstSteps[0], `${width}: reduced motion does not autoplay`);
-  assert.equal(await page.locator('#demo-pause').isVisible(), false);
-  await pressable(page, firstSteps[0], `${width} reduced motion`, touch);
-  await page.locator('#demo-cam').click({ position: { x: 30, y: 30 } });
-  await shown(page, firstSteps[1], `${width} reduced motion, next`);
-  assert.deepEqual(errors, []);
-  await context.close();
+  // the Coordinator's report opens its agent's task
+  await openTask(page, width, 't-coord');
+  await tap(page, '.cvm-conv[data-conv="t-coord"] [data-agent-open="t-tiles"]');
+  if (phone(width)) same(await page.locator('#cvm-col .cvm-conv:not([hidden])').getAttribute('data-conv'), 't-tiles', `${at}: the agent's task opens`);
+  else ok(await shown(page, '#cvm-aconv .cvm-conv[data-conv="t-tiles"]'), `${at}: the agent's task opens beside the Coordinator`);
 
-  // Without JavaScript the first capture shows and none of the controls do.
-  ({ context, page } = await open(width, { javaScriptEnabled: false }));
-  assert.equal(await page.locator('#demo-film img').isVisible(), true);
-  for (const part of ['.demo-bar', '#demo-hot', '#demo-note', '#demo-steps', '.demo-hint']) assert.equal(await page.locator(part).isVisible(), false, `${width} no JS: ${part} is hidden`);
+  // boards: Projects, Tasks, Automations
+  if (phone(width)) { await tap(page, '#cvm-burger'); await page.waitForTimeout(260); await tap(page, '.cvm-side:not([hidden]) .cvm-mnav [data-board="projects"]'); }
+  else await tap(page, '#cvm .cvm-lrail [data-board="projects"]');
+  ok(await shown(page, '.cvm-board[data-board="projects"]'), `${at}: the Projects page opens`);
+  await tap(page, '.cvm-board[data-board="projects"] .ptile[data-goproj="meridian"]');
+  same(await page.locator('#cvm .cvm-tab[data-proj="meridian"]').getAttribute('aria-pressed'), 'true', `${at}: a project tile opens the project`);
+  if (phone(width)) { await tap(page, '#cvm-burger'); await page.waitForTimeout(260); await tap(page, '.cvm-side:not([hidden]) .cvm-mnav [data-board="tasks"]'); }
+  else await tap(page, '#cvm .cvm-lrail [data-board="tasks"]');
+  await tap(page, '.cvm-board[data-board="tasks"] .cvm-task[data-open="l-speed"]');
+  same(await page.locator('#cvm-col .cvm-conv:not([hidden])').getAttribute('data-conv'), 'l-speed', `${at}: a task tile opens that task in its project`);
+  if (phone(width)) { await tap(page, '#cvm-burger'); await page.waitForTimeout(260); await tap(page, '.cvm-side:not([hidden]) .cvm-mnav [data-board="auto"]'); }
+  else await tap(page, '#cvm .cvm-lrail [data-board="auto"]');
+  const sw = page.locator('.cvm-board[data-board="auto"] .sw').first();
+  const before = await sw.getAttribute('aria-checked'); await sw.click();
+  ok((await sw.getAttribute('aria-checked')) !== before, `${at}: an automation switch flips`);
+  await tap(page, '.cvm-board[data-board="auto"] [data-runnow]');
+  await page.waitForSelector('.cvm-board[data-board="auto"] .aok:not([hidden])'); checks += 1;
+  await tap(page, '#cvm .cvm-tab[data-proj="meridian"]');
+
+  // the second approval and the Coordinator's question, in another project
+  await openTask(page, width, 'm-coord');
+  await tap(page, '.cvm-conv[data-conv="m-coord"] [data-answer]');
+  await until(page, 'm-keys', 'run'); checks += 1;
+  await openTask(page, width, 'm-migr');
+  await tap(page, '.cvm-conv[data-conv="m-migr"] [data-allow="deny"]');
+  same(await state(page, 'm-migr'), 'stop', `${at}: Deny stops the task`);
+  ok(await shown(page, '.cvm-conv[data-conv="m-migr"] .cvm-denied'), `${at}: the conversation says nothing was run`);
+
+  // a control outside the demo says so; Start again restores the first look
+  if (!phone(width)) { await tap(page, '#cvm-me'); ok(await shown(page, '#cvm-acct'), `${at}: the account card opens`); await page.keyboard.press('Escape'); }
+  await tap(page, '#cvm .crow [data-na]');
+  ok(await shown(page, '#cvm-toast'), `${at}: a control outside the demo says so`);
+  await tap(page, '#demo-reset');
+  same(await state(page, 't-banner'), 'ok', `${at}: Start again restores the approval`);
+  same(await page.locator('#cvm .cvm-tab[data-proj="trail"]').getAttribute('aria-pressed'), 'true', `${at}: Start again returns to the first project`);
+  ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${at}: still no sideways scroll at the end`);
+
+  same(errors.join('\n'), '', `${at}: no errors on the page`);
   await context.close();
-  checks++;
+}
+
+// with reduced motion the window still answers
+{
+  const { context, page, errors } = await open(1280, { reducedMotion: 'reduce' });
+  await tap(page, '.cvm-side:not([hidden]) .cvm-task[data-open="t-banner"]');
+  await tap(page, '.cvm-conv[data-conv="t-banner"] [data-allow="once"]');
+  await until(page, 't-banner', 'ver', 40000); checks += 1;
+  same(errors.join('\n'), '', 'reduced motion: no errors on the page');
+  await context.close();
+}
+
+// in another language the window's own labels are translated, the chip under the message box included
+{
+  const { context, page, errors } = await open(1280, {}, '/ro/');
+  await tap(page, '.cvm-side:not([hidden]) .cvm-task[data-open="t-chart"]');
+  await tap(page, '#cvm-perm');
+  const chip = (await page.locator('#cvm-perm samp').textContent()).trim();
+  same(chip, (await page.locator('#cvm-perms [aria-checked="true"] b').textContent()).trim(), 'ro: the permission chip shows the menu label');
+  ok(chip && chip !== 'Accept edits', 'ro: the permission chip is translated');
+  same(errors.join('\n'), '', 'ro: no errors on the page');
+  await context.close();
+}
+
+// in a right-to-left language the window stays centered, keeps the app's left-to-right layout and still answers
+for (const width of [1280, 390]) {
+  const { context, page, errors } = await open(width, {}, '/ar/');
+  const box = await page.evaluate(() => { const r = document.querySelector('#cvm').getBoundingClientRect(); return { left: r.left, right: innerWidth - r.right, dir: getComputedStyle(document.querySelector('#cvm')).direction }; });
+  ok(box.left >= 0 && box.right >= 0 && Math.abs(box.left - box.right) <= 2, `ar ${width}: the window is centered (${box.left} / ${box.right})`);
+  same(box.dir, 'ltr', `ar ${width}: the window keeps the app's layout`);
+  ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `ar ${width}: no sideways scroll`);
+  await tap(page, '#cvm .cvm-tab[data-proj="lumen"]');
+  same(await page.locator('#cvm .cvm-tab[data-proj="lumen"]').getAttribute('aria-pressed'), 'true', `ar ${width}: a project tab opens`);
+  same(errors.join('\n'), '', `ar ${width}: no errors on the page`);
+  await context.close();
 }
 
 await browser.close();
 server.close();
-console.log(`home demo: ${checks} checks at 1280 and 390 px by pointer, touch and keyboard; no errors`);
+console.log(`home demo: ${checks} checks at 1280 and 390 px, in three languages (one right-to-left); no errors`);
