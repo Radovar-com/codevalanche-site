@@ -1,0 +1,312 @@
+{
+  "version": "1.1.84",
+  "date": "2026-12-14",
+  "copy": {
+    "en": {
+      "headline": "Lighter when your agents rest",
+      "summary": "Much less CPU while your agents sit idle, and Stop now leaves the chat ready for your next message. A new welcome screen helps you set up your first project, and words you type while a message is being sent no longer disappear.",
+      "sections": [
+        {
+          "title": "New features",
+          "body": "A new welcome screen helps you set up your first project and connect your AI accounts. Pi agents also accept a message sent while they are still working. Pages and boards: agents can publish pages in your project, and you can comment on them in place."
+        },
+        {
+          "title": "Improvements",
+          "body": "Much lower CPU use while agents sit idle after finishing their work. Codex loads its specialist tools only when it needs them, so each message sends less text. Stop now confirms only the turn you stopped, and the conversation stays ready for your next message. Undo is limited to the one turn you pick. Local models choose between your graphics card and processor more carefully and reuse earlier turns. If an update fails to start, the app goes back to the version you had."
+        },
+        {
+          "title": "Bug fixes",
+          "body": "Words you type while a message is being sent stay in the box instead of disappearing. Deleted conversations no longer come back after a restart. Disconnecting or replacing a connector no longer gets stuck."
+        }
+      ]
+    },
+    "ro": {
+      "headline": "Mai ușoară când agenții tăi se odihnesc",
+      "summary": "Mult mai puțin procesor cât timp agenții tăi stau degeaba, iar Oprește lasă acum chatul pregătit pentru următorul mesaj. Un ecran nou de bun venit te ajută să-ți configurezi primul proiect, iar cuvintele pe care le scrii în timp ce se trimite un mesaj nu mai dispar.",
+      "sections": [
+        {
+          "title": "Funcții noi",
+          "body": "Un ecran nou de bun venit te ajută să-ți configurezi primul proiect și să-ți conectezi conturile de AI. Agenții Pi acceptă și un mesaj trimis cât încă lucrează. Pagini și panouri: agenții pot publica pagini în proiectul tău, iar tu le poți comenta direct pe pagină."
+        },
+        {
+          "title": "Îmbunătățiri",
+          "body": "Folosire mult mai mică a procesorului cât timp agenții stau degeaba după ce și-au terminat munca. Codex își încarcă uneltele de specialitate doar când are nevoie de ele, așa că fiecare mesaj trimite mai puțin text. Oprește confirmă acum doar tura pe care ai oprit-o, iar conversația rămâne pregătită pentru următorul mesaj. Anularea se limitează la tura aleasă de tine. Modelele locale aleg mai atent între placa video și procesor și refolosesc turele anterioare. Dacă o actualizare nu reușește să pornească, aplicația revine la versiunea pe care o aveai."
+        },
+        {
+          "title": "Reparații",
+          "body": "Cuvintele pe care le scrii în timp ce se trimite un mesaj rămân în casetă, în loc să dispară. Conversațiile șterse nu mai revin după o repornire. Deconectarea sau înlocuirea unui conector nu se mai blochează."
+        }
+      ]
+    },
+    "de": {
+      "headline": "Leichter, wenn deine Agents ruhen",
+      "summary": "Deutlich weniger CPU-Last, solange deine Agents im Leerlauf sind, und Stoppen lässt den Chat jetzt bereit für deine nächste Nachricht. Ein neuer Willkommensbildschirm hilft dir, dein erstes Projekt einzurichten, und Wörter, die du tippst, während eine Nachricht gesendet wird, verschwinden nicht mehr.",
+      "sections": [
+        {
+          "title": "Neue Funktionen",
+          "body": "Ein neuer Willkommensbildschirm hilft dir, dein erstes Projekt einzurichten und deine KI-Konten zu verbinden. Pi-Agents nehmen auch eine Nachricht an, die du senden kannst, während sie noch arbeiten. Seiten und Boards: Agents können Seiten in deinem Projekt veröffentlichen, und du kannst sie direkt dort kommentieren."
+        },
+        {
+          "title": "Verbesserungen",
+          "body": "Deutlich geringere CPU-Last, wenn Agents nach getaner Arbeit im Leerlauf sind. Codex lädt seine Spezialwerkzeuge nur, wenn es sie braucht, sodass jede Nachricht weniger Text sendet. Stoppen bestätigt jetzt nur den Durchgang, den du gestoppt hast, und die Unterhaltung bleibt bereit für deine nächste Nachricht. Rückgängig machen beschränkt sich auf den einen Durchgang, den du auswählst. Lokale Modelle wählen sorgfältiger zwischen Grafikkarte und Prozessor und verwenden frühere Durchgänge wieder. Wenn ein Update nicht startet, kehrt die App zu deiner bisherigen Version zurück."
+        },
+        {
+          "title": "Fehlerbehebungen",
+          "body": "Wörter, die du tippst, während eine Nachricht gesendet wird, bleiben im Eingabefeld, statt zu verschwinden. Gelöschte Unterhaltungen kommen nach einem Neustart nicht mehr zurück. Das Trennen oder Ersetzen eines Konnektors bleibt nicht mehr hängen."
+        }
+      ]
+    },
+    "es": {
+      "headline": "Más ligera cuando tus agentes descansan",
+      "summary": "Mucho menos uso de CPU mientras tus agentes están inactivos, y Detener ahora deja el chat listo para tu siguiente mensaje. Una nueva pantalla de bienvenida te ayuda a configurar tu primer proyecto, y las palabras que escribes mientras se envía un mensaje ya no desaparecen.",
+      "sections": [
+        {
+          "title": "Novedades",
+          "body": "Una nueva pantalla de bienvenida te ayuda a configurar tu primer proyecto y a conectar tus cuentas de IA. Los agentes Pi también aceptan un mensaje enviado mientras todavía están trabajando. Páginas y tableros: los agentes pueden publicar páginas en tu proyecto y tú puedes comentarlas en el mismo lugar."
+        },
+        {
+          "title": "Mejoras",
+          "body": "Un uso de CPU mucho menor mientras los agentes están inactivos tras terminar su trabajo. Codex carga sus herramientas especializadas solo cuando las necesita, así que cada mensaje envía menos texto. Detener ahora confirma solo el turno que detuviste, y la conversación queda lista para tu siguiente mensaje. Deshacer se limita al único turno que elijas. Los modelos locales eligen con más cuidado entre tu tarjeta gráfica y el procesador, y reutilizan turnos anteriores. Si una actualización no logra iniciarse, la aplicación vuelve a la versión que tenías."
+        },
+        {
+          "title": "Correcciones",
+          "body": "Las palabras que escribes mientras se envía un mensaje se quedan en el cuadro en lugar de desaparecer. Las conversaciones eliminadas ya no vuelven tras reiniciar. Desconectar o reemplazar un conector ya no se queda atascado."
+        }
+      ]
+    },
+    "fr": {
+      "headline": "Plus léger quand vos agents se reposent",
+      "summary": "Bien moins de processeur pendant que vos agents sont inactifs, et Arrêter laisse désormais la conversation prête pour votre prochain message. Un nouvel écran d’accueil vous aide à configurer votre premier projet, et les mots que vous tapez pendant l’envoi d’un message ne disparaissent plus.",
+      "sections": [
+        {
+          "title": "Nouveautés",
+          "body": "Un nouvel écran d’accueil vous aide à configurer votre premier projet et à connecter vos comptes d’IA. Les agents Pi acceptent aussi un message envoyé pendant qu’ils travaillent encore. Pages et tableaux : les agents peuvent publier des pages dans votre projet, et vous pouvez les commenter directement dessus."
+        },
+        {
+          "title": "Améliorations",
+          "body": "Utilisation du processeur bien plus faible lorsque les agents sont inactifs après avoir terminé leur travail. Codex ne charge ses outils spécialisés que lorsqu’il en a besoin, si bien que chaque message envoie moins de texte. Arrêter ne confirme désormais que le tour que vous avez arrêté, et la conversation reste prête pour votre prochain message. Annuler se limite au seul tour que vous choisissez. Les modèles locaux choisissent plus finement entre votre carte graphique et votre processeur et réutilisent les tours précédents. Si une mise à jour ne démarre pas, l’application revient à la version que vous aviez."
+        },
+        {
+          "title": "Corrections",
+          "body": "Les mots que vous tapez pendant l’envoi d’un message restent dans la zone de saisie au lieu de disparaître. Les conversations supprimées ne reviennent plus après un redémarrage. Déconnecter ou remplacer un connecteur ne reste plus bloqué."
+        }
+      ]
+    },
+    "it": {
+      "headline": "Più leggera quando i tuoi agenti riposano",
+      "summary": "Molto meno uso della CPU mentre i tuoi agenti sono inattivi, e Ferma ora lascia la chat pronta per il tuo prossimo messaggio. Una nuova schermata di benvenuto ti aiuta a configurare il tuo primo progetto, e le parole che scrivi mentre un messaggio viene inviato non scompaiono più.",
+      "sections": [
+        {
+          "title": "Novità",
+          "body": "Una nuova schermata di benvenuto ti aiuta a configurare il tuo primo progetto e a collegare i tuoi account di IA. Gli agenti Pi accettano anche un messaggio inviato mentre stanno ancora lavorando. Pagine e bacheche: gli agenti possono pubblicare pagine nel tuo progetto e tu puoi commentarle direttamente sul posto."
+        },
+        {
+          "title": "Miglioramenti",
+          "body": "Uso della CPU molto più basso quando gli agenti restano inattivi dopo aver finito il loro lavoro. Codex carica i suoi strumenti specialistici solo quando ne ha bisogno, così ogni messaggio invia meno testo. Ferma ora conferma solo il turno che hai fermato, e la conversazione resta pronta per il tuo prossimo messaggio. Annulla si limita al solo turno che scegli. I modelli locali scelgono con più cura tra la scheda video e il processore e riutilizzano i turni precedenti. Se un aggiornamento non riesce ad avviarsi, l’app torna alla versione che avevi."
+        },
+        {
+          "title": "Correzioni",
+          "body": "Le parole che scrivi mentre un messaggio viene inviato restano nella casella invece di scomparire. Le conversazioni eliminate non tornano più dopo un riavvio. Scollegare o sostituire un connettore non si blocca più."
+        }
+      ]
+    },
+    "pt-BR": {
+      "headline": "Mais leve quando seus agentes descansam",
+      "summary": "Bem menos uso de CPU enquanto seus agentes ficam ociosos, e Parar agora deixa a conversa pronta para a sua próxima mensagem. Uma nova tela de boas-vindas ajuda você a configurar seu primeiro projeto, e as palavras que você digita enquanto uma mensagem é enviada não somem mais.",
+      "sections": [
+        {
+          "title": "Novidades",
+          "body": "Uma nova tela de boas-vindas ajuda você a configurar seu primeiro projeto e a conectar suas contas de IA. Os agentes Pi também aceitam uma mensagem enviada enquanto ainda estão trabalhando. Páginas e quadros: os agentes podem publicar páginas no seu projeto, e você pode comentá-las ali mesmo."
+        },
+        {
+          "title": "Melhorias",
+          "body": "Uso de CPU muito menor enquanto os agentes ficam ociosos depois de terminar o trabalho. O Codex carrega suas ferramentas especializadas só quando precisa delas, então cada mensagem envia menos texto. Parar agora confirma apenas o turno que você parou, e a conversa continua pronta para a sua próxima mensagem. Desfazer se limita ao único turno que você escolher. Os modelos locais escolhem com mais cuidado entre a placa de vídeo e o processador e reaproveitam turnos anteriores. Se uma atualização falhar ao iniciar, o app volta para a versão que você tinha."
+        },
+        {
+          "title": "Correções",
+          "body": "As palavras que você digita enquanto uma mensagem é enviada ficam na caixa em vez de sumir. Conversas excluídas não voltam mais depois de reiniciar. Desconectar ou substituir um conector não trava mais."
+        }
+      ]
+    },
+    "id": {
+      "headline": "Lebih ringan saat agen Anda beristirahat",
+      "summary": "Pemakaian CPU jauh lebih kecil saat agen Anda menganggur, dan Hentikan kini membuat obrolan siap untuk pesan berikutnya. Layar sambutan baru membantu Anda menyiapkan proyek pertama, dan kata-kata yang Anda ketik saat pesan sedang dikirim tidak lagi hilang.",
+      "sections": [
+        {
+          "title": "Fitur baru",
+          "body": "Layar sambutan baru membantu Anda menyiapkan proyek pertama dan menghubungkan akun AI Anda. Agen Pi juga menerima pesan yang dikirim saat mereka masih bekerja. Halaman dan papan: agen dapat menerbitkan halaman di proyek Anda, dan Anda dapat memberi komentar langsung di halaman itu."
+        },
+        {
+          "title": "Peningkatan",
+          "body": "Pemakaian CPU jauh lebih rendah saat agen menganggur setelah menyelesaikan pekerjaannya. Codex memuat alat khususnya hanya saat dibutuhkan, sehingga setiap pesan mengirim lebih sedikit teks. Hentikan kini hanya mengonfirmasi giliran yang Anda hentikan, dan percakapan tetap siap untuk pesan berikutnya. Urungkan dibatasi pada satu giliran yang Anda pilih. Model lokal memilih antara kartu grafis dan prosesor dengan lebih cermat dan memakai ulang giliran sebelumnya. Jika pembaruan gagal dimulai, aplikasi kembali ke versi yang Anda miliki."
+        },
+        {
+          "title": "Perbaikan bug",
+          "body": "Kata-kata yang Anda ketik saat pesan sedang dikirim tetap ada di kotak, tidak hilang. Percakapan yang dihapus tidak lagi muncul kembali setelah restart. Memutuskan atau mengganti konektor tidak lagi macet."
+        }
+      ]
+    },
+    "tr": {
+      "headline": "Ajanlarınız dinlenirken daha hafif",
+      "summary": "Ajanlarınız boştayken çok daha az işlemci kullanımı ve Durdur artık sohbeti bir sonraki mesajınıza hazır bırakıyor. Yeni bir karşılama ekranı ilk projenizi kurmanıza yardım eder; bir mesaj gönderilirken yazdığınız sözcükler artık kaybolmaz.",
+      "sections": [
+        {
+          "title": "Yeni özellikler",
+          "body": "Yeni bir karşılama ekranı ilk projenizi kurmanıza ve yapay zekâ hesaplarınızı bağlamanıza yardım eder. Pi ajanları, hâlâ çalışırken gönderilen bir mesajı da kabul eder. Sayfalar ve panolar: ajanlar projenizde sayfa yayımlayabilir, siz de bu sayfalara yerinde yorum yapabilirsiniz."
+        },
+        {
+          "title": "İyileştirmeler",
+          "body": "Ajanlar işlerini bitirdikten sonra boştayken çok daha düşük işlemci kullanımı. Codex uzman araçlarını yalnızca ihtiyaç duyduğunda yükler, böylece her mesaj daha az metin gönderir. Durdur artık yalnızca durdurduğunuz turu onaylar ve konuşma bir sonraki mesajınıza hazır kalır. Geri alma, seçtiğiniz tek turla sınırlıdır. Yerel modeller ekran kartı ile işlemci arasında daha dikkatli seçim yapar ve önceki turları yeniden kullanır. Bir güncelleme başlatılamazsa uygulama sahip olduğunuz sürüme geri döner."
+        },
+        {
+          "title": "Hata düzeltmeleri",
+          "body": "Bir mesaj gönderilirken yazdığınız sözcükler kaybolmak yerine kutuda kalır. Silinen konuşmalar yeniden başlatmadan sonra geri gelmez. Bir bağlayıcının bağlantısını kesmek veya değiştirmek artık takılıp kalmaz."
+        }
+      ]
+    },
+    "ru": {
+      "headline": "Легче, когда ваши агенты отдыхают",
+      "summary": "Намного меньше нагрузки на процессор, пока ваши агенты простаивают, а Остановить теперь оставляет чат готовым к следующему сообщению. Новый приветственный экран поможет настроить первый проект, а слова, которые вы набираете во время отправки сообщения, больше не пропадают.",
+      "sections": [
+        {
+          "title": "Новые возможности",
+          "body": "Новый приветственный экран помогает настроить первый проект и подключить ваши ИИ-аккаунты. Агенты Pi также принимают сообщение, отправленное, пока они ещё работают. Страницы и доски: агенты могут публиковать страницы в вашем проекте, а вы можете комментировать их прямо на месте."
+        },
+        {
+          "title": "Улучшения",
+          "body": "Нагрузка на процессор заметно ниже, пока агенты простаивают после завершения работы. Codex загружает свои специализированные инструменты только когда они нужны, поэтому каждое сообщение отправляет меньше текста. Остановить теперь подтверждает только тот ход, который вы остановили, и разговор остаётся готовым к следующему сообщению. Отмена ограничена одним выбранным вами ходом. Локальные модели аккуратнее выбирают между видеокартой и процессором и повторно используют предыдущие ходы. Если обновление не удаётся запустить, приложение возвращается к вашей прежней версии."
+        },
+        {
+          "title": "Исправления",
+          "body": "Слова, которые вы набираете во время отправки сообщения, остаются в поле, а не пропадают. Удалённые разговоры больше не возвращаются после перезапуска. Отключение или замена коннектора больше не зависает."
+        }
+      ]
+    },
+    "ar": {
+      "headline": "أخف عندما يرتاح وكلاؤك",
+      "summary": "استهلاك أقل بكثير للمعالج أثناء خمول وكلائك، وزر «إيقاف» يترك الآن المحادثة جاهزة لرسالتك التالية. تساعدك شاشة ترحيب جديدة على إعداد مشروعك الأول، ولم تعد الكلمات التي تكتبها أثناء إرسال رسالة تختفي.",
+      "sections": [
+        {
+          "title": "ميزات جديدة",
+          "body": "تساعدك شاشة ترحيب جديدة على إعداد مشروعك الأول وربط حساباتك في الذكاء الاصطناعي. ويقبل وكلاء Pi أيضًا رسالة تُرسل أثناء عملهم. الصفحات واللوحات: يمكن للوكلاء نشر صفحات في مشروعك، ويمكنك التعليق عليها في مكانها."
+        },
+        {
+          "title": "تحسينات",
+          "body": "استهلاك أقل بكثير للمعالج عندما يخمل الوكلاء بعد إنهاء عملهم. يحمّل Codex أدواته المتخصصة فقط عند الحاجة إليها، فتُرسل كل رسالة نصًا أقل. يؤكد «إيقاف» الآن الدور الذي أوقفته فقط، وتبقى المحادثة جاهزة لرسالتك التالية. يقتصر «تراجع» على الدور الواحد الذي تختاره. تختار النماذج المحلية بعناية أكبر بين بطاقة الرسوميات والمعالج وتعيد استخدام الأدوار السابقة. إذا تعذّر بدء تحديث، يعود التطبيق إلى الإصدار الذي كان لديك."
+        },
+        {
+          "title": "إصلاحات الأخطاء",
+          "body": "تبقى الكلمات التي تكتبها أثناء إرسال رسالة في الحقل بدل أن تختفي. لم تعد المحادثات المحذوفة تعود بعد إعادة التشغيل. لم يعد فصل موصّل أو استبداله يتعطل."
+        }
+      ]
+    },
+    "hi": {
+      "headline": "जब आपके एजेंट आराम करें, तब ज़्यादा हल्का",
+      "summary": "जब आपके एजेंट खाली बैठे हों तब सीपीयू का उपयोग काफ़ी कम, और अब बंद करें चैट को आपके अगले संदेश के लिए तैयार छोड़ता है। एक नई स्वागत स्क्रीन आपका पहला प्रोजेक्ट सेट करने में मदद करती है, और संदेश भेजे जाते समय आप जो शब्द टाइप करते हैं वे अब ग़ायब नहीं होते।",
+      "sections": [
+        {
+          "title": "नई सुविधाएँ",
+          "body": "एक नई स्वागत स्क्रीन आपका पहला प्रोजेक्ट सेट करने और अपने एआई खाते जोड़ने में मदद करती है। Pi एजेंट काम करते समय भेजा गया संदेश भी स्वीकार करते हैं। पेज और बोर्ड: एजेंट आपके प्रोजेक्ट में पेज प्रकाशित कर सकते हैं, और आप उन पर वहीं टिप्पणी कर सकते हैं।"
+        },
+        {
+          "title": "सुधार",
+          "body": "काम पूरा करने के बाद एजेंट के खाली बैठने पर सीपीयू का उपयोग काफ़ी कम। Codex अपने विशेषज्ञ टूल तभी लोड करता है जब उसे उनकी ज़रूरत होती है, इसलिए हर संदेश में कम टेक्स्ट जाता है। बंद करें अब केवल उसी टर्न की पुष्टि करता है जिसे आपने रोका, और बातचीत आपके अगले संदेश के लिए तैयार रहती है। पूर्ववत करना आपके चुने हुए एक ही टर्न तक सीमित है। लोकल मॉडल ग्राफ़िक्स कार्ड और प्रोसेसर के बीच अधिक सावधानी से चुनते हैं और पिछले टर्न दोबारा इस्तेमाल करते हैं। अगर कोई अपडेट शुरू नहीं हो पाता, तो ऐप आपके पास पहले से मौजूद संस्करण पर लौट जाता है।"
+        },
+        {
+          "title": "बग फ़िक्स",
+          "body": "संदेश भेजे जाते समय आप जो शब्द टाइप करते हैं वे ग़ायब होने के बजाय बॉक्स में बने रहते हैं। हटाई गई बातचीतें अब रीस्टार्ट के बाद वापस नहीं आतीं। कनेक्टर को डिस्कनेक्ट या बदलना अब अटकता नहीं।"
+        }
+      ]
+    },
+    "ja": {
+      "headline": "エージェントが休んでいるときは、もっと軽く",
+      "summary": "エージェントがアイドル状態のときの CPU 使用量が大幅に減り、停止するとチャットが次のメッセージを送れる状態のまま残ります。新しいウェルカム画面で最初のプロジェクトを設定でき、メッセージの送信中に入力した文字も消えなくなりました。",
+      "sections": [
+        {
+          "title": "新機能",
+          "body": "新しいウェルカム画面で、最初のプロジェクトの設定と AI アカウントの接続ができます。Pi エージェントは、作業中に送ったメッセージも受け付けます。ページとボード: エージェントがプロジェクト内にページを公開でき、あなたはそのページ上でそのままコメントできます。"
+        },
+        {
+          "title": "改善",
+          "body": "作業を終えたエージェントがアイドル状態のときの CPU 使用量が大幅に減りました。Codex は専門ツールを必要なときだけ読み込むため、メッセージごとに送るテキストが少なくなります。停止は、止めたターンだけを確認するようになり、会話は次のメッセージを送れる状態のままです。元に戻すは、選んだ 1 ターンに限定されます。ローカルモデルは、グラフィックスカードとプロセッサのどちらを使うかをより慎重に選び、以前のターンを再利用します。アップデートの起動に失敗した場合、アプリはそれまでのバージョンに戻ります。"
+        },
+        {
+          "title": "不具合の修正",
+          "body": "メッセージの送信中に入力した文字は、消えずに入力欄に残ります。削除した会話は、再起動後に戻らなくなりました。コネクターの接続解除や置き換えで止まらなくなりました。"
+        }
+      ]
+    },
+    "ko": {
+      "headline": "에이전트가 쉬는 동안 더 가볍게",
+      "summary": "에이전트가 유휴 상태일 때 CPU 사용량이 크게 줄었고, 이제 중지하면 채팅이 다음 메시지를 받을 준비가 된 상태로 남습니다. 새 시작 화면이 첫 프로젝트 설정을 도와주고, 메시지를 보내는 동안 입력한 글자도 더는 사라지지 않습니다.",
+      "sections": [
+        {
+          "title": "새로운 기능",
+          "body": "새 시작 화면이 첫 프로젝트를 설정하고 AI 계정을 연결하도록 도와줍니다. Pi 에이전트는 작업 중에 보낸 메시지도 받습니다. 페이지와 보드: 에이전트가 프로젝트에 페이지를 게시할 수 있고, 그 자리에서 바로 댓글을 달 수 있습니다."
+        },
+        {
+          "title": "개선 사항",
+          "body": "에이전트가 작업을 마치고 유휴 상태일 때 CPU 사용량이 크게 줄었습니다. Codex는 전문 도구를 필요할 때만 불러오므로 메시지마다 보내는 텍스트가 줄어듭니다. 중지는 이제 중지한 턴만 확인하며, 대화는 다음 메시지를 받을 준비가 된 상태로 유지됩니다. 실행 취소는 선택한 한 턴으로 제한됩니다. 로컬 모델은 그래픽 카드와 프로세서 중 무엇을 쓸지 더 신중하게 고르고 이전 턴을 재사용합니다. 업데이트가 시작되지 못하면 앱이 기존에 쓰던 버전으로 돌아갑니다."
+        },
+        {
+          "title": "버그 수정",
+          "body": "메시지를 보내는 동안 입력한 글자가 사라지지 않고 입력창에 그대로 남습니다. 삭제한 대화가 재시작 후 다시 나타나지 않습니다. 커넥터 연결을 해제하거나 교체할 때 더는 멈추지 않습니다."
+        }
+      ]
+    },
+    "vi": {
+      "headline": "Nhẹ hơn khi các tác nhân của bạn nghỉ",
+      "summary": "Dùng CPU ít hơn nhiều khi các tác nhân của bạn ở trạng thái rảnh, và Dừng giờ đây để cuộc trò chuyện sẵn sàng cho tin nhắn tiếp theo. Màn hình chào mừng mới giúp bạn thiết lập dự án đầu tiên, và những từ bạn gõ trong lúc tin nhắn đang được gửi không còn biến mất.",
+      "sections": [
+        {
+          "title": "Tính năng mới",
+          "body": "Màn hình chào mừng mới giúp bạn thiết lập dự án đầu tiên và kết nối các tài khoản AI. Các tác nhân Pi cũng nhận tin nhắn được gửi khi chúng vẫn đang làm việc. Trang và bảng: các tác nhân có thể đăng trang trong dự án của bạn, và bạn có thể bình luận ngay trên trang đó."
+        },
+        {
+          "title": "Cải tiến",
+          "body": "Mức dùng CPU thấp hơn nhiều khi các tác nhân rảnh sau khi làm xong việc. Codex chỉ tải các công cụ chuyên biệt khi cần, nên mỗi tin nhắn gửi đi ít văn bản hơn. Dừng giờ chỉ xác nhận lượt bạn đã dừng, và cuộc trò chuyện vẫn sẵn sàng cho tin nhắn tiếp theo. Hoàn tác chỉ giới hạn ở đúng một lượt bạn chọn. Các mô hình cục bộ chọn giữa card đồ họa và bộ xử lý cẩn thận hơn và dùng lại các lượt trước. Nếu bản cập nhật không khởi động được, ứng dụng quay về phiên bản bạn đang dùng."
+        },
+        {
+          "title": "Sửa lỗi",
+          "body": "Những từ bạn gõ trong lúc tin nhắn đang được gửi vẫn ở trong ô nhập thay vì biến mất. Các cuộc trò chuyện đã xóa không còn quay lại sau khi khởi động lại. Ngắt kết nối hoặc thay thế một trình kết nối không còn bị treo."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "headline": "代理休息时更轻盈",
+      "summary": "代理闲置时占用的 CPU 大幅减少，停止后聊天也会保持就绪，可以直接发送下一条消息。全新的欢迎界面帮你设置第一个项目，消息发送过程中你输入的文字也不会再消失。",
+      "sections": [
+        {
+          "title": "新功能",
+          "body": "全新的欢迎界面帮你设置第一个项目并连接你的 AI 账户。Pi 代理在工作时也能接收你发送的消息。页面和看板：代理可以在你的项目中发布页面，你可以直接在页面上评论。"
+        },
+        {
+          "title": "改进",
+          "body": "代理完成工作后处于闲置状态时，CPU 占用大幅降低。Codex 只在需要时才加载专业工具，因此每条消息发送的文字更少。现在停止只确认你停止的那一轮，对话会保持就绪，可以直接发送下一条消息。撤销仅限于你选择的那一轮。本地模型会更谨慎地在显卡和处理器之间做选择，并复用之前的轮次。如果更新无法启动，应用会回到你原来的版本。"
+        },
+        {
+          "title": "问题修复",
+          "body": "消息发送过程中你输入的文字会留在输入框里，不再消失。已删除的对话重启后不会再回来。断开或替换连接器时不再卡住。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "headline": "代理休息時更輕盈",
+      "summary": "代理閒置時佔用的 CPU 大幅減少，停止後聊天也會保持就緒，可以直接傳送下一則訊息。全新的歡迎畫面協助你設定第一個專案，訊息傳送過程中你輸入的文字也不會再消失。",
+      "sections": [
+        {
+          "title": "新功能",
+          "body": "全新的歡迎畫面協助你設定第一個專案並連接你的 AI 帳戶。Pi 代理在工作時也能接收你傳送的訊息。頁面與看板：代理可以在你的專案中發佈頁面，你可以直接在頁面上留言。"
+        },
+        {
+          "title": "改進",
+          "body": "代理完成工作後處於閒置狀態時，CPU 使用量大幅降低。Codex 只在需要時才載入專業工具，因此每則訊息傳送的文字更少。現在停止只確認你停止的那一輪，對話會保持就緒，可以直接傳送下一則訊息。復原僅限於你選擇的那一輪。本機模型會更謹慎地在顯示卡與處理器之間做選擇，並重複利用先前的輪次。如果更新無法啟動，應用程式會回到你原本的版本。"
+        },
+        {
+          "title": "問題修復",
+          "body": "訊息傳送過程中你輸入的文字會留在輸入框裡，不再消失。已刪除的對話重新啟動後不會再回來。中斷或取代連接器時不再卡住。"
+        }
+      ]
+    }
+  }
+}
