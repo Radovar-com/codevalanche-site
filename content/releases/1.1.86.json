@@ -1,0 +1,244 @@
+{
+  "version": "1.1.86",
+  "date": "2026-12-17",
+  "copy": {
+    "en": {
+      "headline": "Codevalanche on Linux",
+      "summary": "Codevalanche now runs on Linux too. Install it on Ubuntu or Debian from one .deb package and work with Claude Code and Codex on your projects.",
+      "sections": [
+        {
+          "title": "New features",
+          "body": "Codevalanche for Linux: a .deb package for Ubuntu 24.04 or newer and Debian 12 or newer, on 64-bit (x86_64) PCs. Install it with one command, sudo apt install, and apt adds anything the app needs. Your projects, the Coordinator, Claude Code and Codex work the same way as on Windows. The API keys you save stay in your system keyring, such as GNOME Keyring, and are never written to disk as plain text."
+        },
+        {
+          "title": "Good to know on Linux",
+          "body": "The Linux app does not update itself yet: when a new version comes out, install the newest .deb from the download page. Local models, voice input, the built-in terminal and computer use are not available on Linux yet. Windows keeps every feature, and updates itself as before."
+        }
+      ]
+    },
+    "ro": {
+      "headline": "Codevalanche pe Linux",
+      "summary": "Codevalanche merge acum și pe Linux. Instalează-l pe Ubuntu sau Debian dintr-un singur pachet .deb și lucrează cu Claude Code și Codex în proiectele tale.",
+      "sections": [
+        {
+          "title": "Funcții noi",
+          "body": "Codevalanche pentru Linux: un pachet .deb pentru Ubuntu 24.04 sau mai nou și Debian 12 sau mai nou, pe calculatoare pe 64 de biți (x86_64). Îl instalezi cu o singură comandă, sudo apt install, iar apt adaugă tot ce îi lipsește aplicației. Proiectele, Coordonatorul, Claude Code și Codex funcționează la fel ca pe Windows. Cheile API pe care le salvezi rămân în seiful de chei al sistemului, de exemplu GNOME Keyring, și nu sunt scrise niciodată pe disc ca text simplu."
+        },
+        {
+          "title": "Bine de știut pe Linux",
+          "body": "Aplicația pentru Linux nu se actualizează încă singură: când apare o versiune nouă, instalează cel mai nou .deb de pe pagina de descărcare. Modelele locale, dictarea, terminalul integrat și controlul computerului nu sunt încă disponibile pe Linux. Pe Windows ai în continuare toate funcțiile, iar aplicația se actualizează singură, ca până acum."
+        }
+      ]
+    },
+    "de": {
+      "headline": "Codevalanche unter Linux",
+      "summary": "Codevalanche läuft jetzt auch unter Linux. Installiere es unter Ubuntu oder Debian aus einem einzigen .deb-Paket und arbeite mit Claude Code und Codex an deinen Projekten.",
+      "sections": [
+        {
+          "title": "Neue Funktionen",
+          "body": "Codevalanche für Linux: ein .deb-Paket für Ubuntu 24.04 oder neuer und Debian 12 oder neuer, auf 64-Bit-PCs (x86_64). Du installierst es mit einem einzigen Befehl, sudo apt install, und apt ergänzt alles, was die App braucht. Deine Projekte, der Koordinator, Claude Code und Codex funktionieren wie unter Windows. Gespeicherte API-Schlüssel bleiben im Schlüsselbund deines Systems, etwa GNOME Keyring, und werden nie als Klartext auf die Festplatte geschrieben."
+        },
+        {
+          "title": "Gut zu wissen unter Linux",
+          "body": "Die Linux-App aktualisiert sich noch nicht selbst: Wenn eine neue Version erscheint, installiere das neueste .deb von der Download-Seite. Lokale Modelle, Spracheingabe, das eingebaute Terminal und die Computersteuerung gibt es unter Linux noch nicht. Unter Windows bleiben alle Funktionen erhalten, und die App aktualisiert sich wie bisher selbst."
+        }
+      ]
+    },
+    "es": {
+      "headline": "Codevalanche en Linux",
+      "summary": "Codevalanche ya funciona también en Linux. Instálalo en Ubuntu o Debian desde un solo paquete .deb y trabaja con Claude Code y Codex en tus proyectos.",
+      "sections": [
+        {
+          "title": "Novedades",
+          "body": "Codevalanche para Linux: un paquete .deb para Ubuntu 24.04 o posterior y Debian 12 o posterior, en equipos de 64 bits (x86_64). Se instala con un solo comando, sudo apt install, y apt añade todo lo que la app necesita. Tus proyectos, el Coordinador, Claude Code y Codex funcionan igual que en Windows. Las claves de API que guardas se quedan en el llavero del sistema, como GNOME Keyring, y nunca se escriben en el disco como texto sin cifrar."
+        },
+        {
+          "title": "Conviene saber en Linux",
+          "body": "La app para Linux todavía no se actualiza sola: cuando salga una versión nueva, instala el .deb más reciente desde la página de descarga. Los modelos locales, el dictado, el terminal integrado y el control del equipo aún no están disponibles en Linux. En Windows siguen todas las funciones, y la app se actualiza sola como siempre."
+        }
+      ]
+    },
+    "fr": {
+      "headline": "Codevalanche sur Linux",
+      "summary": "Codevalanche fonctionne désormais aussi sur Linux. Installez-le sur Ubuntu ou Debian à partir d’un seul paquet .deb et travaillez avec Claude Code et Codex sur vos projets.",
+      "sections": [
+        {
+          "title": "Nouveautés",
+          "body": "Codevalanche pour Linux : un paquet .deb pour Ubuntu 24.04 ou plus récent et Debian 12 ou plus récent, sur PC 64 bits (x86_64). Il s’installe en une seule commande, sudo apt install, et apt ajoute tout ce dont l’application a besoin. Vos projets, le Coordinateur, Claude Code et Codex fonctionnent comme sur Windows. Les clés d’API que vous enregistrez restent dans le trousseau du système, comme GNOME Keyring, et ne sont jamais écrites sur le disque en clair."
+        },
+        {
+          "title": "Bon à savoir sur Linux",
+          "body": "L’application Linux ne se met pas encore à jour toute seule : quand une nouvelle version sort, installez le .deb le plus récent depuis la page de téléchargement. Les modèles locaux, la dictée, le terminal intégré et le contrôle de l’ordinateur ne sont pas encore disponibles sur Linux. Sur Windows, toutes les fonctions restent là, et l’application se met à jour toute seule comme avant."
+        }
+      ]
+    },
+    "it": {
+      "headline": "Codevalanche su Linux",
+      "summary": "Codevalanche ora funziona anche su Linux. Installalo su Ubuntu o Debian da un unico pacchetto .deb e lavora con Claude Code e Codex sui tuoi progetti.",
+      "sections": [
+        {
+          "title": "Novità",
+          "body": "Codevalanche per Linux: un pacchetto .deb per Ubuntu 24.04 o successivo e Debian 12 o successivo, su PC a 64 bit (x86_64). Si installa con un solo comando, sudo apt install, e apt aggiunge tutto ciò che serve all’app. I tuoi progetti, il Coordinatore, Claude Code e Codex funzionano come su Windows. Le chiavi API che salvi restano nel portachiavi del sistema, come GNOME Keyring, e non vengono mai scritte su disco in chiaro."
+        },
+        {
+          "title": "Da sapere su Linux",
+          "body": "L’app per Linux non si aggiorna ancora da sola: quando esce una nuova versione, installa il .deb più recente dalla pagina di download. Modelli locali, dettatura, terminale integrato e controllo del computer non sono ancora disponibili su Linux. Su Windows restano tutte le funzioni, e l’app si aggiorna da sola come prima."
+        }
+      ]
+    },
+    "pt-BR": {
+      "headline": "Codevalanche no Linux",
+      "summary": "O Codevalanche agora também roda no Linux. Instale no Ubuntu ou no Debian a partir de um único pacote .deb e trabalhe com Claude Code e Codex nos seus projetos.",
+      "sections": [
+        {
+          "title": "Novidades",
+          "body": "Codevalanche para Linux: um pacote .deb para Ubuntu 24.04 ou mais recente e Debian 12 ou mais recente, em PCs de 64 bits (x86_64). A instalação é um único comando, sudo apt install, e o apt adiciona tudo de que o app precisa. Seus projetos, o Coordenador, o Claude Code e o Codex funcionam como no Windows. As chaves de API que você salva ficam no chaveiro do sistema, como o GNOME Keyring, e nunca são gravadas no disco como texto simples."
+        },
+        {
+          "title": "Bom saber no Linux",
+          "body": "O app para Linux ainda não se atualiza sozinho: quando sair uma versão nova, instale o .deb mais recente pela página de download. Modelos locais, ditado, terminal integrado e controle do computador ainda não estão disponíveis no Linux. No Windows, todos os recursos continuam, e o app se atualiza sozinho como antes."
+        }
+      ]
+    },
+    "id": {
+      "headline": "Codevalanche di Linux",
+      "summary": "Codevalanche kini juga berjalan di Linux. Pasang di Ubuntu atau Debian dari satu paket .deb dan kerjakan proyek Anda dengan Claude Code dan Codex.",
+      "sections": [
+        {
+          "title": "Fitur baru",
+          "body": "Codevalanche untuk Linux: paket .deb untuk Ubuntu 24.04 atau lebih baru dan Debian 12 atau lebih baru, di PC 64-bit (x86_64). Pasang dengan satu perintah, sudo apt install, dan apt menambahkan semua yang dibutuhkan aplikasi. Proyek Anda, Koordinator, Claude Code, dan Codex bekerja sama seperti di Windows. Kunci API yang Anda simpan tetap berada di keyring sistem, misalnya GNOME Keyring, dan tidak pernah ditulis ke disk sebagai teks biasa."
+        },
+        {
+          "title": "Perlu diketahui di Linux",
+          "body": "Aplikasi Linux belum memperbarui dirinya sendiri: saat versi baru keluar, pasang .deb terbaru dari halaman unduhan. Model lokal, dikte suara, terminal bawaan, dan kendali komputer belum tersedia di Linux. Di Windows semua fitur tetap ada, dan aplikasi tetap memperbarui dirinya sendiri seperti sebelumnya."
+        }
+      ]
+    },
+    "tr": {
+      "headline": "Codevalanche artık Linux'ta",
+      "summary": "Codevalanche artık Linux'ta da çalışıyor. Ubuntu veya Debian'a tek bir .deb paketiyle kurun, projelerinizde Claude Code ve Codex ile çalışın.",
+      "sections": [
+        {
+          "title": "Yeni özellikler",
+          "body": "Linux için Codevalanche: 64 bit (x86_64) bilgisayarlarda Ubuntu 24.04 veya üzeri ve Debian 12 veya üzeri için bir .deb paketi. Tek bir komutla, sudo apt install ile kurulur; uygulamanın ihtiyaç duyduğu her şeyi apt ekler. Projeleriniz, Koordinatör, Claude Code ve Codex Windows'taki gibi çalışır. Kaydettiğiniz API anahtarları GNOME Keyring gibi sistem anahtarlığında kalır ve diske asla düz metin olarak yazılmaz."
+        },
+        {
+          "title": "Linux'ta bilmeniz gerekenler",
+          "body": "Linux uygulaması henüz kendini güncellemiyor: yeni bir sürüm çıktığında indirme sayfasından en yeni .deb'i kurun. Yerel modeller, sesle yazma, yerleşik terminal ve bilgisayar kontrolü Linux'ta henüz yok. Windows'ta tüm özellikler duruyor ve uygulama eskisi gibi kendini güncelliyor."
+        }
+      ]
+    },
+    "ru": {
+      "headline": "Codevalanche на Linux",
+      "summary": "Codevalanche теперь работает и на Linux. Установите его на Ubuntu или Debian из одного пакета .deb и работайте над своими проектами с Claude Code и Codex.",
+      "sections": [
+        {
+          "title": "Новые возможности",
+          "body": "Codevalanche для Linux: пакет .deb для Ubuntu 24.04 и новее и Debian 12 и новее, на 64-битных компьютерах (x86_64). Устанавливается одной командой, sudo apt install, а apt добавит всё, что нужно приложению. Ваши проекты, Координатор, Claude Code и Codex работают так же, как в Windows. Сохранённые API-ключи остаются в системной связке ключей, например GNOME Keyring, и никогда не записываются на диск открытым текстом."
+        },
+        {
+          "title": "Полезно знать о Linux",
+          "body": "Приложение для Linux пока не обновляется само: когда выйдет новая версия, установите самый новый .deb со страницы загрузки. Локальные модели, голосовой ввод, встроенный терминал и управление компьютером на Linux пока недоступны. В Windows остаются все функции, и приложение по-прежнему обновляется само."
+        }
+      ]
+    },
+    "ar": {
+      "headline": "Codevalanche على Linux",
+      "summary": "يعمل Codevalanche الآن على Linux أيضًا. ثبّته على Ubuntu أو Debian من حزمة ‎.deb واحدة واعمل على مشاريعك مع Claude Code وCodex.",
+      "sections": [
+        {
+          "title": "ميزات جديدة",
+          "body": "Codevalanche لنظام Linux: حزمة ‎.deb لـ Ubuntu 24.04 أو أحدث وDebian 12 أو أحدث، على أجهزة 64 بت (x86_64). تثبّتها بأمر واحد، sudo apt install، ويضيف apt كل ما يحتاجه التطبيق. تعمل مشاريعك والمنسّق وClaude Code وCodex كما على Windows. تبقى مفاتيح API التي تحفظها في سلسلة مفاتيح النظام، مثل GNOME Keyring، ولا تُكتب على القرص نصًا عاديًا أبدًا."
+        },
+        {
+          "title": "من المفيد معرفته على Linux",
+          "body": "لا يحدّث تطبيق Linux نفسه بعد: عند صدور إصدار جديد، ثبّت أحدث حزمة ‎.deb من صفحة التنزيل. النماذج المحلية والإملاء الصوتي والطرفية المدمجة والتحكم في الكمبيوتر غير متاحة على Linux بعد. على Windows تبقى كل الميزات، ويواصل التطبيق تحديث نفسه كما كان."
+        }
+      ]
+    },
+    "hi": {
+      "headline": "Linux पर Codevalanche",
+      "summary": "Codevalanche अब Linux पर भी चलता है। इसे Ubuntu या Debian पर एक ही .deb पैकेज से इंस्टॉल करें और अपने प्रोजेक्ट पर Claude Code और Codex के साथ काम करें।",
+      "sections": [
+        {
+          "title": "नई सुविधाएँ",
+          "body": "Linux के लिए Codevalanche: 64-बिट (x86_64) कंप्यूटर पर Ubuntu 24.04 या नए और Debian 12 या नए के लिए एक .deb पैकेज। इसे एक ही कमांड, sudo apt install, से इंस्टॉल करें, और ऐप को जो कुछ चाहिए वह apt जोड़ देता है। आपके प्रोजेक्ट, Coordinator, Claude Code और Codex वैसे ही काम करते हैं जैसे Windows पर। आपकी सहेजी गई API कुंजियाँ सिस्टम के कीरिंग, जैसे GNOME Keyring, में रहती हैं और कभी भी डिस्क पर सादे टेक्स्ट में नहीं लिखी जातीं।"
+        },
+        {
+          "title": "Linux पर जानने लायक बातें",
+          "body": "Linux ऐप अभी खुद अपडेट नहीं होता: नया वर्शन आने पर डाउनलोड पेज से सबसे नया .deb इंस्टॉल करें। लोकल मॉडल, बोलकर लिखना, बिल्ट-इन टर्मिनल और कंप्यूटर कंट्रोल अभी Linux पर उपलब्ध नहीं हैं। Windows पर सभी सुविधाएँ बनी रहती हैं, और ऐप पहले की तरह खुद अपडेट होता है।"
+        }
+      ]
+    },
+    "ja": {
+      "headline": "Linux 版 Codevalanche",
+      "summary": "Codevalanche が Linux でも動くようになりました。Ubuntu や Debian に .deb パッケージ 1 つでインストールして、Claude Code や Codex とプロジェクトを進められます。",
+      "sections": [
+        {
+          "title": "新機能",
+          "body": "Linux 版 Codevalanche：64 ビット（x86_64）PC 上の Ubuntu 24.04 以降と Debian 12 以降向けの .deb パッケージです。sudo apt install のコマンド 1 つでインストールでき、アプリに必要なものは apt が追加します。プロジェクト、コーディネーター、Claude Code、Codex は Windows と同じように動きます。保存した API キーは GNOME Keyring などのシステムのキーリングに保管され、平文でディスクに書き込まれることはありません。"
+        },
+        {
+          "title": "Linux で知っておきたいこと",
+          "body": "Linux 版はまだ自動更新されません。新しいバージョンが出たら、ダウンロードページから最新の .deb をインストールしてください。ローカルモデル、音声入力、内蔵ターミナル、コンピューター操作は Linux ではまだ使えません。Windows ではこれまでどおりすべての機能が使え、アプリも自動で更新されます。"
+        }
+      ]
+    },
+    "ko": {
+      "headline": "Linux용 Codevalanche",
+      "summary": "이제 Codevalanche가 Linux에서도 실행됩니다. Ubuntu나 Debian에 .deb 패키지 하나로 설치하고 Claude Code, Codex와 함께 프로젝트를 진행하세요.",
+      "sections": [
+        {
+          "title": "새 기능",
+          "body": "Linux용 Codevalanche: 64비트(x86_64) PC의 Ubuntu 24.04 이상과 Debian 12 이상을 위한 .deb 패키지입니다. sudo apt install 명령 하나로 설치되며, 앱에 필요한 것은 apt가 추가합니다. 프로젝트, 코디네이터, Claude Code, Codex는 Windows에서와 똑같이 작동합니다. 저장한 API 키는 GNOME Keyring 같은 시스템 키링에 보관되며, 평문으로 디스크에 기록되지 않습니다."
+        },
+        {
+          "title": "Linux에서 알아 두세요",
+          "body": "Linux 앱은 아직 스스로 업데이트되지 않습니다. 새 버전이 나오면 다운로드 페이지에서 최신 .deb를 설치하세요. 로컬 모델, 음성 입력, 내장 터미널, 컴퓨터 제어는 아직 Linux에서 쓸 수 없습니다. Windows에서는 모든 기능이 그대로이며 앱도 이전처럼 스스로 업데이트됩니다."
+        }
+      ]
+    },
+    "vi": {
+      "headline": "Codevalanche trên Linux",
+      "summary": "Codevalanche giờ đã chạy cả trên Linux. Cài trên Ubuntu hoặc Debian từ một gói .deb duy nhất và làm việc cùng Claude Code và Codex trong dự án của bạn.",
+      "sections": [
+        {
+          "title": "Tính năng mới",
+          "body": "Codevalanche cho Linux: một gói .deb cho Ubuntu 24.04 trở lên và Debian 12 trở lên, trên máy 64 bit (x86_64). Cài bằng một lệnh, sudo apt install, và apt sẽ thêm mọi thứ ứng dụng cần. Dự án, Điều phối viên, Claude Code và Codex hoạt động giống như trên Windows. Khóa API bạn lưu nằm trong kho khóa của hệ thống, như GNOME Keyring, và không bao giờ được ghi ra đĩa dưới dạng văn bản thường."
+        },
+        {
+          "title": "Cần biết trên Linux",
+          "body": "Ứng dụng Linux chưa tự cập nhật: khi có phiên bản mới, hãy cài gói .deb mới nhất từ trang tải xuống. Mô hình cục bộ, nhập bằng giọng nói, terminal tích hợp và điều khiển máy tính chưa có trên Linux. Trên Windows vẫn có đủ mọi tính năng, và ứng dụng vẫn tự cập nhật như trước."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "headline": "Codevalanche 登陆 Linux",
+      "summary": "Codevalanche 现在也能在 Linux 上运行。在 Ubuntu 或 Debian 上用一个 .deb 安装包即可安装，用 Claude Code 和 Codex 推进你的项目。",
+      "sections": [
+        {
+          "title": "新功能",
+          "body": "Linux 版 Codevalanche：适用于 64 位（x86_64）电脑上 Ubuntu 24.04 及更高版本和 Debian 12 及更高版本的 .deb 安装包。一条命令 sudo apt install 即可安装，应用所需的其他组件由 apt 自动补齐。你的项目、协调者、Claude Code 和 Codex 的用法与 Windows 上相同。你保存的 API 密钥存放在系统密钥环（如 GNOME Keyring）中，绝不会以明文写入磁盘。"
+        },
+        {
+          "title": "Linux 上需要了解的",
+          "body": "Linux 版暂时还不能自动更新：有新版本时，请从下载页安装最新的 .deb。本地模型、语音输入、内置终端和电脑操控在 Linux 上暂不可用。Windows 版保留全部功能，并照常自动更新。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "headline": "Codevalanche 登上 Linux",
+      "summary": "Codevalanche 現在也能在 Linux 上執行。在 Ubuntu 或 Debian 上用一個 .deb 安裝包即可安裝，用 Claude Code 和 Codex 推進你的專案。",
+      "sections": [
+        {
+          "title": "新功能",
+          "body": "Linux 版 Codevalanche：適用於 64 位元（x86_64）電腦上 Ubuntu 24.04 及更新版本與 Debian 12 及更新版本的 .deb 安裝包。一行指令 sudo apt install 即可安裝，應用程式所需的其他元件由 apt 自動補齊。你的專案、協調者、Claude Code 和 Codex 的用法與 Windows 上相同。你儲存的 API 金鑰存放在系統鑰匙圈（如 GNOME Keyring）中，絕不會以明文寫入磁碟。"
+        },
+        {
+          "title": "Linux 上需要知道的",
+          "body": "Linux 版暫時還不能自動更新：有新版本時，請從下載頁安裝最新的 .deb。本機模型、語音輸入、內建終端機和電腦操控在 Linux 上暫不提供。Windows 版保留全部功能，並照常自動更新。"
+        }
+      ]
+    }
+  }
+}

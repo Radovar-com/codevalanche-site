@@ -18,7 +18,7 @@ import { changelogTranslations, loadReleases, renderChangelog } from "./changelo
 import { DOCS_PAGES, allDocsPages, docsPagesFor, docsSearchIndex, localizeDocsLinks, pointLanguagesAtDocsPage, renderDocsPage, checkLinks as checkDocsLinks } from "./docs-render.mjs"
 import { checkLocale as checkDocsTranslation } from "./docs-i18n.mjs"
 import { hubIsCurrent } from "./docs-hub.mjs"
-import { describeRelease, downloadTranslations, fillDownload, publicDownloadCount, redirectPage, selectDownloadVariant, windowsDownload } from "./download-page.mjs"
+import { describeRelease, downloadTranslations, fillDownload, publicDownloadCount, linuxDownload, redirectPage, selectDownloadVariant, windowsDownload } from "./download-page.mjs"
 await buildAnalytics()
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..")
@@ -33,6 +33,7 @@ await cp(source, destination, { recursive: true, errorOnExist: false })
 // A local preview may point at another manifest; a publishable build never sets this.
 const downloadManifest = JSON.parse(await readFile(process.env.CODEVALANCHE_DOWNLOAD_PREVIEW_MANIFEST || path.join(root, "supabase/functions/_shared/download-manifest.json"), "utf8"))
 const windowsInstaller = windowsDownload(downloadManifest)
+const linuxPackage = linuxDownload(downloadManifest)
 const publicConfig = await readFile(path.join(destination, "config.js"), "utf8")
 await writeFile(path.join(destination, "config.js"), publicConfig.replace(/window\.CODEVALANCHE_RELEASE_MANIFEST = [^\r\n]+/, () => `window.CODEVALANCHE_RELEASE_MANIFEST = ${JSON.stringify(downloadManifest)}`))
 await build({entryPoints:[path.join(source,"downloads.js")],outfile:path.join(destination,"downloads.js"),bundle:true,format:"iife",target:["es2022"],minify:true})
@@ -61,18 +62,18 @@ await writeFile(changelogOutput, renderChangelog(await readFile(changelogOutput,
 const downloadPageSettings = JSON.parse(await readFile(path.join(root, "content/download-page.json"), "utf8"))
 const publicCount = windowsInstaller && process.env.CODEVALANCHE_PUBLIC_DOWNLOAD_COUNT === "1"
   ? await publicDownloadCount(downloadManifest, { token: process.env.GITHUB_TOKEN ?? "" }) : null
-const downloadFill = { releases, count: publicCount, minimum: downloadPageSettings.publicCountMinimum }
+const downloadFill = { releases, count: publicCount, minimum: downloadPageSettings.publicCountMinimum, linux: linuxPackage }
 // The homepage follows the same manifest, so it never says "in preparation" after a release.
 for (const page of ["index.html", "download/index.html", DOWNLOAD_STARTED_PAGE.file]) {
   const output = path.join(destination, page)
   await writeFile(output, fillDownload(selectDownloadVariant(await readFile(output, "utf8"), windowsInstaller), windowsInstaller, downloadFill))
 }
 const homepage = path.join(destination, "index.html")
-await writeFile(homepage, describeRelease(await readFile(homepage, "utf8"), windowsInstaller))
-if (windowsInstaller) {
-  const redirect = path.join(destination, windowsInstaller.path, "index.html")
+await writeFile(homepage, describeRelease(await readFile(homepage, "utf8"), windowsInstaller, linuxPackage))
+for (const published of [windowsInstaller, linuxPackage]) if (published) {
+  const redirect = path.join(destination, published.path, "index.html")
   await mkdir(path.dirname(redirect), { recursive: true })
-  await writeFile(redirect, redirectPage(windowsInstaller))
+  await writeFile(redirect, redirectPage(published))
 }
 
 const homeHtml = await readFile(path.join(destination, "index.html"), "utf8")
