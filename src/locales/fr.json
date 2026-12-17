@@ -491,7 +491,6 @@
   "Keep work and personal accounts separate.": "Séparez comptes professionnels et personnels.",
   "Key": "Clé",
   "Keyboard shortcuts": "Raccourcis clavier",
-  "Keys in your keyring": "Clés dans votre trousseau",
   "Kimi Code": "Kimi Code",
   "Know what stays local. Know what you connect.": "Sachez ce qui reste local. Sachez ce que vous connectez.",
   "Known limits": "Limites connues",
@@ -601,7 +600,6 @@
   "One filter shows every project with a question or an approval for you.": "Un filtre affiche chaque projet qui a une question ou une approbation pour vous.",
   "One home.": "Un seul espace.",
   "One-click setup": "Installation en un clic",
-  "One-command install": "Installation en une commande",
   "Only a qualified public release can provide a download here.": "Seule une version publique validée peut proposer un téléchargement ici.",
   "Only allowlisted campaign parameters (source, medium, campaign, content and term) and the normalized external referrer domain may be used after consent. Unsafe values are rejected. Missing or same-origin referrers remain unknown. We send coarse device, operating-system and browser families, viewport buckets and locale, never the raw user agent, exact screen size or a country inferred by an external lookup. Raw URLs, queries, fragments, advertising click IDs, form values, email addresses, prompts, source code, project paths and credentials are excluded.": "Après consentement, seuls les paramètres de campagne autorisés (source, support, campagne, contenu et terme) ainsi que le domaine normalisé du référent externe peuvent être utilisés. Les valeurs non sûres sont rejetées. Les référents absents ou de même origine restent inconnus. Nous transmettons des catégories générales d’appareils, de systèmes d’exploitation et de navigateurs, des plages de tailles de fenêtre d’affichage et la langue, jamais l’agent utilisateur brut, la taille exacte de l’écran ni un pays déduit par une recherche externe. Les URL brutes, paramètres de requête, fragments, identifiants de clic publicitaire, valeurs de formulaire, adresses e-mail, prompts, code source, chemins de projet et identifiants de connexion sont exclus.",
   "Only ask for actions detected as potentially unsafe": "Ne demande que pour les actions détectées comme potentiellement dangereuses",
@@ -1116,7 +1114,6 @@
   "Your preference is saved.": "Votre préférence est enregistrée.",
   "Your project, the selected provider and the active tools each have a role. Check those boundaries before you start a task.": "Votre projet, le fournisseur sélectionné et les outils actifs ont chacun un rôle. Vérifiez ces limites avant de commencer une tâche.",
   "Your project, where it already is": "Votre projet, là où il se trouve déjà",
-  "Your projects, the Coordinator, Claude Code and Codex now work on Ubuntu and Debian too, from one .deb package.": "Vos projets, le Coordinateur, Claude Code et Codex fonctionnent désormais aussi sur Ubuntu et Debian, à partir d’un seul paquet .deb.",
   "Your provider accounts": "Vos comptes fournisseurs",
   "Your provider’s subscription, usage charges and limits still apply. Codevalanche does not combine provider quotas.": "L’abonnement, les frais d’utilisation et les limites de votre fournisseur restent applicables. Codevalanche ne regroupe pas les quotas des fournisseurs.",
   "Your remote limit is reached. Stop and revoke remain available.": "Votre limite distante est atteinte. Les options Arrêter et Révoquer restent disponibles.",
@@ -1137,5 +1134,8 @@
   "한국어": "한국어",
   "日本語": "日本語",
   "简体中文": "简体中文",
-  "繁體中文": "繁體中文"
+  "繁體中文": "繁體中文",
+  "60,000 lines lighter": "60 000 lignes en moins",
+  "Codevalanche now runs on Linux, starting with Ubuntu. On Windows, chat, Stop and computer use are more dependable.": "Codevalanche fonctionne désormais sur Linux, à commencer par Ubuntu. Sur Windows, le chat, Arrêter et le contrôle de l’ordinateur sont plus fiables.",
+  "Steadier chat and Stop": "Chat et Arrêter plus stables"
 }

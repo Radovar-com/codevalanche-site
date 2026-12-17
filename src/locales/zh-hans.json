@@ -491,7 +491,6 @@
   "Keep work and personal accounts separate.": "将工作账户与个人账户分开。",
   "Key": "密钥",
   "Keyboard shortcuts": "键盘快捷键",
-  "Keys in your keyring": "密钥存于密钥环",
   "Kimi Code": "Kimi Code",
   "Know what stays local. Know what you connect.": "了解哪些内容保留在本地，哪些服务建立了连接。",
   "Known limits": "已知限制",
@@ -601,7 +600,6 @@
   "One filter shows every project with a question or an approval for you.": "一个筛选器就能显示所有有问题或批准等你处理的项目。",
   "One home.": "一个工作中心。",
   "One-click setup": "一键设置",
-  "One-command install": "一条命令安装",
   "Only a qualified public release can provide a download here.": "此处仅能提供符合发布要求的公开版本下载。",
   "Only allowlisted campaign parameters (source, medium, campaign, content and term) and the normalized external referrer domain may be used after consent. Unsafe values are rejected. Missing or same-origin referrers remain unknown. We send coarse device, operating-system and browser families, viewport buckets and locale, never the raw user agent, exact screen size or a country inferred by an external lookup. Raw URLs, queries, fragments, advertising click IDs, form values, email addresses, prompts, source code, project paths and credentials are excluded.": "获得同意后，仅可使用允许列表中的营销活动参数（source、medium、campaign、content和term）以及经过规范化处理的外部引荐域名。不安全的值会被拒绝。缺失或同源的引荐来源仍视为未知。我们只发送设备、操作系统和浏览器的大致类别、视口尺寸区间和语言区域；绝不发送原始User-Agent、精确屏幕尺寸或通过外部查询推断的国家/地区。原始URL、查询参数、片段、广告点击ID、表单值、电子邮件地址、提示词、源代码、项目路径和凭据均不包含在内。",
   "Only ask for actions detected as potentially unsafe": "仅在检测到可能不安全的操作时询问",
@@ -1116,7 +1114,6 @@
   "Your preference is saved.": "你的偏好已保存。",
   "Your project, the selected provider and the active tools each have a role. Check those boundaries before you start a task.": "您的项目、所选提供商和当前工具各有作用。开始任务前，请检查这些边界。",
   "Your project, where it already is": "你的项目，就在它原来的位置",
-  "Your projects, the Coordinator, Claude Code and Codex now work on Ubuntu and Debian too, from one .deb package.": "你的项目、协调者、Claude Code 和 Codex 现在也能在 Ubuntu 和 Debian 上运行，只需一个 .deb 安装包。",
   "Your provider accounts": "您的提供商账户",
   "Your provider’s subscription, usage charges and limits still apply. Codevalanche does not combine provider quotas.": "提供商的订阅、使用费用和限额仍然适用。Codevalanche 不会合并提供商配额。",
   "Your remote limit is reached. Stop and revoke remain available.": "已达到远程上限。“停止”和“撤销”仍可使用。",
@@ -1137,5 +1134,8 @@
   "한국어": "한국어",
   "日本語": "日本語",
   "简体中文": "简体中文",
-  "繁體中文": "繁體中文"
+  "繁體中文": "繁體中文",
+  "60,000 lines lighter": "精简 60,000 行",
+  "Codevalanche now runs on Linux, starting with Ubuntu. On Windows, chat, Stop and computer use are more dependable.": "Codevalanche 现在可以在 Linux 上运行，首先支持 Ubuntu。在 Windows 上，聊天、停止和操控电脑都更可靠了。",
+  "Steadier chat and Stop": "聊天和停止更稳定"
 }
