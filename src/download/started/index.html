@@ -23,22 +23,26 @@
         <h1>Thanks for downloading Codevalanche.</h1>
         <p class="page-lede">Your download should start in a moment.</p>
         <div class="page-actions"><a class="button" href="#download" data-download-retry>Download again</a><a class="button" href="/download/">All download options</a></div>
-        <p class="dl-meta"><span>Version</span> <span data-fill="version"></span><span aria-hidden="true">·</span><span>Windows 11, 64-bit</span><span aria-hidden="true">·</span><span data-fill="size"></span></p>
+        <p class="dl-meta" data-started-for="windows"><span>Version</span> <span data-fill="version"></span><span aria-hidden="true">·</span><span>Windows 11, 64-bit</span><span aria-hidden="true">·</span><span data-fill="size"></span></p>
+        <!-- download:linux --><p class="dl-meta" data-started-for="linux" hidden><span>Version</span> <span data-fill="linux-version"></span><span aria-hidden="true">·</span><span>Ubuntu and Debian, 64-bit</span><span aria-hidden="true">·</span><span data-fill="linux-size"></span></p><!-- /download:linux -->
       </div><!-- /download:release -->
       <div class="dl-thanks-copy" data-started-missing hidden>
         <p class="kicker">Download</p>
         <h1>This download isn't available yet.</h1>
-        <p class="page-lede">Codevalanche is available for Windows 11 today. The Mac and phone apps are on their way.</p>
+        <p class="page-lede">Codevalanche is available for Windows 11 and Linux today. The Mac and phone apps are on their way.</p>
         <div class="page-actions"><a class="button button-primary" href="/download/">See download options</a></div>
       </div>
     </section>
     <div class="page-body"><!-- download:release -->
       <section class="page-section" id="before-you-open"><div class="page-grid"><h2>Before you open it.</h2><div class="page-copy">
-        <div class="page-aside dl-smartscreen"><h3>Windows may warn you the first time.</h3><p>Codevalanche is new and the installer is not yet signed with a company certificate, so Windows SmartScreen can show “Windows protected your PC”. Click “More info”, then “Run anyway”. The app’s own updates are signed and checked before they install.</p></div>
-        <h3>Check your download (optional)</h3><p>SHA-256: <code class="dl-hash" data-fill="sha256"></code></p><p>In PowerShell: <code data-fill="hash-command"></code></p>
+        <div data-started-for="windows"><div class="page-aside dl-smartscreen"><h3>Windows may warn you the first time.</h3><p>Codevalanche is new and the installer is not yet signed with a company certificate, so Windows SmartScreen can show “Windows protected your PC”. Click “More info”, then “Run anyway”. The app’s own updates are signed and checked before they install.</p></div>
+        <h3>Check your download (optional)</h3><p>SHA-256: <code class="dl-hash" data-fill="sha256"></code></p><p>In PowerShell: <code data-fill="hash-command"></code></p></div>
+        <!-- download:linux --><div data-started-for="linux" hidden><div class="page-aside dl-smartscreen"><h3>Install it with one command.</h3><p>Open a terminal in your Downloads folder and run:</p><p><code data-fill="linux-install-command"></code></p><p>The package is for Ubuntu 24.04 or newer and Debian 12 or newer, on 64-bit (x86_64) PCs. apt also installs anything the app needs that is missing.</p></div>
+        <h3>Check your download (optional)</h3><p>SHA-256: <code class="dl-hash" data-fill="linux-sha256"></code></p><p>In a terminal: <code data-fill="linux-hash-command"></code></p></div><!-- /download:linux -->
       </div></div></section>
       <section class="page-section" id="next-steps"><div class="page-grid"><h2>Next steps.</h2><div class="page-copy"><ol class="page-steps">
-        <li><h3>Install</h3><p>Open the installer from your Downloads folder. If Windows SmartScreen appears, choose “More info”, then “Run anyway”.</p></li>
+        <li data-started-for="windows"><h3>Install</h3><p>Open the installer from your Downloads folder. If Windows SmartScreen appears, choose “More info”, then “Run anyway”.</p></li>
+        <!-- download:linux --><li data-started-for="linux" hidden><h3>Install</h3><p>Run the install command above, then open Codevalanche from your applications menu.</p></li><!-- /download:linux -->
         <li><h3>Connect an agent</h3><p>Sign in to Claude Code or Codex with your own account, or choose a local model that runs on your PC.</p><a href="/agents/">Agents and connections</a></li>
         <li><h3>Start with one small change.</h3><p>Pick a folder, describe a small change and review it before you accept it.</p><a href="/docs/">Getting started</a></li>
       </ol></div></div></section><!-- /download:release -->
