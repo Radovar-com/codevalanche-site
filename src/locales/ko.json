@@ -491,7 +491,6 @@
   "Keep work and personal accounts separate.": "업무용 계정과 개인 계정을 분리하세요.",
   "Key": "키",
   "Keyboard shortcuts": "키보드 단축키",
-  "Keys in your keyring": "키는 키링에",
   "Kimi Code": "Kimi Code",
   "Know what stays local. Know what you connect.": "무엇이 로컬에 남고 무엇에 연결되는지 확인하세요.",
   "Known limits": "알려진 제한 사항",
@@ -601,7 +600,6 @@
   "One filter shows every project with a question or an approval for you.": "필터 하나로 나에게 질문이나 승인이 있는 프로젝트를 모두 볼 수 있습니다.",
   "One home.": "한곳에서.",
   "One-click setup": "클릭 한 번으로 설정",
-  "One-command install": "명령 하나로 설치",
   "Only a qualified public release can provide a download here.": "배포 요건을 충족한 공개 릴리스만 여기에서 다운로드를 제공할 수 있습니다.",
   "Only allowlisted campaign parameters (source, medium, campaign, content and term) and the normalized external referrer domain may be used after consent. Unsafe values are rejected. Missing or same-origin referrers remain unknown. We send coarse device, operating-system and browser families, viewport buckets and locale, never the raw user agent, exact screen size or a country inferred by an external lookup. Raw URLs, queries, fragments, advertising click IDs, form values, email addresses, prompts, source code, project paths and credentials are excluded.": "동의 후에는 허용 목록에 있는 캠페인 매개변수(source, medium, campaign, content, term)와 정규화된 외부 리퍼러 도메인만 사용할 수 있습니다. 안전하지 않은 값은 거부됩니다. 리퍼러가 없거나 동일 출처인 경우 출처를 알 수 없음으로 처리합니다. 기기, 운영체제, 브라우저의 대략적인 분류, 뷰포트 구간, 로케일을 전송합니다. 원본 user agent, 정확한 화면 크기, 외부 조회로 추정한 국가는 전송하지 않습니다. 원본 URL, 쿼리, 프래그먼트, 광고 클릭 ID, 양식 값, 이메일 주소, 프롬프트, 소스 코드, 프로젝트 경로, 자격 증명은 제외됩니다.",
   "Only ask for actions detected as potentially unsafe": "잠재적으로 안전하지 않다고 판단된 작업만 확인합니다",
@@ -1116,7 +1114,6 @@
   "Your preference is saved.": "설정이 저장되었습니다.",
   "Your project, the selected provider and the active tools each have a role. Check those boundaries before you start a task.": "프로젝트, 선택한 제공업체, 활성 도구는 각각의 역할이 있습니다. 작업을 시작하기 전에 각 경계를 확인하세요.",
   "Your project, where it already is": "프로젝트는 지금 있는 그 자리에",
-  "Your projects, the Coordinator, Claude Code and Codex now work on Ubuntu and Debian too, from one .deb package.": "프로젝트, 코디네이터, Claude Code, Codex가 이제 .deb 패키지 하나로 Ubuntu와 Debian에서도 작동합니다.",
   "Your provider accounts": "내 제공업체 계정",
   "Your provider’s subscription, usage charges and limits still apply. Codevalanche does not combine provider quotas.": "제공업체의 구독, 사용 요금, 한도는 그대로 적용됩니다. Codevalanche는 제공업체 할당량을 합산하지 않습니다.",
   "Your remote limit is reached. Stop and revoke remain available.": "원격 한도에 도달했습니다. 중지 및 철회 기능은 계속 사용할 수 있습니다.",
@@ -1137,5 +1134,8 @@
   "한국어": "한국어",
   "日本語": "日本語",
   "简体中文": "简体中文",
-  "繁體中文": "繁體中文"
+  "繁體中文": "繁體中文",
+  "60,000 lines lighter": "60,000줄 더 가볍게",
+  "Codevalanche now runs on Linux, starting with Ubuntu. On Windows, chat, Stop and computer use are more dependable.": "이제 Codevalanche를 Linux에서도 쓸 수 있으며, 먼저 Ubuntu부터 지원합니다. Windows에서는 채팅, 중지, 컴퓨터 사용 기능이 더 안정적으로 작동합니다.",
+  "Steadier chat and Stop": "더 안정적인 채팅과 중지"
 }

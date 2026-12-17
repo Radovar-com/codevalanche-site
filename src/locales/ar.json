@@ -491,7 +491,6 @@
   "Keep work and personal accounts separate.": "افصل حسابات العمل عن الحسابات الشخصية.",
   "Key": "المفتاح",
   "Keyboard shortcuts": "اختصارات لوحة المفاتيح",
-  "Keys in your keyring": "المفاتيح في سلسلة مفاتيحك",
   "Kimi Code": "Kimi Code",
   "Know what stays local. Know what you connect.": "اعرف ما يبقى محليًا. واعرف ما تتصل به.",
   "Known limits": "قيود معروفة",
@@ -601,7 +600,6 @@
   "One filter shows every project with a question or an approval for you.": "عامل تصفية واحد يعرض كل مشروع لديه سؤال أو موافقة لك.",
   "One home.": "مكان واحد.",
   "One-click setup": "إعداد بنقرة واحدة",
-  "One-command install": "تثبيت بأمر واحد",
   "Only a qualified public release can provide a download here.": "لا يمكن توفير تنزيل هنا إلا لإصدار عام معتمد.",
   "Only allowlisted campaign parameters (source, medium, campaign, content and term) and the normalized external referrer domain may be used after consent. Unsafe values are rejected. Missing or same-origin referrers remain unknown. We send coarse device, operating-system and browser families, viewport buckets and locale, never the raw user agent, exact screen size or a country inferred by an external lookup. Raw URLs, queries, fragments, advertising click IDs, form values, email addresses, prompts, source code, project paths and credentials are excluded.": "بعد الموافقة، لا يُستخدم إلا ما تسمح به القائمة من معلمات الحملة (source وmedium وcampaign وcontent وterm)، إلى جانب نطاق المُحيل الخارجي بعد توحيده. تُرفض القيم غير الآمنة. وتظل المُحيلات المفقودة أو من المصدر نفسه مجهولة. نرسل فئات عامة للجهاز ونظام التشغيل والمتصفح، وشرائح لحجم إطار العرض واللغة، ولا نرسل مطلقًا وكيل المستخدم الخام أو حجم الشاشة الدقيق أو بلدًا يُستنتج عبر استعلام خارجي. وتُستبعد عناوين URL الخام والاستعلامات والأجزاء ومعرّفات النقر الإعلانية وقيم النماذج وعناوين البريد الإلكتروني والمطالبات والشيفرة المصدرية ومسارات المشاريع وبيانات الاعتماد.",
   "Only ask for actions detected as potentially unsafe": "يسأل فقط عن الإجراءات التي تُرصد على أنها قد تكون غير آمنة",
@@ -1116,7 +1114,6 @@
   "Your preference is saved.": "تم حفظ تفضيلك.",
   "Your project, the selected provider and the active tools each have a role. Check those boundaries before you start a task.": "لكل من مشروعك والمزوّد المختار والأدوات النشطة دور. تحقق من هذه الحدود قبل بدء المهمة.",
   "Your project, where it already is": "مشروعك، حيث هو أصلًا",
-  "Your projects, the Coordinator, Claude Code and Codex now work on Ubuntu and Debian too, from one .deb package.": "مشاريعك والمنسّق وClaude Code وCodex تعمل الآن على Ubuntu وDebian أيضًا، من حزمة ‎.deb واحدة.",
   "Your provider accounts": "حساباتك لدى المزوّدين",
   "Your provider’s subscription, usage charges and limits still apply. Codevalanche does not combine provider quotas.": "تظل اشتراكات المزوّد ورسوم الاستخدام وحدوده سارية. لا يجمع Codevalanche حصص المزوّدين.",
   "Your remote limit is reached. Stop and revoke remain available.": "بلغت الحد الأقصى للعمل عن بُعد. يظل خيارا الإيقاف والسحب متاحين.",
@@ -1137,5 +1134,8 @@
   "한국어": "한국어",
   "日本語": "日本語",
   "简体中文": "简体中文",
-  "繁體中文": "繁體中文"
+  "繁體中文": "繁體中文",
+  "60,000 lines lighter": "أخفّ بـ 60,000 سطر",
+  "Codevalanche now runs on Linux, starting with Ubuntu. On Windows, chat, Stop and computer use are more dependable.": "يعمل Codevalanche الآن على Linux، بدءًا من Ubuntu. على Windows، أصبحت المحادثة وزر إيقاف والتحكم في الكمبيوتر أكثر موثوقية.",
+  "Steadier chat and Stop": "محادثة وزر إيقاف أكثر ثباتًا"
 }

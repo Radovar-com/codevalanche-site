@@ -491,7 +491,6 @@
   "Keep work and personal accounts separate.": "仕事用と個人用のアカウントを分ける。",
   "Key": "キー",
   "Keyboard shortcuts": "キーボードショートカット",
-  "Keys in your keyring": "キーはキーリングに",
   "Kimi Code": "Kimi Code",
   "Know what stays local. Know what you connect.": "何がローカルに残り、何に接続するのかを知る。",
   "Known limits": "既知の制限",
@@ -601,7 +600,6 @@
   "One filter shows every project with a question or an approval for you.": "1つのフィルターで、あなたへの質問や承認があるプロジェクトをすべて表示します。",
   "One home.": "ひとつの場所。",
   "One-click setup": "ワンクリックでセットアップ",
-  "One-command install": "コマンド 1 つでインストール",
   "Only a qualified public release can provide a download here.": "ここでダウンロードを提供できるのは、公開条件を満たした一般向けリリースのみです。",
   "Only allowlisted campaign parameters (source, medium, campaign, content and term) and the normalized external referrer domain may be used after consent. Unsafe values are rejected. Missing or same-origin referrers remain unknown. We send coarse device, operating-system and browser families, viewport buckets and locale, never the raw user agent, exact screen size or a country inferred by an external lookup. Raw URLs, queries, fragments, advertising click IDs, form values, email addresses, prompts, source code, project paths and credentials are excluded.": "同意後に使用できるのは、許可リストにあるキャンペーンパラメーター（source、medium、campaign、content、term）と、正規化された外部リファラードメインのみです。安全でない値は拒否されます。リファラーがない場合や同一オリジンの場合、参照元は不明として扱われます。送信するのは、端末、OS、ブラウザーの大まかな分類、ビューポートの区分、ロケールです。生のユーザーエージェント、正確な画面サイズ、外部照会で推測した国は送信しません。生のURL、クエリ、フラグメント、広告クリックID、フォームの値、メールアドレス、プロンプト、ソースコード、プロジェクトパス、認証情報は除外されます。",
   "Only ask for actions detected as potentially unsafe": "安全でない可能性があると判断された操作のみ確認します",
@@ -1116,7 +1114,6 @@
   "Your preference is saved.": "設定を保存しました。",
   "Your project, the selected provider and the active tools each have a role. Check those boundaries before you start a task.": "プロジェクト、選択したプロバイダー、有効なツールには、それぞれ役割があります。タスクを始める前に、その境界を確認してください。",
   "Your project, where it already is": "プロジェクトは今ある場所のまま",
-  "Your projects, the Coordinator, Claude Code and Codex now work on Ubuntu and Debian too, from one .deb package.": "プロジェクト、コーディネーター、Claude Code、Codex が、.deb パッケージ 1 つで Ubuntu と Debian でも動くようになりました。",
   "Your provider accounts": "ご自身のプロバイダーアカウント",
   "Your provider’s subscription, usage charges and limits still apply. Codevalanche does not combine provider quotas.": "プロバイダーのサブスクリプション、利用料金、上限は引き続き適用されます。Codevalancheはプロバイダーの利用枠を合算しません。",
   "Your remote limit is reached. Stop and revoke remain available.": "リモートの上限に達しました。停止と取り消しは引き続き可能です。",
@@ -1137,5 +1134,8 @@
   "한국어": "한국어",
   "日本語": "日本語",
   "简体中文": "简体中文",
-  "繁體中文": "繁體中文"
+  "繁體中文": "繁體中文",
+  "60,000 lines lighter": "60,000 行の軽量化",
+  "Codevalanche now runs on Linux, starting with Ubuntu. On Windows, chat, Stop and computer use are more dependable.": "Codevalanche が Linux で動くようになりました。まずは Ubuntu から対応します。Windows ではチャット、停止、コンピューター操作がより確実に動きます。",
+  "Steadier chat and Stop": "チャットと停止がより確実に"
 }

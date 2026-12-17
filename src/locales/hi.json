@@ -491,7 +491,6 @@
   "Keep work and personal accounts separate.": "काम और निजी खाते अलग रखें।",
   "Key": "कुंजी",
   "Keyboard shortcuts": "कीबोर्ड शॉर्टकट",
-  "Keys in your keyring": "कुंजियाँ आपके कीरिंग में",
   "Kimi Code": "Kimi Code",
   "Know what stays local. Know what you connect.": "जानें क्या स्थानीय रहता है। जानें क्या जोड़ रहे हैं।",
   "Known limits": "ज्ञात सीमाएं",
@@ -601,7 +600,6 @@
   "One filter shows every project with a question or an approval for you.": "एक फ़िल्टर हर वह प्रोजेक्ट दिखाता है जिसमें आपके लिए कोई सवाल या अनुमति है।",
   "One home.": "एक ही जगह।",
   "One-click setup": "एक क्लिक में सेटअप",
-  "One-command install": "एक कमांड में इंस्टॉल",
   "Only a qualified public release can provide a download here.": "केवल योग्य सार्वजनिक रिलीज़ का डाउनलोड यहाँ मिल सकता है।",
   "Only allowlisted campaign parameters (source, medium, campaign, content and term) and the normalized external referrer domain may be used after consent. Unsafe values are rejected. Missing or same-origin referrers remain unknown. We send coarse device, operating-system and browser families, viewport buckets and locale, never the raw user agent, exact screen size or a country inferred by an external lookup. Raw URLs, queries, fragments, advertising click IDs, form values, email addresses, prompts, source code, project paths and credentials are excluded.": "सहमति के बाद केवल अनुमति-सूची में शामिल campaign parameters (source, medium, campaign, content और term) तथा सामान्यीकृत बाहरी referrer domain का उपयोग किया जा सकता है। असुरक्षित मान अस्वीकार कर दिए जाते हैं। अनुपलब्ध या उसी origin के referrer अज्ञात माने जाते हैं। हम डिवाइस, ऑपरेटिंग सिस्टम और ब्राउज़र की व्यापक श्रेणियाँ, viewport के आकार के समूह और locale भेजते हैं; raw user agent, स्क्रीन का सटीक आकार या बाहरी खोज से अनुमानित देश कभी नहीं भेजते। Raw URL, query, fragment, विज्ञापन click ID, फ़ॉर्म मान, ईमेल पते, प्रॉम्प्ट, सोर्स कोड, प्रोजेक्ट पाथ और क्रेडेंशियल शामिल नहीं किए जाते।",
   "Only ask for actions detected as potentially unsafe": "केवल उन कार्यों के लिए पूछता है जो संभावित रूप से असुरक्षित पाए जाते हैं",
@@ -1116,7 +1114,6 @@
   "Your preference is saved.": "आपकी पसंद सहेज ली गई है।",
   "Your project, the selected provider and the active tools each have a role. Check those boundaries before you start a task.": "प्रोजेक्ट, चुने प्रदाता और सक्रिय टूलों की अपनी भूमिका है। काम शुरू करने से पहले उनकी सीमाएँ जाँचें।",
   "Your project, where it already is": "आपका प्रोजेक्ट, जहाँ वह पहले से है",
-  "Your projects, the Coordinator, Claude Code and Codex now work on Ubuntu and Debian too, from one .deb package.": "आपके प्रोजेक्ट, कोऑर्डिनेटर, Claude Code और Codex अब एक ही .deb पैकेज से Ubuntu और Debian पर भी चलते हैं।",
   "Your provider accounts": "प्रदाता पर आपके खाते",
   "Your provider’s subscription, usage charges and limits still apply. Codevalanche does not combine provider quotas.": "प्रदाता की सदस्यता, उपयोग शुल्क और सीमाएँ लागू रहती हैं। Codevalanche प्रदाताओं के कोटा नहीं जोड़ता।",
   "Your remote limit is reached. Stop and revoke remain available.": "आपकी रिमोट सीमा पूरी हो गई है। रोकें और रद्द करें विकल्प अब भी उपलब्ध हैं।",
@@ -1137,5 +1134,8 @@
   "한국어": "한국어",
   "日本語": "日本語",
   "简体中文": "简体中文",
-  "繁體中文": "繁體中文"
+  "繁體中文": "繁體中文",
+  "60,000 lines lighter": "60,000 लाइनें हल्का",
+  "Codevalanche now runs on Linux, starting with Ubuntu. On Windows, chat, Stop and computer use are more dependable.": "Codevalanche अब Linux पर चलता है, शुरुआत Ubuntu से। Windows पर चैट, बंद करें बटन और कंप्यूटर कंट्रोल अब ज़्यादा भरोसेमंद हैं।",
+  "Steadier chat and Stop": "ज़्यादा भरोसेमंद चैट और बंद करें"
 }

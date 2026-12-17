@@ -491,7 +491,6 @@
   "Keep work and personal accounts separate.": "Păstrează separate conturile profesionale și personale.",
   "Key": "Cheie",
   "Keyboard shortcuts": "Scurtături de tastatură",
-  "Keys in your keyring": "Chei în seiful sistemului",
   "Kimi Code": "Kimi Code",
   "Know what stays local. Know what you connect.": "Află ce rămâne local. Află ce conectezi.",
   "Known limits": "Limite cunoscute",
@@ -601,7 +600,6 @@
   "One filter shows every project with a question or an approval for you.": "Un singur filtru arată fiecare proiect care are o întrebare sau o aprobare pentru tine.",
   "One home.": "Un singur loc.",
   "One-click setup": "Instalare dintr-un clic",
-  "One-command install": "Instalare cu o comandă",
   "Only a qualified public release can provide a download here.": "Doar o versiune publică validată poate oferi o descărcare aici.",
   "Only allowlisted campaign parameters (source, medium, campaign, content and term) and the normalized external referrer domain may be used after consent. Unsafe values are rejected. Missing or same-origin referrers remain unknown. We send coarse device, operating-system and browser families, viewport buckets and locale, never the raw user agent, exact screen size or a country inferred by an external lookup. Raw URLs, queries, fragments, advertising click IDs, form values, email addresses, prompts, source code, project paths and credentials are excluded.": "După consimțământ, pot fi folosiți doar parametrii de campanie incluși pe lista permisă (source, medium, campaign, content și term) și domeniul normalizat al refererului extern. Valorile nesigure sunt respinse. Refererii lipsă sau de aceeași origine rămân necunoscuți. Trimitem categorii generale pentru dispozitiv, sistem de operare și browser, intervale ale dimensiunii viewport-ului și localizarea; nu trimitem niciodată user-agent-ul brut, dimensiunea exactă a ecranului sau o țară dedusă printr-o căutare externă. Sunt excluse URL-urile brute, interogările, fragmentele, ID-urile de clic publicitar, valorile formularelor, adresele de e-mail, prompturile, codul sursă, căile proiectelor și datele de autentificare.",
   "Only ask for actions detected as potentially unsafe": "Întreabă doar pentru acțiunile detectate ca potențial nesigure",
@@ -1116,7 +1114,6 @@
   "Your preference is saved.": "Preferința ta este salvată.",
   "Your project, the selected provider and the active tools each have a role. Check those boundaries before you start a task.": "Proiectul tău, furnizorul selectat și instrumentele active au fiecare un rol. Verifică aceste limite înainte de a începe o sarcină.",
   "Your project, where it already is": "Proiectul tău, acolo unde e deja",
-  "Your projects, the Coordinator, Claude Code and Codex now work on Ubuntu and Debian too, from one .deb package.": "Proiectele, Coordonatorul, Claude Code și Codex merg acum și pe Ubuntu și Debian, dintr-un singur pachet .deb.",
   "Your provider accounts": "Conturile tale la furnizori",
   "Your provider’s subscription, usage charges and limits still apply. Codevalanche does not combine provider quotas.": "Abonamentul, taxele de utilizare și limitele furnizorului tău se aplică în continuare. Codevalanche nu combină cotele furnizorilor.",
   "Your remote limit is reached. Stop and revoke remain available.": "Ai atins limita la distanță. Acțiunile Oprește și Revocă rămân disponibile.",
@@ -1137,5 +1134,8 @@
   "한국어": "한국어",
   "日本語": "日本語",
   "简体中文": "简体中文",
-  "繁體中文": "繁體中文"
+  "繁體中文": "繁體中文",
+  "60,000 lines lighter": "Cu 60.000 de linii mai ușoară",
+  "Codevalanche now runs on Linux, starting with Ubuntu. On Windows, chat, Stop and computer use are more dependable.": "Codevalanche merge acum pe Linux, începând cu Ubuntu. Pe Windows, chatul, Oprește și controlul computerului sunt mai de încredere.",
+  "Steadier chat and Stop": "Chat și Oprește mai stabile"
 }
