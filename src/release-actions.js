@@ -35,6 +35,16 @@ function compatibleWindows(visitor, architecture) {
     || (architecture === 'x64' && x64 && !arm) || (architecture === 'x86' && !arm);
 }
 
+/** A Linux PC on x86_64: the only Linux package published is the 64-bit .deb. */
+function compatibleLinux(visitor, architecture) {
+  const ua = visitor?.userAgent ?? '';
+  const platform = visitor?.userAgentData?.platform || visitor?.platform || '';
+  if (visitor?.userAgentData?.mobile || /Android|CrOS|Mobile/i.test(ua) || /Android|Chrome OS/i.test(platform)) return false;
+  if (!/Linux|X11/i.test(ua) && !/Linux/i.test(platform)) return false;
+  if (/aarch64|arm/i.test(ua) || /aarch64|arm/i.test(platform)) return false;
+  return architecture === 'x64' && (/x86_64|amd64/i.test(ua) || /x86_64|amd64/i.test(platform));
+}
+
 /** The visitor's system, as far as the browser tells: windows, macos, linux, android, ios or other. */
 export function visitorPlatform(visitor = {}) {
   const ua = visitor?.userAgent ?? '';
@@ -63,7 +73,8 @@ export function releaseState(manifest, visitor = {}) {
   if (!validManifest(manifest)) return {status:'unavailable', links:{}, primary:null};
   const links = downloadLinks(manifest);
   const windows = links.windows;
-  return {status:windows ? 'available' : 'preparation', links, primary:windows && compatibleWindows(visitor, windows.architecture) ? windows : null};
+  const linux = links.linux && compatibleLinux(visitor, links.linux.architecture) ? links.linux : null;
+  return {status:windows ? 'available' : 'preparation', links, primary:windows && compatibleWindows(visitor, windows.architecture) ? windows : null, linux};
 }
 
 function applyDownload(link, platform, asset, href = asset.href) {
@@ -81,6 +92,7 @@ function clearDownload(link) {
 export const PLATFORM_ICONS = {
   windows: '<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" focusable="false"><path d="M3 5.1 10.4 4v7.2H3V5.1Zm8.4-1.2L21 2.5v8.7h-9.6V3.9ZM3 12.4h7.4v7.2L3 18.5v-6.1Zm8.4 0H21v9.1l-9.6-1.4v-7.7Z"/></svg>',
   macos: '<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.8-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.6-1-2.6-4.1ZM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5Z"/></svg>',
+  linux: '<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2.2c-2.2 0-3.6 1.8-3.6 4.4 0 1.3.3 2.2-.4 3.4-.9 1.5-2.5 3.3-2.5 5.6 0 .5.1 1 .3 1.4-.6.3-1.6.6-1.6 1.5 0 1 1.3 1.2 2.4 1.7 1 .5 1.7 1.1 2.7 1.1.9 0 1.5-.6 1.9-1.1.5.1 1.1.1 1.6.1s1.1 0 1.6-.1c.4.5 1 1.1 1.9 1.1 1 0 1.7-.6 2.7-1.1 1.1-.5 2.4-.7 2.4-1.7 0-.9-1-1.2-1.6-1.5.2-.4.3-.9.3-1.4 0-2.3-1.6-4.1-2.5-5.6-.7-1.2-.4-2.1-.4-3.4 0-2.6-1.4-4.4-3.6-4.4Zm-1.5 3.6c.5 0 .8.6.8 1.3s-.3 1.2-.8 1.2-.8-.6-.8-1.2.3-1.3.8-1.3Zm3 0c.5 0 .8.6.8 1.3s-.3 1.2-.8 1.2-.8-.6-.8-1.2.3-1.3.8-1.3ZM12 9.2c.9 0 2.1.6 2.1 1.1S13 11.6 12 11.6s-2.1-.8-2.1-1.3S11.1 9.2 12 9.2Z"/></svg>',
   phone: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="6.5" y="2.8" width="11" height="18.4" rx="2.4"/><path d="M10.6 17.8h2.8"/></svg>',
 };
 
@@ -116,6 +128,11 @@ export function renderReleaseActions(document, manifest, visitor = {}, translate
       setLabel(link, translate('Download for Windows'), 'windows');
       continue;
     }
+    if (state.linux) {
+      applyDownload(link, 'linux', state.linux, startedPath(document, 'linux-x64'));
+      setLabel(link, translate('Download for Linux'), 'linux');
+      continue;
+    }
     clearDownload(link);
     if (platform === 'macos') {
       link.href = downloadPagePath(document, '#platforms');
@@ -129,8 +146,10 @@ export function renderReleaseActions(document, manifest, visitor = {}, translate
     }
   }
   // The download page's Windows card follows the same manifest as every other button.
-  if (state.links.windows) for (const link of document.querySelectorAll('a[data-download-card]')) {
-    applyDownload(link, 'windows', state.links.windows, startedPath(document));
+  for (const link of document.querySelectorAll('a[data-download-card]')) {
+    const cardPlatform = link.dataset.downloadPlatform === 'linux' ? 'linux' : 'windows';
+    const asset = state.links[cardPlatform];
+    if (asset) applyDownload(link, cardPlatform, asset, startedPath(document, `${cardPlatform}-${asset.architecture}`));
   }
   for (const card of document.querySelectorAll('[data-dl-platform]')) {
     const cardPlatform = card.dataset.dlPlatform;

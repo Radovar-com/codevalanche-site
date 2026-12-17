@@ -2,311 +2,379 @@
   "schema": "codevalanche.desktop.whats-new@1",
   "notes": [
     {
-      "version": "1.1.85",
+      "version": "1.1.86",
       "copy": {
         "en": {
-          "headline": "Talk with your agent",
-          "summary": "Talk with your agent and it answers sooner, stops the moment you cut in, and turns your music down while you talk. Pages are easier to shape, and computer use is faster.",
+          "headline": "Codevalanche on Linux",
+          "summary": "Codevalanche now runs on Linux, starting with Ubuntu. On Windows, chat and Stop are more dependable, computer use no longer trips over its own clicks, and the app carries over 60,000 fewer lines of old code.",
           "sections": [
             {
               "title": "New features",
-              "body": "Talk with your agent: it starts answering sooner, stops the moment you interrupt, and keeps its full model and reasoning level. While you talk, music playing in other apps on Windows turns down, then comes back when you finish. Pages: comments sit in the margin beside the page, a small bar on the page lets you ask the agent, and a side panel shows Properties, Code and Tweaks. Point at an element on a page to put it beside the chat composer, at its real size. An agent's revision of a page arrives as separate proposals, and you can accept or refuse each one. You can also save a page as Markdown, with its charts as pictures."
+              "body": "Codevalanche for Linux: a .deb package for 64-bit (x86_64) PCs. Install it with one command, sudo apt install, and apt adds anything the app needs. Open your projects, talk to the Coordinator and work with your agents as on Windows. We checked it with real Codex conversations: answers, file edits, Stop, follow-up questions and reopening the app with your history intact. The API keys you save stay in your system keyring, such as GNOME Keyring, and are never written to disk as plain text. If your system has no keyring, the app refuses to save a key rather than keep it unprotected."
             },
             {
               "title": "Improvements",
-              "body": "Computer use is faster: fewer steps, much less text sent for each task, quicker screenshots and clicks, and it steps aside when you move the mouse. There is now one clear microphone button, with setup and conversation told apart. Dictation recognizes names from your project more often. Talking with an agent costs almost no more than writing to it. Pages compare large documents much faster and redraw their cards without new pictures. The processor stays almost idle while the app listens for your voice."
+              "body": "Chat and Stop on Windows are more dependable: after the app is closed by force, a reply no longer stays stuck on Working, and two identical messages sent one after the other each get their own answer. Computer use can do a few steps in one go, so simple tasks finish sooner. When you take the mouse or keyboard in the middle of a task, it stops after the current action instead of finishing the sequence. Enter and Delete on the number pad now ask for the same approval as the main keys. An agent no longer starts on the wrong Git branch if the branch changes just after you pick the model. The app keeps its history log tidy in the background more reliably: it saves its progress and picks up where it left off after a restart, without losing history. We removed 213 unused files, over 60,000 lines of old code."
             },
             {
               "title": "Bug fixes",
-              "body": "A local model that can read images no longer shows a false warning on pictures you attach. Telling the agent to wait no longer makes it read the previous answer aloud. Working indicators on a page no longer stay on after Stop. Saving a page as Markdown now works for large pages and in every language."
+              "body": "Computer use no longer mistakes its own clicks for yours and stops in the middle of a task. A message you send just before pressing Stop is no longer lost when you reopen the app. Esc stops a running turn sooner. Send no longer does nothing now and then while an agent is working. Links to pages in Claude's answers are no longer hidden as if they were private session numbers."
+            },
+            {
+              "title": "Good to know on Linux",
+              "body": "This is the first Linux version. We tested it on Ubuntu 24.04 with Codex; Debian 12, other distributions and Claude Code on Linux are not tested yet. The Linux app does not update itself yet: when a new version comes out, install the newest .deb from the download page. Local models, voice input, the built-in terminal and computer use are not available on Linux yet. Windows keeps every feature and updates itself as before."
             }
           ]
         },
         "ro": {
-          "headline": "Vorbește cu agentul tău",
-          "summary": "Vorbește cu agentul tău: răspunde mai repede, se oprește în clipa în care îl întrerupi și dă muzica mai încet cât timp vorbești. Paginile sunt mai ușor de modelat, iar controlul computerului e mai rapid.",
+          "headline": "Codevalanche pe Linux",
+          "summary": "Codevalanche merge acum și pe Linux, începând cu Ubuntu. Pe Windows, chatul și Oprește sunt mai de încredere, controlul computerului nu se mai încurcă în propriile clicuri, iar aplicația are cu peste 60.000 de linii de cod vechi mai puțin.",
           "sections": [
             {
               "title": "Funcții noi",
-              "body": "Vorbește cu agentul tău: începe să răspundă mai repede, se oprește imediat ce îl întrerupi și își păstrează modelul complet și nivelul de raționament. Cât timp vorbești, muzica pornită în alte aplicații pe Windows se dă mai încet și revine când ai terminat. Pagini: comentariile stau în margine, lângă pagină, o bară mică de pe pagină îți permite să întrebi agentul, iar un panou lateral arată Proprietăți, Cod și Ajustări. Arată un element de pe o pagină și îl pui lângă caseta de mesaj a chatului, la dimensiunea lui reală. Revizuirea unei pagini de către agent vine ca propuneri separate, pe care le poți accepta sau refuza una câte una. Poți salva o pagină și ca Markdown, cu graficele ca imagini."
+              "body": "Codevalanche pentru Linux: un pachet .deb pentru calculatoare pe 64 de biți (x86_64). Îl instalezi cu o singură comandă, sudo apt install, iar apt adaugă tot ce îi lipsește aplicației. Deschide-ți proiectele, vorbește cu Coordonatorul și lucrează cu agenții la fel ca pe Windows. L-am verificat cu conversații reale în Codex: răspunsuri, modificări de fișiere, Oprește, întrebări suplimentare și redeschiderea aplicației cu istoricul păstrat. Cheile API pe care le salvezi rămân în seiful de chei al sistemului, de exemplu GNOME Keyring, și nu sunt scrise niciodată pe disc ca text simplu. Dacă sistemul tău nu are un seif de chei, aplicația refuză să salveze cheia, în loc să o păstreze neprotejată."
             },
             {
               "title": "Îmbunătățiri",
-              "body": "Controlul computerului e mai rapid: mai puțini pași, mult mai puțin text trimis pentru fiecare sarcină, capturi de ecran și clicuri mai rapide, iar agentul se retrage când miști mouse-ul. Ai acum un singur buton de microfon, clar, care deosebește configurarea de conversație. Dictarea recunoaște mai des numele din proiectul tău. Vorbitul cu un agent costă aproape cât scrisul. Paginile compară documentele mari mult mai repede și își redesenează cardurile fără imagini noi. Procesorul rămâne aproape liber cât timp aplicația îți ascultă vocea."
+              "body": "Chatul și Oprește sunt mai de încredere pe Windows: după ce aplicația e închisă forțat, un răspuns nu mai rămâne blocat la Lucrează, iar două mesaje identice trimise unul după altul primesc fiecare propriul răspuns. Controlul computerului poate face câțiva pași dintr-o dată, așa că sarcinile simple se termină mai repede. Când iei mouse-ul sau tastatura în mijlocul unei sarcini, se oprește după acțiunea curentă, în loc să termine tot șirul. Enter și Delete de pe tastatura numerică cer acum aceeași aprobare ca tastele principale. Un agent nu mai pornește pe ramura Git greșită dacă ramura se schimbă imediat după ce alegi modelul. Aplicația își ține jurnalul de istoric în ordine, în fundal, mai sigur: își salvează progresul și continuă de unde a rămas după o repornire, fără să piardă istoric. Am scos 213 fișiere nefolosite, peste 60.000 de linii de cod vechi."
             },
             {
               "title": "Reparații",
-              "body": "Un model local care poate citi imagini nu mai arată un avertisment fals pentru pozele pe care le atașezi. Când îi spui agentului să aștepte, nu mai citește cu voce tare răspunsul anterior. Indicatoarele de lucru de pe o pagină nu mai rămân aprinse după Oprește. Salvarea unei pagini ca Markdown funcționează acum pentru paginile mari și în orice limbă."
+              "body": "Controlul computerului nu mai confundă propriile clicuri cu ale tale și nu se mai oprește în mijlocul unei sarcini. Un mesaj trimis chiar înainte să apeși Oprește nu se mai pierde când redeschizi aplicația. Esc oprește mai repede o tură în desfășurare. Trimite nu mai rămâne uneori fără efect cât timp un agent lucrează. Linkurile către pagini din răspunsurile lui Claude nu mai sunt ascunse ca și cum ar fi numere private de sesiune."
+            },
+            {
+              "title": "Bine de știut pe Linux",
+              "body": "Aceasta este prima versiune pentru Linux. Am testat-o pe Ubuntu 24.04 cu Codex; Debian 12, alte distribuții și Claude Code pe Linux nu sunt încă testate. Aplicația pentru Linux nu se actualizează încă singură: când apare o versiune nouă, instalează cel mai nou .deb de pe pagina de descărcare. Modelele locale, dictarea, terminalul integrat și controlul computerului nu sunt încă disponibile pe Linux. Pe Windows ai în continuare toate funcțiile, iar aplicația se actualizează singură, ca până acum."
             }
           ]
         },
         "de": {
-          "headline": "Sprich mit deinem Agenten",
-          "summary": "Sprich mit deinem Agenten: Er antwortet früher, hört auf, sobald du ihm ins Wort fällst, und dreht deine Musik leiser, solange du sprichst. Seiten lassen sich leichter gestalten, und die Computersteuerung ist schneller.",
+          "headline": "Codevalanche unter Linux",
+          "summary": "Codevalanche läuft jetzt unter Linux, zuerst unter Ubuntu. Unter Windows sind Chat und Stoppen zuverlässiger, die Computersteuerung stolpert nicht mehr über ihre eigenen Klicks, und die App hat über 60.000 Zeilen alten Code weniger.",
           "sections": [
             {
               "title": "Neue Funktionen",
-              "body": "Sprich mit deinem Agenten: Er beginnt früher zu antworten, hört sofort auf, wenn du ihn unterbrichst, und behält sein volles Modell und seine Denkstufe. Solange du sprichst, wird Musik aus anderen Apps unter Windows leiser und kommt zurück, wenn du fertig bist. Seiten: Kommentare stehen am Rand neben der Seite, über eine kleine Leiste auf der Seite kannst du den Agenten fragen, und ein Seitenbereich zeigt Eigenschaften, Code und Feineinstellungen. Zeig auf ein Element einer Seite, und es erscheint neben dem Eingabefeld des Chats, in seiner echten Größe. Die Überarbeitung einer Seite durch einen Agenten kommt als einzelne Vorschläge, die du nacheinander annehmen oder ablehnen kannst. Du kannst eine Seite auch als Markdown speichern, mit ihren Diagrammen als Bildern."
+              "body": "Codevalanche für Linux: ein .deb-Paket für 64-Bit-PCs (x86_64). Du installierst es mit einem einzigen Befehl, sudo apt install, und apt ergänzt alles, was die App braucht. Öffne deine Projekte, sprich mit dem Koordinator und arbeite mit deinen Agenten wie unter Windows. Wir haben es mit echten Codex-Gesprächen geprüft: Antworten, Dateiänderungen, Stoppen, Rückfragen und erneutes Öffnen der App mit vollständigem Verlauf. Gespeicherte API-Schlüssel bleiben im Schlüsselbund deines Systems, etwa GNOME Keyring, und werden nie als Klartext auf die Festplatte geschrieben. Hat dein System keinen Schlüsselbund, speichert die App einen Schlüssel lieber gar nicht, statt ihn ungeschützt abzulegen."
             },
             {
               "title": "Verbesserungen",
-              "body": "Die Computersteuerung ist schneller: weniger Schritte, deutlich weniger Text pro Aufgabe, schnellere Screenshots und Klicks, und sie tritt zur Seite, wenn du die Maus bewegst. Es gibt jetzt eine klare Mikrofon-Taste, die Einrichtung und Gespräch unterscheidet. Das Diktat erkennt Namen aus deinem Projekt häufiger. Ein Gespräch mit einem Agenten kostet fast nicht mehr als Schreiben. Seiten vergleichen große Dokumente viel schneller und zeichnen ihre Karten ohne neue Bilder neu. Der Prozessor bleibt fast im Leerlauf, während die App auf deine Stimme wartet."
+              "body": "Chat und Stoppen sind unter Windows zuverlässiger: Wurde die App gewaltsam beendet, bleibt eine Antwort nicht mehr bei „Arbeitet“ hängen, und zwei gleiche Nachrichten direkt hintereinander bekommen jeweils ihre eigene Antwort. Die Computersteuerung kann mehrere Schritte auf einmal ausführen, sodass einfache Aufgaben schneller fertig sind. Wenn du mitten in einer Aufgabe Maus oder Tastatur übernimmst, hört sie nach der aktuellen Aktion auf, statt die ganze Abfolge zu Ende zu führen. Enter und Delete auf dem Ziffernblock verlangen jetzt dieselbe Bestätigung wie die Haupttasten. Ein Agent startet nicht mehr im falschen Git-Branch, wenn sich der Branch kurz nach der Modellwahl ändert. Die App hält ihr Verlaufsprotokoll im Hintergrund zuverlässiger in Ordnung: Sie speichert ihren Fortschritt und macht nach einem Neustart dort weiter, wo sie aufgehört hat, ohne Verlauf zu verlieren. Wir haben 213 ungenutzte Dateien entfernt, über 60.000 Zeilen alten Code."
             },
             {
               "title": "Fehlerbehebungen",
-              "body": "Ein lokales Modell, das Bilder lesen kann, zeigt bei angehängten Bildern keine falsche Warnung mehr. Wenn du dem Agenten sagst, er soll warten, liest er nicht mehr die vorherige Antwort vor. Arbeitsanzeigen auf einer Seite bleiben nach Stoppen nicht mehr an. Das Speichern einer Seite als Markdown funktioniert jetzt auch bei großen Seiten und in jeder Sprache."
+              "body": "Die Computersteuerung hält ihre eigenen Klicks nicht mehr für deine und bricht nicht mehr mitten in einer Aufgabe ab. Eine Nachricht, die du kurz vor Stoppen sendest, geht beim erneuten Öffnen der App nicht mehr verloren. Esc stoppt einen laufenden Durchgang schneller. Senden bleibt nicht mehr ab und zu wirkungslos, während ein Agent arbeitet. Links zu Seiten in Claudes Antworten werden nicht mehr versteckt, als wären sie private Sitzungsnummern."
+            },
+            {
+              "title": "Gut zu wissen unter Linux",
+              "body": "Dies ist die erste Linux-Version. Wir haben sie unter Ubuntu 24.04 mit Codex getestet; Debian 12, andere Distributionen und Claude Code unter Linux sind noch nicht getestet. Die Linux-App aktualisiert sich noch nicht selbst: Wenn eine neue Version erscheint, installiere das neueste .deb von der Download-Seite. Lokale Modelle, Spracheingabe, das eingebaute Terminal und die Computersteuerung gibt es unter Linux noch nicht. Unter Windows bleiben alle Funktionen erhalten, und die App aktualisiert sich wie bisher selbst."
             }
           ]
         },
         "es": {
-          "headline": "Habla con tu agente",
-          "summary": "Habla con tu agente: responde antes, se detiene en cuanto lo interrumpes y baja tu música mientras hablas. Las páginas son más fáciles de moldear y el uso del ordenador es más rápido.",
+          "headline": "Codevalanche en Linux",
+          "summary": "Codevalanche ya funciona en Linux, empezando por Ubuntu. En Windows, el chat y Detener son más fiables, el uso del ordenador ya no se confunde con sus propios clics y la app lleva más de 60.000 líneas de código antiguo menos.",
           "sections": [
             {
               "title": "Novedades",
-              "body": "Habla con tu agente: empieza a responder antes, se detiene en el momento en que lo interrumpes y conserva su modelo completo y su nivel de razonamiento. Mientras hablas, la música que suena en otras aplicaciones de Windows baja de volumen y vuelve cuando terminas. Páginas: los comentarios aparecen en el margen, junto a la página, una pequeña barra sobre la página te permite preguntar al agente y un panel lateral muestra Propiedades, Código y Ajustes. Señala un elemento de una página y se coloca junto al cuadro de mensaje del chat, con su tamaño real. La revisión de una página por parte de un agente llega como propuestas separadas que puedes aceptar o rechazar una por una. También puedes guardar una página como Markdown, con sus gráficos como imágenes."
+              "body": "Codevalanche para Linux: un paquete .deb para equipos de 64 bits (x86_64). Se instala con un solo comando, sudo apt install, y apt añade todo lo que la app necesita. Abre tus proyectos, habla con el Coordinador y trabaja con tus agentes igual que en Windows. Lo hemos probado con conversaciones reales en Codex: respuestas, cambios en archivos, Detener, preguntas de seguimiento y volver a abrir la app con el historial intacto. Las claves de API que guardas se quedan en el llavero del sistema, como GNOME Keyring, y nunca se escriben en el disco como texto sin cifrar. Si tu sistema no tiene llavero, la app se niega a guardar la clave antes que dejarla sin protección."
             },
             {
               "title": "Mejoras",
-              "body": "El uso del ordenador es más rápido: menos pasos, mucho menos texto enviado en cada tarea, capturas y clics más rápidos, y se aparta cuando mueves el ratón. Ahora hay un único botón de micrófono, claro, que distingue la configuración de la conversación. El dictado reconoce con más frecuencia los nombres de tu proyecto. Hablar con un agente cuesta casi lo mismo que escribirle. Las páginas comparan documentos grandes mucho más rápido y redibujan sus tarjetas sin imágenes nuevas. El procesador se queda casi en reposo mientras la aplicación escucha tu voz."
+              "body": "El chat y Detener son más fiables en Windows: si la app se cierra a la fuerza, una respuesta ya no se queda atascada en Trabajando, y dos mensajes idénticos enviados uno tras otro reciben cada uno su propia respuesta. El uso del ordenador puede hacer varios pasos de una vez, así que las tareas sencillas terminan antes. Si tomas el ratón o el teclado en mitad de una tarea, se detiene después de la acción actual en lugar de terminar toda la secuencia. Enter y Delete del teclado numérico piden ahora la misma aprobación que las teclas principales. Un agente ya no empieza en la rama de Git equivocada si la rama cambia justo después de elegir el modelo. La app mantiene ordenado su registro de historial en segundo plano de forma más fiable: guarda su progreso y sigue donde lo dejó tras un reinicio, sin perder historial. Hemos quitado 213 archivos sin usar, más de 60.000 líneas de código antiguo."
             },
             {
               "title": "Correcciones",
-              "body": "Un modelo local que puede leer imágenes ya no muestra un aviso falso en las imágenes que adjuntas. Decirle al agente que espere ya no hace que lea en voz alta la respuesta anterior. Los indicadores de trabajo de una página ya no se quedan encendidos después de Detener. Guardar una página como Markdown ahora funciona con páginas grandes y en todos los idiomas."
+              "body": "El uso del ordenador ya no confunde sus propios clics con los tuyos ni se detiene en mitad de una tarea. Un mensaje que envías justo antes de pulsar Detener ya no se pierde al volver a abrir la app. Esc detiene antes un turno en curso. Enviar ya no deja de responder de vez en cuando mientras un agente trabaja. Los enlaces a páginas en las respuestas de Claude ya no se ocultan como si fueran números de sesión privados."
+            },
+            {
+              "title": "Conviene saber en Linux",
+              "body": "Esta es la primera versión para Linux. La hemos probado en Ubuntu 24.04 con Codex; Debian 12, otras distribuciones y Claude Code en Linux aún no están probados. La app para Linux todavía no se actualiza sola: cuando salga una versión nueva, instala el .deb más reciente desde la página de descarga. Los modelos locales, el dictado, el terminal integrado y el control del equipo aún no están disponibles en Linux. En Windows siguen todas las funciones, y la app se actualiza sola como siempre."
             }
           ]
         },
         "fr": {
-          "headline": "Parlez avec votre agent",
-          "summary": "Parlez avec votre agent : il répond plus tôt, s’arrête dès que vous l’interrompez et baisse votre musique pendant que vous parlez. Les pages sont plus faciles à façonner, et le contrôle de l’ordinateur est plus rapide.",
+          "headline": "Codevalanche sur Linux",
+          "summary": "Codevalanche fonctionne désormais sur Linux, à commencer par Ubuntu. Sur Windows, le chat et Arrêter sont plus fiables, le contrôle de l’ordinateur ne se prend plus les pieds dans ses propres clics, et l’application compte plus de 60 000 lignes de vieux code en moins.",
           "sections": [
             {
               "title": "Nouveautés",
-              "body": "Parlez avec votre agent : il commence à répondre plus tôt, s’arrête dès que vous l’interrompez et garde son modèle complet et son niveau de raisonnement. Pendant que vous parlez, la musique jouée dans d’autres applications sous Windows baisse, puis revient quand vous avez fini. Pages : les commentaires apparaissent dans la marge, à côté de la page, une petite barre sur la page vous permet de questionner l’agent, et un panneau latéral affiche Propriétés, Code et Réglages. Pointez un élément d’une page pour le placer à côté de la zone de message du chat, à sa taille réelle. La révision d’une page par un agent arrive sous forme de propositions séparées, que vous acceptez ou refusez une à une. Vous pouvez aussi enregistrer une page en Markdown, avec ses graphiques sous forme d’images."
+              "body": "Codevalanche pour Linux : un paquet .deb pour PC 64 bits (x86_64). Il s’installe en une seule commande, sudo apt install, et apt ajoute tout ce dont l’application a besoin. Ouvrez vos projets, parlez au Coordinateur et travaillez avec vos agents comme sur Windows. Nous l’avons vérifié avec de vraies conversations Codex : réponses, modifications de fichiers, Arrêter, questions de suivi et réouverture de l’application avec l’historique intact. Les clés d’API que vous enregistrez restent dans le trousseau du système, comme GNOME Keyring, et ne sont jamais écrites sur le disque en clair. Si votre système n’a pas de trousseau, l’application refuse d’enregistrer la clé plutôt que de la garder sans protection."
             },
             {
               "title": "Améliorations",
-              "body": "Le contrôle de l’ordinateur est plus rapide : moins d’étapes, bien moins de texte envoyé pour chaque tâche, des captures d’écran et des clics plus rapides, et il s’écarte quand vous bougez la souris. Il y a désormais un seul bouton de micro, clair, qui distingue la configuration de la conversation. La dictée reconnaît plus souvent les noms de votre projet. Parler avec un agent ne coûte presque pas plus que lui écrire. Les pages comparent les gros documents bien plus vite et redessinent leurs cartes sans nouvelles images. Le processeur reste presque au repos pendant que l’application écoute votre voix."
+              "body": "Le chat et Arrêter sont plus fiables sur Windows : après une fermeture forcée de l’application, une réponse ne reste plus bloquée sur En cours, et deux messages identiques envoyés l’un après l’autre reçoivent chacun leur propre réponse. Le contrôle de l’ordinateur peut enchaîner quelques étapes d’un coup, donc les tâches simples se terminent plus vite. Quand vous reprenez la souris ou le clavier en pleine tâche, il s’arrête après l’action en cours au lieu de finir toute la séquence. Enter et Delete du pavé numérique demandent maintenant la même autorisation que les touches principales. Un agent ne démarre plus sur la mauvaise branche Git si la branche change juste après le choix du modèle. L’application range son journal d’historique en arrière-plan de façon plus fiable : elle enregistre sa progression et reprend là où elle s’était arrêtée après un redémarrage, sans perdre d’historique. Nous avons supprimé 213 fichiers inutilisés, soit plus de 60 000 lignes de vieux code."
             },
             {
               "title": "Corrections",
-              "body": "Un modèle local capable de lire les images n’affiche plus de faux avertissement sur les images que vous joignez. Dire à l’agent d’attendre ne lui fait plus lire à voix haute la réponse précédente. Les indicateurs de travail d’une page ne restent plus allumés après Arrêter. L’enregistrement d’une page en Markdown fonctionne désormais pour les grandes pages et dans toutes les langues."
+              "body": "Le contrôle de l’ordinateur ne confond plus ses propres clics avec les vôtres et ne s’arrête plus en pleine tâche. Un message envoyé juste avant d’appuyer sur Arrêter n’est plus perdu quand vous rouvrez l’application. Esc arrête plus vite un tour en cours. Envoyer ne reste plus parfois sans effet pendant qu’un agent travaille. Les liens vers des pages dans les réponses de Claude ne sont plus masqués comme s’il s’agissait de numéros de session privés."
+            },
+            {
+              "title": "Bon à savoir sur Linux",
+              "body": "C’est la première version pour Linux. Nous l’avons testée sur Ubuntu 24.04 avec Codex ; Debian 12, les autres distributions et Claude Code sur Linux ne sont pas encore testés. L’application Linux ne se met pas encore à jour toute seule : quand une nouvelle version sort, installez le .deb le plus récent depuis la page de téléchargement. Les modèles locaux, la dictée, le terminal intégré et le contrôle de l’ordinateur ne sont pas encore disponibles sur Linux. Sur Windows, toutes les fonctions restent là, et l’application se met à jour toute seule comme avant."
             }
           ]
         },
         "it": {
-          "headline": "Parla con il tuo agente",
-          "summary": "Parla con il tuo agente: risponde prima, si ferma appena lo interrompi e abbassa la tua musica mentre parli. Le pagine sono più facili da modellare e l’uso del computer è più veloce.",
+          "headline": "Codevalanche su Linux",
+          "summary": "Codevalanche ora funziona su Linux, a partire da Ubuntu. Su Windows la chat e Ferma sono più affidabili, l’uso del computer non inciampa più nei suoi stessi clic e l’app ha oltre 60.000 righe di vecchio codice in meno.",
           "sections": [
             {
               "title": "Novità",
-              "body": "Parla con il tuo agente: comincia a rispondere prima, si ferma nell’istante in cui lo interrompi e mantiene il suo modello completo e il suo livello di ragionamento. Mentre parli, la musica in riproduzione in altre app su Windows si abbassa e torna al volume di prima quando hai finito. Pagine: i commenti stanno nel margine accanto alla pagina, una piccola barra sulla pagina ti permette di chiedere all’agente e un pannello laterale mostra Proprietà, Codice e Ritocchi. Indica un elemento di una pagina per metterlo accanto al campo di scrittura della chat, nelle sue dimensioni reali. La revisione di una pagina da parte di un agente arriva come proposte separate, che puoi accettare o rifiutare una per una. Puoi anche salvare una pagina come Markdown, con i grafici come immagini."
+              "body": "Codevalanche per Linux: un pacchetto .deb per PC a 64 bit (x86_64). Si installa con un solo comando, sudo apt install, e apt aggiunge tutto ciò che serve all’app. Apri i tuoi progetti, parla con il Coordinatore e lavora con i tuoi agenti come su Windows. L’abbiamo provato con vere conversazioni in Codex: risposte, modifiche ai file, Ferma, domande successive e riapertura dell’app con la cronologia intatta. Le chiavi API che salvi restano nel portachiavi del sistema, come GNOME Keyring, e non vengono mai scritte su disco in chiaro. Se il tuo sistema non ha un portachiavi, l’app si rifiuta di salvare una chiave invece di lasciarla senza protezione."
             },
             {
               "title": "Miglioramenti",
-              "body": "L’uso del computer è più veloce: meno passaggi, molto meno testo inviato per ogni compito, schermate e clic più rapidi, e si fa da parte quando muovi il mouse. Ora c’è un solo pulsante del microfono, chiaro, che distingue la configurazione dalla conversazione. La dettatura riconosce più spesso i nomi del tuo progetto. Parlare con un agente costa quasi come scrivergli. Le pagine confrontano i documenti grandi molto più in fretta e ridisegnano le schede senza nuove immagini. Il processore resta quasi a riposo mentre l’app ascolta la tua voce."
+              "body": "La chat e Ferma su Windows sono più affidabili: dopo una chiusura forzata dell’app, una risposta non resta più bloccata su «Al lavoro», e due messaggi identici inviati uno dopo l’altro ricevono ciascuno la propria risposta. L’uso del computer può fare alcuni passaggi in una volta sola, così i compiti semplici finiscono prima. Quando prendi il mouse o la tastiera nel mezzo di un compito, si ferma dopo l’azione in corso invece di completare la sequenza. Enter e Delete del tastierino numerico ora chiedono la stessa approvazione dei tasti principali. Un agente non parte più sul ramo Git sbagliato se il ramo cambia subito dopo che hai scelto il modello. L’app tiene in ordine il registro della cronologia in background in modo più affidabile: salva i suoi progressi e riprende da dove si era fermata dopo un riavvio, senza perdere la cronologia. Abbiamo rimosso 213 file inutilizzati, oltre 60.000 righe di vecchio codice."
             },
             {
               "title": "Correzioni",
-              "body": "Un modello locale che sa leggere le immagini non mostra più un falso avviso sulle immagini che alleghi. Dire all’agente di aspettare non gli fa più leggere ad alta voce la risposta precedente. Gli indicatori di lavoro su una pagina non restano più accesi dopo Ferma. Salvare una pagina come Markdown ora funziona con le pagine grandi e in ogni lingua."
+              "body": "L’uso del computer non scambia più i propri clic per i tuoi e non si ferma più nel mezzo di un compito. Un messaggio inviato poco prima di premere Ferma non va più perso quando riapri l’app. Esc ferma prima un turno in corso. Invia non resta più ogni tanto senza effetto mentre un agente lavora. I link a pagine web nelle risposte di Claude non vengono più nascosti come se fossero numeri di sessione privati."
+            },
+            {
+              "title": "Da sapere su Linux",
+              "body": "Questa è la prima versione per Linux. L’abbiamo provata su Ubuntu 24.04 con Codex; Debian 12, altre distribuzioni e Claude Code su Linux non sono ancora stati provati. L’app per Linux non si aggiorna ancora da sola: quando esce una nuova versione, installa il .deb più recente dalla pagina di download. Modelli locali, dettatura, terminale integrato e controllo del computer non sono ancora disponibili su Linux. Su Windows restano tutte le funzioni, e l’app si aggiorna da sola come prima."
             }
           ]
         },
         "pt-BR": {
-          "headline": "Converse com o seu agente",
-          "summary": "Converse com o seu agente: ele responde mais cedo, para assim que você o interrompe e abaixa a sua música enquanto você fala. As páginas ficam mais fáceis de moldar e o uso do computador fica mais rápido.",
+          "headline": "Codevalanche no Linux",
+          "summary": "O Codevalanche agora roda no Linux, começando pelo Ubuntu. No Windows, o chat e o Parar estão mais confiáveis, o uso do computador não tropeça mais nos próprios cliques e o app tem mais de 60.000 linhas de código antigo a menos.",
           "sections": [
             {
               "title": "Novidades",
-              "body": "Converse com o seu agente: ele começa a responder mais cedo, para no instante em que você o interrompe e mantém o modelo completo e o nível de raciocínio. Enquanto você fala, a música tocando em outros aplicativos no Windows abaixa e volta quando você termina. Páginas: os comentários ficam na margem, ao lado da página, uma pequena barra na página permite perguntar ao agente e um painel lateral mostra Propriedades, Código e Ajustes. Aponte para um elemento de uma página para colocá-lo ao lado da caixa de mensagem do chat, no tamanho real. A revisão de uma página feita por um agente chega como propostas separadas, que você pode aceitar ou recusar uma a uma. Você também pode salvar uma página como Markdown, com os gráficos em forma de imagens."
+              "body": "Codevalanche para Linux: um pacote .deb para PCs de 64 bits (x86_64). A instalação é um único comando, sudo apt install, e o apt adiciona tudo de que o app precisa. Abra seus projetos, converse com o Coordenador e trabalhe com seus agentes como no Windows. Testamos com conversas reais no Codex: respostas, edições de arquivos, Parar, perguntas de seguimento e reabertura do app com o histórico intacto. As chaves de API que você salva ficam no chaveiro do sistema, como o GNOME Keyring, e nunca são gravadas no disco como texto simples. Se o seu sistema não tiver um chaveiro, o app se recusa a salvar a chave em vez de deixá-la desprotegida."
             },
             {
               "title": "Melhorias",
-              "body": "O uso do computador ficou mais rápido: menos passos, muito menos texto enviado a cada tarefa, capturas de tela e cliques mais ágeis, e ele sai da frente quando você mexe o mouse. Agora há um único botão de microfone, claro, que separa a configuração da conversa. O ditado reconhece com mais frequência os nomes do seu projeto. Conversar com um agente custa quase o mesmo que escrever para ele. As páginas comparam documentos grandes bem mais rápido e redesenham os cartões sem imagens novas. O processador fica quase em repouso enquanto o aplicativo escuta a sua voz."
+              "body": "O chat e o Parar no Windows estão mais confiáveis: depois que o app é fechado à força, uma resposta não fica mais travada em \"Trabalhando\", e duas mensagens idênticas enviadas uma após a outra recebem, cada uma, a sua própria resposta. O uso do computador pode fazer alguns passos de uma vez, então tarefas simples terminam mais cedo. Quando você pega o mouse ou o teclado no meio de uma tarefa, ele para depois da ação atual em vez de terminar a sequência. Enter e Delete do teclado numérico agora pedem a mesma aprovação que as teclas principais. Um agente não começa mais no branch errado do Git se o branch mudar logo depois que você escolhe o modelo. O app mantém o registro do histórico organizado em segundo plano de forma mais confiável: ele salva o progresso e continua de onde parou depois de reiniciar, sem perder o histórico. Removemos 213 arquivos sem uso, mais de 60.000 linhas de código antigo."
             },
             {
               "title": "Correções",
-              "body": "Um modelo local que lê imagens não mostra mais um aviso falso nas imagens que você anexa. Pedir ao agente que espere não faz mais com que ele leia em voz alta a resposta anterior. Os indicadores de trabalho de uma página não ficam mais ligados depois de Parar. Salvar uma página como Markdown agora funciona com páginas grandes e em todos os idiomas."
+              "body": "O uso do computador não confunde mais os próprios cliques com os seus nem para no meio de uma tarefa. Uma mensagem enviada logo antes de apertar Parar não se perde mais quando você reabre o app. O Esc interrompe mais cedo um turno em andamento. Enviar não deixa mais de funcionar de vez em quando enquanto um agente trabalha. Links para páginas nas respostas do Claude não ficam mais ocultos como se fossem números de sessão privados."
+            },
+            {
+              "title": "Bom saber no Linux",
+              "body": "Esta é a primeira versão para Linux. Testamos no Ubuntu 24.04 com o Codex; o Debian 12, outras distribuições e o Claude Code no Linux ainda não foram testados. O app para Linux ainda não se atualiza sozinho: quando sair uma versão nova, instale o .deb mais recente pela página de download. Modelos locais, ditado, terminal integrado e controle do computador ainda não estão disponíveis no Linux. No Windows, todos os recursos continuam, e o app se atualiza sozinho como antes."
             }
           ]
         },
         "id": {
-          "headline": "Bicara dengan agen Anda",
-          "summary": "Bicaralah dengan agen Anda: ia menjawab lebih cepat, berhenti saat Anda menyela, dan mengecilkan musik Anda selama Anda berbicara. Halaman lebih mudah dibentuk, dan penggunaan komputer lebih cepat.",
+          "headline": "Codevalanche di Linux",
+          "summary": "Codevalanche kini berjalan di Linux, dimulai dengan Ubuntu. Di Windows, obrolan dan Hentikan lebih andal, penggunaan komputer tidak lagi tersandung kliknya sendiri, dan aplikasi membawa lebih dari 60.000 baris kode lama lebih sedikit.",
           "sections": [
             {
               "title": "Fitur baru",
-              "body": "Bicara dengan agen Anda: ia mulai menjawab lebih cepat, berhenti seketika saat Anda menyela, dan tetap memakai model penuh serta tingkat penalarannya. Selama Anda berbicara, musik yang diputar di aplikasi lain di Windows mengecil, lalu kembali saat Anda selesai. Halaman: komentar berada di tepi, di samping halaman, bilah kecil di halaman memungkinkan Anda bertanya kepada agen, dan panel samping menampilkan Properti, Kode, dan Penyesuaian. Tunjuk sebuah elemen di halaman untuk menaruhnya di samping kotak pesan obrolan, dengan ukuran aslinya. Revisi halaman dari agen datang sebagai usulan terpisah yang bisa Anda terima atau tolak satu per satu. Anda juga bisa menyimpan halaman sebagai Markdown, dengan grafiknya sebagai gambar."
+              "body": "Codevalanche untuk Linux: paket .deb untuk PC 64-bit (x86_64). Pasang dengan satu perintah, sudo apt install, dan apt menambahkan semua yang dibutuhkan aplikasi. Buka proyek Anda, bicara dengan Koordinator, dan bekerja dengan agen Anda seperti di Windows. Kami mengujinya dengan percakapan Codex sungguhan: jawaban, pengeditan file, Hentikan, pertanyaan lanjutan, dan membuka kembali aplikasi dengan riwayat yang utuh. Kunci API yang Anda simpan tetap berada di keyring sistem, misalnya GNOME Keyring, dan tidak pernah ditulis ke disk sebagai teks biasa. Jika sistem Anda tidak punya keyring, aplikasi menolak menyimpan kunci alih-alih membiarkannya tanpa perlindungan."
             },
             {
               "title": "Peningkatan",
-              "body": "Penggunaan komputer lebih cepat: langkah lebih sedikit, teks yang dikirim untuk tiap tugas jauh lebih sedikit, tangkapan layar dan klik lebih cepat, dan ia menyingkir saat Anda menggerakkan mouse. Kini ada satu tombol mikrofon yang jelas, yang membedakan pengaturan dari percakapan. Dikte lebih sering mengenali nama dari proyek Anda. Berbicara dengan agen hampir tidak lebih mahal daripada menulis kepadanya. Halaman membandingkan dokumen besar jauh lebih cepat dan menggambar ulang kartunya tanpa gambar baru. Prosesor nyaris menganggur selama aplikasi mendengarkan suara Anda."
+              "body": "Obrolan dan Hentikan di Windows lebih andal: setelah aplikasi ditutup paksa, balasan tidak lagi tertahan di \"Sedang bekerja\", dan dua pesan yang sama yang dikirim berturut-turut masing-masing mendapat jawabannya sendiri. Penggunaan komputer bisa melakukan beberapa langkah sekaligus, sehingga tugas sederhana selesai lebih cepat. Saat Anda mengambil alih mouse atau keyboard di tengah tugas, ia berhenti setelah tindakan yang sedang berjalan, bukan menyelesaikan seluruh urutan. Enter dan Delete di papan angka kini meminta persetujuan yang sama seperti tombol utama. Agen tidak lagi mulai di branch Git yang salah jika branch berubah tepat setelah Anda memilih model. Aplikasi merapikan log riwayatnya di latar belakang dengan lebih andal: ia menyimpan kemajuannya dan melanjutkan dari titik terakhir setelah dimulai ulang, tanpa kehilangan riwayat. Kami menghapus 213 file yang tidak terpakai, lebih dari 60.000 baris kode lama."
             },
             {
               "title": "Perbaikan bug",
-              "body": "Model lokal yang bisa membaca gambar tidak lagi menampilkan peringatan palsu pada gambar yang Anda lampirkan. Menyuruh agen menunggu tidak lagi membuatnya membacakan jawaban sebelumnya. Penanda sedang bekerja di halaman tidak lagi menyala setelah Hentikan. Menyimpan halaman sebagai Markdown kini berfungsi untuk halaman besar dan di semua bahasa."
+              "body": "Penggunaan komputer tidak lagi mengira kliknya sendiri sebagai klik Anda lalu berhenti di tengah tugas. Pesan yang Anda kirim tepat sebelum menekan Hentikan tidak lagi hilang saat Anda membuka kembali aplikasi. Esc menghentikan giliran yang sedang berjalan lebih cepat. Kirim tidak lagi sesekali tidak berbuat apa-apa saat agen sedang bekerja. Tautan ke halaman dalam jawaban Claude tidak lagi disembunyikan seolah-olah nomor sesi pribadi."
+            },
+            {
+              "title": "Perlu diketahui di Linux",
+              "body": "Ini adalah versi Linux pertama. Kami mengujinya di Ubuntu 24.04 dengan Codex; Debian 12, distribusi lain, dan Claude Code di Linux belum diuji. Aplikasi Linux belum memperbarui dirinya sendiri: saat versi baru keluar, pasang .deb terbaru dari halaman unduhan. Model lokal, dikte suara, terminal bawaan, dan kendali komputer belum tersedia di Linux. Di Windows semua fitur tetap ada, dan aplikasi tetap memperbarui dirinya sendiri seperti sebelumnya."
             }
           ]
         },
         "tr": {
-          "headline": "Ajanınızla konuşun",
-          "summary": "Ajanınızla konuşun: daha erken yanıt vermeye başlar, sözünü kestiğiniz anda durur ve siz konuşurken müziğinizi kısar. Sayfalar daha kolay biçimlendirilir, bilgisayar kullanımı da daha hızlıdır.",
+          "headline": "Codevalanche artık Linux'ta",
+          "summary": "Codevalanche artık Ubuntu'dan başlayarak Linux'ta çalışıyor. Windows'ta sohbet ve Durdur daha güvenilir, bilgisayar kullanımı artık kendi tıklamalarına takılmıyor ve uygulama 60.000 satırdan fazla eski koddan kurtuldu.",
           "sections": [
             {
               "title": "Yeni özellikler",
-              "body": "Ajanınızla konuşun: daha erken yanıt vermeye başlar, sözünü kestiğiniz anda durur ve tam modelini ile akıl yürütme düzeyini korur. Siz konuşurken Windows'ta başka uygulamalarda çalan müzik kısılır, işiniz bitince geri gelir. Sayfalar: yorumlar sayfanın yanında, kenar boşluğunda durur, sayfadaki küçük bir çubuk ajana soru sormanızı sağlar ve bir yan panel Özellikler, Kod ve Ayarlar bölümlerini gösterir. Sayfadaki bir öğeyi işaret ederek sohbetin mesaj kutusunun yanına, gerçek boyutuyla koyabilirsiniz. Bir ajanın sayfa düzeltmesi ayrı öneriler olarak gelir ve her birini tek tek kabul edebilir ya da reddedebilirsiniz. Bir sayfayı Markdown olarak da kaydedebilirsiniz; grafikler resim olarak yer alır."
+              "body": "Linux için Codevalanche: 64 bit (x86_64) bilgisayarlar için bir .deb paketi. Tek bir komutla, sudo apt install ile kurulur; uygulamanın ihtiyaç duyduğu her şeyi apt ekler. Projelerinizi açın, Koordinatör ile konuşun ve ajanlarınızla Windows'taki gibi çalışın. Gerçek Codex konuşmalarıyla denedik: yanıtlar, dosya düzenlemeleri, Durdur, ek sorular ve geçmişiniz bozulmadan uygulamayı yeniden açma. Kaydettiğiniz API anahtarları GNOME Keyring gibi sistem anahtarlığında kalır ve diske asla düz metin olarak yazılmaz. Sisteminizde anahtarlık yoksa uygulama, anahtarı korumasız bırakmak yerine kaydetmeyi reddeder."
             },
             {
               "title": "İyileştirmeler",
-              "body": "Bilgisayar kullanımı daha hızlı: daha az adım, her görevde çok daha az metin gönderimi, daha çabuk ekran görüntüleri ve tıklamalar; fareyi oynattığınızda da kenara çekilir. Artık kurulumu ve konuşmayı birbirinden ayıran tek ve net bir mikrofon düğmesi var. Dikte, projenizdeki adları daha sık tanır. Bir ajanla konuşmak, ona yazmakla hemen hemen aynı maliyettedir. Sayfalar büyük belgeleri çok daha hızlı karşılaştırır ve kartlarını yeni resimler olmadan yeniden çizer. Uygulama sesinizi dinlerken işlemci neredeyse boşta kalır."
+              "body": "Windows'ta sohbet ve Durdur daha güvenilir: uygulama zorla kapatıldıktan sonra bir yanıt artık \"Çalışıyor\" durumunda takılı kalmıyor ve art arda gönderilen iki aynı mesajın her biri kendi yanıtını alıyor. Bilgisayar kullanımı birkaç adımı tek seferde yapabiliyor, böylece basit görevler daha çabuk bitiyor. Bir görevin ortasında fareyi ya da klavyeyi elinize aldığınızda, diziyi bitirmek yerine o anki işlemden sonra duruyor. Sayısal tuş takımındaki Enter ve Delete artık ana tuşlarla aynı onayı istiyor. Modeli seçtikten hemen sonra dal değişirse ajan artık yanlış Git dalında başlamıyor. Uygulama geçmiş kaydını arka planda daha güvenilir biçimde düzenli tutuyor: ilerlemesini kaydediyor ve yeniden başlatmadan sonra kaldığı yerden devam ediyor, geçmiş kaybolmuyor. Kullanılmayan 213 dosyayı, yani 60.000 satırdan fazla eski kodu kaldırdık."
             },
             {
               "title": "Hata düzeltmeleri",
-              "body": "Görselleri okuyabilen bir yerel model, eklediğiniz görsellerde artık yanlış bir uyarı göstermez. Ajana beklemesini söylemek artık önceki yanıtı sesli okumasına yol açmaz. Sayfadaki çalışıyor göstergeleri Durdur'dan sonra artık açık kalmaz. Bir sayfayı Markdown olarak kaydetmek artık büyük sayfalarda ve her dilde çalışır."
+              "body": "Bilgisayar kullanımı artık kendi tıklamalarını sizinkiler sanıp görevin ortasında durmuyor. Durdur'a basmadan hemen önce gönderdiğiniz bir mesaj, uygulamayı yeniden açtığınızda artık kaybolmuyor. Esc, devam eden bir turu daha çabuk durduruyor. Gönder, bir ajan çalışırken artık ara sıra hiçbir şey yapmadan kalmıyor. Claude'un yanıtlarındaki sayfa bağlantıları artık özel oturum numaralarıymış gibi gizlenmiyor."
+            },
+            {
+              "title": "Linux'ta bilmeniz gerekenler",
+              "body": "Bu ilk Linux sürümü. Ubuntu 24.04 üzerinde Codex ile denedik; Debian 12, diğer dağıtımlar ve Linux'ta Claude Code henüz denenmedi. Linux uygulaması henüz kendini güncellemiyor: yeni bir sürüm çıktığında indirme sayfasından en yeni .deb'i kurun. Yerel modeller, sesle yazma, yerleşik terminal ve bilgisayar kontrolü Linux'ta henüz yok. Windows'ta tüm özellikler duruyor ve uygulama eskisi gibi kendini güncelliyor."
             }
           ]
         },
         "ru": {
-          "headline": "Говорите с вашим агентом",
-          "summary": "Говорите с агентом: он отвечает раньше, останавливается, как только вы его перебиваете, и делает вашу музыку тише, пока вы говорите. Страницы стало легче настраивать под себя, а управление компьютером работает быстрее.",
+          "headline": "Codevalanche на Linux",
+          "summary": "Codevalanche теперь работает на Linux, начиная с Ubuntu. В Windows чат и «Остановить» работают надёжнее, управление компьютером больше не спотыкается о собственные щелчки, а в приложении стало на 60,000 строк старого кода меньше.",
           "sections": [
             {
               "title": "Новые возможности",
-              "body": "Говорите с агентом: он начинает отвечать раньше, замолкает в ту же секунду, как вы его перебиваете, и сохраняет свою полную модель и уровень рассуждения. Пока вы говорите, музыка в других приложениях на Windows становится тише, а когда вы закончите, возвращается. Страницы: комментарии стоят на полях рядом со страницей, маленькая панель на странице позволяет спросить агента, а боковая панель показывает Свойства, Код и Настройки. Укажите на элемент страницы, и он окажется рядом с полем ввода чата в своём настоящем размере. Правка страницы от агента приходит отдельными предложениями, которые можно принимать или отклонять по одному. Страницу также можно сохранить как Markdown, а её диаграммы станут картинками."
+              "body": "Codevalanche для Linux: пакет .deb для 64-битных компьютеров (x86_64). Устанавливается одной командой, sudo apt install, а apt добавит всё, что нужно приложению. Открывайте свои проекты, общайтесь с Координатором и работайте с агентами так же, как в Windows. Мы проверили его на настоящих разговорах с Codex: ответы, правки файлов, «Остановить», уточняющие вопросы и повторное открытие приложения с сохранённой историей. Сохранённые API-ключи остаются в системной связке ключей, например GNOME Keyring, и никогда не записываются на диск открытым текстом. Если в системе нет связки ключей, приложение не станет сохранять ключ, чтобы не оставлять его без защиты."
             },
             {
               "title": "Улучшения",
-              "body": "Управление компьютером стало быстрее: меньше шагов, гораздо меньше текста для каждой задачи, быстрее снимки экрана и щелчки, а когда вы двигаете мышь, агент уступает вам место. Теперь есть одна понятная кнопка микрофона, которая различает настройку и разговор. Диктовка чаще узнаёт названия и имена из вашего проекта. Разговор с агентом стоит почти столько же, сколько письменное сообщение. Страницы гораздо быстрее сравнивают большие документы и перерисовывают карточки без новых картинок. Пока приложение слушает ваш голос, процессор почти не занят."
+              "body": "Чат и «Остановить» в Windows работают надёжнее: после принудительного закрытия приложения ответ больше не зависает в состоянии «Работает», а на два одинаковых сообщения, отправленных одно за другим, приходит по отдельному ответу. Управление компьютером может делать несколько шагов за раз, поэтому простые задачи завершаются быстрее. Если вы берёте мышь или клавиатуру посреди задачи, агент останавливается после текущего действия, а не доводит всю цепочку до конца. Enter и Delete на цифровой клавиатуре теперь требуют такого же подтверждения, как основные клавиши. Агент больше не начинает работу не в той ветке Git, если ветка сменилась сразу после выбора модели. Приложение надёжнее наводит порядок в журнале истории в фоне: оно сохраняет свой прогресс и после перезапуска продолжает с того же места, не теряя историю. Мы удалили 213 неиспользуемых файлов, это больше 60,000 строк старого кода."
             },
             {
               "title": "Исправления",
-              "body": "Локальная модель, умеющая читать изображения, больше не показывает ложное предупреждение на прикреплённых картинках. Если сказать агенту подождать, он больше не зачитывает вслух прошлый ответ. Индикаторы работы на странице больше не остаются включёнными после Остановить. Сохранение страницы как Markdown теперь работает для больших страниц и на любом языке."
+              "body": "Управление компьютером больше не принимает собственные щелчки за ваши и не останавливается посреди задачи. Сообщение, отправленное прямо перед нажатием «Остановить», больше не теряется при повторном открытии приложения. Esc останавливает текущий ход быстрее. «Отправить» больше не перестаёт иногда срабатывать, пока агент работает. Ссылки на страницы в ответах Claude больше не скрываются, как будто это закрытые номера сеансов."
+            },
+            {
+              "title": "Полезно знать о Linux",
+              "body": "Это первая версия для Linux. Мы проверили её на Ubuntu 24.04 с Codex; Debian 12, другие дистрибутивы и Claude Code на Linux пока не проверены. Приложение для Linux пока не обновляется само: когда выйдет новая версия, установите самый новый .deb со страницы загрузки. Локальные модели, голосовой ввод, встроенный терминал и управление компьютером на Linux пока недоступны. В Windows остаются все функции, и приложение по-прежнему обновляется само."
             }
           ]
         },
         "ar": {
-          "headline": "تحدّث مع وكيلك",
-          "summary": "تحدّث مع وكيلك فيبدأ بالرد أبكر، ويتوقف لحظة تقاطعه، ويخفض صوت موسيقاك أثناء حديثك. أصبحت الصفحات أسهل في التشكيل، وصار استخدام الحاسوب أسرع.",
+          "headline": "Codevalanche على Linux",
+          "summary": "يعمل Codevalanche الآن على Linux، بدءًا من Ubuntu. على Windows، أصبحت المحادثة وزر إيقاف أكثر موثوقية، ولم يعد التحكم في الكمبيوتر يتعثّر بنقراته هو، وصار التطبيق أخفّ بأكثر من 60,000 سطر من الشيفرة القديمة.",
           "sections": [
             {
               "title": "ميزات جديدة",
-              "body": "تحدّث مع وكيلك: يبدأ بالرد أبكر، ويتوقف في اللحظة التي تقاطعه فيها، ويحتفظ بنموذجه الكامل ومستوى استدلاله. وأثناء حديثك، تنخفض الموسيقى التي تعمل في تطبيقات أخرى على Windows ثم تعود عندما تنتهي. الصفحات: تظهر التعليقات في الهامش بجوار الصفحة، ويتيح لك شريط صغير على الصفحة أن تسأل الوكيل، وتعرض لوحة جانبية الخصائص والشيفرة والتعديلات. أشر إلى عنصر في الصفحة لتضعه بجوار مربع كتابة الرسالة في المحادثة بحجمه الحقيقي. تصل مراجعة الوكيل للصفحة على شكل اقتراحات منفصلة يمكنك قبول كل منها أو رفضه على حدة. ويمكنك أيضًا حفظ الصفحة بصيغة Markdown مع مخططاتها على هيئة صور."
+              "body": "Codevalanche لنظام Linux: حزمة ‎.deb لأجهزة 64 بت (x86_64). تثبّتها بأمر واحد، sudo apt install، ويضيف apt كل ما يحتاجه التطبيق. افتح مشاريعك وتحدّث مع المنسّق واعمل مع وكلائك كما على Windows. جرّبناه في محادثات حقيقية مع Codex: الإجابات، وتعديل الملفات، وإيقاف، وأسئلة المتابعة، وإعادة فتح التطبيق مع بقاء سجلك كما هو. تبقى مفاتيح API التي تحفظها في سلسلة مفاتيح النظام، مثل GNOME Keyring، ولا تُكتب على القرص نصًا عاديًا أبدًا. وإذا لم يكن في نظامك سلسلة مفاتيح، يرفض التطبيق حفظ المفتاح بدل أن يتركه دون حماية."
             },
             {
               "title": "تحسينات",
-              "body": "أصبح استخدام الحاسوب أسرع: خطوات أقل، ونص أقل بكثير يُرسل لكل مهمة، ولقطات شاشة ونقرات أسرع، ويتنحّى جانبًا عندما تحرّك الفأرة. وصار هناك زر ميكروفون واحد واضح يفرّق بين الإعداد والمحادثة. يتعرّف الإملاء على أسماء مشروعك على نحو أفضل. التحدث مع وكيل لا يكلّف تقريبًا أكثر من الكتابة إليه. تقارن الصفحات المستندات الكبيرة أسرع بكثير وتعيد رسم بطاقاتها دون صور جديدة. يبقى المعالج شبه خامل بينما يصغي التطبيق إلى صوتك."
+              "body": "أصبحت المحادثة وزر إيقاف على Windows أكثر موثوقية: بعد إغلاق التطبيق بالقوة، لم يعد الرد يبقى عالقًا على «يعمل»، وصارت كل رسالة من رسالتين متطابقتين تُرسلان متتاليتين تحصل على إجابتها الخاصة. يستطيع التحكم في الكمبيوتر الآن تنفيذ بضع خطوات دفعة واحدة، فتنتهي المهام البسيطة أسرع. وعندما تمسك الفأرة أو لوحة المفاتيح في منتصف مهمة، يتوقف بعد الإجراء الحالي بدل أن يكمل السلسلة. صار مفتاحا Enter وDelete في لوحة الأرقام يطلبان الموافقة نفسها التي تطلبها المفاتيح الرئيسية. لم يعد الوكيل يبدأ على فرع Git الخطأ إذا تغيّر الفرع مباشرة بعد اختيارك النموذج. يرتّب التطبيق سجل التاريخ في الخلفية بموثوقية أكبر: يحفظ تقدّمه ويكمل من حيث توقف بعد إعادة التشغيل، دون أن يضيع شيء من السجل. حذفنا 213 ملفًا غير مستخدم، أي أكثر من 60,000 سطر من الشيفرة القديمة."
             },
             {
               "title": "إصلاحات الأخطاء",
-              "body": "لم يعد النموذج المحلي القادر على قراءة الصور يعرض تحذيرًا خاطئًا على الصور التي ترفقها. لم يعد طلبك من الوكيل أن ينتظر يجعله يقرأ الإجابة السابقة بصوت عالٍ. لم تعد مؤشرات العمل على الصفحة تبقى مضاءة بعد إيقاف. أصبح حفظ الصفحة بصيغة Markdown يعمل مع الصفحات الكبيرة وبكل اللغات."
+              "body": "لم يعد التحكم في الكمبيوتر يظن نقراته نقراتك فيتوقف في منتصف المهمة. لم تعد الرسالة التي ترسلها قبل الضغط على إيقاف مباشرة تضيع عندما تعيد فتح التطبيق. يوقف Esc الدور الجاري أسرع. لم يعد زر إرسال يتعطّل أحيانًا بينما يعمل الوكيل. لم تعد روابط الصفحات في إجابات Claude تُخفى كأنها أرقام جلسات خاصة."
+            },
+            {
+              "title": "من المفيد معرفته على Linux",
+              "body": "هذا أول إصدار لنظام Linux. اختبرناه على Ubuntu 24.04 مع Codex؛ أما Debian 12 والتوزيعات الأخرى وClaude Code على Linux فلم تُختبر بعد. لا يحدّث تطبيق Linux نفسه بعد: عند صدور إصدار جديد، ثبّت أحدث حزمة ‎.deb من صفحة التنزيل. النماذج المحلية والإملاء الصوتي والطرفية المدمجة والتحكم في الكمبيوتر غير متاحة على Linux بعد. على Windows تبقى كل الميزات، ويواصل التطبيق تحديث نفسه كما كان."
             }
           ]
         },
         "hi": {
-          "headline": "अपने एजेंट से बात करें",
-          "summary": "अपने एजेंट से बात करें: वह जल्दी जवाब देना शुरू करता है, आपके टोकते ही रुक जाता है, और आपके बोलते समय आपका संगीत धीमा कर देता है। पेज को अपने ढंग से ढालना आसान हुआ है, और कंप्यूटर का उपयोग तेज़ हुआ है।",
+          "headline": "Linux पर Codevalanche",
+          "summary": "Codevalanche अब Linux पर चलता है, शुरुआत Ubuntu से। Windows पर चैट और बंद करें बटन अब ज़्यादा भरोसेमंद हैं, कंप्यूटर कंट्रोल अब अपने ही क्लिक से नहीं अटकता, और ऐप से 60,000 से ज़्यादा पुरानी कोड लाइनें हटा दी गई हैं।",
           "sections": [
             {
               "title": "नई सुविधाएँ",
-              "body": "अपने एजेंट से बात करें: वह जल्दी जवाब देना शुरू करता है, आपके टोकते ही रुक जाता है, और अपना पूरा मॉडल और तर्क का स्तर बनाए रखता है। आपके बात करते समय Windows पर दूसरे ऐप में चल रहा संगीत धीमा हो जाता है और आपके खत्म करते ही लौट आता है। पेज: टिप्पणियाँ पेज के बगल में हाशिये में रहती हैं, पेज पर एक छोटी पट्टी से आप एजेंट से पूछ सकते हैं, और एक साइड पैनल में गुण, कोड और बदलाव दिखते हैं। पेज के किसी तत्व की ओर इशारा करें और वह चैट के संदेश बॉक्स के बगल में, अपने असली आकार में आ जाता है। किसी एजेंट का पेज में किया संशोधन अलग-अलग सुझावों के रूप में आता है, जिन्हें आप एक-एक करके स्वीकार या अस्वीकार कर सकते हैं। आप पेज को Markdown के रूप में भी सहेज सकते हैं, उसके चार्ट तस्वीरों के रूप में।"
+              "body": "Linux के लिए Codevalanche: 64-बिट (x86_64) कंप्यूटर के लिए एक .deb पैकेज। इसे एक ही कमांड, sudo apt install, से इंस्टॉल करें, और ऐप को जो कुछ चाहिए वह apt जोड़ देता है। अपने प्रोजेक्ट खोलें, Coordinator से बात करें और अपने एजेंटों के साथ वैसे ही काम करें जैसे Windows पर करते हैं। हमने इसे Codex के साथ असली बातचीत में जाँचा: जवाब, फ़ाइलों में बदलाव, बंद करें, आगे के सवाल, और ऐप को दोबारा खोलने पर पूरा इतिहास सुरक्षित। आपकी सहेजी गई API कुंजियाँ सिस्टम के कीरिंग, जैसे GNOME Keyring, में रहती हैं और कभी भी डिस्क पर सादे टेक्स्ट में नहीं लिखी जातीं। अगर आपके सिस्टम में कीरिंग नहीं है, तो ऐप कुंजी को बिना सुरक्षा के रखने के बजाय उसे सहेजने से मना कर देता है।"
             },
             {
               "title": "सुधार",
-              "body": "कंप्यूटर का उपयोग तेज़ हुआ है: कम कदम, हर काम के लिए बहुत कम टेक्स्ट भेजा जाता है, स्क्रीनशॉट और क्लिक तेज़ हैं, और माउस हिलाते ही वह किनारे हट जाता है। अब एक ही साफ़ माइक्रोफ़ोन बटन है, जो सेटअप और बातचीत को अलग रखता है। डिक्टेशन आपके प्रोजेक्ट के नाम ज़्यादा बार पहचानता है। एजेंट से बात करने में लिखने जितना ही खर्च आता है। पेज बड़े दस्तावेज़ों की तुलना बहुत तेज़ी से करते हैं और अपने कार्ड नई तस्वीरों के बिना दोबारा बनाते हैं। ऐप जब आपकी आवाज़ सुन रहा होता है, तब प्रोसेसर लगभग खाली रहता है।"
+              "body": "Windows पर चैट और बंद करें बटन अब ज़्यादा भरोसेमंद हैं: ऐप को ज़बरदस्ती बंद करने के बाद कोई जवाब अब \"काम चल रहा है\" पर अटका नहीं रहता, और एक के बाद एक भेजे गए दो एक जैसे संदेशों को अब अलग-अलग जवाब मिलता है। कंप्यूटर कंट्रोल अब एक बार में कुछ कदम पूरे कर सकता है, इसलिए आसान काम जल्दी खत्म होते हैं। काम के बीच में आप माउस या कीबोर्ड संभाल लें, तो वह पूरा क्रम खत्म करने के बजाय मौजूदा कदम के बाद रुक जाता है। नंबर पैड के Enter और Delete अब मुख्य कीज़ जैसी ही मंज़ूरी माँगते हैं। मॉडल चुनने के ठीक बाद ब्रांच बदल जाए, तो भी एजेंट अब गलत Git ब्रांच पर शुरू नहीं होता। ऐप पीछे चलते हुए अपने इतिहास लॉग को अब ज़्यादा भरोसे से व्यवस्थित रखता है: वह अपनी प्रगति सहेजता है और रीस्टार्ट के बाद वहीं से आगे बढ़ता है, बिना कोई इतिहास खोए। हमने इस्तेमाल न होने वाली 213 फ़ाइलें हटाईं, यानी 60,000 से ज़्यादा लाइनों का पुराना कोड।"
             },
             {
               "title": "बग फ़िक्स",
-              "body": "तस्वीरें पढ़ सकने वाला लोकल मॉडल अब आपकी जोड़ी गई तस्वीरों पर गलत चेतावनी नहीं दिखाता। एजेंट से रुकने को कहने पर वह अब पिछला जवाब ज़ोर से नहीं पढ़ता। पेज पर काम चलने के संकेत अब बंद करें के बाद चालू नहीं रहते। पेज को Markdown के रूप में सहेजना अब बड़े पेजों और हर भाषा में काम करता है।"
+              "body": "कंप्यूटर कंट्रोल अब अपने ही क्लिक को आपका क्लिक समझकर काम के बीच में नहीं रुकता। बंद करें दबाने से ठीक पहले भेजा गया संदेश अब ऐप दोबारा खोलने पर गायब नहीं होता। Esc अब चल रहे जवाब को जल्दी रोकता है। एजेंट के काम करते समय भेजें बटन अब कभी-कभार बेअसर नहीं रहता। Claude के जवाबों में पेजों के लिंक अब निजी सेशन नंबर समझकर छिपाए नहीं जाते।"
+            },
+            {
+              "title": "Linux पर जानने लायक बातें",
+              "body": "यह Linux का पहला वर्शन है। हमने इसे Ubuntu 24.04 पर Codex के साथ जाँचा है; Debian 12, दूसरे डिस्ट्रीब्यूशन और Linux पर Claude Code की जाँच अभी नहीं हुई है। Linux ऐप अभी खुद अपडेट नहीं होता: नया वर्शन आने पर डाउनलोड पेज से सबसे नया .deb इंस्टॉल करें। लोकल मॉडल, बोलकर लिखना, बिल्ट-इन टर्मिनल और कंप्यूटर कंट्रोल अभी Linux पर उपलब्ध नहीं हैं। Windows पर सभी सुविधाएँ बनी रहती हैं, और ऐप पहले की तरह खुद अपडेट होता है।"
             }
           ]
         },
         "ja": {
-          "headline": "エージェントと話そう",
-          "summary": "エージェントと話すと、返事がより早く始まり、あなたが割り込むとすぐに止まり、話している間は音楽の音量を下げます。ページは形を整えやすくなり、コンピューター操作も速くなりました。",
+          "headline": "Linux 版 Codevalanche",
+          "summary": "Codevalanche が Linux で動くようになりました。まずは Ubuntu から対応します。Windows ではチャットと停止がより確実に動き、コンピューター操作が自分のクリックでつまずくこともなくなりました。さらに、古いコードを 60,000 行以上減らしました。",
           "sections": [
             {
               "title": "新機能",
-              "body": "エージェントと話せます。返事がより早く始まり、割り込むとすぐに止まり、モデルも推論レベルもそのまま使えます。話している間は、Windows 上の他のアプリで流れている音楽の音量が下がり、話し終えると元に戻ります。ページ: コメントはページの横の余白に表示され、ページ上の小さなバーからエージェントに頼めて、サイドパネルにはプロパティ、コード、調整が並びます。ページ内の要素を指すと、チャットの入力欄の横に実際のサイズで置かれます。エージェントによるページの修正は、個別の提案として届き、ひとつずつ受け入れるか断るかを選べます。ページを Markdown として保存することもでき、グラフは画像になります。"
+              "body": "Linux 版 Codevalanche：64 ビット（x86_64）PC 向けの .deb パッケージです。sudo apt install のコマンド 1 つでインストールでき、アプリに必要なものは apt が追加します。Windows と同じように、プロジェクトを開き、コーディネーターと話し、エージェントと作業できます。Codex との実際の会話で、返事、ファイルの編集、停止、追加の質問、履歴を保ったままアプリを開き直すことまで確認しました。保存した API キーは GNOME Keyring などのシステムのキーリングに保管され、平文でディスクに書き込まれることはありません。システムにキーリングがない場合、アプリはキーを保護されないまま残さないよう、保存を断ります。"
             },
             {
               "title": "改善",
-              "body": "コンピューター操作が速くなりました。手順が減り、作業ごとに送る文字量が大きく減り、スクリーンショットとクリックも速くなり、マウスを動かすと脇に退きます。マイクのボタンはひとつになり、設定と会話がはっきり区別されます。音声入力は、プロジェクトの名前をこれまでより正しく認識します。エージェントとの会話は、文字で書く場合とほとんど変わらない費用です。ページは大きな文書の比較がずっと速くなり、カードも新しい画像なしで描き直せます。アプリがあなたの声を待っている間、プロセッサーはほとんど動きません。"
+              "body": "Windows のチャットと停止がより確実に動くようになりました。アプリを強制終了したあとも、返事が「作業中」のまま止まらなくなり、同じメッセージを続けて 2 回送っても、それぞれに返事が届きます。コンピューター操作は一度に複数の手順を行えるようになり、簡単な作業が早く終わります。作業の途中でマウスやキーボードを操作すると、残りの手順を続けずに、今の操作が終わったところで止まります。テンキーの Enter と Delete も、メインのキーと同じように承認を求めるようになりました。モデルを選んだ直後にブランチが変わっても、エージェントが違う Git ブランチで作業を始めることはなくなりました。アプリは履歴の記録をバックグラウンドでより確実に整理します。進み具合を保存し、再起動後も続きから再開するので、履歴が失われることはありません。使われていない 213 個のファイル、合わせて 60,000 行を超える古いコードを削除しました。"
             },
             {
               "title": "不具合の修正",
-              "body": "画像を読めるローカルモデルが、添付した画像に誤った警告を出さなくなりました。エージェントに待つよう伝えても、前の返事を読み上げなくなりました。ページ上の作業中の表示が、停止のあとも点いたままにならなくなりました。ページを Markdown として保存する機能が、大きなページでもすべての言語でも動くようになりました。"
+              "body": "コンピューター操作が自分のクリックをあなたの操作と勘違いして、作業の途中で止まることはなくなりました。停止を押す直前に送ったメッセージが、アプリを開き直したときに消えることはなくなりました。Esc で実行中の応答をより早く止められます。エージェントの作業中に、送信を押しても何も起きないことはなくなりました。Claude の返事に含まれるページへのリンクが、非公開のセッション番号と誤って隠されることはなくなりました。"
+            },
+            {
+              "title": "Linux で知っておきたいこと",
+              "body": "これは最初の Linux 版です。Ubuntu 24.04 と Codex の組み合わせでテストしました。Debian 12 やほかのディストリビューション、Linux 上の Claude Code はまだテストしていません。Linux 版はまだ自動更新されません。新しいバージョンが出たら、ダウンロードページから最新の .deb をインストールしてください。ローカルモデル、音声入力、内蔵ターミナル、コンピューター操作は Linux ではまだ使えません。Windows ではこれまでどおりすべての機能が使え、アプリも自動で更新されます。"
             }
           ]
         },
         "ko": {
-          "headline": "에이전트와 대화하세요",
-          "summary": "에이전트와 이야기하면 더 빨리 답하기 시작하고, 끼어들면 곧바로 멈추고, 말하는 동안에는 음악 소리를 낮춰 줍니다. 페이지는 다듬기 쉬워졌고, 컴퓨터 사용도 더 빨라졌습니다.",
+          "headline": "Linux용 Codevalanche",
+          "summary": "이제 Codevalanche를 Linux에서도 쓸 수 있으며, 먼저 Ubuntu부터 지원합니다. Windows에서는 채팅과 중지가 더 안정적으로 작동하고, 컴퓨터 사용 기능이 더 이상 자기 클릭에 걸려 멈추지 않으며, 앱에서 오래된 코드를 60,000줄 넘게 덜어 냈습니다.",
           "sections": [
             {
-              "title": "새로운 기능",
-              "body": "에이전트와 대화할 수 있습니다. 더 빨리 답하기 시작하고, 끼어들면 즉시 멈추며, 전체 모델과 추론 수준은 그대로 유지됩니다. 말하는 동안에는 Windows의 다른 앱에서 나오는 음악 소리가 줄어들었다가, 끝나면 다시 돌아옵니다. 페이지: 댓글은 페이지 옆 여백에 표시되고, 페이지의 작은 막대로 에이전트에게 요청할 수 있으며, 사이드 패널에는 속성, 코드, 조정이 나타납니다. 페이지의 요소를 가리키면 채팅 입력창 옆에 실제 크기로 놓입니다. 에이전트가 고친 페이지는 개별 제안으로 도착하며, 하나씩 수락하거나 거절할 수 있습니다. 페이지를 Markdown으로 저장할 수도 있고, 차트는 그림으로 들어갑니다."
+              "title": "새 기능",
+              "body": "Linux용 Codevalanche: 64비트(x86_64) PC용 .deb 패키지입니다. sudo apt install 명령 하나로 설치되며, 앱에 필요한 것은 apt가 추가합니다. Windows에서처럼 프로젝트를 열고, 코디네이터와 대화하고, 에이전트와 함께 작업할 수 있습니다. 실제 Codex 대화로 답변, 파일 수정, 중지, 이어지는 질문, 그리고 기록이 그대로 남은 채 앱을 다시 여는 것까지 확인했습니다. 저장한 API 키는 GNOME Keyring 같은 시스템 키링에 보관되며, 평문으로 디스크에 기록되지 않습니다. 시스템에 키링이 없으면 앱은 키를 보호 없이 두는 대신 아예 저장하지 않습니다."
             },
             {
               "title": "개선 사항",
-              "body": "컴퓨터 사용이 더 빨라졌습니다. 단계가 줄고, 작업마다 보내는 글이 크게 줄었으며, 스크린샷과 클릭도 빨라졌고, 마우스를 움직이면 비켜 줍니다. 마이크 버튼이 하나로 분명해져, 설정과 대화가 구분됩니다. 받아쓰기가 프로젝트의 이름을 더 자주 알아봅니다. 에이전트와 대화하는 비용은 글로 쓰는 것과 거의 다르지 않습니다. 페이지는 큰 문서를 훨씬 빨리 비교하고, 새 그림 없이 카드를 다시 그립니다. 앱이 목소리를 기다리는 동안 프로세서는 거의 쉬고 있습니다."
+              "body": "Windows에서 채팅과 중지가 더 안정적으로 작동합니다. 앱이 강제로 종료된 뒤에도 답변이 '작업 중' 상태로 멈춰 있지 않고, 똑같은 메시지 두 개를 연달아 보내도 각각 따로 답을 받습니다. 컴퓨터 사용 기능이 몇 단계를 한 번에 처리할 수 있어 간단한 작업이 더 빨리 끝납니다. 작업 도중 마우스나 키보드를 잡으면, 남은 동작을 이어 가지 않고 지금 하던 동작만 마친 뒤 멈춥니다. 숫자 키패드의 Enter와 Delete도 이제 기본 키와 똑같이 승인을 요청합니다. 모델을 고른 직후 브랜치가 바뀌어도 에이전트가 엉뚱한 Git 브랜치에서 시작하지 않습니다. 앱이 백그라운드에서 기록 로그를 더 안정적으로 정리합니다. 진행 상황을 저장해 두었다가 다시 시작하면 멈춘 곳부터 이어 가며, 기록은 잃지 않습니다. 사용하지 않는 파일 213개, 오래된 코드 60,000줄 이상을 삭제했습니다."
             },
             {
               "title": "버그 수정",
-              "body": "이미지를 읽을 수 있는 로컬 모델이 첨부한 이미지에 더 이상 잘못된 경고를 표시하지 않습니다. 에이전트에게 기다리라고 해도 이전 답변을 소리 내어 읽지 않습니다. 페이지의 작업 중 표시가 중지 후에도 켜져 있던 문제가 해결되었습니다. 페이지를 Markdown으로 저장하는 기능이 큰 페이지와 모든 언어에서 작동합니다."
+              "body": "컴퓨터 사용 기능이 자신의 클릭을 사용자의 클릭으로 착각해 작업 도중 멈추는 일이 없어졌습니다. 중지를 누르기 직전에 보낸 메시지가 앱을 다시 열었을 때 사라지지 않습니다. Esc를 누르면 진행 중인 응답이 더 빨리 멈춥니다. 에이전트가 작업하는 동안 보내기가 가끔 아무 반응도 하지 않던 문제가 해결되었습니다. Claude 답변에 있는 페이지 링크가 비공개 세션 번호로 오인되어 가려지는 일이 없어졌습니다."
+            },
+            {
+              "title": "Linux에서 알아 두세요",
+              "body": "이번이 첫 Linux 버전입니다. Ubuntu 24.04에서 Codex로 테스트했으며, Debian 12, 다른 배포판, Linux에서의 Claude Code는 아직 테스트하지 않았습니다. Linux 앱은 아직 스스로 업데이트되지 않습니다. 새 버전이 나오면 다운로드 페이지에서 최신 .deb를 설치하세요. 로컬 모델, 음성 입력, 내장 터미널, 컴퓨터 사용 기능은 아직 Linux에서 쓸 수 없습니다. Windows에서는 모든 기능이 그대로이며 앱도 이전처럼 스스로 업데이트됩니다."
             }
           ]
         },
         "vi": {
-          "headline": "Trò chuyện với tác nhân của bạn",
-          "summary": "Hãy nói chuyện với tác nhân: nó bắt đầu trả lời sớm hơn, dừng ngay khi bạn ngắt lời và hạ nhỏ nhạc của bạn khi bạn đang nói. Trang dễ tùy chỉnh hơn, và việc điều khiển máy tính nhanh hơn.",
+          "headline": "Codevalanche trên Linux",
+          "summary": "Codevalanche giờ đã chạy trên Linux, bắt đầu với Ubuntu. Trên Windows, trò chuyện và Dừng hoạt động ổn định hơn, điều khiển máy tính không còn vấp phải chính những cú nhấp của nó, và ứng dụng đã bớt đi hơn 60,000 dòng mã cũ.",
           "sections": [
             {
               "title": "Tính năng mới",
-              "body": "Hãy nói chuyện với tác nhân: nó bắt đầu trả lời sớm hơn, dừng ngay khi bạn ngắt lời và giữ nguyên mô hình đầy đủ cùng mức suy luận. Khi bạn nói, nhạc đang phát ở các ứng dụng khác trên Windows được hạ nhỏ, rồi trở lại khi bạn nói xong. Trang: các bình luận nằm ở lề bên cạnh trang, một thanh nhỏ trên trang cho phép bạn hỏi tác nhân, và một bảng bên hiển thị Thuộc tính, Mã và Tinh chỉnh. Chỉ vào một thành phần trên trang để đặt nó cạnh ô soạn tin của cuộc trò chuyện, với kích thước thật. Bản chỉnh sửa trang của tác nhân đến dưới dạng các đề xuất riêng, và bạn có thể chấp nhận hoặc từ chối từng đề xuất. Bạn cũng có thể lưu một trang dưới dạng Markdown, với biểu đồ ở dạng hình ảnh."
+              "body": "Codevalanche cho Linux: một gói .deb cho máy 64 bit (x86_64). Cài bằng một lệnh, sudo apt install, và apt sẽ thêm mọi thứ ứng dụng cần. Bạn có thể mở dự án, trò chuyện với Điều phối viên và làm việc với các tác nhân giống như trên Windows. Chúng tôi đã kiểm tra bằng các cuộc trò chuyện thật với Codex: câu trả lời, sửa tệp, Dừng, câu hỏi tiếp theo và mở lại ứng dụng mà lịch sử vẫn còn nguyên. Khóa API bạn lưu nằm trong kho khóa của hệ thống, như GNOME Keyring, và không bao giờ được ghi ra đĩa dưới dạng văn bản thường. Nếu hệ thống không có kho khóa, ứng dụng sẽ từ chối lưu khóa thay vì để khóa không được bảo vệ."
             },
             {
               "title": "Cải tiến",
-              "body": "Việc điều khiển máy tính nhanh hơn: ít bước hơn, gửi ít văn bản hơn nhiều cho mỗi tác vụ, chụp màn hình và nhấp chuột nhanh hơn, và nó tránh sang một bên khi bạn di chuyển chuột. Giờ chỉ có một nút micro rõ ràng, phân biệt thiết lập với trò chuyện. Tính năng đọc chính tả nhận ra tên trong dự án của bạn thường xuyên hơn. Nói chuyện với tác nhân gần như không tốn hơn việc nhắn cho nó. Các trang so sánh tài liệu lớn nhanh hơn nhiều và vẽ lại các thẻ mà không cần hình mới. Bộ xử lý gần như nhàn rỗi khi ứng dụng lắng nghe giọng nói của bạn."
+              "body": "Trò chuyện và Dừng trên Windows ổn định hơn: sau khi ứng dụng bị buộc đóng, câu trả lời không còn kẹt ở trạng thái Đang làm, và hai tin nhắn giống hệt nhau gửi liền nhau sẽ được trả lời riêng. Điều khiển máy tính có thể làm vài bước cùng lúc, nên các việc đơn giản xong nhanh hơn. Khi bạn cầm chuột hoặc bàn phím giữa chừng, nó dừng sau thao tác hiện tại thay vì làm hết chuỗi thao tác. Phím Enter và Delete trên bàn phím số giờ cũng xin phép giống như các phím chính. Tác nhân không còn bắt đầu trên nhánh Git sai nếu nhánh thay đổi ngay sau khi bạn chọn mô hình. Ứng dụng dọn dẹp nhật ký lịch sử ở chế độ nền đáng tin cậy hơn: nó lưu tiến độ và làm tiếp từ chỗ đã dừng sau khi khởi động lại, không làm mất lịch sử. Chúng tôi đã xóa 213 tệp không dùng đến, hơn 60,000 dòng mã cũ."
             },
             {
               "title": "Sửa lỗi",
-              "body": "Mô hình cục bộ đọc được hình ảnh không còn hiện cảnh báo sai trên các ảnh bạn đính kèm. Bảo tác nhân chờ không còn khiến nó đọc to câu trả lời trước đó. Các chỉ báo đang làm việc trên trang không còn sáng mãi sau khi bấm Dừng. Việc lưu trang dưới dạng Markdown nay hoạt động với các trang lớn và ở mọi ngôn ngữ."
+              "body": "Điều khiển máy tính không còn nhầm cú nhấp của chính nó là của bạn rồi dừng giữa chừng. Tin nhắn bạn gửi ngay trước khi bấm Dừng không còn bị mất khi mở lại ứng dụng. Esc dừng câu trả lời đang chạy nhanh hơn. Nút Gửi không còn thỉnh thoảng không phản hồi khi tác nhân đang làm việc. Liên kết đến các trang trong câu trả lời của Claude không còn bị ẩn đi như thể đó là số phiên riêng tư."
+            },
+            {
+              "title": "Cần biết trên Linux",
+              "body": "Đây là phiên bản Linux đầu tiên. Chúng tôi đã thử trên Ubuntu 24.04 với Codex; Debian 12, các bản phân phối khác và Claude Code trên Linux chưa được thử. Ứng dụng Linux chưa tự cập nhật: khi có phiên bản mới, hãy cài gói .deb mới nhất từ trang tải xuống. Mô hình cục bộ, nhập bằng giọng nói, terminal tích hợp và điều khiển máy tính chưa có trên Linux. Trên Windows vẫn có đủ mọi tính năng, và ứng dụng vẫn tự cập nhật như trước."
             }
           ]
         },
         "zh-Hans": {
-          "headline": "和你的代理聊聊",
-          "summary": "和代理说话，它回答得更早，你一插话它就停下，你说话时还会把音乐调小。页面更容易调整，操控电脑也更快了。",
+          "headline": "Codevalanche 登陆 Linux",
+          "summary": "Codevalanche 现在可以在 Linux 上运行，首先支持 Ubuntu。在 Windows 上，聊天和停止更加可靠，操控电脑不再被自己的点击绊住，应用还少了 60,000 多行旧代码。",
           "sections": [
             {
               "title": "新功能",
-              "body": "和代理说话：它更早开始回答，你一打断就立刻停下，并保留完整的模型和推理级别。你说话时，Windows 上其他应用正在播放的音乐会调小，说完后恢复。页面：评论显示在页面旁的边栏里，页面上的小工具栏可以向代理提问，侧边面板显示属性、代码和微调。指向页面上的某个元素，就能把它按真实大小放到聊天输入框旁边。代理对页面的修改会以一条条单独的建议送到，你可以逐条接受或拒绝。你还可以把页面保存为 Markdown，图表会变成图片。"
+              "body": "Linux 版 Codevalanche：适用于 64 位（x86_64）电脑的 .deb 安装包。一条命令 sudo apt install 即可安装，应用所需的其他组件由 apt 自动补齐。你可以像在 Windows 上一样打开项目、和协调者对话、与代理一起工作。我们用真实的 Codex 对话做了检查：回答、修改文件、停止、追问，以及重新打开应用后历史记录完好如初。你保存的 API 密钥存放在系统密钥环（如 GNOME Keyring）中，绝不会以明文写入磁盘。如果系统没有密钥环，应用会拒绝保存密钥，而不是让它处于无保护状态。"
             },
             {
               "title": "改进",
-              "body": "操控电脑更快了：步骤更少，每个任务发送的文字少得多，截图和点击更快，你一移动鼠标它就让到一边。现在只有一个清晰的麦克风按钮，把设置和对话区分开。听写更常能认出你项目里的名称。和代理说话的花费几乎不比打字多。页面比对大文档快得多，重绘卡片时也不需要新的图片。应用在听你说话时，处理器几乎保持空闲。"
+              "body": "Windows 上的聊天和停止更可靠了：应用被强制关闭后，回答不会再一直卡在“工作中”；连续发送两条完全相同的消息，也会各自得到回答。操控电脑可以一次完成几个步骤，简单任务结束得更快。任务进行中你一接过鼠标或键盘，它会在完成当前动作后停下，而不是把整串动作做完。数字小键盘上的 Enter 和 Delete 现在也会像主键盘上的按键一样请求批准。如果在你选好模型后分支马上发生变化，代理也不会再在错误的 Git 分支上开始工作。应用在后台整理历史日志更可靠了：它会保存进度，重启后从中断处继续，不会丢失历史记录。我们删除了 213 个没用的文件，共 60,000 多行旧代码。"
             },
             {
               "title": "问题修复",
-              "body": "能读取图片的本地模型，不再对你附加的图片显示错误警告。让代理等一下，它不再朗读上一条回答。页面上的工作指示在停止之后不再一直亮着。把页面保存为 Markdown 现在适用于大型页面和所有语言。"
+              "body": "操控电脑不再把自己的点击误认为是你的点击，从而在任务中途停下。在按停止前刚发出的消息，重新打开应用后不会再丢失。按 Esc 能更快停止正在进行的回答。代理工作时，发送按钮不会再偶尔没有反应。Claude 回答中指向页面的链接，不再被当作私密会话编号隐藏起来。"
+            },
+            {
+              "title": "Linux 上需要了解的",
+              "body": "这是第一个 Linux 版本。我们在 Ubuntu 24.04 上用 Codex 做了测试；Debian 12、其他发行版以及 Linux 上的 Claude Code 尚未测试。Linux 版暂时还不能自动更新：有新版本时，请从下载页安装最新的 .deb。本地模型、语音输入、内置终端和操控电脑在 Linux 上暂不可用。Windows 版保留全部功能，并照常自动更新。"
             }
           ]
         },
         "zh-Hant": {
-          "headline": "和你的代理程式聊聊",
-          "summary": "和代理程式說話，它回答得更早，你一插話它就停下，你說話時還會把音樂調小。頁面更容易調整，操控電腦也更快了。",
+          "headline": "Codevalanche 登上 Linux",
+          "summary": "Codevalanche 現在可以在 Linux 上執行，首先支援 Ubuntu。在 Windows 上，聊天和停止更加可靠，操控電腦不再被自己的點擊絆住，應用程式也少了 60,000 多行舊程式碼。",
           "sections": [
             {
               "title": "新功能",
-              "body": "和代理程式說話：它更早開始回答，你一打斷就立刻停下，並保留完整的模型和推理等級。你說話時，Windows 上其他應用程式正在播放的音樂會調小，說完後恢復。頁面：留言顯示在頁面旁的邊欄裡，頁面上的小工具列可以向代理程式提問，側邊面板顯示屬性、程式碼和微調。指向頁面上的某個元素，就能把它依真實大小放到聊天輸入框旁邊。代理程式對頁面的修改會以一條條獨立的建議送達，你可以逐條接受或拒絕。你還可以把頁面儲存為 Markdown，圖表會變成圖片。"
+              "body": "Linux 版 Codevalanche：適用於 64 位元（x86_64）電腦的 .deb 安裝包。一行指令 sudo apt install 即可安裝，應用程式所需的其他元件由 apt 自動補齊。你可以像在 Windows 上一樣開啟專案、和協調者對話、與代理程式一起工作。我們用真實的 Codex 對話做過檢查：回答、修改檔案、停止、追問，以及重新開啟應用程式後歷史紀錄完好無缺。你儲存的 API 金鑰存放在系統鑰匙圈（如 GNOME Keyring）中，絕不會以明文寫入磁碟。如果系統沒有鑰匙圈，應用程式會拒絕儲存金鑰，而不是讓它處於未受保護的狀態。"
             },
             {
               "title": "改進",
-              "body": "操控電腦更快了：步驟更少，每項任務傳送的文字少得多，截圖和點擊更快，你一移動滑鼠它就讓到一邊。現在只有一個清楚的麥克風按鈕，把設定和對話區分開來。聽寫更常能認出你專案裡的名稱。和代理程式說話的花費幾乎不比打字多。頁面比對大型文件快得多，重繪卡片時也不需要新的圖片。應用程式在聽你說話時，處理器幾乎保持閒置。"
+              "body": "Windows 上的聊天和停止更可靠了：應用程式被強制關閉後，回答不會再一直卡在「工作中」；連續傳送兩則完全相同的訊息，也會各自得到回答。操控電腦可以一次完成幾個步驟，簡單的任務更快完成。任務進行中你一接手滑鼠或鍵盤，它會在完成目前的動作後停下，而不是把整串動作做完。數字鍵台上的 Enter 和 Delete 現在也會像主鍵盤的按鍵一樣要求核准。如果在你選好模型後分支馬上變動，代理程式也不會再從錯誤的 Git 分支開始工作。應用程式在背景整理歷史紀錄檔更可靠了：它會儲存進度，重新啟動後從中斷處繼續，不會遺失歷史紀錄。我們刪除了 213 個沒用到的檔案，共 60,000 多行舊程式碼。"
             },
             {
               "title": "問題修復",
-              "body": "能讀取圖片的本機模型，不再對你附加的圖片顯示錯誤警告。叫代理程式等一下，它不再朗讀上一則回答。頁面上的工作指示在停止之後不再一直亮著。把頁面儲存為 Markdown 現在適用於大型頁面和所有語言。"
+              "body": "操控電腦不再把自己的點擊誤認為是你的點擊，因而在任務中途停下。在按下停止前剛送出的訊息，重新開啟應用程式後不會再遺失。按 Esc 能更快停止正在進行的回答。代理程式工作時，傳送按鈕不會再偶爾沒有反應。Claude 回答中指向頁面的連結，不再被當成私密工作階段編號隱藏起來。"
+            },
+            {
+              "title": "Linux 上需要知道的",
+              "body": "這是第一個 Linux 版本。我們在 Ubuntu 24.04 上用 Codex 做了測試；Debian 12、其他發行版以及 Linux 上的 Claude Code 尚未測試。Linux 版暫時還不能自動更新：有新版本時，請從下載頁安裝最新的 .deb。本機模型、語音輸入、內建終端機和操控電腦在 Linux 上暫不提供。Windows 版保留全部功能，並照常自動更新。"
             }
           ]
         }

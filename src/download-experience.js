@@ -36,10 +36,11 @@ const DETECTED = {
   macos: 'We detected a Mac. The Mac app is coming soon; the Windows app is ready today.',
   android: 'You are on a phone. Codevalanche runs on a Windows PC, and the phone app is coming soon.',
   ios: 'You are on a phone. Codevalanche runs on a Windows PC, and the phone app is coming soon.',
-  linux: 'Codevalanche is available for Windows 11 today.',
+  linux: 'We detected Linux. The recommended download is highlighted below.',
   other: 'Codevalanche is available for Windows 11 today.',
 };
-const CARD = {windows: 'windows', macos: 'macos', android: 'mobile', ios: 'mobile'};
+const CARD = {windows: 'windows', macos: 'macos', linux: 'linux', android: 'mobile', ios: 'mobile'};
+const LINUX_MISSING = 'Codevalanche is available for Windows 11 today.';
 
 /** The download page: says what it detected and highlights the matching card. */
 export function renderDownloadLanding(document, manifest, visitor, translate, {count = true, window: host = globalThis.window} = {}) {
@@ -50,7 +51,7 @@ export function renderDownloadLanding(document, manifest, visitor, translate, {c
   const platform = visitorPlatform(visitor);
   const detected = document.querySelector('[data-detected]');
   if (detected) {
-    detected.textContent = translate(DETECTED[platform]);
+    detected.textContent = translate(platform === 'linux' && !state.links.linux ? LINUX_MISSING : DETECTED[platform]);
     detected.hidden = false;
   }
   for (const card of document.querySelectorAll('[data-platform-card]')) {
@@ -87,12 +88,15 @@ export function startRequestedDownload(document, manifest, {window: host = globa
   if (!root || root.dataset.handled) return null;
   root.dataset.handled = 'true';
   const requested = new URLSearchParams(host.location.search).get('platform');
-  const link = downloadLinks(manifest).windows;
-  const asset = link && qualifiedAssets(manifest).find(item => item.siteId === 'codevalanche' && item.platform === 'windows'
+  const wanted = requested?.startsWith('linux-') ? 'linux' : 'windows';
+  const link = downloadLinks(manifest)[wanted];
+  const asset = link && qualifiedAssets(manifest).find(item => item.siteId === 'codevalanche' && item.platform === wanted
     && item.releaseId === link.releaseId && item.artifactId === link.artifactId);
   const ok = document.querySelector('[data-started-ok]');
   const missing = document.querySelector('[data-started-missing]');
-  if (requested !== `windows-${asset?.architecture}` || !ok) {
+  // The page holds the steps for both systems; only the requested one stays.
+  for (const element of document.querySelectorAll('[data-started-for]')) element.hidden = element.dataset.startedFor !== wanted;
+  if (requested !== `${wanted}-${asset?.architecture}` || !ok) {
     if (ok) ok.hidden = true;
     for (const element of document.querySelectorAll('.page-body > :not(#while-you-wait)')) element.hidden = true;
     if (missing) missing.hidden = false;
@@ -101,11 +105,13 @@ export function startRequestedDownload(document, manifest, {window: host = globa
   // Straight to the file: the site's gateway is a page of its own and would
   // replace this one, while a file download leaves this page on screen.
   const start = () => host.location.assign(asset.targetUrl);
-  countDownload('download_started', requested, {window: host});
+  // The count keeps its existing names: a Linux download is counted as linux.
+  const counted = wanted === 'linux' ? 'linux' : requested;
+  countDownload('download_started', counted, {window: host});
   host.setTimeout(start, delay);
   document.querySelector('[data-download-retry]')?.addEventListener('click', event => {
     event.preventDefault();
-    countDownload('download_retry', requested, {window: host});
+    countDownload('download_retry', counted, {window: host});
     start();
   });
   return requested;

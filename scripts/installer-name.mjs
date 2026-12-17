@@ -16,13 +16,24 @@ export function installerFileName(version) {
   return usesSimpleName(version) ? `Codevalanche-Setup-${version}.exe` : null;
 }
 
+/** The Linux package (Ubuntu and Debian, x86_64) for a version. */
+export function linuxPackageName(version) {
+  if (!parts(version)) throw new Error(`Not a version: ${version}`);
+  return `codevalanche_${version}_amd64.deb`;
+}
+
+export function isLinuxPackageName(version, fileName) {
+  return parts(version) !== null && fileName === linuxPackageName(version);
+}
+
 export function isInstallerFileName(version, fileName) {
+  if (isLinuxPackageName(version, fileName)) return true;
   if (usesSimpleName(version)) return fileName === installerFileName(version);
   return new RegExp(`^Codevalanche-Desktop-Setup-${version.replace(/\./g, '\\.')}-stable-[0-9a-f]{12}\\.exe$`).test(fileName ?? '');
 }
 
 /** Either form, any version: used to count downloads across releases. */
-export const ANY_INSTALLER = /^(?:Codevalanche-Setup-\d+\.\d+\.\d+|Codevalanche-Desktop-Setup-.+-stable-.+)\.exe$/;
+export const ANY_INSTALLER = /^(?:(?:Codevalanche-Setup-\d+\.\d+\.\d+|Codevalanche-Desktop-Setup-.+-stable-.+)\.exe|codevalanche_\d+\.\d+\.\d+_amd64\.deb)$/;
 
 /** The release asset address on the releases repository for one version. */
 export function releaseAssetUrl(repository, version, fileName = installerFileName(version)) {
