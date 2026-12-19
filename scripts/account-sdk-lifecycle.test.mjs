@@ -21,7 +21,17 @@ async function bundle() {
   }).then(result => result.outputFiles[0].text))
 }
 async function until(page, check) {
-  for (let i = 0; i < 24; i++) { if (await page.evaluate(check)) return; await page.clock.runFor(4000); await new Promise(resolve => setTimeout(resolve, 10)) }
+  // Settle in real time before advancing the page clock. Fixture responses are
+  // fulfilled in real time, so advancing the fake clock while one is still in
+  // flight can fire the page's eight-second request deadline and turn a healthy
+  // answer into a generic failure. The clock only moves for waits that really
+  // depend on page timers, once real-time polling has not settled the check.
+  for (let i = 0; i < 24; i++) {
+    const deadline = Date.now() + 1500
+    do { if (await page.evaluate(check)) return; await new Promise(resolve => setTimeout(resolve, 10)) } while (Date.now() < deadline)
+    await page.clock.runFor(4000)
+  }
+  if (await page.evaluate(check)) return
   throw new Error('actual SDK lifecycle did not settle')
 }
 async function untilIO(page, check) {
