@@ -36,10 +36,10 @@ const DETECTED = {
   macos: 'We detected a Mac. The Mac app is coming soon; the Windows app is ready today.',
   android: 'You are on a phone. Codevalanche runs on a Windows PC, and the phone app is coming soon.',
   ios: 'You are on a phone. Codevalanche runs on a Windows PC, and the phone app is coming soon.',
-  linux: 'Codevalanche is available for Windows 11 today.',
+  linux: 'We detected Linux. The recommended download is highlighted below.',
   other: 'Codevalanche is available for Windows 11 today.',
 };
-const CARD = {windows: 'windows', macos: 'macos', android: 'mobile', ios: 'mobile'};
+const CARD = {windows: 'windows', linux: 'linux', macos: 'macos', android: 'mobile', ios: 'mobile'};
 
 /** The download page: says what it detected and highlights the matching card. */
 export function renderDownloadLanding(document, manifest, visitor, translate, {count = true, window: host = globalThis.window} = {}) {
