@@ -76,6 +76,8 @@
 .dl-platforms-head h2 { font-size: clamp(32px, 3.2vw, 46px); max-width: 16ch; }
 .dl-platforms-head p { max-width: 52ch; color: var(--ink-soft); }
 .dl-platform-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+/* Four platforms (Windows, Linux, macOS, phone) sit two by two. */
+.dl-platform-grid:has(> [data-platform-card="linux"]) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .dl-platform { display: flex; flex-direction: column; min-width: 0; padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper-raised); transition: border-color .2s var(--ease), box-shadow .2s var(--ease); }
 .dl-platform.is-yours { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent), 0 24px 50px -36px color-mix(in srgb, var(--accent) 60%, transparent); }
 .dl-platform-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
@@ -120,7 +122,7 @@
 [dir="rtl"] .dl-wait-link::after { content: " ←"; }
 @media (prefers-reduced-motion: reduce) { .dl-wait-card:hover { transform: none; } }
 @media (max-width: 900px) {
-  .dl-platform-grid, .dl-wait-grid { grid-template-columns: 1fr; }
+  .dl-platform-grid, .dl-platform-grid:has(> [data-platform-card="linux"]), .dl-wait-grid { grid-template-columns: 1fr; }
   .dl-platforms-head { grid-template-columns: 1fr; }
   .dl-platform.is-yours { order: -1; }
 }

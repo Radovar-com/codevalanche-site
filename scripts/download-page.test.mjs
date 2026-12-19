@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { countLine, downloadTranslations, fillDownload, publicDownloadCount, redirectPage, releaseHistory, selectDownloadVariant, windowsDownload } from './download-page.mjs';
+import { countLine, downloadTranslations, fillDownload, linuxDownload, publicDownloadCount, redirectPage, releaseHistory, selectDownloadVariant, windowsDownload } from './download-page.mjs';
 import checkedInManifest from '../supabase/functions/_shared/download-manifest.json' with { type: 'json' };
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -87,4 +87,52 @@ test('an installer with missing details or another gateway is refused', () => {
   assert.throws(() => windowsDownload({ ...manifest, gatewayBaseUrl: 'https://downloads.example.org/functions/v1/download-redirect/v1' }), /must be on https:\/\/codevalanche\.com/);
   assert.throws(() => windowsDownload({ ...manifest, assets: [{ ...asset, display: { ...asset.display, sha256: 'xyz' } }] }), /sha256/);
   assert.throws(() => windowsDownload({ ...manifest, assets: [{ ...asset, display: { ...asset.display, fileName: 'other.exe' } }] }), /fileName/);
+});
+
+const linuxTarget = 'https://artifacts.example.org/files/codevalanche_9.9.9-2_amd64.deb';
+const withLinux = { ...manifest, assets: [...manifest.assets, { siteId: 'codevalanche', platform: 'linux', architecture: 'x64', releaseId: '9.9.9', artifactId: 'linux-x64-deb', qualified: true, targetUrl: linuxTarget,
+  display: { version: '9.9.9', fileName: 'codevalanche_9.9.9-2_amd64.deb', sizeBytes: 104857600, sha256: 'b'.repeat(64) } }] };
+
+test('a qualified Linux package adds its card, install notes and a codevalanche.com address next to Windows', async () => {
+  const download = windowsDownload(withLinux);
+  const linux = linuxDownload(withLinux);
+  assert.equal(linux.path, '/download-redirect/v1/codevalanche/linux/9.9.9/linux-x64-deb/');
+  assert.equal(linux.size, '100 MB');
+  const page = await readFile(path.join(root, 'src', 'download', 'index.html'), 'utf8');
+  const html = fillDownload(selectDownloadVariant(page, download, linux), download, { linux });
+  assert.doesNotMatch(html, /<!-- \/?download:|artifacts\.example\.org|data-fill-linux-download/);
+  assert.match(html, /data-platform-card="linux"/);
+  assert.match(html, /href="\/download-redirect\/v1\/codevalanche\/linux\/9\.9\.9\/linux-x64-deb\/" data-download-platform="linux" data-download-release="9\.9\.9" data-download-artifact="linux-x64-deb"[^>]* data-download-card>Download for Linux</);
+  assert.match(html, /data-fill="linux-version">9\.9\.9</);
+  assert.match(html, /data-fill="linux-sha256">b{64}</);
+  assert.match(html, /data-fill="linux-install-command">sudo apt install \.\/codevalanche_9\.9\.9-2_amd64\.deb</);
+  assert.match(html, /data-fill="linux-hash-command">sha256sum codevalanche_9\.9\.9-2_amd64\.deb</);
+  assert.match(html, /Windows and Linux are ready today\./);
+  assert.doesNotMatch(html, /Windows is ready today\./);
+  assert.equal((html.match(/data-release-primary/g) ?? []).length, 1, 'the hero still offers only the Windows installer');
+  assert.match(redirectPage(linux), /url=https:\/\/artifacts\.example\.org\/files\/codevalanche_9\.9\.9-2_amd64\.deb">/);
+  assert.deepEqual(downloadTranslations(download, { linux })['100 MB'], '100 MB');
+});
+
+test('without a Linux package the page offers Windows only, as before', async () => {
+  const download = windowsDownload(manifest);
+  assert.equal(linuxDownload(manifest), null);
+  const page = await readFile(path.join(root, 'src', 'download', 'index.html'), 'utf8');
+  const html = fillDownload(selectDownloadVariant(page, download, null), download);
+  assert.doesNotMatch(html, /data-platform-card="linux"|Installing on Linux|data-fill="linux-|Windows and Linux are ready/);
+  assert.match(html, /Windows is ready today\./);
+});
+
+test('a Linux package with missing details, another name or another gateway is refused', () => {
+  const asset = withLinux.assets[1];
+  const only = override => ({ ...withLinux, assets: [withLinux.assets[0], { ...asset, ...override }] });
+  assert.throws(() => linuxDownload({ ...withLinux, gatewayBaseUrl: 'https://downloads.example.org/functions/v1/download-redirect/v1' }), /must be on https:\/\/codevalanche\.com/);
+  assert.throws(() => linuxDownload(only({ display: { ...asset.display, sha256: 'xyz' } })), /sha256/);
+  assert.throws(() => linuxDownload(only({ targetUrl: 'https://artifacts.example.org/files/other_9.9.9-2_amd64.deb', display: { ...asset.display, fileName: 'other_9.9.9-2_amd64.deb' } })), /Linux package name/);
+  assert.throws(() => linuxDownload(only({ display: { ...asset.display, fileName: 'other.deb' } })), /fileName/);
+});
+
+test('the checked-in Linux package, when there is one, is complete and on codevalanche.com', () => {
+  const linux = linuxDownload(checkedInManifest);
+  if (linux) assert.match(linux.path, /^\/download-redirect\/v1\/codevalanche\/linux\//);
 });
