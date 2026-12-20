@@ -2,311 +2,175 @@
   "schema": "codevalanche.desktop.whats-new@1",
   "notes": [
     {
-      "version": "1.1.86",
+      "version": "1.1.87",
       "copy": {
         "en": {
-          "headline": "Codevalanche on Linux",
-          "summary": "Codevalanche now runs on Linux as well as Windows. Fast typing keeps every letter, Stop works on long conversations, and you can see every process the app runs.",
+          "headline": "Faster project switching",
+          "summary": "Return to a project faster and keep writing while Git is busy in another project.",
           "sections": [
             {
-              "title": "New features",
-              "body": "Codevalanche now runs on Linux: a 64-bit .deb package for Debian and Ubuntu based desktops, next to the Windows installer. Settings > Help & Diagnostics lists the processes the app runs, with their conversation, CPU, memory and running time, and lets you stop one. Annotate a page in the built-in browser with Ctrl+Shift+X to point the agent at an exact element."
-            },
-            {
-              "title": "Improvements",
-              "body": "Stop and your next message work on long conversations with hundreds of replies. Computer use keeps the existing text when it edits a Notepad document, and no longer treats buttons that are turned off as actions. Phone access stays off until you turn it on. When the Codex folder cannot be prepared, a clear message says so in your language."
-            },
-            {
-              "title": "Bug fixes",
-              "body": "Starting a local model conversation through Codex no longer fails while Codex cleans up temporary files. On Linux, typing fast and then sending or switching conversations no longer loses letters. A conversation opens with the model you chose for it instead of a default. Reconnecting an account is reported only after it is saved. The annotation outline stays on its target at every display scale. On Linux, the window's close button quits the app again."
+              "title": "Conversation import",
+              "body": "Preview conversations from ZCode and T3 Code v2 before choosing what to import. Synara is detected only."
             }
           ]
         },
         "ro": {
-          "headline": "Codevalanche pe Linux",
-          "summary": "Codevalanche rulează acum și pe Linux, pe lângă Windows. Tastarea rapidă păstrează fiecare literă, Oprește merge pe conversațiile lungi și poți vedea fiecare proces pornit de aplicație.",
+          "headline": "Schimbi proiectele mai repede",
+          "summary": "Revii mai repede la un proiect și poți continua să scrii cât timp Git lucrează în altul.",
           "sections": [
             {
-              "title": "Funcții noi",
-              "body": "Codevalanche rulează acum pe Linux: un pachet .deb pe 64 de biți pentru desktopurile bazate pe Debian și Ubuntu, lângă instalatorul pentru Windows. Setări > Ajutor și diagnostic arată procesele pornite de aplicație, cu conversația lor, procesorul, memoria și durata, și îți permite să oprești unul. Adnotează o pagină în browserul integrat cu Ctrl+Shift+X ca să-i arăți agentului exact elementul."
-            },
-            {
-              "title": "Îmbunătățiri",
-              "body": "Oprește și următorul tău mesaj funcționează pe conversațiile lungi, cu sute de răspunsuri. Controlul computerului păstrează textul existent când editează un document Notepad și nu mai ia butoanele dezactivate drept acțiuni. Accesul de pe telefon rămâne oprit până îl pornești tu. Când folderul Codex nu poate fi pregătit, un mesaj clar îți spune asta în limba ta."
-            },
-            {
-              "title": "Reparații",
-              "body": "Pornirea unei conversații cu un model local prin Codex nu mai eșuează cât timp Codex își curăță fișierele temporare. Pe Linux, tastarea rapidă urmată de trimitere sau de schimbarea conversației nu mai pierde litere. O conversație se deschide cu modelul ales pentru ea, nu cu unul implicit. Reconectarea unui cont se anunță abia după ce a fost salvată. Conturul adnotării rămâne pe țintă la orice scalare a ecranului. Pe Linux, butonul de închidere al ferestrei închide din nou aplicația."
+              "title": "Importul conversațiilor",
+              "body": "Poți previzualiza conversațiile din ZCode și T3 Code v2 înainte să alegi ce imporți. Synara este doar detectată."
             }
           ]
         },
         "de": {
-          "headline": "Codevalanche unter Linux",
-          "summary": "Codevalanche läuft jetzt neben Windows auch unter Linux. Schnelles Tippen behält jeden Buchstaben, Stoppen funktioniert in langen Unterhaltungen, und du siehst jeden Prozess, den die App startet.",
+          "headline": "Schnellerer Projektwechsel",
+          "summary": "Kehre schneller zu einem Projekt zurück und schreibe weiter, während Git in einem anderen Projekt arbeitet.",
           "sections": [
             {
-              "title": "Neue Funktionen",
-              "body": "Codevalanche läuft jetzt unter Linux: ein 64-Bit-.deb-Paket für Desktops auf Basis von Debian und Ubuntu, neben dem Windows-Installer. Einstellungen > Hilfe und Diagnose listet die Prozesse der App mit ihrer Unterhaltung, CPU, Speicher und Laufzeit auf und lässt dich einen davon beenden. Markiere eine Seite im eingebauten Browser mit Strg+Umschalt+X, um dem Agenten genau ein Element zu zeigen."
-            },
-            {
-              "title": "Verbesserungen",
-              "body": "Stoppen und deine nächste Nachricht funktionieren in langen Unterhaltungen mit Hunderten von Antworten. Die Computersteuerung behält den vorhandenen Text, wenn sie ein Notepad-Dokument bearbeitet, und hält ausgeschaltete Schaltflächen nicht mehr für Aktionen. Der Zugriff vom Smartphone bleibt aus, bis du ihn einschaltest. Wenn der Codex-Ordner nicht vorbereitet werden kann, sagt dir eine klare Meldung das in deiner Sprache."
-            },
-            {
-              "title": "Fehlerbehebungen",
-              "body": "Eine Unterhaltung mit einem lokalen Modell über Codex startet jetzt auch dann, wenn Codex gerade temporäre Dateien aufräumt. Unter Linux gehen beim schnellen Tippen und anschließenden Senden oder Wechseln der Unterhaltung keine Buchstaben mehr verloren. Eine Unterhaltung öffnet sich mit dem Modell, das du für sie gewählt hast, statt mit einem Standardmodell. Das erneute Verbinden eines Kontos wird erst gemeldet, wenn es gespeichert ist. Der Rahmen der Markierung bleibt bei jeder Anzeigeskalierung auf seinem Ziel. Unter Linux beendet die Schließen-Schaltfläche des Fensters die App wieder."
+              "title": "Gesprächsimport",
+              "body": "Sieh dir Gespräche aus ZCode und T3 Code v2 vor dem Import an. Synara wird nur erkannt."
             }
           ]
         },
         "es": {
-          "headline": "Codevalanche en Linux",
-          "summary": "Codevalanche ahora funciona en Linux además de en Windows. Escribir rápido conserva cada letra, Detener funciona en conversaciones largas y puedes ver cada proceso que ejecuta la aplicación.",
+          "headline": "Cambia de proyecto más rápido",
+          "summary": "Vuelve antes a un proyecto y sigue escribiendo mientras Git trabaja en otro.",
           "sections": [
             {
-              "title": "Novedades",
-              "body": "Codevalanche ahora funciona en Linux: un paquete .deb de 64 bits para escritorios basados en Debian y Ubuntu, junto al instalador de Windows. Configuración > Ayuda y diagnóstico muestra los procesos que ejecuta la aplicación, con su conversación, CPU, memoria y tiempo de ejecución, y te permite detener uno. Anota una página en el navegador integrado con Ctrl+Mayús+X para señalarle al agente un elemento exacto."
-            },
-            {
-              "title": "Mejoras",
-              "body": "Detener y tu siguiente mensaje funcionan en conversaciones largas con cientos de respuestas. El uso del ordenador conserva el texto existente al editar un documento del Bloc de notas y ya no toma por acciones los botones desactivados. El acceso desde el móvil sigue desactivado hasta que lo actives. Cuando la carpeta de Codex no se puede preparar, un mensaje claro te lo dice en tu idioma."
-            },
-            {
-              "title": "Correcciones",
-              "body": "Iniciar una conversación con un modelo local a través de Codex ya no falla mientras Codex limpia archivos temporales. En Linux, escribir rápido y luego enviar o cambiar de conversación ya no pierde letras. Una conversación se abre con el modelo que elegiste para ella en lugar de uno predeterminado. La reconexión de una cuenta se anuncia solo después de guardarse. El contorno de la anotación se queda sobre su objetivo con cualquier escala de pantalla. En Linux, el botón de cerrar de la ventana vuelve a cerrar la aplicación."
+              "title": "Importación de conversaciones",
+              "body": "Revisa las conversaciones de ZCode y T3 Code v2 antes de elegir qué importar. Synara solo se detecta."
             }
           ]
         },
         "fr": {
-          "headline": "Codevalanche sous Linux",
-          "summary": "Codevalanche fonctionne désormais sous Linux en plus de Windows. La frappe rapide garde chaque lettre, Arrêter fonctionne dans les longues conversations, et vous voyez chaque processus lancé par l’application.",
+          "headline": "Changement de projet plus rapide",
+          "summary": "Retrouvez plus vite un projet et continuez à écrire pendant que Git travaille dans un autre.",
           "sections": [
             {
-              "title": "Nouveautés",
-              "body": "Codevalanche fonctionne désormais sous Linux : un paquet .deb 64 bits pour les bureaux basés sur Debian et Ubuntu, à côté de l’installateur Windows. Réglages > Aide et diagnostic liste les processus lancés par l’application, avec leur conversation, le processeur, la mémoire et la durée, et vous permet d’en arrêter un. Annotez une page dans le navigateur intégré avec Ctrl+Maj+X pour montrer à l’agent un élément précis."
-            },
-            {
-              "title": "Améliorations",
-              "body": "Arrêter et votre message suivant fonctionnent dans les longues conversations de plusieurs centaines de réponses. Le contrôle de l’ordinateur garde le texte existant quand il modifie un document du Bloc-notes et ne prend plus les boutons désactivés pour des actions. L’accès depuis le téléphone reste coupé tant que vous ne l’activez pas. Quand le dossier Codex ne peut pas être préparé, un message clair vous le dit dans votre langue."
-            },
-            {
-              "title": "Corrections",
-              "body": "Lancer une conversation avec un modèle local via Codex n’échoue plus pendant que Codex nettoie ses fichiers temporaires. Sous Linux, taper vite puis envoyer ou changer de conversation ne fait plus perdre de lettres. Une conversation s’ouvre avec le modèle que vous avez choisi pour elle, plus avec un modèle par défaut. La reconnexion d’un compte n’est annoncée qu’une fois enregistrée. Le contour de l’annotation reste sur sa cible à toutes les échelles d’affichage. Sous Linux, le bouton de fermeture de la fenêtre quitte à nouveau l’application."
+              "title": "Importation de conversations",
+              "body": "Prévisualisez les conversations de ZCode et T3 Code v2 avant de choisir celles à importer. Synara est uniquement détectée."
             }
           ]
         },
         "it": {
-          "headline": "Codevalanche su Linux",
-          "summary": "Codevalanche ora funziona su Linux oltre che su Windows. La digitazione veloce conserva ogni lettera, Ferma funziona nelle conversazioni lunghe e puoi vedere ogni processo avviato dall’app.",
+          "headline": "Passa più velocemente da un progetto all’altro",
+          "summary": "Torna prima a un progetto e continua a scrivere mentre Git lavora in un altro.",
           "sections": [
             {
-              "title": "Novità",
-              "body": "Codevalanche ora funziona su Linux: un pacchetto .deb a 64 bit per i desktop basati su Debian e Ubuntu, accanto all’installer per Windows. Impostazioni > Aiuto e diagnostica elenca i processi avviati dall’app, con la loro conversazione, CPU, memoria e durata, e ti permette di fermarne uno. Annota una pagina nel browser integrato con Ctrl+Maiusc+X per indicare all’agente un elemento preciso."
-            },
-            {
-              "title": "Miglioramenti",
-              "body": "Ferma e il tuo messaggio successivo funzionano nelle conversazioni lunghe con centinaia di risposte. L’uso del computer conserva il testo esistente quando modifica un documento di Blocco note e non scambia più i pulsanti disattivati per azioni. L’accesso dal telefono resta spento finché non lo accendi tu. Quando la cartella di Codex non può essere preparata, un messaggio chiaro te lo dice nella tua lingua."
-            },
-            {
-              "title": "Correzioni",
-              "body": "Avviare una conversazione con un modello locale tramite Codex non fallisce più mentre Codex ripulisce i file temporanei. Su Linux, scrivere velocemente e poi inviare o cambiare conversazione non perde più lettere. Una conversazione si apre con il modello che hai scelto per lei invece di uno predefinito. La riconnessione di un account viene annunciata solo dopo il salvataggio. Il contorno dell’annotazione resta sul suo obiettivo con qualsiasi scala dello schermo. Su Linux, il pulsante di chiusura della finestra chiude di nuovo l’app."
+              "title": "Importazione delle conversazioni",
+              "body": "Visualizza l’anteprima delle conversazioni di ZCode e T3 Code v2 prima di scegliere cosa importare. Synara viene solo rilevata."
             }
           ]
         },
         "pt-BR": {
-          "headline": "Codevalanche no Linux",
-          "summary": "O Codevalanche agora roda no Linux além do Windows. Digitar rápido preserva cada letra, Parar funciona em conversas longas e você vê cada processo que o app executa.",
+          "headline": "Troque de projeto mais rápido",
+          "summary": "Volte mais rápido a um projeto e continue escrevendo enquanto o Git trabalha em outro.",
           "sections": [
             {
-              "title": "Novidades",
-              "body": "O Codevalanche agora roda no Linux: um pacote .deb de 64 bits para desktops baseados em Debian e Ubuntu, ao lado do instalador do Windows. Configurações > Ajuda e diagnóstico lista os processos que o app executa, com a conversa, a CPU, a memória e o tempo de execução de cada um, e permite parar um deles. Anote uma página no navegador integrado com Ctrl+Shift+X para apontar ao agente um elemento exato."
-            },
-            {
-              "title": "Melhorias",
-              "body": "Parar e sua próxima mensagem funcionam em conversas longas com centenas de respostas. O uso do computador mantém o texto existente ao editar um documento do Bloco de Notas e não trata mais botões desativados como ações. O acesso pelo celular fica desligado até você ligá-lo. Quando a pasta do Codex não pode ser preparada, uma mensagem clara avisa no seu idioma."
-            },
-            {
-              "title": "Correções",
-              "body": "Iniciar uma conversa com um modelo local pelo Codex não falha mais enquanto o Codex limpa arquivos temporários. No Linux, digitar rápido e depois enviar ou trocar de conversa não perde mais letras. Uma conversa abre com o modelo que você escolheu para ela, e não com um padrão. A reconexão de uma conta só é anunciada depois de salva. O contorno da anotação fica no alvo em qualquer escala de tela. No Linux, o botão de fechar da janela volta a encerrar o app."
+              "title": "Importação de conversas",
+              "body": "Veja as conversas do ZCode e do T3 Code v2 antes de escolher o que importar. O Synara é apenas detectado."
             }
           ]
         },
         "id": {
-          "headline": "Codevalanche di Linux",
-          "summary": "Codevalanche kini berjalan di Linux selain Windows. Mengetik cepat tetap menyimpan setiap huruf, Berhenti bekerja di percakapan panjang, dan Anda bisa melihat setiap proses yang dijalankan aplikasi.",
+          "headline": "Beralih proyek lebih cepat",
+          "summary": "Kembali ke proyek lebih cepat dan terus mengetik saat Git bekerja di proyek lain.",
           "sections": [
             {
-              "title": "Fitur baru",
-              "body": "Codevalanche kini berjalan di Linux: paket .deb 64-bit untuk desktop berbasis Debian dan Ubuntu, di samping penginstal Windows. Pengaturan > Bantuan & Diagnostik menampilkan proses yang dijalankan aplikasi, lengkap dengan percakapan, CPU, memori, dan lama berjalannya, dan Anda bisa menghentikan salah satunya. Anotasi halaman di browser bawaan dengan Ctrl+Shift+X untuk menunjukkan elemen yang tepat kepada agen."
-            },
-            {
-              "title": "Peningkatan",
-              "body": "Berhenti dan pesan Anda berikutnya bekerja di percakapan panjang dengan ratusan balasan. Penggunaan komputer mempertahankan teks yang ada saat menyunting dokumen Notepad dan tidak lagi menganggap tombol yang nonaktif sebagai tindakan. Akses dari ponsel tetap mati sampai Anda menyalakannya. Jika folder Codex tidak bisa disiapkan, pesan yang jelas memberi tahu Anda dalam bahasa Anda."
-            },
-            {
-              "title": "Perbaikan bug",
-              "body": "Memulai percakapan model lokal lewat Codex tidak lagi gagal saat Codex membersihkan berkas sementara. Di Linux, mengetik cepat lalu mengirim atau berpindah percakapan tidak lagi menghilangkan huruf. Percakapan terbuka dengan model yang Anda pilih untuknya, bukan model bawaan. Penyambungan ulang akun baru diumumkan setelah tersimpan. Garis anotasi tetap pada sasarannya di setiap skala layar. Di Linux, tombol tutup jendela kembali menutup aplikasi."
+              "title": "Impor percakapan",
+              "body": "Pratinjau percakapan dari ZCode dan T3 Code v2 sebelum memilih yang akan diimpor. Synara hanya terdeteksi."
             }
           ]
         },
         "tr": {
-          "headline": "Linux'ta Codevalanche",
-          "summary": "Codevalanche artık Windows'un yanı sıra Linux'ta da çalışıyor. Hızlı yazarken her harf korunuyor, Durdur uzun konuşmalarda çalışıyor ve uygulamanın çalıştırdığı her işlemi görebiliyorsunuz.",
+          "headline": "Projeler arasında daha hızlı geçiş",
+          "summary": "Projenize daha hızlı dönün ve Git başka bir projede çalışırken yazmaya devam edin.",
           "sections": [
             {
-              "title": "Yeni özellikler",
-              "body": "Codevalanche artık Linux'ta çalışıyor: Windows yükleyicisinin yanında, Debian ve Ubuntu tabanlı masaüstleri için 64 bit bir .deb paketi. Ayarlar > Yardım ve Tanılama, uygulamanın çalıştırdığı işlemleri konuşmaları, CPU, bellek ve çalışma süreleriyle listeliyor ve birini durdurmanıza izin veriyor. Ajana tam bir öğeyi göstermek için yerleşik tarayıcıda bir sayfayı Ctrl+Shift+X ile işaretleyin."
-            },
-            {
-              "title": "İyileştirmeler",
-              "body": "Durdur ve bir sonraki mesajınız yüzlerce yanıtlı uzun konuşmalarda çalışıyor. Bilgisayar kullanımı bir Not Defteri belgesini düzenlerken mevcut metni koruyor ve kapalı düğmeleri artık eylem saymıyor. Telefondan erişim siz açana kadar kapalı kalıyor. Codex klasörü hazırlanamadığında açık bir mesaj bunu kendi dilinizde söylüyor."
-            },
-            {
-              "title": "Hata düzeltmeleri",
-              "body": "Codex üzerinden yerel bir model konuşması başlatmak, Codex geçici dosyaları temizlerken artık başarısız olmuyor. Linux'ta hızlı yazıp ardından göndermek ya da konuşma değiştirmek artık harf kaybettirmiyor. Bir konuşma, varsayılan model yerine onun için seçtiğiniz modelle açılıyor. Bir hesabın yeniden bağlandığı ancak kaydedildikten sonra bildiriliyor. İşaretleme çerçevesi her ekran ölçeğinde hedefinde kalıyor. Linux'ta pencerenin kapatma düğmesi uygulamayı yeniden kapatıyor."
+              "title": "Sohbetleri içe aktarma",
+              "body": "İçe aktaracaklarınızı seçmeden önce ZCode ve T3 Code v2 sohbetlerini önizleyin. Synara yalnızca algılanır."
             }
           ]
         },
         "ru": {
-          "headline": "Codevalanche для Linux",
-          "summary": "Теперь Codevalanche работает не только в Windows, но и в Linux. Быстрый набор сохраняет каждую букву, «Стоп» работает в длинных разговорах, и вы видите каждый процесс, запущенный приложением.",
+          "headline": "Быстрое переключение проектов",
+          "summary": "Быстрее возвращайтесь к проекту и продолжайте писать, пока Git работает в другом проекте.",
           "sections": [
             {
-              "title": "Новые возможности",
-              "body": "Codevalanche теперь работает в Linux: 64-битный пакет .deb для рабочих столов на основе Debian и Ubuntu, рядом с установщиком для Windows. «Настройки > Справка и диагностика» показывает процессы приложения с их разговором, загрузкой процессора, памятью и временем работы и позволяет остановить любой из них. Отметьте страницу во встроенном браузере сочетанием Ctrl+Shift+X, чтобы указать агенту точный элемент."
-            },
-            {
-              "title": "Улучшения",
-              "body": "«Стоп» и ваше следующее сообщение работают в длинных разговорах с сотнями ответов. Управление компьютером сохраняет существующий текст при правке документа в Блокноте и больше не принимает отключённые кнопки за действия. Доступ с телефона остаётся выключенным, пока вы его не включите. Если папку Codex не удаётся подготовить, понятное сообщение скажет об этом на вашем языке."
-            },
-            {
-              "title": "Исправления",
-              "body": "Разговор с локальной моделью через Codex больше не срывается, пока Codex убирает временные файлы. В Linux быстрый набор с последующей отправкой или переключением разговора больше не теряет буквы. Разговор открывается с моделью, которую вы для него выбрали, а не с моделью по умолчанию. О повторном подключении аккаунта сообщается только после его сохранения. Контур пометки остаётся на цели при любом масштабе экрана. В Linux кнопка закрытия окна снова закрывает приложение."
+              "title": "Импорт бесед",
+              "body": "Просмотрите беседы из ZCode и T3 Code v2 перед выбором для импорта. Для Synara доступно только обнаружение."
             }
           ]
         },
         "ar": {
-          "headline": "⁦Codevalanche⁩ على ⁦Linux⁩",
-          "summary": "يعمل ⁦Codevalanche⁩ الآن على ⁦Linux⁩ إلى جانب ⁦Windows⁩. الكتابة السريعة تحفظ كل حرف، والإيقاف يعمل في المحادثات الطويلة، ويمكنك رؤية كل عملية يشغّلها التطبيق.",
+          "headline": "تنقّل أسرع بين المشاريع",
+          "summary": "عُد إلى مشروعك بسرعة أكبر وواصل الكتابة أثناء عمل Git في مشروع آخر.",
           "sections": [
             {
-              "title": "ميزات جديدة",
-              "body": "يعمل ⁦Codevalanche⁩ الآن على ⁦Linux⁩: حزمة ⁦.deb⁩ بنظام 64 بت لأسطح المكتب المبنية على ⁦Debian⁩ و⁦Ubuntu⁩، بجانب مثبّت ⁦Windows⁩. تعرض الإعدادات > المساعدة والتشخيص العمليات التي يشغّلها التطبيق مع محادثتها والمعالج والذاكرة ومدة التشغيل، وتتيح لك إيقاف أي منها. أضف تعليقًا توضيحيًا على صفحة في المتصفح المدمج باستخدام ⁦Ctrl+Shift+X⁩ لتدلّ الوكيل على عنصر محدد."
-            },
-            {
-              "title": "تحسينات",
-              "body": "يعمل الإيقاف ورسالتك التالية في المحادثات الطويلة التي تضم مئات الردود. يحافظ التحكم في الحاسوب على النص الموجود عند تحرير مستند في المفكرة، ولم يعد يعدّ الأزرار المعطّلة إجراءات. يبقى الوصول من الهاتف متوقفًا حتى تشغّله بنفسك. وعندما يتعذّر تجهيز مجلد ⁦Codex⁩، تخبرك رسالة واضحة بذلك بلغتك."
-            },
-            {
-              "title": "إصلاحات الأخطاء",
-              "body": "لم يعد بدء محادثة مع نموذج محلي عبر ⁦Codex⁩ يفشل أثناء تنظيف ⁦Codex⁩ للملفات المؤقتة. على ⁦Linux⁩، لم تعد الكتابة السريعة ثم الإرسال أو تبديل المحادثة تُضيع أحرفًا. تُفتح المحادثة بالنموذج الذي اخترته لها بدلًا من نموذج افتراضي. لا يُعلَن عن إعادة ربط حساب إلا بعد حفظه. يبقى إطار التعليق التوضيحي على هدفه بأي مقياس عرض. على ⁦Linux⁩، يُغلق زر إغلاق النافذة التطبيق من جديد."
+              "title": "استيراد المحادثات",
+              "body": "عاين محادثات ZCode وT3 Code v2 قبل اختيار ما تريد استيراده. يقتصر دعم Synara على اكتشافه."
             }
           ]
         },
         "hi": {
-          "headline": "Linux पर Codevalanche",
-          "summary": "Codevalanche अब Windows के साथ Linux पर भी चलता है। तेज़ टाइपिंग में हर अक्षर बचा रहता है, रोकें लंबी बातचीत में काम करता है, और आप ऐप द्वारा चलाई गई हर प्रक्रिया देख सकते हैं।",
+          "headline": "प्रोजेक्ट तेज़ी से बदलें",
+          "summary": "अपने प्रोजेक्ट पर जल्दी लौटें और दूसरे प्रोजेक्ट में Git के काम करते समय भी लिखते रहें।",
           "sections": [
             {
-              "title": "नई सुविधाएँ",
-              "body": "Codevalanche अब Linux पर चलता है: Debian और Ubuntu आधारित डेस्कटॉप के लिए 64-बिट .deb पैकेज, Windows इंस्टॉलर के साथ। सेटिंग्स > सहायता और निदान ऐप की चलाई प्रक्रियाओं को उनकी बातचीत, CPU, मेमोरी और चलने के समय के साथ दिखाता है, और आपको उनमें से किसी को रोकने देता है। एजेंट को सटीक तत्व दिखाने के लिए बिल्ट-इन ब्राउज़र में Ctrl+Shift+X से पेज पर एनोटेशन करें।"
-            },
-            {
-              "title": "सुधार",
-              "body": "रोकें और आपका अगला संदेश सैकड़ों जवाबों वाली लंबी बातचीत में काम करते हैं। कंप्यूटर उपयोग Notepad दस्तावेज़ संपादित करते समय मौजूदा टेक्स्ट बनाए रखता है और बंद बटनों को अब कार्रवाई नहीं मानता। फ़ोन से एक्सेस तब तक बंद रहता है जब तक आप उसे चालू न करें। जब Codex फ़ोल्डर तैयार नहीं हो पाता, तो एक साफ़ संदेश आपकी भाषा में यह बताता है।"
-            },
-            {
-              "title": "बग फ़िक्स",
-              "body": "Codex के ज़रिए लोकल मॉडल की बातचीत शुरू करना अब तब विफल नहीं होता जब Codex अस्थायी फ़ाइलें साफ़ कर रहा हो। Linux पर तेज़ टाइप करके भेजने या बातचीत बदलने पर अब अक्षर नहीं छूटते। बातचीत डिफ़ॉल्ट मॉडल के बजाय उसी मॉडल के साथ खुलती है जो आपने उसके लिए चुना था। किसी खाते के दोबारा जुड़ने की सूचना उसके सहेजे जाने के बाद ही दी जाती है। एनोटेशन की रूपरेखा हर डिस्प्ले स्केल पर अपने लक्ष्य पर रहती है। Linux पर विंडो का बंद करें बटन फिर से ऐप बंद करता है।"
+              "title": "बातचीत इंपोर्ट करें",
+              "body": "इंपोर्ट करने से पहले ZCode और T3 Code v2 की बातचीत का प्रीव्यू देखें। Synara की केवल पहचान होती है।"
             }
           ]
         },
         "ja": {
-          "headline": "Linux 版 Codevalanche",
-          "summary": "Codevalanche が Windows に加えて Linux でも動くようになりました。速く入力しても文字は欠けず、長い会話でも停止が効き、アプリが動かしているプロセスをすべて確認できます。",
+          "headline": "プロジェクトの切り替えを高速化",
+          "summary": "プロジェクトにすばやく戻り、別のプロジェクトで Git が動作中でも入力を続けられます。",
           "sections": [
             {
-              "title": "新機能",
-              "body": "Codevalanche が Linux で動くようになりました。Windows インストーラーと並んで、Debian と Ubuntu ベースのデスクトップ向けの 64 ビット .deb パッケージを用意しています。設定 > ヘルプと診断 では、アプリが動かしているプロセスを会話、CPU、メモリ、実行時間とともに一覧でき、どれかを停止できます。内蔵ブラウザーで Ctrl+Shift+X を押してページに注釈を付ければ、エージェントに正確な要素を示せます。"
-            },
-            {
-              "title": "改善",
-              "body": "数百件の返信がある長い会話でも、停止と次のメッセージが正しく動きます。コンピューター操作は メモ帳 の文書を編集するときに既存の文字を残し、無効になっているボタンを操作対象と見なさなくなりました。スマホからのアクセスは、オンにするまでオフのままです。Codex フォルダーを準備できないときは、わかりやすいメッセージがあなたの言語で知らせます。"
-            },
-            {
-              "title": "不具合の修正",
-              "body": "Codex がテンポラリファイルを片付けている最中でも、Codex 経由のローカルモデルの会話を開始できるようになりました。Linux で速く入力してから送信したり会話を切り替えたりしても、文字が失われなくなりました。会話は既定のモデルではなく、その会話に選んだモデルで開きます。アカウントの再接続は、保存が終わってから通知されます。注釈の枠は、どの表示倍率でも対象からずれません。Linux では、ウィンドウの閉じるボタンで再びアプリが終了します。"
+              "title": "会話のインポート",
+              "body": "ZCode と T3 Code v2 の会話をプレビューしてから、インポートするものを選べます。Synara は検出のみ対応しています。"
             }
           ]
         },
         "ko": {
-          "headline": "Linux용 Codevalanche",
-          "summary": "Codevalanche가 이제 Windows뿐 아니라 Linux에서도 실행됩니다. 빠르게 입력해도 글자가 빠지지 않고, 긴 대화에서도 중지가 작동하며, 앱이 실행하는 모든 프로세스를 볼 수 있습니다.",
+          "headline": "더 빠른 프로젝트 전환",
+          "summary": "프로젝트로 더 빨리 돌아오고 다른 프로젝트에서 Git이 작업 중일 때도 계속 입력할 수 있습니다.",
           "sections": [
             {
-              "title": "새로운 기능",
-              "body": "Codevalanche가 이제 Linux에서 실행됩니다. Windows 설치 프로그램과 함께 Debian 및 Ubuntu 기반 데스크톱용 64비트 .deb 패키지를 제공합니다. 설정 > 도움말 및 진단에서 앱이 실행하는 프로세스를 대화, CPU, 메모리, 실행 시간과 함께 확인하고 원하는 프로세스를 중지할 수 있습니다. 내장 브라우저에서 Ctrl+Shift+X로 페이지에 주석을 달아 에이전트에게 정확한 요소를 가리킬 수 있습니다."
-            },
-            {
-              "title": "개선 사항",
-              "body": "답변이 수백 개인 긴 대화에서도 중지와 다음 메시지가 작동합니다. 컴퓨터 사용은 메모장 문서를 편집할 때 기존 텍스트를 유지하고, 꺼진 버튼을 더 이상 동작으로 여기지 않습니다. 휴대폰 접근은 직접 켜기 전까지 꺼져 있습니다. Codex 폴더를 준비할 수 없을 때는 명확한 메시지가 사용자의 언어로 알려 줍니다."
-            },
-            {
-              "title": "버그 수정",
-              "body": "Codex가 임시 파일을 정리하는 중에도 Codex를 통한 로컬 모델 대화가 더 이상 실패하지 않습니다. Linux에서 빠르게 입력한 뒤 보내거나 대화를 바꿔도 글자가 사라지지 않습니다. 대화는 기본 모델이 아니라 그 대화에 선택한 모델로 열립니다. 계정 재연결은 저장이 끝난 뒤에만 알려 줍니다. 주석 윤곽선은 어떤 화면 배율에서도 대상 위에 머뭅니다. Linux에서 창의 닫기 버튼으로 다시 앱이 종료됩니다."
+              "title": "대화 가져오기",
+              "body": "ZCode 및 T3 Code v2의 대화를 미리 보고 가져올 항목을 선택하세요. Synara는 감지만 지원합니다."
             }
           ]
         },
         "vi": {
-          "headline": "Codevalanche trên Linux",
-          "summary": "Codevalanche nay chạy trên Linux bên cạnh Windows. Gõ nhanh vẫn giữ mọi chữ, nút Dừng hoạt động trong các cuộc trò chuyện dài và bạn có thể xem mọi tiến trình mà ứng dụng chạy.",
+          "headline": "Chuyển dự án nhanh hơn",
+          "summary": "Quay lại dự án nhanh hơn và tiếp tục nhập khi Git đang hoạt động trong dự án khác.",
           "sections": [
             {
-              "title": "Tính năng mới",
-              "body": "Codevalanche nay chạy trên Linux: gói .deb 64-bit cho các máy tính để bàn dựa trên Debian và Ubuntu, bên cạnh trình cài đặt Windows. Cài đặt > Trợ giúp và chẩn đoán liệt kê các tiến trình ứng dụng đang chạy, kèm cuộc trò chuyện, CPU, bộ nhớ và thời gian chạy, và cho phép bạn dừng một tiến trình. Chú thích một trang trong trình duyệt tích hợp bằng Ctrl+Shift+X để chỉ cho tác tử đúng một phần tử."
-            },
-            {
-              "title": "Cải tiến",
-              "body": "Nút Dừng và tin nhắn tiếp theo của bạn hoạt động trong các cuộc trò chuyện dài với hàng trăm câu trả lời. Tính năng điều khiển máy tính giữ nguyên văn bản có sẵn khi sửa một tài liệu Notepad và không còn coi các nút đã tắt là hành động. Quyền truy cập từ điện thoại vẫn tắt cho đến khi bạn bật. Khi không thể chuẩn bị thư mục Codex, một thông báo rõ ràng sẽ cho bạn biết bằng ngôn ngữ của bạn."
-            },
-            {
-              "title": "Sửa lỗi",
-              "body": "Bắt đầu cuộc trò chuyện với mô hình cục bộ qua Codex không còn thất bại khi Codex đang dọn tệp tạm. Trên Linux, gõ nhanh rồi gửi hoặc chuyển cuộc trò chuyện không còn làm mất chữ. Cuộc trò chuyện mở với mô hình bạn đã chọn cho nó thay vì mô hình mặc định. Việc kết nối lại tài khoản chỉ được thông báo sau khi đã lưu. Đường viền chú thích nằm đúng mục tiêu ở mọi tỷ lệ hiển thị. Trên Linux, nút đóng cửa sổ lại thoát ứng dụng như trước."
+              "title": "Nhập cuộc trò chuyện",
+              "body": "Xem trước các cuộc trò chuyện từ ZCode và T3 Code v2 trước khi chọn nội dung cần nhập. Ứng dụng chỉ phát hiện Synara."
             }
           ]
         },
         "zh-Hans": {
-          "headline": "Codevalanche 登陆 Linux",
-          "summary": "Codevalanche 现在除了 Windows 也能在 Linux 上运行。快速输入不再丢字，“停止”在长对话中同样有效，你还能看到应用运行的每个进程。",
+          "headline": "更快地切换项目",
+          "summary": "更快地返回项目，即使 Git 正在另一个项目中运行，也能继续输入。",
           "sections": [
             {
-              "title": "新功能",
-              "body": "Codevalanche 现在可以在 Linux 上运行：在 Windows 安装程序旁边，提供适用于基于 Debian 和 Ubuntu 的桌面系统的 64 位 .deb 软件包。“设置 > 帮助与诊断”会列出应用运行的进程，显示其对话、CPU、内存和运行时长，并可停止其中任意一个。在内置浏览器中按 Ctrl+Shift+X 为页面添加标注，即可为智能体准确指出某个元素。"
-            },
-            {
-              "title": "改进",
-              "body": "在有数百条回复的长对话中，“停止”和你的下一条消息都能正常工作。电脑操作在编辑记事本文档时会保留原有文字，也不再把已禁用的按钮当作可执行的操作。手机访问在你开启之前保持关闭。当 Codex 文件夹无法准备时，会用你的语言给出清楚的提示。"
-            },
-            {
-              "title": "问题修复",
-              "body": "在 Codex 清理临时文件时，通过 Codex 开始本地模型对话不再失败。在 Linux 上，快速输入后发送或切换对话不再丢字。对话会使用你为它选择的模型打开，而不是默认模型。账户重新连接要等保存完成后才会提示。标注的轮廓在任何显示缩放比例下都停留在目标上。在 Linux 上，窗口的关闭按钮重新可以退出应用。"
+              "title": "导入对话",
+              "body": "先预览 ZCode 和 T3 Code v2 的对话，再选择要导入的内容。Synara 仅支持检测。"
             }
           ]
         },
         "zh-Hant": {
-          "headline": "Codevalanche 登上 Linux",
-          "summary": "Codevalanche 現在除了 Windows，也能在 Linux 上執行。快速輸入不再漏字，「停止」在長對話中同樣有效，你還能看到 App 執行的每個程序。",
+          "headline": "更快切換專案",
+          "summary": "更快回到專案，即使 Git 正在另一個專案中執行，也能繼續輸入。",
           "sections": [
             {
-              "title": "新功能",
-              "body": "Codevalanche 現在可以在 Linux 上執行：在 Windows 安裝程式旁，提供適用於以 Debian 與 Ubuntu 為基礎之桌面系統的 64 位元 .deb 套件。「設定 > 說明與診斷」會列出 App 執行的程序，顯示其對話、CPU、記憶體與執行時間，並可停止其中任何一個。在內建瀏覽器中按 Ctrl+Shift+X 為頁面加上標註，就能為代理準確指出某個元素。"
-            },
-            {
-              "title": "改進",
-              "body": "在有數百則回覆的長對話中，「停止」與你的下一則訊息都能正常運作。電腦操作在編輯記事本文件時會保留原有文字，也不再把已停用的按鈕當成可執行的動作。手機存取在你開啟之前會保持關閉。當 Codex 資料夾無法準備時，會用你的語言清楚提示。"
-            },
-            {
-              "title": "問題修復",
-              "body": "在 Codex 清理暫存檔時，透過 Codex 開始本機模型對話不再失敗。在 Linux 上，快速輸入後送出或切換對話不再漏字。對話會以你為它選擇的模型開啟，而不是預設模型。帳戶重新連線要等儲存完成後才會通知。標註的外框在任何顯示縮放比例下都停留在目標上。在 Linux 上，視窗的關閉按鈕再次可以結束 App。"
+              "title": "匯入對話",
+              "body": "先預覽 ZCode 和 T3 Code v2 的對話，再選擇要匯入的內容。Synara 僅支援偵測。"
             }
           ]
         }
