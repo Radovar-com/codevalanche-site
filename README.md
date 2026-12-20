@@ -2,7 +2,7 @@
 
 The source of [codevalanche.com](https://codevalanche.com), the website of Codevalanche.
 
-Codevalanche is a Windows desktop app that runs Claude Code, Codex and local models in one place. The app itself is closed source and is not in this repository. Its installers and update feed are published in [codevalanche-desktop-releases](https://github.com/Radovar-com/codevalanche-desktop-releases).
+Codevalanche is a desktop app for Windows and Linux that runs Claude Code, Codex and local models in one place. The app is open source under the Apache 2.0 license and lives in its own repository, [Radovar-com/Codevalanche](https://github.com/Radovar-com/Codevalanche). Its installers and update feed are published in [codevalanche-desktop-releases](https://github.com/Radovar-com/codevalanche-desktop-releases).
 
 ## What is in this repository
 
