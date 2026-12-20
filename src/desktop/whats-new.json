@@ -5,172 +5,580 @@
       "version": "1.1.87",
       "copy": {
         "en": {
-          "headline": "Faster project switching",
-          "summary": "Return to a project faster and keep writing while Git is busy in another project.",
+          "headline": "Faster where you feel it, steadier when it matters",
+          "summary": "Saving a draft while Git is busy dropped from 3.4 seconds to 16 milliseconds, coming back to a project is almost twice as fast, and your message leaves sooner. Queued messages can now be fixed before they go, your account limits are easier to read, and Stop holds on every screen.",
           "sections": [
             {
-              "title": "Conversation import",
-              "body": "Preview conversations from ZCode and T3 Code v2 before choosing what to import. Synara is detected only."
+              "title": "Drafts never wait for Git",
+              "body": "Your draft is saved at once, even while Git is busy in another project: 16 milliseconds instead of 3.4 seconds in our tests. Drafts in other conversations stay available while Git stages or unstages changes."
+            },
+            {
+              "title": "Almost twice as fast between projects",
+              "body": "Coming back to a project now takes about 162 milliseconds instead of 300, measured across 20 projects. Back keeps you in the conversation you were reading, even after another project saves in the background."
+            },
+            {
+              "title": "Your message leaves sooner",
+              "body": "In an existing conversation, the request is on its way in 469 milliseconds instead of 568; in a new one, in 716 instead of 804. Typing stays smooth while an answer streams, because the message box no longer redraws with every word, and long conversations reuse what is already on screen."
+            },
+            {
+              "title": "Fix a queued message before it goes",
+              "body": "A message waiting in the queue can be corrected in place or withdrawn before the agent picks it up. A message the app has not confirmed yet goes back to its place in the queue instead of being lost."
+            },
+            {
+              "title": "Your limits, in plain sight",
+              "body": "The app shows the tightest current limit of the AI account you selected. When a Codex limit pauses the work, the chat says where the reading came from, when it was taken and when the work will resume, and it resumes only on the same account."
+            },
+            {
+              "title": "Stop that holds",
+              "body": "Stop stays visible when a terminal approval wraps on a scaled display. If the app closes before a Send or a Stop is confirmed, reopening shows what really happened, without sending anything twice."
+            },
+            {
+              "title": "Dictation and import",
+              "body": "Voice settings now hold your own dictation rules, and the exact words you dictate are protected before project spelling is applied. Import settings find known coding apps on your PC, and you can preview ZCode and T3 Code v2 conversations before importing them."
             }
           ]
         },
         "ro": {
-          "headline": "Schimbi proiectele mai repede",
-          "summary": "Revii mai repede la un proiect și poți continua să scrii cât timp Git lucrează în altul.",
+          "headline": "Mai rapid unde simți, mai stabil când contează",
+          "summary": "Salvarea unei ciorne cât Git lucrează a scăzut de la 3,4 secunde la 16 milisecunde, revenirea la un proiect e aproape de două ori mai rapidă, iar mesajul tău pleacă mai repede. Mesajele din coadă se pot corecta înainte să plece, limitele contului se citesc mai ușor, iar Stop ține pe orice ecran.",
           "sections": [
             {
-              "title": "Importul conversațiilor",
-              "body": "Poți previzualiza conversațiile din ZCode și T3 Code v2 înainte să alegi ce imporți. Synara este doar detectată."
+              "title": "Ciornele nu mai așteaptă după Git",
+              "body": "Ciorna se salvează imediat, chiar dacă Git lucrează în alt proiect: 16 milisecunde în loc de 3,4 secunde în testele noastre. Ciornele din alte conversații rămân disponibile cât Git adaugă sau scoate modificări."
+            },
+            {
+              "title": "Aproape de două ori mai rapid între proiecte",
+              "body": "Revenirea la un proiect durează acum cam 162 de milisecunde în loc de 300, măsurat pe 20 de proiecte. Înapoi te ține în conversația pe care o citeai, chiar dacă alt proiect salvează în fundal."
+            },
+            {
+              "title": "Mesajul tău pleacă mai repede",
+              "body": "Într-o conversație existentă, cererea pleacă în 469 de milisecunde în loc de 568; într-una nouă, în 716 în loc de 804. Scrisul rămâne fluid cât vine un răspuns, pentru că căsuța de mesaj nu se mai redesenează la fiecare cuvânt, iar conversațiile lungi refolosesc ce e deja pe ecran."
+            },
+            {
+              "title": "Corectezi un mesaj din coadă înainte să plece",
+              "body": "Un mesaj care așteaptă în coadă poate fi corectat pe loc sau retras înainte să-l preia agentul. Un mesaj pe care aplicația nu l-a confirmat încă se întoarce la locul lui în coadă, în loc să se piardă."
+            },
+            {
+              "title": "Limitele tale, la vedere",
+              "body": "Aplicația arată cea mai strânsă limită curentă a contului AI ales. Când o limită Codex pune munca pe pauză, chatul spune de unde vine citirea, când a fost făcută și când se reia munca, iar reluarea se face doar pe același cont."
+            },
+            {
+              "title": "Stop care ține",
+              "body": "Stop rămâne vizibil când o aprobare de terminal trece pe mai multe rânduri la o scalare mare a ecranului. Dacă aplicația se închide înainte ca un Trimite sau un Stop să fie confirmat, la redeschidere vezi ce s-a întâmplat de fapt, fără nimic trimis de două ori."
+            },
+            {
+              "title": "Dictare și import",
+              "body": "Setările de voce au acum regulile tale de dictare, iar cuvintele dictate exact sunt protejate înainte de corectura proiectului. Setările de import găsesc aplicațiile de programare cunoscute de pe PC, iar conversațiile din ZCode și T3 Code v2 le poți previzualiza înainte să le imporți."
             }
           ]
         },
         "de": {
-          "headline": "Schnellerer Projektwechsel",
-          "summary": "Kehre schneller zu einem Projekt zurück und schreibe weiter, während Git in einem anderen Projekt arbeitet.",
+          "headline": "Schneller, wo du es spürst, stabiler, wo es zählt",
+          "summary": "Einen Entwurf zu speichern, während Git arbeitet, dauert statt 3,4 Sekunden nur noch 16 Millisekunden, die Rückkehr zu einem Projekt ist fast doppelt so schnell, und deine Nachricht geht früher raus. Nachrichten in der Warteschlange lassen sich vor dem Senden korrigieren, deine Kontolimits sind leichter zu lesen, und Stopp hält auf jedem Bildschirm.",
           "sections": [
             {
-              "title": "Gesprächsimport",
-              "body": "Sieh dir Gespräche aus ZCode und T3 Code v2 vor dem Import an. Synara wird nur erkannt."
+              "title": "Entwürfe warten nie auf Git",
+              "body": "Dein Entwurf wird sofort gespeichert, auch wenn Git in einem anderen Projekt arbeitet: 16 Millisekunden statt 3,4 Sekunden in unseren Tests. Entwürfe in anderen Unterhaltungen bleiben verfügbar, während Git Änderungen vormerkt oder zurücknimmt."
+            },
+            {
+              "title": "Fast doppelt so schnell zwischen Projekten",
+              "body": "Die Rückkehr zu einem Projekt dauert jetzt etwa 162 statt 300 Millisekunden, gemessen über 20 Projekte. Zurück lässt dich in der Unterhaltung, die du gelesen hast, auch wenn ein anderes Projekt im Hintergrund speichert."
+            },
+            {
+              "title": "Deine Nachricht geht früher raus",
+              "body": "In einer bestehenden Unterhaltung ist die Anfrage nach 469 statt 568 Millisekunden unterwegs, in einer neuen nach 716 statt 804. Das Tippen bleibt flüssig, während eine Antwort eintrifft, weil das Eingabefeld nicht mehr bei jedem Wort neu zeichnet, und lange Unterhaltungen nutzen wieder, was schon auf dem Bildschirm steht."
+            },
+            {
+              "title": "Nachricht in der Warteschlange vor dem Senden korrigieren",
+              "body": "Eine wartende Nachricht kann direkt korrigiert oder zurückgezogen werden, bevor der Agent sie übernimmt. Eine Nachricht, die die App noch nicht bestätigt hat, kehrt an ihren Platz in der Warteschlange zurück, statt verloren zu gehen."
+            },
+            {
+              "title": "Deine Limits im Blick",
+              "body": "Die App zeigt das aktuell engste Limit des gewählten KI-Kontos. Wenn ein Codex-Limit die Arbeit pausiert, sagt der Chat, woher der Wert stammt, wann er gemessen wurde und wann es weitergeht, und fortgesetzt wird nur mit demselben Konto."
+            },
+            {
+              "title": "Stopp, der hält",
+              "body": "Stopp bleibt sichtbar, wenn eine Terminal-Freigabe bei skalierter Anzeige umbricht. Schließt die App, bevor ein Senden oder Stopp bestätigt ist, zeigt sie beim erneuten Öffnen, was wirklich passiert ist, ohne etwas doppelt zu senden."
+            },
+            {
+              "title": "Diktat und Import",
+              "body": "Die Spracheinstellungen enthalten jetzt deine eigenen Diktierregeln, und der genau diktierte Text wird vor der Projektschreibweise geschützt. Die Importeinstellungen finden bekannte Coding-Apps auf deinem PC, und Unterhaltungen aus ZCode und T3 Code v2 kannst du vor dem Import ansehen."
             }
           ]
         },
         "es": {
-          "headline": "Cambia de proyecto más rápido",
-          "summary": "Vuelve antes a un proyecto y sigue escribiendo mientras Git trabaja en otro.",
+          "headline": "Más rápido donde lo notas, más estable cuando importa",
+          "summary": "Guardar un borrador mientras Git trabaja pasó de 3,4 segundos a 16 milisegundos, volver a un proyecto es casi el doble de rápido y tu mensaje sale antes. Los mensajes en cola se pueden corregir antes de enviarse, los límites de tu cuenta se leen mejor y Detener funciona en cualquier pantalla.",
           "sections": [
             {
-              "title": "Importación de conversaciones",
-              "body": "Revisa las conversaciones de ZCode y T3 Code v2 antes de elegir qué importar. Synara solo se detecta."
+              "title": "Los borradores ya no esperan a Git",
+              "body": "Tu borrador se guarda al instante, aunque Git esté trabajando en otro proyecto: 16 milisegundos en lugar de 3,4 segundos en nuestras pruebas. Los borradores de otras conversaciones siguen disponibles mientras Git prepara o retira cambios."
+            },
+            {
+              "title": "Casi el doble de rápido entre proyectos",
+              "body": "Volver a un proyecto tarda ahora unos 162 milisegundos en lugar de 300, medido con 20 proyectos. Atrás te mantiene en la conversación que estabas leyendo, aunque otro proyecto guarde en segundo plano."
+            },
+            {
+              "title": "Tu mensaje sale antes",
+              "body": "En una conversación existente, la solicitud sale en 469 milisegundos en lugar de 568; en una nueva, en 716 en lugar de 804. Escribir sigue siendo fluido mientras llega una respuesta, porque el cuadro de mensaje ya no se redibuja con cada palabra, y las conversaciones largas reutilizan lo que ya está en pantalla."
+            },
+            {
+              "title": "Corrige un mensaje en cola antes de que salga",
+              "body": "Un mensaje que espera en la cola se puede corregir allí mismo o retirar antes de que el agente lo tome. Un mensaje que la app aún no ha confirmado vuelve a su lugar en la cola en vez de perderse."
+            },
+            {
+              "title": "Tus límites, a la vista",
+              "body": "La app muestra el límite actual más ajustado de la cuenta de IA que elegiste. Cuando un límite de Codex pausa el trabajo, el chat indica de dónde viene la lectura, cuándo se tomó y cuándo se reanudará, y solo se reanuda con la misma cuenta."
+            },
+            {
+              "title": "Un Detener que cumple",
+              "body": "Detener sigue visible cuando una aprobación de terminal ocupa varias líneas en una pantalla escalada. Si la app se cierra antes de confirmar un Enviar o un Detener, al reabrirla ves lo que pasó de verdad, sin enviar nada dos veces."
+            },
+            {
+              "title": "Dictado e importación",
+              "body": "Los ajustes de voz incluyen ahora tus propias reglas de dictado, y el texto exacto que dictas queda protegido antes de aplicar la ortografía del proyecto. Los ajustes de importación encuentran las apps de programación conocidas en tu PC, y puedes previsualizar las conversaciones de ZCode y T3 Code v2 antes de importarlas."
             }
           ]
         },
         "fr": {
-          "headline": "Changement de projet plus rapide",
-          "summary": "Retrouvez plus vite un projet et continuez à écrire pendant que Git travaille dans un autre.",
+          "headline": "Plus rapide là où ça se sent, plus stable quand ça compte",
+          "summary": "Enregistrer un brouillon pendant que Git travaille passe de 3,4 secondes à 16 millisecondes, revenir à un projet est presque deux fois plus rapide et votre message part plus tôt. Les messages en file d’attente peuvent être corrigés avant leur envoi, les limites de votre compte sont plus lisibles et Arrêter tient sur tous les écrans.",
           "sections": [
             {
-              "title": "Importation de conversations",
-              "body": "Prévisualisez les conversations de ZCode et T3 Code v2 avant de choisir celles à importer. Synara est uniquement détectée."
+              "title": "Les brouillons n’attendent plus Git",
+              "body": "Votre brouillon est enregistré tout de suite, même quand Git travaille dans un autre projet : 16 millisecondes au lieu de 3,4 secondes dans nos tests. Les brouillons des autres conversations restent disponibles pendant que Git indexe ou retire des modifications."
+            },
+            {
+              "title": "Presque deux fois plus rapide entre projets",
+              "body": "Revenir à un projet prend maintenant environ 162 millisecondes au lieu de 300, mesuré sur 20 projets. Retour vous garde dans la conversation que vous lisiez, même si un autre projet enregistre en arrière-plan."
+            },
+            {
+              "title": "Votre message part plus tôt",
+              "body": "Dans une conversation existante, la requête part en 469 millisecondes au lieu de 568 ; dans une nouvelle, en 716 au lieu de 804. La saisie reste fluide pendant qu’une réponse arrive, car la zone de message ne se redessine plus à chaque mot, et les longues conversations réutilisent ce qui est déjà à l’écran."
+            },
+            {
+              "title": "Corrigez un message en file avant son départ",
+              "body": "Un message en attente peut être corrigé sur place ou retiré avant que l’agent ne le prenne. Un message que l’application n’a pas encore confirmé retrouve sa place dans la file au lieu d’être perdu."
+            },
+            {
+              "title": "Vos limites, bien visibles",
+              "body": "L’application affiche la limite actuelle la plus serrée du compte IA choisi. Quand une limite Codex met le travail en pause, la conversation indique d’où vient la mesure, quand elle a été prise et quand le travail reprendra, et il ne reprend que sur le même compte."
+            },
+            {
+              "title": "Un Arrêter qui tient",
+              "body": "Arrêter reste visible quand une approbation de terminal passe sur plusieurs lignes avec un affichage mis à l’échelle. Si l’application se ferme avant qu’un Envoyer ou un Arrêter soit confirmé, la réouverture montre ce qui s’est vraiment passé, sans rien envoyer deux fois."
+            },
+            {
+              "title": "Dictée et importation",
+              "body": "Les réglages vocaux contiennent maintenant vos propres règles de dictée, et le texte exact que vous dictez est protégé avant l’orthographe du projet. Les réglages d’importation trouvent les applications de code connues sur votre PC, et vous pouvez prévisualiser les conversations ZCode et T3 Code v2 avant de les importer."
             }
           ]
         },
         "it": {
-          "headline": "Passa più velocemente da un progetto all’altro",
-          "summary": "Torna prima a un progetto e continua a scrivere mentre Git lavora in un altro.",
+          "headline": "Più veloce dove lo senti, più stabile quando conta",
+          "summary": "Salvare una bozza mentre Git lavora passa da 3,4 secondi a 16 millisecondi, tornare a un progetto è quasi due volte più veloce e il tuo messaggio parte prima. I messaggi in coda si possono correggere prima dell’invio, i limiti del tuo account si leggono meglio e Interrompi funziona su ogni schermo.",
           "sections": [
             {
-              "title": "Importazione delle conversazioni",
-              "body": "Visualizza l’anteprima delle conversazioni di ZCode e T3 Code v2 prima di scegliere cosa importare. Synara viene solo rilevata."
+              "title": "Le bozze non aspettano più Git",
+              "body": "La bozza viene salvata subito, anche se Git sta lavorando in un altro progetto: 16 millisecondi invece di 3,4 secondi nei nostri test. Le bozze delle altre conversazioni restano disponibili mentre Git prepara o rimuove modifiche."
+            },
+            {
+              "title": "Quasi due volte più veloce tra i progetti",
+              "body": "Tornare a un progetto richiede ora circa 162 millisecondi invece di 300, misurati su 20 progetti. Indietro ti lascia nella conversazione che stavi leggendo, anche se un altro progetto salva in background."
+            },
+            {
+              "title": "Il tuo messaggio parte prima",
+              "body": "In una conversazione esistente la richiesta parte in 469 millisecondi invece di 568; in una nuova, in 716 invece di 804. La scrittura resta fluida mentre arriva una risposta, perché la casella del messaggio non si ridisegna più a ogni parola, e le conversazioni lunghe riutilizzano ciò che è già sullo schermo."
+            },
+            {
+              "title": "Correggi un messaggio in coda prima che parta",
+              "body": "Un messaggio in attesa può essere corretto sul posto o ritirato prima che l’agente lo prenda. Un messaggio non ancora confermato dall’app torna al suo posto nella coda invece di andare perso."
+            },
+            {
+              "title": "I tuoi limiti, in vista",
+              "body": "L’app mostra il limite attuale più stretto dell’account IA selezionato. Quando un limite di Codex mette in pausa il lavoro, la chat indica da dove viene la lettura, quando è stata presa e quando il lavoro riprenderà, e riprende solo sullo stesso account."
+            },
+            {
+              "title": "Un Interrompi che tiene",
+              "body": "Interrompi resta visibile quando un’approvazione del terminale va a capo su uno schermo ridimensionato. Se l’app si chiude prima che un Invia o un Interrompi sia confermato, alla riapertura vedi cosa è successo davvero, senza inviare nulla due volte."
+            },
+            {
+              "title": "Dettatura e importazione",
+              "body": "Le impostazioni vocali includono ora le tue regole di dettatura, e il testo esatto che detti è protetto prima dell’ortografia del progetto. Le impostazioni di importazione trovano le app di programmazione note sul tuo PC e puoi vedere in anteprima le conversazioni di ZCode e T3 Code v2 prima di importarle."
             }
           ]
         },
         "pt-BR": {
-          "headline": "Troque de projeto mais rápido",
-          "summary": "Volte mais rápido a um projeto e continue escrevendo enquanto o Git trabalha em outro.",
+          "headline": "Mais rápido onde você sente, mais estável quando importa",
+          "summary": "Salvar um rascunho enquanto o Git trabalha caiu de 3,4 segundos para 16 milissegundos, voltar a um projeto ficou quase duas vezes mais rápido e sua mensagem sai antes. Mensagens na fila podem ser corrigidas antes de sair, os limites da sua conta ficaram mais fáceis de ler e Parar funciona em qualquer tela.",
           "sections": [
             {
-              "title": "Importação de conversas",
-              "body": "Veja as conversas do ZCode e do T3 Code v2 antes de escolher o que importar. O Synara é apenas detectado."
+              "title": "Rascunhos não esperam mais o Git",
+              "body": "Seu rascunho é salvo na hora, mesmo com o Git trabalhando em outro projeto: 16 milissegundos em vez de 3,4 segundos nos nossos testes. Rascunhos de outras conversas continuam disponíveis enquanto o Git prepara ou remove alterações."
+            },
+            {
+              "title": "Quase duas vezes mais rápido entre projetos",
+              "body": "Voltar a um projeto agora leva cerca de 162 milissegundos em vez de 300, medido em 20 projetos. Voltar mantém você na conversa que estava lendo, mesmo que outro projeto salve em segundo plano."
+            },
+            {
+              "title": "Sua mensagem sai antes",
+              "body": "Em uma conversa existente, a solicitação sai em 469 milissegundos em vez de 568; em uma nova, em 716 em vez de 804. Digitar continua fluido enquanto uma resposta chega, porque a caixa de mensagem não é mais redesenhada a cada palavra, e conversas longas reaproveitam o que já está na tela."
+            },
+            {
+              "title": "Corrija uma mensagem da fila antes de sair",
+              "body": "Uma mensagem esperando na fila pode ser corrigida ali mesmo ou retirada antes que o agente a pegue. Uma mensagem que o app ainda não confirmou volta ao seu lugar na fila em vez de se perder."
+            },
+            {
+              "title": "Seus limites à vista",
+              "body": "O app mostra o limite atual mais apertado da conta de IA que você escolheu. Quando um limite do Codex pausa o trabalho, o chat diz de onde veio a leitura, quando foi feita e quando o trabalho volta, e ele só volta na mesma conta."
+            },
+            {
+              "title": "Um Parar que funciona",
+              "body": "Parar continua visível quando uma aprovação do terminal quebra em várias linhas em uma tela com escala. Se o app fechar antes de um Enviar ou Parar ser confirmado, ao reabrir você vê o que realmente aconteceu, sem enviar nada duas vezes."
+            },
+            {
+              "title": "Ditado e importação",
+              "body": "As configurações de voz agora têm suas próprias regras de ditado, e o texto exato que você dita fica protegido antes da ortografia do projeto. As configurações de importação encontram os apps de programação conhecidos no seu PC, e você pode ver as conversas do ZCode e do T3 Code v2 antes de importá-las."
             }
           ]
         },
         "id": {
-          "headline": "Beralih proyek lebih cepat",
-          "summary": "Kembali ke proyek lebih cepat dan terus mengetik saat Git bekerja di proyek lain.",
+          "headline": "Lebih cepat di tempat yang terasa, lebih stabil saat penting",
+          "summary": "Menyimpan draf saat Git sibuk turun dari 3,4 detik menjadi 16 milidetik, kembali ke proyek hampir dua kali lebih cepat, dan pesan Anda terkirim lebih awal. Pesan dalam antrean kini bisa diperbaiki sebelum dikirim, batas akun lebih mudah dibaca, dan Berhenti bekerja di setiap layar.",
           "sections": [
             {
-              "title": "Impor percakapan",
-              "body": "Pratinjau percakapan dari ZCode dan T3 Code v2 sebelum memilih yang akan diimpor. Synara hanya terdeteksi."
+              "title": "Draf tidak lagi menunggu Git",
+              "body": "Draf Anda langsung tersimpan, bahkan saat Git sibuk di proyek lain: 16 milidetik, bukan 3,4 detik, dalam pengujian kami. Draf di percakapan lain tetap tersedia saat Git menambahkan atau membatalkan perubahan."
+            },
+            {
+              "title": "Hampir dua kali lebih cepat antarproyek",
+              "body": "Kembali ke proyek kini butuh sekitar 162 milidetik, bukan 300, diukur pada 20 proyek. Kembali tetap membawa Anda ke percakapan yang sedang dibaca, meski proyek lain menyimpan di latar belakang."
+            },
+            {
+              "title": "Pesan Anda terkirim lebih awal",
+              "body": "Di percakapan yang ada, permintaan berangkat dalam 469 milidetik, bukan 568; di percakapan baru, 716, bukan 804. Mengetik tetap lancar saat jawaban mengalir, karena kotak pesan tidak lagi digambar ulang di setiap kata, dan percakapan panjang memakai ulang apa yang sudah ada di layar."
+            },
+            {
+              "title": "Perbaiki pesan antrean sebelum terkirim",
+              "body": "Pesan yang menunggu di antrean bisa diperbaiki langsung atau ditarik sebelum diambil agen. Pesan yang belum dikonfirmasi aplikasi kembali ke tempatnya di antrean, bukan hilang."
+            },
+            {
+              "title": "Batas Anda terlihat jelas",
+              "body": "Aplikasi menampilkan batas saat ini yang paling ketat dari akun AI yang Anda pilih. Saat batas Codex menjeda pekerjaan, chat menyebutkan asal data, kapan diambil, dan kapan pekerjaan berlanjut, dan pekerjaan hanya berlanjut di akun yang sama."
+            },
+            {
+              "title": "Berhenti yang benar-benar berhenti",
+              "body": "Berhenti tetap terlihat saat persetujuan terminal terbungkus ke beberapa baris di layar berskala. Jika aplikasi tertutup sebelum Kirim atau Berhenti dikonfirmasi, membukanya lagi menunjukkan apa yang sebenarnya terjadi, tanpa mengirim apa pun dua kali."
+            },
+            {
+              "title": "Dikte dan impor",
+              "body": "Pengaturan suara kini memuat aturan dikte Anda sendiri, dan teks persis yang Anda diktekan dilindungi sebelum ejaan proyek diterapkan. Pengaturan impor menemukan aplikasi coding yang dikenal di PC Anda, dan Anda bisa melihat pratinjau percakapan ZCode dan T3 Code v2 sebelum mengimpornya."
             }
           ]
         },
         "tr": {
-          "headline": "Projeler arasında daha hızlı geçiş",
-          "summary": "Projenize daha hızlı dönün ve Git başka bir projede çalışırken yazmaya devam edin.",
+          "headline": "Hissettiğin yerde daha hızlı, önemli anda daha kararlı",
+          "summary": "Git çalışırken taslak kaydetmek 3,4 saniyeden 16 milisaniyeye indi, bir projeye dönmek neredeyse iki kat hızlandı ve mesajınız daha erken yola çıkıyor. Kuyruktaki mesajlar gönderilmeden düzeltilebiliyor, hesap sınırlarınız daha kolay okunuyor ve Durdur her ekranda çalışıyor.",
           "sections": [
             {
-              "title": "Sohbetleri içe aktarma",
-              "body": "İçe aktaracaklarınızı seçmeden önce ZCode ve T3 Code v2 sohbetlerini önizleyin. Synara yalnızca algılanır."
+              "title": "Taslaklar artık Git'i beklemiyor",
+              "body": "Taslağınız, Git başka bir projede çalışırken bile hemen kaydedilir: testlerimizde 3,4 saniye yerine 16 milisaniye. Diğer sohbetlerdeki taslaklar, Git değişiklikleri hazırlarken veya geri alırken kullanılabilir kalır."
+            },
+            {
+              "title": "Projeler arasında neredeyse iki kat hızlı",
+              "body": "Bir projeye dönmek artık 300 yerine yaklaşık 162 milisaniye sürüyor; 20 projede ölçüldü. Geri, başka bir proje arka planda kaydetse bile sizi okuduğunuz sohbette tutar."
+            },
+            {
+              "title": "Mesajınız daha erken çıkıyor",
+              "body": "Mevcut bir sohbette istek 568 yerine 469 milisaniyede yola çıkıyor; yeni bir sohbette 804 yerine 716. Yanıt gelirken yazmak akıcı kalır, çünkü mesaj kutusu artık her kelimede yeniden çizilmez ve uzun sohbetler ekranda olanı yeniden kullanır."
+            },
+            {
+              "title": "Kuyruktaki mesajı gitmeden düzeltin",
+              "body": "Kuyrukta bekleyen bir mesaj, ajan onu almadan önce yerinde düzeltilebilir veya geri çekilebilir. Uygulamanın henüz onaylamadığı bir mesaj kaybolmak yerine kuyruktaki yerine döner."
+            },
+            {
+              "title": "Sınırlarınız göz önünde",
+              "body": "Uygulama, seçtiğiniz yapay zekâ hesabının şu anki en sıkı sınırını gösterir. Bir Codex sınırı işi duraklattığında sohbet, ölçümün nereden geldiğini, ne zaman alındığını ve işin ne zaman süreceğini söyler; iş yalnızca aynı hesapta devam eder."
+            },
+            {
+              "title": "Gerçekten duran Durdur",
+              "body": "Ölçeklenmiş bir ekranda terminal onayı birden çok satıra taşsa da Durdur görünür kalır. Uygulama bir Gönder veya Durdur onaylanmadan kapanırsa, yeniden açtığınızda gerçekte ne olduğunu görürsünüz ve hiçbir şey iki kez gönderilmez."
+            },
+            {
+              "title": "Dikte ve içe aktarma",
+              "body": "Ses ayarlarında artık kendi dikte kurallarınız var ve dikte ettiğiniz metin, proje yazımı uygulanmadan önce korunur. İçe aktarma ayarları PC'nizdeki bilinen kodlama uygulamalarını bulur; ZCode ve T3 Code v2 sohbetlerini içe aktarmadan önce önizleyebilirsiniz."
             }
           ]
         },
         "ru": {
-          "headline": "Быстрое переключение проектов",
-          "summary": "Быстрее возвращайтесь к проекту и продолжайте писать, пока Git работает в другом проекте.",
+          "headline": "Быстрее там, где это заметно, надёжнее там, где это важно",
+          "summary": "Сохранение черновика, пока работает Git, ускорилось с 3,4 секунды до 16 миллисекунд, возврат к проекту стал почти вдвое быстрее, а сообщение уходит раньше. Сообщения в очереди теперь можно исправить до отправки, лимиты аккаунта читать проще, а «Стоп» работает на любом экране.",
           "sections": [
             {
-              "title": "Импорт бесед",
-              "body": "Просмотрите беседы из ZCode и T3 Code v2 перед выбором для импорта. Для Synara доступно только обнаружение."
+              "title": "Черновики больше не ждут Git",
+              "body": "Черновик сохраняется сразу, даже когда Git работает в другом проекте: 16 миллисекунд вместо 3,4 секунды в наших тестах. Черновики других бесед остаются доступны, пока Git добавляет или убирает изменения."
+            },
+            {
+              "title": "Почти вдвое быстрее между проектами",
+              "body": "Возврат к проекту теперь занимает около 162 миллисекунд вместо 300, по замерам на 20 проектах. «Назад» оставляет вас в беседе, которую вы читали, даже если другой проект сохраняется в фоне."
+            },
+            {
+              "title": "Сообщение уходит раньше",
+              "body": "В существующей беседе запрос уходит за 469 миллисекунд вместо 568, в новой — за 716 вместо 804. Печатать удобно, пока приходит ответ: поле сообщения больше не перерисовывается на каждом слове, а длинные беседы используют то, что уже на экране."
+            },
+            {
+              "title": "Исправьте сообщение в очереди до отправки",
+              "body": "Сообщение, ожидающее в очереди, можно исправить на месте или отозвать, пока агент его не взял. Сообщение, которое приложение ещё не подтвердило, возвращается на своё место в очереди, а не теряется."
+            },
+            {
+              "title": "Ваши лимиты на виду",
+              "body": "Приложение показывает самый жёсткий текущий лимит выбранного аккаунта ИИ. Когда лимит Codex ставит работу на паузу, чат сообщает, откуда взято значение, когда оно получено и когда работа продолжится, причём продолжится только на том же аккаунте."
+            },
+            {
+              "title": "«Стоп», который держит",
+              "body": "«Стоп» остаётся видимым, когда запрос подтверждения терминала переносится на несколько строк при масштабировании экрана. Если приложение закрылось до подтверждения отправки или остановки, после повторного открытия видно, что произошло на самом деле, и ничего не отправляется дважды."
+            },
+            {
+              "title": "Диктовка и импорт",
+              "body": "В настройках голоса появились ваши собственные правила диктовки, а точный продиктованный текст защищён до применения правописания проекта. Настройки импорта находят известные приложения для программирования на вашем ПК, а беседы из ZCode и T3 Code v2 можно просмотреть перед импортом."
             }
           ]
         },
         "ar": {
-          "headline": "تنقّل أسرع بين المشاريع",
-          "summary": "عُد إلى مشروعك بسرعة أكبر وواصل الكتابة أثناء عمل Git في مشروع آخر.",
+          "headline": "أسرع حيث تشعر بالفرق، وأكثر ثباتًا حين يهم",
+          "summary": "انخفض حفظ المسودة أثناء عمل Git من 3.4 ثانية إلى 16 ملّي ثانية، وأصبحت العودة إلى مشروع أسرع بمرتين تقريبًا، وتنطلق رسالتك أبكر. يمكنك الآن تصحيح الرسائل المنتظرة قبل إرسالها، وقراءة حدود حسابك بسهولة أكبر، ويعمل زر الإيقاف على كل شاشة.",
           "sections": [
             {
-              "title": "استيراد المحادثات",
-              "body": "عاين محادثات ZCode وT3 Code v2 قبل اختيار ما تريد استيراده. يقتصر دعم Synara على اكتشافه."
+              "title": "المسودات لا تنتظر Git",
+              "body": "تُحفظ مسودتك فورًا حتى أثناء عمل Git في مشروع آخر: 16 ملّي ثانية بدل 3.4 ثانية في اختباراتنا. وتبقى مسودات المحادثات الأخرى متاحة بينما يجهّز Git التغييرات أو يتراجع عنها."
+            },
+            {
+              "title": "أسرع بمرتين تقريبًا بين المشاريع",
+              "body": "تستغرق العودة إلى مشروع الآن نحو 162 ملّي ثانية بدل 300، مقيسة على 20 مشروعًا. ويبقيك زر الرجوع في المحادثة التي كنت تقرؤها حتى لو حفظ مشروع آخر في الخلفية."
+            },
+            {
+              "title": "رسالتك تنطلق أبكر",
+              "body": "في محادثة قائمة ينطلق الطلب خلال 469 ملّي ثانية بدل 568، وفي محادثة جديدة خلال 716 بدل 804. وتبقى الكتابة سلسة أثناء وصول الرد، لأن مربع الرسالة لم يعد يُعاد رسمه مع كل كلمة، وتعيد المحادثات الطويلة استخدام ما يظهر على الشاشة."
+            },
+            {
+              "title": "صحّح رسالة في قائمة الانتظار قبل إرسالها",
+              "body": "يمكن تصحيح رسالة تنتظر في القائمة مكانها أو سحبها قبل أن يأخذها الوكيل. والرسالة التي لم يؤكدها التطبيق بعد تعود إلى مكانها في القائمة بدل أن تضيع."
+            },
+            {
+              "title": "حدودك أمام عينيك",
+              "body": "يعرض التطبيق أضيق حد حالي لحساب الذكاء الاصطناعي الذي اخترته. وعندما يوقف حد Codex العمل مؤقتًا، تخبرك المحادثة بمصدر القراءة ووقت أخذها وموعد استئناف العمل، ولا يُستأنف إلا على الحساب نفسه."
+            },
+            {
+              "title": "إيقاف يُعتمد عليه",
+              "body": "يبقى زر الإيقاف ظاهرًا عندما تمتد موافقة الطرفية على عدة أسطر في شاشة مكبّرة. وإذا أُغلق التطبيق قبل تأكيد إرسال أو إيقاف، فإن إعادة فتحه تُظهر ما حدث فعلًا دون إرسال أي شيء مرتين."
+            },
+            {
+              "title": "الإملاء والاستيراد",
+              "body": "تضم إعدادات الصوت الآن قواعد الإملاء الخاصة بك، ويُحمى النص الذي تمليه حرفيًا قبل تطبيق تهجئة المشروع. وتعثر إعدادات الاستيراد على تطبيقات البرمجة المعروفة على حاسوبك، ويمكنك معاينة محادثات ZCode وT3 Code v2 قبل استيرادها."
             }
           ]
         },
         "hi": {
-          "headline": "प्रोजेक्ट तेज़ी से बदलें",
-          "summary": "अपने प्रोजेक्ट पर जल्दी लौटें और दूसरे प्रोजेक्ट में Git के काम करते समय भी लिखते रहें।",
+          "headline": "जहाँ महसूस हो वहाँ तेज़, जहाँ ज़रूरी हो वहाँ स्थिर",
+          "summary": "Git के व्यस्त रहते ड्राफ़्ट सेव करना 3.4 सेकंड से घटकर 16 मिलीसेकंड रह गया, किसी प्रोजेक्ट पर लौटना लगभग दोगुना तेज़ है, और आपका संदेश जल्दी निकलता है। कतार के संदेश भेजे जाने से पहले ठीक किए जा सकते हैं, खाते की सीमाएँ पढ़ना आसान है, और Stop हर स्क्रीन पर काम करता है।",
           "sections": [
             {
-              "title": "बातचीत इंपोर्ट करें",
-              "body": "इंपोर्ट करने से पहले ZCode और T3 Code v2 की बातचीत का प्रीव्यू देखें। Synara की केवल पहचान होती है।"
+              "title": "ड्राफ़्ट अब Git का इंतज़ार नहीं करते",
+              "body": "आपका ड्राफ़्ट तुरंत सेव होता है, भले ही Git किसी दूसरे प्रोजेक्ट में काम कर रहा हो: हमारे परीक्षणों में 3.4 सेकंड की जगह 16 मिलीसेकंड। Git के बदलाव जोड़ते या हटाते समय भी दूसरी बातचीत के ड्राफ़्ट उपलब्ध रहते हैं।"
+            },
+            {
+              "title": "प्रोजेक्ट के बीच लगभग दोगुनी तेज़ी",
+              "body": "किसी प्रोजेक्ट पर लौटने में अब 300 की जगह लगभग 162 मिलीसेकंड लगते हैं, 20 प्रोजेक्ट पर मापा गया। Back आपको उसी बातचीत में रखता है जिसे आप पढ़ रहे थे, भले ही कोई दूसरा प्रोजेक्ट पृष्ठभूमि में सेव हो।"
+            },
+            {
+              "title": "आपका संदेश जल्दी निकलता है",
+              "body": "मौजूदा बातचीत में अनुरोध 568 की जगह 469 मिलीसेकंड में निकलता है, नई बातचीत में 804 की जगह 716 में। जवाब आते समय टाइप करना सहज रहता है, क्योंकि संदेश बॉक्स अब हर शब्द पर दोबारा नहीं बनता, और लंबी बातचीत स्क्रीन पर मौजूद चीज़ों को दोबारा इस्तेमाल करती है।"
+            },
+            {
+              "title": "कतार का संदेश जाने से पहले ठीक करें",
+              "body": "कतार में इंतज़ार कर रहे संदेश को एजेंट के उठाने से पहले वहीं ठीक किया या वापस लिया जा सकता है। जिस संदेश की ऐप ने अभी पुष्टि नहीं की, वह खोने के बजाय कतार में अपनी जगह लौट आता है।"
+            },
+            {
+              "title": "आपकी सीमाएँ सामने",
+              "body": "ऐप आपके चुने हुए AI खाते की मौजूदा सबसे सख़्त सीमा दिखाता है। जब Codex की सीमा काम रोकती है, तो चैट बताती है कि रीडिंग कहाँ से आई, कब ली गई और काम कब फिर शुरू होगा, और काम उसी खाते पर फिर शुरू होता है।"
+            },
+            {
+              "title": "भरोसेमंद Stop",
+              "body": "स्केल की गई स्क्रीन पर टर्मिनल अनुमोदन कई पंक्तियों में जाने पर भी Stop दिखता रहता है। अगर Send या Stop की पुष्टि से पहले ऐप बंद हो जाए, तो दोबारा खोलने पर दिखता है कि असल में क्या हुआ, और कुछ भी दो बार नहीं भेजा जाता।"
+            },
+            {
+              "title": "डिक्टेशन और इंपोर्ट",
+              "body": "वॉइस सेटिंग्स में अब आपके अपने डिक्टेशन नियम हैं, और आपका बोला गया सटीक टेक्स्ट प्रोजेक्ट वर्तनी लागू होने से पहले सुरक्षित रहता है। इंपोर्ट सेटिंग्स आपके PC पर जाने-माने कोडिंग ऐप ढूँढती हैं, और ZCode व T3 Code v2 की बातचीत इंपोर्ट से पहले देखी जा सकती है।"
             }
           ]
         },
         "ja": {
-          "headline": "プロジェクトの切り替えを高速化",
-          "summary": "プロジェクトにすばやく戻り、別のプロジェクトで Git が動作中でも入力を続けられます。",
+          "headline": "体感できる速さと、肝心なときの安定感",
+          "summary": "Git の作業中に下書きを保存する時間は 3.4 秒から 16 ミリ秒に短縮され、プロジェクトへの復帰はほぼ 2 倍速くなり、メッセージもより早く送られます。キュー内のメッセージは送信前に修正でき、アカウントの上限が読みやすくなり、停止はどの画面でも確実に効きます。",
           "sections": [
             {
-              "title": "会話のインポート",
-              "body": "ZCode と T3 Code v2 の会話をプレビューしてから、インポートするものを選べます。Synara は検出のみ対応しています。"
+              "title": "下書きは Git を待たない",
+              "body": "別のプロジェクトで Git が動作中でも、下書きはすぐに保存されます。テストでは 3.4 秒が 16 ミリ秒になりました。Git が変更をステージまたは取り消している間も、ほかの会話の下書きは使えます。"
+            },
+            {
+              "title": "プロジェクト間の移動がほぼ 2 倍速く",
+              "body": "プロジェクトへの復帰は 300 ミリ秒から約 162 ミリ秒になりました（20 プロジェクトで計測）。別のプロジェクトがバックグラウンドで保存しても、戻るボタンは読んでいた会話にとどまります。"
+            },
+            {
+              "title": "メッセージがより早く送信",
+              "body": "既存の会話では 568 ミリ秒かかっていた送信開始が 469 ミリ秒に、新しい会話では 804 ミリ秒が 716 ミリ秒になりました。回答の受信中も入力欄が単語ごとに再描画されなくなったため入力はなめらかで、長い会話は画面上の内容を再利用します。"
+            },
+            {
+              "title": "キューのメッセージを送信前に修正",
+              "body": "キューで待っているメッセージは、エージェントが受け取る前にその場で修正または取り下げできます。アプリがまだ確認していないメッセージは失われず、キュー内の元の位置に戻ります。"
+            },
+            {
+              "title": "上限がひと目でわかる",
+              "body": "選択した AI アカウントの現在いちばん厳しい上限を表示します。Codex の上限で作業が一時停止したときは、値の出どころ、取得時刻、再開予定をチャットで知らせ、再開は同じアカウントでのみ行います。"
+            },
+            {
+              "title": "確実に止まる停止",
+              "body": "拡大表示の画面でターミナルの承認が複数行に折り返しても、停止ボタンは表示されたままです。送信や停止の確認前にアプリが閉じても、再び開くと実際に起きたことが表示され、二重に送信されることはありません。"
+            },
+            {
+              "title": "音声入力とインポート",
+              "body": "音声設定で独自の音声入力ルールを管理でき、口述したとおりの文字はプロジェクトの表記ルールより先に保護されます。インポート設定では PC 上の主要なコーディングアプリを検出し、ZCode と T3 Code v2 の会話をインポート前にプレビューできます。"
             }
           ]
         },
         "ko": {
-          "headline": "더 빠른 프로젝트 전환",
-          "summary": "프로젝트로 더 빨리 돌아오고 다른 프로젝트에서 Git이 작업 중일 때도 계속 입력할 수 있습니다.",
+          "headline": "체감되는 곳은 더 빠르게, 중요한 순간은 더 안정적으로",
+          "summary": "Git이 작업 중일 때 초안 저장이 3.4초에서 16밀리초로 줄었고, 프로젝트로 돌아오는 속도는 거의 두 배 빨라졌으며, 메시지도 더 빨리 전송됩니다. 대기열의 메시지는 보내기 전에 고칠 수 있고, 계정 한도는 더 읽기 쉬워졌으며, 중지는 모든 화면에서 확실히 작동합니다.",
           "sections": [
             {
-              "title": "대화 가져오기",
-              "body": "ZCode 및 T3 Code v2의 대화를 미리 보고 가져올 항목을 선택하세요. Synara는 감지만 지원합니다."
+              "title": "초안이 더 이상 Git을 기다리지 않습니다",
+              "body": "다른 프로젝트에서 Git이 작업 중이어도 초안은 바로 저장됩니다. 테스트에서 3.4초가 16밀리초가 되었습니다. Git이 변경 사항을 스테이징하거나 취소하는 동안에도 다른 대화의 초안은 계속 사용할 수 있습니다."
+            },
+            {
+              "title": "프로젝트 간 이동이 거의 두 배 빠르게",
+              "body": "프로젝트로 돌아오는 데 300밀리초 대신 약 162밀리초가 걸립니다(프로젝트 20개 기준). 다른 프로젝트가 백그라운드에서 저장해도 뒤로 가기는 읽던 대화에 머뭅니다."
+            },
+            {
+              "title": "메시지가 더 빨리 전송됩니다",
+              "body": "기존 대화에서는 요청이 568밀리초 대신 469밀리초에, 새 대화에서는 804밀리초 대신 716밀리초에 출발합니다. 답변이 들어오는 동안 입력창이 단어마다 다시 그려지지 않아 입력이 부드럽고, 긴 대화는 이미 화면에 있는 내용을 재사용합니다."
+            },
+            {
+              "title": "대기열 메시지를 보내기 전에 수정",
+              "body": "대기열에서 기다리는 메시지는 에이전트가 가져가기 전에 그 자리에서 고치거나 철회할 수 있습니다. 앱이 아직 확인하지 않은 메시지는 사라지지 않고 대기열의 원래 자리로 돌아갑니다."
+            },
+            {
+              "title": "한도를 한눈에",
+              "body": "앱이 선택한 AI 계정의 현재 가장 빠듯한 한도를 보여 줍니다. Codex 한도로 작업이 일시 중지되면 채팅에서 측정 출처, 측정 시각, 재개 시점을 알려 주며, 같은 계정에서만 재개합니다."
+            },
+            {
+              "title": "확실하게 멈추는 중지",
+              "body": "배율이 적용된 화면에서 터미널 승인 요청이 여러 줄로 넘어가도 중지 버튼이 계속 보입니다. 보내기나 중지가 확인되기 전에 앱이 닫혀도, 다시 열면 실제로 일어난 일이 표시되며 아무것도 두 번 전송되지 않습니다."
+            },
+            {
+              "title": "받아쓰기와 가져오기",
+              "body": "음성 설정에서 나만의 받아쓰기 규칙을 관리할 수 있고, 받아쓴 그대로의 텍스트는 프로젝트 철자 규칙보다 먼저 보호됩니다. 가져오기 설정은 PC의 주요 코딩 앱을 찾아 주며, ZCode와 T3 Code v2 대화를 가져오기 전에 미리 볼 수 있습니다."
             }
           ]
         },
         "vi": {
-          "headline": "Chuyển dự án nhanh hơn",
-          "summary": "Quay lại dự án nhanh hơn và tiếp tục nhập khi Git đang hoạt động trong dự án khác.",
+          "headline": "Nhanh hơn ở chỗ bạn cảm nhận, ổn định hơn khi cần",
+          "summary": "Lưu bản nháp khi Git đang bận giảm từ 3,4 giây xuống 16 mili giây, quay lại một dự án nhanh gần gấp đôi và tin nhắn của bạn được gửi sớm hơn. Tin nhắn trong hàng chờ giờ có thể sửa trước khi gửi, giới hạn tài khoản dễ đọc hơn và nút Dừng hoạt động trên mọi màn hình.",
           "sections": [
             {
-              "title": "Nhập cuộc trò chuyện",
-              "body": "Xem trước các cuộc trò chuyện từ ZCode và T3 Code v2 trước khi chọn nội dung cần nhập. Ứng dụng chỉ phát hiện Synara."
+              "title": "Bản nháp không còn chờ Git",
+              "body": "Bản nháp được lưu ngay, kể cả khi Git đang chạy ở dự án khác: 16 mili giây thay vì 3,4 giây trong thử nghiệm của chúng tôi. Bản nháp ở các cuộc trò chuyện khác vẫn dùng được khi Git đang thêm hoặc bỏ thay đổi."
+            },
+            {
+              "title": "Chuyển giữa các dự án nhanh gần gấp đôi",
+              "body": "Quay lại một dự án giờ mất khoảng 162 mili giây thay vì 300, đo trên 20 dự án. Nút Quay lại giữ bạn ở cuộc trò chuyện đang đọc, kể cả khi một dự án khác lưu trong nền."
+            },
+            {
+              "title": "Tin nhắn được gửi sớm hơn",
+              "body": "Trong cuộc trò chuyện có sẵn, yêu cầu đi trong 469 mili giây thay vì 568; trong cuộc trò chuyện mới là 716 thay vì 804. Gõ phím vẫn mượt khi câu trả lời đang đến, vì ô tin nhắn không còn vẽ lại theo từng từ, và các cuộc trò chuyện dài dùng lại những gì đã có trên màn hình."
+            },
+            {
+              "title": "Sửa tin nhắn trong hàng chờ trước khi gửi",
+              "body": "Tin nhắn đang chờ có thể sửa ngay tại chỗ hoặc rút lại trước khi tác nhân nhận. Tin nhắn mà ứng dụng chưa xác nhận sẽ quay về chỗ cũ trong hàng chờ thay vì bị mất."
+            },
+            {
+              "title": "Giới hạn luôn trong tầm mắt",
+              "body": "Ứng dụng hiển thị giới hạn hiện tại chặt nhất của tài khoản AI bạn chọn. Khi giới hạn Codex tạm dừng công việc, cuộc trò chuyện cho biết số liệu lấy từ đâu, lấy lúc nào và khi nào tiếp tục, và chỉ tiếp tục trên cùng tài khoản."
+            },
+            {
+              "title": "Nút Dừng đáng tin cậy",
+              "body": "Nút Dừng vẫn hiển thị khi yêu cầu phê duyệt terminal xuống nhiều dòng trên màn hình có tỉ lệ phóng. Nếu ứng dụng đóng trước khi Gửi hoặc Dừng được xác nhận, khi mở lại bạn sẽ thấy điều thực sự đã xảy ra, không có gì bị gửi hai lần."
+            },
+            {
+              "title": "Đọc chính tả và nhập",
+              "body": "Cài đặt giọng nói giờ có quy tắc đọc chính tả của riêng bạn, và văn bản bạn đọc đúng từng chữ được bảo vệ trước khi áp dụng chính tả dự án. Cài đặt nhập tìm các ứng dụng lập trình quen thuộc trên PC, và bạn có thể xem trước cuộc trò chuyện từ ZCode và T3 Code v2 trước khi nhập."
             }
           ]
         },
         "zh-Hans": {
-          "headline": "更快地切换项目",
-          "summary": "更快地返回项目，即使 Git 正在另一个项目中运行，也能继续输入。",
+          "headline": "快在你能感觉到的地方，稳在关键时刻",
+          "summary": "在 Git 忙碌时保存草稿，从 3.4 秒缩短到 16 毫秒；回到项目快了近一倍；消息也发出得更早。排队中的消息现在可以在发送前修改，账户额度更易读懂，“停止”在任何屏幕上都可靠。",
           "sections": [
             {
-              "title": "导入对话",
-              "body": "先预览 ZCode 和 T3 Code v2 的对话，再选择要导入的内容。Synara 仅支持检测。"
+              "title": "草稿不再等待 Git",
+              "body": "即使 Git 正在另一个项目中运行，草稿也会立即保存：在我们的测试中从 3.4 秒变为 16 毫秒。Git 暂存或撤销更改时，其他对话的草稿依然可用。"
+            },
+            {
+              "title": "项目间切换快了近一倍",
+              "body": "回到项目现在约需 162 毫秒，而之前是 300 毫秒（基于 20 个项目测量）。即使另一个项目在后台保存，“返回”也会留在你正在阅读的对话。"
+            },
+            {
+              "title": "消息发出更早",
+              "body": "在已有对话中，请求在 469 毫秒内发出（之前为 568 毫秒）；在新对话中为 716 毫秒（之前为 804 毫秒）。回答流式输出时打字依然流畅，因为输入框不再随每个词重绘，长对话也会复用屏幕上已有的内容。"
+            },
+            {
+              "title": "在发送前修改排队消息",
+              "body": "排队等待的消息可以在智能体接手前直接修改或撤回。应用尚未确认的消息会回到队列中的原位，而不会丢失。"
+            },
+            {
+              "title": "额度一目了然",
+              "body": "应用会显示所选 AI 账户当前最紧的额度。当 Codex 额度让工作暂停时，聊天会说明数据来源、获取时间以及何时恢复，并且只在同一账户上恢复。"
+            },
+            {
+              "title": "可靠的停止",
+              "body": "在缩放显示下，即使终端审批换成多行，“停止”仍然可见。如果应用在发送或停止确认前关闭，重新打开后会显示实际发生了什么，不会重复发送任何内容。"
+            },
+            {
+              "title": "听写与导入",
+              "body": "语音设置现在包含你自己的听写规则，你逐字听写的文字会在应用项目拼写规则之前受到保护。导入设置会找到你电脑上的常见编程应用，并可在导入前预览 ZCode 和 T3 Code v2 的对话。"
             }
           ]
         },
         "zh-Hant": {
-          "headline": "更快切換專案",
-          "summary": "更快回到專案，即使 Git 正在另一個專案中執行，也能繼續輸入。",
+          "headline": "快在你感覺得到的地方，穩在關鍵時刻",
+          "summary": "在 Git 忙碌時儲存草稿，從 3.4 秒縮短到 16 毫秒；回到專案快了將近一倍；訊息也更早送出。排隊中的訊息現在可以在送出前修改，帳戶額度更容易看懂，「停止」在任何畫面上都可靠。",
           "sections": [
             {
-              "title": "匯入對話",
-              "body": "先預覽 ZCode 和 T3 Code v2 的對話，再選擇要匯入的內容。Synara 僅支援偵測。"
+              "title": "草稿不再等待 Git",
+              "body": "即使 Git 正在另一個專案中執行，草稿也會立即儲存：在我們的測試中從 3.4 秒變為 16 毫秒。Git 暫存或取消變更時，其他對話的草稿仍可使用。"
+            },
+            {
+              "title": "專案間切換快了將近一倍",
+              "body": "回到專案現在約需 162 毫秒，先前為 300 毫秒（以 20 個專案測量）。即使另一個專案在背景儲存，「返回」也會留在你正在閱讀的對話。"
+            },
+            {
+              "title": "訊息更早送出",
+              "body": "在既有對話中，請求在 469 毫秒內送出（先前為 568 毫秒）；在新對話中為 716 毫秒（先前為 804 毫秒）。回答串流時打字依然流暢，因為輸入框不再隨每個詞重繪，長對話也會重用畫面上已有的內容。"
+            },
+            {
+              "title": "在送出前修改排隊訊息",
+              "body": "排隊等候的訊息可以在代理程式接手前直接修改或撤回。應用程式尚未確認的訊息會回到佇列中的原位，而不會遺失。"
+            },
+            {
+              "title": "額度一目了然",
+              "body": "應用程式會顯示所選 AI 帳戶目前最緊的額度。當 Codex 額度讓工作暫停時，聊天會說明資料來源、取得時間以及何時恢復，並且只在同一帳戶上恢復。"
+            },
+            {
+              "title": "可靠的停止",
+              "body": "在縮放顯示下，即使終端機核准換成多行，「停止」仍然可見。如果應用程式在送出或停止確認前關閉，重新開啟後會顯示實際發生的情況，不會重複送出任何內容。"
+            },
+            {
+              "title": "聽寫與匯入",
+              "body": "語音設定現在包含你自己的聽寫規則，你逐字聽寫的文字會在套用專案拼寫規則之前受到保護。匯入設定會找到你電腦上的常見程式設計應用程式，並可在匯入前預覽 ZCode 和 T3 Code v2 的對話。"
             }
           ]
         }
