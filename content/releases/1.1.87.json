@@ -1,0 +1,176 @@
+{
+  "version": "1.1.87",
+  "date": "2026-12-20",
+  "copy": {
+    "en": {
+      "headline": "Faster project switching",
+      "summary": "Return to a project faster and keep writing while Git is busy in another project.",
+      "sections": [
+        {
+          "title": "Conversation import",
+          "body": "Preview conversations from ZCode and T3 Code v2 before choosing what to import. Synara is detected only."
+        }
+      ]
+    },
+    "ro": {
+      "headline": "Schimbi proiectele mai repede",
+      "summary": "Revii mai repede la un proiect și poți continua să scrii cât timp Git lucrează în altul.",
+      "sections": [
+        {
+          "title": "Importul conversațiilor",
+          "body": "Poți previzualiza conversațiile din ZCode și T3 Code v2 înainte să alegi ce imporți. Synara este doar detectată."
+        }
+      ]
+    },
+    "de": {
+      "headline": "Schnellerer Projektwechsel",
+      "summary": "Kehre schneller zu einem Projekt zurück und schreibe weiter, während Git in einem anderen Projekt arbeitet.",
+      "sections": [
+        {
+          "title": "Gesprächsimport",
+          "body": "Sieh dir Gespräche aus ZCode und T3 Code v2 vor dem Import an. Synara wird nur erkannt."
+        }
+      ]
+    },
+    "es": {
+      "headline": "Cambia de proyecto más rápido",
+      "summary": "Vuelve antes a un proyecto y sigue escribiendo mientras Git trabaja en otro.",
+      "sections": [
+        {
+          "title": "Importación de conversaciones",
+          "body": "Revisa las conversaciones de ZCode y T3 Code v2 antes de elegir qué importar. Synara solo se detecta."
+        }
+      ]
+    },
+    "fr": {
+      "headline": "Changement de projet plus rapide",
+      "summary": "Retrouvez plus vite un projet et continuez à écrire pendant que Git travaille dans un autre.",
+      "sections": [
+        {
+          "title": "Importation de conversations",
+          "body": "Prévisualisez les conversations de ZCode et T3 Code v2 avant de choisir celles à importer. Synara est uniquement détectée."
+        }
+      ]
+    },
+    "it": {
+      "headline": "Passa più velocemente da un progetto all’altro",
+      "summary": "Torna prima a un progetto e continua a scrivere mentre Git lavora in un altro.",
+      "sections": [
+        {
+          "title": "Importazione delle conversazioni",
+          "body": "Visualizza l’anteprima delle conversazioni di ZCode e T3 Code v2 prima di scegliere cosa importare. Synara viene solo rilevata."
+        }
+      ]
+    },
+    "pt-BR": {
+      "headline": "Troque de projeto mais rápido",
+      "summary": "Volte mais rápido a um projeto e continue escrevendo enquanto o Git trabalha em outro.",
+      "sections": [
+        {
+          "title": "Importação de conversas",
+          "body": "Veja as conversas do ZCode e do T3 Code v2 antes de escolher o que importar. O Synara é apenas detectado."
+        }
+      ]
+    },
+    "id": {
+      "headline": "Beralih proyek lebih cepat",
+      "summary": "Kembali ke proyek lebih cepat dan terus mengetik saat Git bekerja di proyek lain.",
+      "sections": [
+        {
+          "title": "Impor percakapan",
+          "body": "Pratinjau percakapan dari ZCode dan T3 Code v2 sebelum memilih yang akan diimpor. Synara hanya terdeteksi."
+        }
+      ]
+    },
+    "tr": {
+      "headline": "Projeler arasında daha hızlı geçiş",
+      "summary": "Projenize daha hızlı dönün ve Git başka bir projede çalışırken yazmaya devam edin.",
+      "sections": [
+        {
+          "title": "Sohbetleri içe aktarma",
+          "body": "İçe aktaracaklarınızı seçmeden önce ZCode ve T3 Code v2 sohbetlerini önizleyin. Synara yalnızca algılanır."
+        }
+      ]
+    },
+    "ru": {
+      "headline": "Быстрое переключение проектов",
+      "summary": "Быстрее возвращайтесь к проекту и продолжайте писать, пока Git работает в другом проекте.",
+      "sections": [
+        {
+          "title": "Импорт бесед",
+          "body": "Просмотрите беседы из ZCode и T3 Code v2 перед выбором для импорта. Для Synara доступно только обнаружение."
+        }
+      ]
+    },
+    "ar": {
+      "headline": "تنقّل أسرع بين المشاريع",
+      "summary": "عُد إلى مشروعك بسرعة أكبر وواصل الكتابة أثناء عمل Git في مشروع آخر.",
+      "sections": [
+        {
+          "title": "استيراد المحادثات",
+          "body": "عاين محادثات ZCode وT3 Code v2 قبل اختيار ما تريد استيراده. يقتصر دعم Synara على اكتشافه."
+        }
+      ]
+    },
+    "hi": {
+      "headline": "प्रोजेक्ट तेज़ी से बदलें",
+      "summary": "अपने प्रोजेक्ट पर जल्दी लौटें और दूसरे प्रोजेक्ट में Git के काम करते समय भी लिखते रहें।",
+      "sections": [
+        {
+          "title": "बातचीत इंपोर्ट करें",
+          "body": "इंपोर्ट करने से पहले ZCode और T3 Code v2 की बातचीत का प्रीव्यू देखें। Synara की केवल पहचान होती है।"
+        }
+      ]
+    },
+    "ja": {
+      "headline": "プロジェクトの切り替えを高速化",
+      "summary": "プロジェクトにすばやく戻り、別のプロジェクトで Git が動作中でも入力を続けられます。",
+      "sections": [
+        {
+          "title": "会話のインポート",
+          "body": "ZCode と T3 Code v2 の会話をプレビューしてから、インポートするものを選べます。Synara は検出のみ対応しています。"
+        }
+      ]
+    },
+    "ko": {
+      "headline": "더 빠른 프로젝트 전환",
+      "summary": "프로젝트로 더 빨리 돌아오고 다른 프로젝트에서 Git이 작업 중일 때도 계속 입력할 수 있습니다.",
+      "sections": [
+        {
+          "title": "대화 가져오기",
+          "body": "ZCode 및 T3 Code v2의 대화를 미리 보고 가져올 항목을 선택하세요. Synara는 감지만 지원합니다."
+        }
+      ]
+    },
+    "vi": {
+      "headline": "Chuyển dự án nhanh hơn",
+      "summary": "Quay lại dự án nhanh hơn và tiếp tục nhập khi Git đang hoạt động trong dự án khác.",
+      "sections": [
+        {
+          "title": "Nhập cuộc trò chuyện",
+          "body": "Xem trước các cuộc trò chuyện từ ZCode và T3 Code v2 trước khi chọn nội dung cần nhập. Ứng dụng chỉ phát hiện Synara."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "headline": "更快地切换项目",
+      "summary": "更快地返回项目，即使 Git 正在另一个项目中运行，也能继续输入。",
+      "sections": [
+        {
+          "title": "导入对话",
+          "body": "先预览 ZCode 和 T3 Code v2 的对话，再选择要导入的内容。Synara 仅支持检测。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "headline": "更快切換專案",
+      "summary": "更快回到專案，即使 Git 正在另一個專案中執行，也能繼續輸入。",
+      "sections": [
+        {
+          "title": "匯入對話",
+          "body": "先預覽 ZCode 和 T3 Code v2 的對話，再選擇要匯入的內容。Synara 僅支援偵測。"
+        }
+      ]
+    }
+  }
+}
