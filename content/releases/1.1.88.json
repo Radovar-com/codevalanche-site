@@ -1,0 +1,516 @@
+{
+  "version": "1.1.88",
+  "date": "2026-12-21",
+  "copy": {
+    "en": {
+      "headline": "Pick up where you left off",
+      "summary": "Come back to a conversation and the older messages you loaded are still there. Stop takes effect within milliseconds, a message sent just as an answer ends goes to the right place, and long chats do less work while you type. Checked on Windows with Claude Code in 15 of 15 rounds and on Linux with a local Qwen model in 3 of 3.",
+      "sections": [
+        {
+          "title": "Your place in the conversation is kept",
+          "body": "Return to a conversation and the older messages you already loaded stay on screen, so you do not scroll back up for them. If the conversation changed while you were away, Codevalanche notices and refreshes it instead of showing an old copy. A summary you opened stays open when you come back."
+        },
+        {
+          "title": "Stop within milliseconds",
+          "body": "On Windows, the stop request leaves 22 milliseconds after your click, the agent is cancelled at 111 and the conversation is confirmed idle at 286. On Linux, with a local Qwen model and no network, each run was cancelled 38 to 48 milliseconds after Stop, and the next message continued in the same conversation 3 times out of 3."
+        },
+        {
+          "title": "Send at the last second",
+          "body": "When you send a message just as an answer finishes, Codevalanche checks how that turn ended and either starts a new turn or queues your message. It no longer tries to steer a run that is already over."
+        },
+        {
+          "title": "Less work while you type",
+          "body": "In long conversations, the message list no longer redraws for every key you press or every progress tick of the running agent. Each message updates only when it actually changes."
+        },
+        {
+          "title": "Notifications that agree",
+          "body": "Notifications you read stay read, even when two views report different counts. If Windows does not confirm a taskbar badge update, Codevalanche tries again. A new turn no longer reads your connected services twice, and starting a local model through Claude Code no longer waits for the full model list to refresh."
+        },
+        {
+          "title": "Updates you can undo",
+          "body": "In our Windows Sandbox test, unsent drafts survived the update from 1.1.87, a restart, and the automatic return to 1.1.87 after two interrupted starts. The desktop shell moves to Tauri 2.13.1 and Wry 0.58.2, which fixes secondary windows on Linux X11; we measured no speed change from it. Access from a second computer stays off."
+        }
+      ]
+    },
+    "ro": {
+      "headline": "Continui de unde ai rămas",
+      "summary": "Revii la o conversație și mesajele mai vechi pe care le-ai încărcat sunt tot acolo. Stop acționează în câteva milisecunde, un mesaj trimis exact când se termină un răspuns ajunge unde trebuie, iar conversațiile lungi lucrează mai puțin cât scrii. Verificat pe Windows cu Claude Code în 15 din 15 runde și pe Linux cu un model Qwen local în 3 din 3.",
+      "sections": [
+        {
+          "title": "Locul tău în conversație se păstrează",
+          "body": "Revii la o conversație și mesajele vechi pe care le încărcaseși rămân pe ecran, fără să mai derulezi după ele. Dacă între timp conversația s-a schimbat, Codevalanche observă și o reîmprospătează, în loc să-ți arate o copie veche. Un rezumat deschis rămâne deschis când revii."
+        },
+        {
+          "title": "Stop în câteva milisecunde",
+          "body": "Pe Windows, cererea de oprire pleacă la 22 de milisecunde după clic, agentul e anulat la 111, iar conversația e confirmată în repaus la 286. Pe Linux, cu un model Qwen local și fără rețea, fiecare rulare s-a oprit la 38–48 de milisecunde după Stop, iar mesajul următor a continuat în aceeași conversație de 3 ori din 3."
+        },
+        {
+          "title": "Trimiți în ultima secundă",
+          "body": "Când trimiți un mesaj exact când se termină un răspuns, Codevalanche verifică cum s-a încheiat tura și fie pornește una nouă, fie pune mesajul în coadă. Nu mai încearcă să dirijeze o rulare care s-a terminat deja."
+        },
+        {
+          "title": "Mai puțină muncă cât scrii",
+          "body": "În conversațiile lungi, lista de mesaje nu se mai redesenează la fiecare tastă sau la fiecare pas al agentului care lucrează. Fiecare mesaj se actualizează doar când se schimbă cu adevărat."
+        },
+        {
+          "title": "Notificări care se potrivesc",
+          "body": "Notificările citite rămân citite, chiar dacă două ecrane raportează numere diferite. Dacă Windows nu confirmă actualizarea insignei din bara de activități, Codevalanche încearcă din nou. O tură nouă nu mai citește de două ori serviciile conectate, iar pornirea unui model local prin Claude Code nu mai așteaptă reîmprospătarea întregii liste de modele."
+        },
+        {
+          "title": "Actualizări pe care le poți anula",
+          "body": "În testul nostru din Windows Sandbox, ciornele netrimise s-au păstrat la actualizarea de la 1.1.87, după repornire și la revenirea automată la 1.1.87 după două porniri întrerupte. Aplicația trece la Tauri 2.13.1 și Wry 0.58.2, care repară ferestrele secundare pe Linux X11; nu am măsurat o schimbare de viteză din asta. Accesul de pe un al doilea calculator rămâne oprit."
+        }
+      ]
+    },
+    "de": {
+      "headline": "Weiter, wo du aufgehört hast",
+      "summary": "Kehre zu einer Unterhaltung zurück, und die älteren Nachrichten, die du geladen hast, sind noch da. Stopp greift innerhalb von Millisekunden, eine Nachricht, die du genau beim Ende einer Antwort sendest, landet an der richtigen Stelle, und lange Chats arbeiten weniger, während du tippst. Geprüft unter Windows mit Claude Code in 15 von 15 Runden und unter Linux mit einem lokalen Qwen-Modell in 3 von 3.",
+      "sections": [
+        {
+          "title": "Deine Stelle in der Unterhaltung bleibt",
+          "body": "Kehrst du zu einer Unterhaltung zurück, bleiben die bereits geladenen älteren Nachrichten auf dem Bildschirm, ohne dass du wieder hochscrollen musst. Hat sich die Unterhaltung in der Zwischenzeit geändert, bemerkt Codevalanche das und lädt sie neu, statt eine alte Kopie zu zeigen. Eine geöffnete Zusammenfassung bleibt offen, wenn du zurückkommst."
+        },
+        {
+          "title": "Stopp in Millisekunden",
+          "body": "Unter Windows geht die Stopp-Anfrage 22 Millisekunden nach deinem Klick raus, der Agent ist nach 111 abgebrochen und die Unterhaltung nach 286 als ruhend bestätigt. Unter Linux, mit einem lokalen Qwen-Modell ohne Netzwerk, wurde jeder Lauf 38 bis 48 Millisekunden nach Stopp abgebrochen, und die nächste Nachricht ging 3 von 3 Mal in derselben Unterhaltung weiter."
+        },
+        {
+          "title": "Senden in letzter Sekunde",
+          "body": "Sendest du eine Nachricht genau, wenn eine Antwort endet, prüft Codevalanche, wie dieser Durchgang ausging, und startet entweder einen neuen oder reiht deine Nachricht ein. Es versucht nicht mehr, einen bereits beendeten Lauf zu steuern."
+        },
+        {
+          "title": "Weniger Arbeit beim Tippen",
+          "body": "In langen Unterhaltungen zeichnet sich die Nachrichtenliste nicht mehr bei jeder Taste oder jedem Fortschrittsschritt des laufenden Agenten neu. Jede Nachricht wird nur aktualisiert, wenn sie sich wirklich ändert."
+        },
+        {
+          "title": "Benachrichtigungen, die übereinstimmen",
+          "body": "Gelesene Benachrichtigungen bleiben gelesen, auch wenn zwei Ansichten unterschiedliche Zahlen melden. Bestätigt Windows eine Änderung des Taskleisten-Symbols nicht, versucht Codevalanche es erneut. Ein neuer Durchgang liest deine verbundenen Dienste nicht mehr doppelt, und der Start eines lokalen Modells über Claude Code wartet nicht mehr auf die vollständige Modellliste."
+        },
+        {
+          "title": "Updates, die du rückgängig machen kannst",
+          "body": "In unserem Test in Windows Sandbox blieben ungesendete Entwürfe beim Update von 1.1.87, nach einem Neustart und bei der automatischen Rückkehr zu 1.1.87 nach zwei unterbrochenen Starts erhalten. Die Desktop-Hülle wechselt auf Tauri 2.13.1 und Wry 0.58.2, was Nebenfenster unter Linux X11 repariert; eine Geschwindigkeitsänderung haben wir dadurch nicht gemessen. Der Zugriff von einem zweiten Computer bleibt aus."
+        }
+      ]
+    },
+    "es": {
+      "headline": "Sigue donde lo dejaste",
+      "summary": "Vuelve a una conversación y los mensajes antiguos que cargaste siguen ahí. Detener actúa en milisegundos, un mensaje enviado justo cuando termina una respuesta va al lugar correcto y los chats largos trabajan menos mientras escribes. Comprobado en Windows con Claude Code en 15 de 15 rondas y en Linux con un modelo Qwen local en 3 de 3.",
+      "sections": [
+        {
+          "title": "Tu lugar en la conversación se conserva",
+          "body": "Al volver a una conversación, los mensajes antiguos que ya habías cargado siguen en pantalla, sin tener que desplazarte de nuevo. Si la conversación cambió mientras no estabas, Codevalanche lo detecta y la actualiza en lugar de mostrar una copia vieja. Un resumen que abriste sigue abierto al volver."
+        },
+        {
+          "title": "Detener en milisegundos",
+          "body": "En Windows, la orden de detener sale 22 milisegundos después de tu clic, el agente queda cancelado a los 111 y la conversación se confirma en reposo a los 286. En Linux, con un modelo Qwen local y sin red, cada ejecución se canceló entre 38 y 48 milisegundos después de Detener, y el siguiente mensaje continuó en la misma conversación 3 de 3 veces."
+        },
+        {
+          "title": "Enviar en el último segundo",
+          "body": "Si envías un mensaje justo cuando termina una respuesta, Codevalanche comprueba cómo acabó ese turno y empieza uno nuevo o pone tu mensaje en cola. Ya no intenta dirigir una ejecución que ya terminó."
+        },
+        {
+          "title": "Menos trabajo mientras escribes",
+          "body": "En conversaciones largas, la lista de mensajes ya no se redibuja con cada tecla ni con cada avance del agente en marcha. Cada mensaje se actualiza solo cuando cambia de verdad."
+        },
+        {
+          "title": "Notificaciones que cuadran",
+          "body": "Las notificaciones leídas siguen leídas, aunque dos vistas muestren cifras distintas. Si Windows no confirma la actualización del indicador de la barra de tareas, Codevalanche lo vuelve a intentar. Un turno nuevo ya no lee dos veces tus servicios conectados, e iniciar un modelo local con Claude Code ya no espera a que se actualice toda la lista de modelos."
+        },
+        {
+          "title": "Actualizaciones que puedes deshacer",
+          "body": "En nuestra prueba en Windows Sandbox, los borradores sin enviar se conservaron al actualizar desde 1.1.87, tras reiniciar y en la vuelta automática a 1.1.87 después de dos arranques interrumpidos. La app pasa a Tauri 2.13.1 y Wry 0.58.2, que corrige las ventanas secundarias en Linux X11; no medimos ningún cambio de velocidad por ello. El acceso desde un segundo ordenador sigue desactivado."
+        }
+      ]
+    },
+    "fr": {
+      "headline": "Reprenez là où vous en étiez",
+      "summary": "Revenez à une conversation et les anciens messages que vous aviez chargés sont toujours là. Arrêter agit en quelques millisecondes, un message envoyé pile à la fin d’une réponse arrive au bon endroit, et les longues conversations travaillent moins pendant que vous tapez. Vérifié sous Windows avec Claude Code sur 15 essais sur 15, et sous Linux avec un modèle Qwen local sur 3 sur 3.",
+      "sections": [
+        {
+          "title": "Votre place dans la conversation est gardée",
+          "body": "En revenant à une conversation, les anciens messages déjà chargés restent à l’écran, sans avoir à remonter. Si la conversation a changé pendant votre absence, Codevalanche le remarque et l’actualise au lieu d’afficher une ancienne copie. Un résumé ouvert reste ouvert à votre retour."
+        },
+        {
+          "title": "Arrêter en quelques millisecondes",
+          "body": "Sous Windows, la demande d’arrêt part 22 millisecondes après votre clic, l’agent est annulé à 111 et la conversation est confirmée au repos à 286. Sous Linux, avec un modèle Qwen local et sans réseau, chaque exécution s’est arrêtée 38 à 48 millisecondes après Arrêter, et le message suivant a continué dans la même conversation 3 fois sur 3."
+        },
+        {
+          "title": "Envoyer à la dernière seconde",
+          "body": "Si vous envoyez un message juste au moment où une réponse se termine, Codevalanche vérifie comment ce tour s’est achevé et lance un nouveau tour ou met votre message en file. Il n’essaie plus d’orienter une exécution déjà terminée."
+        },
+        {
+          "title": "Moins de travail pendant la saisie",
+          "body": "Dans les longues conversations, la liste des messages ne se redessine plus à chaque touche ni à chaque étape de l’agent en cours. Chaque message n’est mis à jour que s’il change vraiment."
+        },
+        {
+          "title": "Des notifications cohérentes",
+          "body": "Les notifications lues restent lues, même quand deux vues affichent des nombres différents. Si Windows ne confirme pas la mise à jour du badge de la barre des tâches, Codevalanche réessaie. Un nouveau tour ne relit plus deux fois vos services connectés, et le démarrage d’un modèle local via Claude Code n’attend plus l’actualisation complète de la liste des modèles."
+        },
+        {
+          "title": "Des mises à jour réversibles",
+          "body": "Dans notre test Windows Sandbox, les brouillons non envoyés ont été conservés lors de la mise à jour depuis 1.1.87, après un redémarrage et lors du retour automatique à 1.1.87 après deux démarrages interrompus. L’application passe à Tauri 2.13.1 et Wry 0.58.2, ce qui corrige les fenêtres secondaires sous Linux X11 ; nous n’avons mesuré aucun changement de vitesse lié. L’accès depuis un second ordinateur reste désactivé."
+        }
+      ]
+    },
+    "it": {
+      "headline": "Riprendi da dove eri rimasto",
+      "summary": "Torna a una conversazione e i messaggi meno recenti che avevi caricato sono ancora lì. Interrompi agisce in pochi millisecondi, un messaggio inviato proprio quando finisce una risposta va al posto giusto e le chat lunghe lavorano meno mentre scrivi. Verificato su Windows con Claude Code in 15 round su 15 e su Linux con un modello Qwen locale in 3 su 3.",
+      "sections": [
+        {
+          "title": "Il tuo punto nella conversazione resta",
+          "body": "Tornando a una conversazione, i messaggi meno recenti già caricati restano sullo schermo, senza doverli ritrovare scorrendo. Se nel frattempo la conversazione è cambiata, Codevalanche se ne accorge e la aggiorna invece di mostrarne una copia vecchia. Un riepilogo aperto resta aperto quando torni."
+        },
+        {
+          "title": "Interrompi in pochi millisecondi",
+          "body": "Su Windows la richiesta di arresto parte 22 millisecondi dopo il clic, l’agente è annullato a 111 e la conversazione è confermata ferma a 286. Su Linux, con un modello Qwen locale e senza rete, ogni esecuzione si è fermata 38–48 millisecondi dopo Interrompi, e il messaggio successivo è proseguito nella stessa conversazione 3 volte su 3."
+        },
+        {
+          "title": "Invia all’ultimo secondo",
+          "body": "Se invii un messaggio proprio quando una risposta finisce, Codevalanche controlla come si è chiuso quel turno e ne avvia uno nuovo oppure mette il messaggio in coda. Non prova più a guidare un’esecuzione già terminata."
+        },
+        {
+          "title": "Meno lavoro mentre scrivi",
+          "body": "Nelle conversazioni lunghe l’elenco dei messaggi non si ridisegna più a ogni tasto o a ogni passo dell’agente in esecuzione. Ogni messaggio si aggiorna solo quando cambia davvero."
+        },
+        {
+          "title": "Notifiche che tornano",
+          "body": "Le notifiche lette restano lette, anche quando due viste riportano numeri diversi. Se Windows non conferma l’aggiornamento del badge sulla barra delle applicazioni, Codevalanche riprova. Un nuovo turno non legge più due volte i servizi collegati, e avviare un modello locale tramite Claude Code non aspetta più l’aggiornamento dell’intero elenco dei modelli."
+        },
+        {
+          "title": "Aggiornamenti che puoi annullare",
+          "body": "Nel nostro test in Windows Sandbox le bozze non inviate sono rimaste dopo l’aggiornamento da 1.1.87, dopo un riavvio e nel ritorno automatico a 1.1.87 dopo due avvii interrotti. L’app passa a Tauri 2.13.1 e Wry 0.58.2, che correggono le finestre secondarie su Linux X11; non abbiamo misurato cambi di velocità per questo. L’accesso da un secondo computer resta disattivato."
+        }
+      ]
+    },
+    "pt-BR": {
+      "headline": "Continue de onde parou",
+      "summary": "Volte a uma conversa e as mensagens antigas que você carregou continuam lá. Parar age em milissegundos, uma mensagem enviada bem no fim de uma resposta vai para o lugar certo e conversas longas trabalham menos enquanto você digita. Verificado no Windows com Claude Code em 15 de 15 rodadas e no Linux com um modelo Qwen local em 3 de 3.",
+      "sections": [
+        {
+          "title": "Seu lugar na conversa é mantido",
+          "body": "Ao voltar a uma conversa, as mensagens antigas que você já tinha carregado ficam na tela, sem precisar rolar de novo. Se a conversa mudou enquanto você estava fora, o Codevalanche percebe e a atualiza em vez de mostrar uma cópia antiga. Um resumo aberto continua aberto quando você volta."
+        },
+        {
+          "title": "Parar em milissegundos",
+          "body": "No Windows, o pedido de parada sai 22 milissegundos após o clique, o agente é cancelado em 111 e a conversa é confirmada em repouso em 286. No Linux, com um modelo Qwen local e sem rede, cada execução parou de 38 a 48 milissegundos após Parar, e a mensagem seguinte continuou na mesma conversa 3 de 3 vezes."
+        },
+        {
+          "title": "Enviar no último segundo",
+          "body": "Quando você envia uma mensagem bem no momento em que uma resposta termina, o Codevalanche verifica como aquele turno acabou e inicia um novo turno ou coloca sua mensagem na fila. Ele não tenta mais direcionar uma execução que já terminou."
+        },
+        {
+          "title": "Menos trabalho enquanto você digita",
+          "body": "Em conversas longas, a lista de mensagens não é mais redesenhada a cada tecla nem a cada passo do agente em execução. Cada mensagem só é atualizada quando realmente muda."
+        },
+        {
+          "title": "Notificações que batem",
+          "body": "Notificações lidas continuam lidas, mesmo quando duas telas mostram números diferentes. Se o Windows não confirmar a atualização do selo na barra de tarefas, o Codevalanche tenta de novo. Um novo turno não lê mais duas vezes seus serviços conectados, e iniciar um modelo local pelo Claude Code não espera mais a lista completa de modelos ser atualizada."
+        },
+        {
+          "title": "Atualizações que você pode desfazer",
+          "body": "No nosso teste no Windows Sandbox, rascunhos não enviados foram mantidos na atualização a partir da 1.1.87, após reiniciar e no retorno automático para a 1.1.87 depois de duas inicializações interrompidas. O app passa para Tauri 2.13.1 e Wry 0.58.2, que corrigem janelas secundárias no Linux X11; não medimos mudança de velocidade com isso. O acesso por um segundo computador continua desligado."
+        }
+      ]
+    },
+    "id": {
+      "headline": "Lanjutkan dari tempat terakhir",
+      "summary": "Kembali ke percakapan dan pesan lama yang sudah kamu muat masih ada. Berhenti bekerja dalam hitungan milidetik, pesan yang dikirim tepat saat jawaban selesai masuk ke tempat yang benar, dan obrolan panjang bekerja lebih ringan saat kamu mengetik. Diuji di Windows dengan Claude Code dalam 15 dari 15 putaran dan di Linux dengan model Qwen lokal dalam 3 dari 3.",
+      "sections": [
+        {
+          "title": "Posisimu di percakapan tetap terjaga",
+          "body": "Saat kembali ke percakapan, pesan lama yang sudah dimuat tetap di layar, jadi kamu tidak perlu menggulir ke atas lagi. Jika percakapan berubah saat kamu pergi, Codevalanche menyadarinya dan memuat ulang, bukan menampilkan salinan lama. Ringkasan yang kamu buka tetap terbuka saat kamu kembali."
+        },
+        {
+          "title": "Berhenti dalam milidetik",
+          "body": "Di Windows, permintaan berhenti terkirim 22 milidetik setelah klik, agen dibatalkan pada 111 dan percakapan dipastikan diam pada 286. Di Linux, dengan model Qwen lokal tanpa jaringan, setiap proses berhenti 38–48 milidetik setelah Berhenti, dan pesan berikutnya berlanjut di percakapan yang sama 3 dari 3 kali."
+        },
+        {
+          "title": "Kirim di detik terakhir",
+          "body": "Saat kamu mengirim pesan tepat ketika jawaban selesai, Codevalanche memeriksa bagaimana giliran itu berakhir lalu memulai giliran baru atau mengantrekan pesanmu. Ia tidak lagi mencoba mengarahkan proses yang sudah selesai."
+        },
+        {
+          "title": "Lebih ringan saat mengetik",
+          "body": "Di percakapan panjang, daftar pesan tidak lagi digambar ulang pada setiap tombol atau setiap langkah agen yang sedang berjalan. Setiap pesan hanya diperbarui saat benar-benar berubah."
+        },
+        {
+          "title": "Notifikasi yang konsisten",
+          "body": "Notifikasi yang sudah dibaca tetap terbaca, meski dua tampilan menunjukkan jumlah berbeda. Jika Windows tidak mengonfirmasi pembaruan lencana di bilah tugas, Codevalanche mencoba lagi. Giliran baru tidak lagi membaca layanan terhubung dua kali, dan memulai model lokal lewat Claude Code tidak lagi menunggu seluruh daftar model diperbarui."
+        },
+        {
+          "title": "Pembaruan yang bisa dibatalkan",
+          "body": "Dalam uji kami di Windows Sandbox, draf yang belum dikirim tetap ada saat pembaruan dari 1.1.87, setelah dibuka ulang, dan saat kembali otomatis ke 1.1.87 setelah dua kali gagal mulai. Aplikasi beralih ke Tauri 2.13.1 dan Wry 0.58.2, yang memperbaiki jendela sekunder di Linux X11; kami tidak mengukur perubahan kecepatan darinya. Akses dari komputer kedua tetap nonaktif."
+        }
+      ]
+    },
+    "tr": {
+      "headline": "Kaldığın yerden devam et",
+      "summary": "Bir sohbete döndüğünde yüklediğin eski mesajlar yerinde duruyor. Durdur milisaniyeler içinde etki ediyor, tam yanıt biterken gönderilen mesaj doğru yere gidiyor ve uzun sohbetler sen yazarken daha az iş yapıyor. Windows'ta Claude Code ile 15 turun 15'inde, Linux'ta yerel bir Qwen modeliyle 3'te 3 doğrulandı.",
+      "sections": [
+        {
+          "title": "Sohbetteki yerin korunuyor",
+          "body": "Bir sohbete döndüğünde daha önce yüklediğin eski mesajlar ekranda kalır, yeniden yukarı kaydırman gerekmez. Sen yokken sohbet değiştiyse Codevalanche bunu fark eder ve eski bir kopya göstermek yerine sohbeti yeniler. Açtığın bir özet, döndüğünde açık kalır."
+        },
+        {
+          "title": "Milisaniyeler içinde Durdur",
+          "body": "Windows'ta durdurma isteği tıklamandan 22 milisaniye sonra çıkar, ajan 111'de iptal edilir ve sohbet 286'da boşta olarak onaylanır. Linux'ta, ağ olmadan yerel bir Qwen modeliyle, her çalışma Durdur'dan 38–48 milisaniye sonra durdu ve sonraki mesaj 3 seferin 3'ünde aynı sohbette devam etti."
+        },
+        {
+          "title": "Son saniyede gönder",
+          "body": "Bir yanıt tam biterken mesaj gönderirsen Codevalanche o turun nasıl bittiğine bakar ve ya yeni bir tur başlatır ya da mesajını sıraya alır. Artık bitmiş bir çalışmayı yönlendirmeye çalışmaz."
+        },
+        {
+          "title": "Yazarken daha az iş",
+          "body": "Uzun sohbetlerde mesaj listesi artık her tuşta ya da çalışan ajanın her adımında yeniden çizilmez. Her mesaj yalnızca gerçekten değiştiğinde güncellenir."
+        },
+        {
+          "title": "Tutarlı bildirimler",
+          "body": "Okuduğun bildirimler, iki görünüm farklı sayı gösterse bile okunmuş kalır. Windows görev çubuğu rozetinin güncellendiğini onaylamazsa Codevalanche yeniden dener. Yeni bir tur bağlı hizmetlerini artık iki kez okumaz ve Claude Code üzerinden yerel model başlatmak artık tüm model listesinin yenilenmesini beklemez."
+        },
+        {
+          "title": "Geri alınabilen güncellemeler",
+          "body": "Windows Sandbox testimizde gönderilmemiş taslaklar 1.1.87'den güncellemede, yeniden açılışta ve iki yarıda kalan başlatmadan sonra 1.1.87'ye otomatik dönüşte korundu. Masaüstü kabuğu Tauri 2.13.1 ve Wry 0.58.2'ye geçiyor; bu, Linux X11'de ikincil pencereleri düzeltiyor, ancak bundan kaynaklı bir hız değişikliği ölçmedik. İkinci bir bilgisayardan erişim kapalı kalıyor."
+        }
+      ]
+    },
+    "ru": {
+      "headline": "Продолжайте с того же места",
+      "summary": "Вернитесь к разговору — загруженные ранее сообщения на месте. «Стоп» срабатывает за миллисекунды, сообщение, отправленное в момент окончания ответа, попадает куда нужно, а длинные чаты меньше нагружают систему, пока вы печатаете. Проверено в Windows с Claude Code в 15 раундах из 15 и в Linux с локальной моделью Qwen в 3 из 3.",
+      "sections": [
+        {
+          "title": "Ваше место в разговоре сохраняется",
+          "body": "Когда вы возвращаетесь к разговору, уже загруженные старые сообщения остаются на экране, и прокручивать вверх снова не нужно. Если разговор изменился, пока вас не было, Codevalanche замечает это и обновляет его, а не показывает старую копию. Открытая сводка остаётся открытой, когда вы возвращаетесь."
+        },
+        {
+          "title": "«Стоп» за миллисекунды",
+          "body": "В Windows запрос на остановку уходит через 22 миллисекунды после нажатия, агент отменён к 111, а разговор подтверждён как остановленный к 286. В Linux, с локальной моделью Qwen и без сети, каждый запуск останавливался через 38–48 миллисекунд после «Стоп», а следующее сообщение продолжало тот же разговор 3 раза из 3."
+        },
+        {
+          "title": "Отправка в последнюю секунду",
+          "body": "Если вы отправляете сообщение ровно в момент окончания ответа, Codevalanche проверяет, чем закончился этот ход, и либо начинает новый, либо ставит сообщение в очередь. Он больше не пытается направлять уже завершённый запуск."
+        },
+        {
+          "title": "Меньше работы при наборе",
+          "body": "В длинных разговорах список сообщений больше не перерисовывается при каждом нажатии клавиши или каждом шаге работающего агента. Каждое сообщение обновляется только тогда, когда действительно меняется."
+        },
+        {
+          "title": "Согласованные уведомления",
+          "body": "Прочитанные уведомления остаются прочитанными, даже если два окна показывают разные числа. Если Windows не подтверждает обновление значка на панели задач, Codevalanche пробует снова. Новый ход больше не читает подключённые сервисы дважды, а запуск локальной модели через Claude Code больше не ждёт обновления всего списка моделей."
+        },
+        {
+          "title": "Обновления, которые можно откатить",
+          "body": "В нашем тесте в Windows Sandbox неотправленные черновики сохранились при обновлении с 1.1.87, после перезапуска и при автоматическом возврате к 1.1.87 после двух прерванных запусков. Оболочка переходит на Tauri 2.13.1 и Wry 0.58.2, что исправляет дополнительные окна в Linux X11; изменения скорости от этого мы не измерили. Доступ со второго компьютера остаётся выключенным."
+        }
+      ]
+    },
+    "ar": {
+      "headline": "تابع من حيث توقفت",
+      "summary": "عُد إلى محادثة وستجد الرسائل الأقدم التي حمّلتها ما تزال هناك. يعمل زر الإيقاف خلال أجزاء من الثانية، وتذهب الرسالة المرسلة لحظة انتهاء الإجابة إلى المكان الصحيح، وتعمل المحادثات الطويلة بجهد أقل أثناء الكتابة. تم التحقق على Windows مع Claude Code في 15 من 15 جولة، وعلى Linux مع نموذج Qwen محلي في 3 من 3.",
+      "sections": [
+        {
+          "title": "مكانك في المحادثة محفوظ",
+          "body": "عند العودة إلى محادثة تبقى الرسائل الأقدم التي حمّلتها على الشاشة، فلا تحتاج إلى التمرير للأعلى مجددًا. وإذا تغيّرت المحادثة أثناء غيابك، يلاحظ Codevalanche ذلك ويحدّثها بدل عرض نسخة قديمة. ويبقى الملخص الذي فتحته مفتوحًا عند عودتك."
+        },
+        {
+          "title": "إيقاف خلال أجزاء من الثانية",
+          "body": "على Windows يُرسل طلب الإيقاف بعد 22 مللي ثانية من النقر، ويُلغى الوكيل عند 111، وتُؤكَّد المحادثة متوقفة عند 286. وعلى Linux، مع نموذج Qwen محلي ومن دون شبكة، توقف كل تشغيل بعد 38 إلى 48 مللي ثانية من الضغط على إيقاف، واستمرت الرسالة التالية في المحادثة نفسها 3 مرات من 3."
+        },
+        {
+          "title": "إرسال في اللحظة الأخيرة",
+          "body": "عندما ترسل رسالة لحظة انتهاء الإجابة، يتحقق Codevalanche من كيفية انتهاء ذلك الدور، ثم يبدأ دورًا جديدًا أو يضع رسالتك في قائمة الانتظار. ولم يعد يحاول توجيه تشغيل انتهى بالفعل."
+        },
+        {
+          "title": "جهد أقل أثناء الكتابة",
+          "body": "في المحادثات الطويلة لم تعد قائمة الرسائل تُعاد رسمها مع كل ضغطة مفتاح أو كل خطوة للوكيل العامل. تُحدَّث كل رسالة فقط عندما تتغير فعلًا."
+        },
+        {
+          "title": "إشعارات متطابقة",
+          "body": "تبقى الإشعارات المقروءة مقروءة، حتى عندما تعرض واجهتان أعدادًا مختلفة. وإذا لم يؤكد Windows تحديث شارة شريط المهام، يحاول Codevalanche مرة أخرى. لم يعد الدور الجديد يقرأ خدماتك المتصلة مرتين، ولم يعد تشغيل نموذج محلي عبر Claude Code ينتظر تحديث قائمة النماذج كاملة."
+        },
+        {
+          "title": "تحديثات يمكنك التراجع عنها",
+          "body": "في اختبارنا على Windows Sandbox بقيت المسودات غير المرسلة بعد التحديث من 1.1.87، وبعد إعادة الفتح، وعند العودة التلقائية إلى 1.1.87 بعد تشغيلين متقطعين. ينتقل التطبيق إلى Tauri 2.13.1 وWry 0.58.2، ما يصلح النوافذ الثانوية على Linux X11، ولم نقس أي تغيير في السرعة بسبب ذلك. يبقى الوصول من حاسوب ثانٍ متوقفًا."
+        }
+      ]
+    },
+    "hi": {
+      "headline": "जहाँ छोड़ा था, वहीं से आगे",
+      "summary": "किसी बातचीत पर लौटें तो जो पुराने संदेश आपने लोड किए थे, वे वहीं मिलते हैं। रोकें कुछ मिलीसेकंड में असर करता है, जवाब खत्म होते ही भेजा गया संदेश सही जगह जाता है, और लंबी बातचीत टाइप करते समय कम काम करती है। Windows पर Claude Code के साथ 15 में से 15 दौर में और Linux पर लोकल Qwen मॉडल के साथ 3 में से 3 बार जाँचा गया।",
+      "sections": [
+        {
+          "title": "बातचीत में आपकी जगह बनी रहती है",
+          "body": "बातचीत पर लौटने पर पहले से लोड किए पुराने संदेश स्क्रीन पर रहते हैं, इसलिए दोबारा ऊपर स्क्रॉल नहीं करना पड़ता। अगर आपकी गैरमौजूदगी में बातचीत बदल गई हो, तो Codevalanche इसे पहचानकर ताज़ा करता है, पुरानी कॉपी नहीं दिखाता। खोला हुआ सारांश लौटने पर भी खुला रहता है।"
+        },
+        {
+          "title": "मिलीसेकंड में रोकें",
+          "body": "Windows पर क्लिक के 22 मिलीसेकंड बाद रोकने का अनुरोध जाता है, 111 पर एजेंट रद्द होता है और 286 पर बातचीत के रुकने की पुष्टि होती है। Linux पर, बिना नेटवर्क के लोकल Qwen मॉडल के साथ, हर रन रोकें दबाने के 38–48 मिलीसेकंड बाद रुका, और अगला संदेश 3 में से 3 बार उसी बातचीत में जारी रहा।"
+        },
+        {
+          "title": "आख़िरी पल में भेजें",
+          "body": "जवाब खत्म होते ही संदेश भेजने पर Codevalanche देखता है कि वह दौर कैसे खत्म हुआ, फिर नया दौर शुरू करता है या आपका संदेश कतार में रखता है। अब यह पहले से खत्म हो चुके रन को दिशा देने की कोशिश नहीं करता।"
+        },
+        {
+          "title": "टाइप करते समय कम काम",
+          "body": "लंबी बातचीत में संदेशों की सूची अब हर कुंजी या चल रहे एजेंट के हर कदम पर दोबारा नहीं बनती। हर संदेश तभी अपडेट होता है जब वह सच में बदलता है।"
+        },
+        {
+          "title": "मेल खाती सूचनाएँ",
+          "body": "पढ़ी गई सूचनाएँ पढ़ी हुई ही रहती हैं, भले ही दो दृश्य अलग संख्या दिखाएँ। अगर Windows टास्कबार बैज के अपडेट की पुष्टि न करे, तो Codevalanche फिर कोशिश करता है। नया दौर अब जुड़ी सेवाओं को दो बार नहीं पढ़ता, और Claude Code से लोकल मॉडल शुरू करने के लिए पूरी मॉडल सूची ताज़ा होने का इंतज़ार नहीं करना पड़ता।"
+        },
+        {
+          "title": "वापस लिए जा सकने वाले अपडेट",
+          "body": "हमारे Windows Sandbox परीक्षण में बिना भेजे ड्राफ्ट 1.1.87 से अपडेट होने पर, दोबारा खोलने पर और दो अधूरी शुरुआतों के बाद 1.1.87 पर अपने-आप लौटने पर भी बचे रहे। ऐप Tauri 2.13.1 और Wry 0.58.2 पर जा रहा है, जो Linux X11 पर सहायक विंडो ठीक करता है; इससे हमने गति में कोई बदलाव नहीं मापा। दूसरे कंप्यूटर से पहुँच बंद रहती है।"
+        }
+      ]
+    },
+    "ja": {
+      "headline": "中断したところから再開",
+      "summary": "会話に戻ると、読み込んだ古いメッセージがそのまま残っています。停止は数ミリ秒で効き、回答が終わる瞬間に送ったメッセージも正しい場所に届き、長いチャットは入力中の処理が軽くなりました。Windows の Claude Code で 15 回中 15 回、Linux のローカル Qwen モデルで 3 回中 3 回確認済みです。",
+      "sections": [
+        {
+          "title": "会話の位置を保持",
+          "body": "会話に戻っても、読み込み済みの古いメッセージは画面に残るので、もう一度スクロールする必要はありません。離れている間に会話が変わっていれば、Codevalanche がそれに気づき、古いコピーではなく最新の内容に更新します。開いていた要約も、戻ったときに開いたままです。"
+        },
+        {
+          "title": "数ミリ秒で停止",
+          "body": "Windows では、クリックから 22 ミリ秒で停止要求が送られ、111 ミリ秒でエージェントが取り消され、286 ミリ秒で会話の停止が確認されます。Linux では、ネットワークなしのローカル Qwen モデルで、各実行が停止から 38〜48 ミリ秒で止まり、次のメッセージは 3 回中 3 回同じ会話で続きました。"
+        },
+        {
+          "title": "最後の瞬間に送信",
+          "body": "回答が終わる瞬間にメッセージを送ると、Codevalanche はそのターンがどう終わったかを確認し、新しいターンを始めるか、メッセージをキューに入れます。すでに終わった実行を操作しようとすることはなくなりました。"
+        },
+        {
+          "title": "入力中の処理を軽く",
+          "body": "長い会話では、キーを押すたびや実行中のエージェントが進むたびにメッセージ一覧を描き直すことがなくなりました。各メッセージは実際に変わったときだけ更新されます。"
+        },
+        {
+          "title": "食い違わない通知",
+          "body": "既読の通知は、2 つの画面で件数が異なっても既読のままです。Windows がタスクバーのバッジ更新を確認しなかった場合、Codevalanche は再試行します。新しいターンで接続済みサービスを二重に読み込むことはなくなり、Claude Code からローカルモデルを起動するときもモデル一覧全体の更新を待たなくなりました。"
+        },
+        {
+          "title": "元に戻せるアップデート",
+          "body": "Windows Sandbox でのテストでは、未送信の下書きが 1.1.87 からの更新時、再起動後、そして 2 回の起動中断の後に 1.1.87 へ自動で戻ったときも保持されました。デスクトップ部分は Tauri 2.13.1 と Wry 0.58.2 に移行し、Linux X11 のサブウィンドウの不具合が直りました。これによる速度の変化は測定されていません。2 台目のコンピューターからのアクセスは引き続きオフです。"
+        }
+      ]
+    },
+    "ko": {
+      "headline": "멈춘 곳에서 이어서",
+      "summary": "대화로 돌아오면 불러온 이전 메시지가 그대로 남아 있습니다. 중지는 몇 밀리초 안에 적용되고, 답변이 끝나는 순간 보낸 메시지도 제자리를 찾아가며, 긴 대화는 입력하는 동안 일을 덜 합니다. Windows의 Claude Code로 15회 중 15회, Linux의 로컬 Qwen 모델로 3회 중 3회 확인했습니다.",
+      "sections": [
+        {
+          "title": "대화 속 내 위치 유지",
+          "body": "대화로 돌아오면 이미 불러온 이전 메시지가 화면에 남아 있어 다시 위로 스크롤할 필요가 없습니다. 자리를 비운 사이 대화가 바뀌었다면 Codevalanche가 이를 알아채고 오래된 사본 대신 새로 고칩니다. 열어 둔 요약도 돌아왔을 때 그대로 열려 있습니다."
+        },
+        {
+          "title": "몇 밀리초 만에 중지",
+          "body": "Windows에서는 클릭 후 22밀리초에 중지 요청이 나가고, 111밀리초에 에이전트가 취소되며, 286밀리초에 대화가 멈춘 것으로 확인됩니다. Linux에서는 네트워크 없이 로컬 Qwen 모델로 각 실행이 중지 후 38~48밀리초 만에 멈췄고, 다음 메시지는 3회 중 3회 같은 대화에서 이어졌습니다."
+        },
+        {
+          "title": "마지막 순간에 보내기",
+          "body": "답변이 끝나는 순간 메시지를 보내면 Codevalanche가 그 턴이 어떻게 끝났는지 확인하고 새 턴을 시작하거나 메시지를 대기열에 넣습니다. 이미 끝난 실행을 조정하려 하지 않습니다."
+        },
+        {
+          "title": "입력 중 작업 감소",
+          "body": "긴 대화에서 메시지 목록이 키를 누를 때마다, 또는 실행 중인 에이전트가 진행할 때마다 다시 그려지지 않습니다. 각 메시지는 실제로 바뀔 때만 업데이트됩니다."
+        },
+        {
+          "title": "어긋나지 않는 알림",
+          "body": "읽은 알림은 두 화면의 개수가 달라도 읽은 상태로 유지됩니다. Windows가 작업 표시줄 배지 업데이트를 확인하지 않으면 Codevalanche가 다시 시도합니다. 새 턴은 연결된 서비스를 두 번 읽지 않으며, Claude Code로 로컬 모델을 시작할 때 전체 모델 목록 새로 고침을 기다리지 않습니다."
+        },
+        {
+          "title": "되돌릴 수 있는 업데이트",
+          "body": "Windows Sandbox 테스트에서 보내지 않은 초안은 1.1.87에서 업데이트할 때, 다시 시작한 뒤, 그리고 시작이 두 번 중단된 후 1.1.87로 자동 복귀할 때도 유지되었습니다. 데스크톱 셸이 Tauri 2.13.1과 Wry 0.58.2로 바뀌어 Linux X11의 보조 창 문제가 고쳐졌으며, 이로 인한 속도 변화는 측정되지 않았습니다. 두 번째 컴퓨터에서의 접근은 계속 꺼져 있습니다."
+        }
+      ]
+    },
+    "vi": {
+      "headline": "Tiếp tục từ chỗ bạn dừng",
+      "summary": "Quay lại một cuộc trò chuyện, các tin nhắn cũ bạn đã tải vẫn còn đó. Nút Dừng có tác dụng trong vài mili giây, tin nhắn gửi đúng lúc câu trả lời kết thúc sẽ đến đúng chỗ, và các cuộc trò chuyện dài làm ít việc hơn khi bạn gõ. Đã kiểm tra trên Windows với Claude Code trong 15/15 vòng và trên Linux với mô hình Qwen cục bộ trong 3/3 lần.",
+      "sections": [
+        {
+          "title": "Giữ nguyên vị trí của bạn",
+          "body": "Khi quay lại cuộc trò chuyện, các tin nhắn cũ đã tải vẫn nằm trên màn hình, không cần cuộn lên lại. Nếu cuộc trò chuyện đã thay đổi khi bạn vắng mặt, Codevalanche nhận ra và làm mới thay vì hiển thị bản cũ. Bản tóm tắt bạn đã mở vẫn mở khi bạn quay lại."
+        },
+        {
+          "title": "Dừng trong vài mili giây",
+          "body": "Trên Windows, yêu cầu dừng được gửi 22 mili giây sau khi bấm, tác nhân bị hủy ở 111 và cuộc trò chuyện được xác nhận đã dừng ở 286. Trên Linux, với mô hình Qwen cục bộ và không có mạng, mỗi lần chạy dừng sau 38–48 mili giây kể từ khi bấm Dừng, và tin nhắn tiếp theo tiếp tục trong cùng cuộc trò chuyện 3/3 lần."
+        },
+        {
+          "title": "Gửi vào giây cuối",
+          "body": "Khi bạn gửi tin nhắn đúng lúc câu trả lời kết thúc, Codevalanche kiểm tra lượt đó kết thúc thế nào rồi bắt đầu lượt mới hoặc đưa tin nhắn vào hàng chờ. Nó không còn cố điều hướng một lần chạy đã xong."
+        },
+        {
+          "title": "Ít việc hơn khi gõ",
+          "body": "Trong các cuộc trò chuyện dài, danh sách tin nhắn không còn vẽ lại sau mỗi phím bấm hay mỗi bước của tác nhân đang chạy. Mỗi tin nhắn chỉ cập nhật khi thực sự thay đổi."
+        },
+        {
+          "title": "Thông báo khớp nhau",
+          "body": "Thông báo đã đọc vẫn ở trạng thái đã đọc, kể cả khi hai màn hình báo số khác nhau. Nếu Windows không xác nhận cập nhật huy hiệu trên thanh tác vụ, Codevalanche sẽ thử lại. Lượt mới không còn đọc hai lần các dịch vụ đã kết nối, và khởi động mô hình cục bộ qua Claude Code không còn phải chờ làm mới toàn bộ danh sách mô hình."
+        },
+        {
+          "title": "Bản cập nhật có thể hoàn tác",
+          "body": "Trong thử nghiệm Windows Sandbox của chúng tôi, bản nháp chưa gửi vẫn được giữ khi cập nhật từ 1.1.87, sau khi mở lại và khi tự động quay về 1.1.87 sau hai lần khởi động bị gián đoạn. Ứng dụng chuyển sang Tauri 2.13.1 và Wry 0.58.2, sửa lỗi cửa sổ phụ trên Linux X11; chúng tôi không đo được thay đổi tốc độ nào từ đó. Truy cập từ máy tính thứ hai vẫn tắt."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "headline": "从上次停下的地方继续",
+      "summary": "回到对话时，之前加载的较早消息仍然都在。“停止”在几毫秒内生效，在回答结束那一刻发送的消息也会去到正确的位置，长对话在你输入时做的工作更少。已在 Windows 上用 Claude Code 验证 15 轮全部通过，在 Linux 上用本地 Qwen 模型验证 3 次全部通过。",
+      "sections": [
+        {
+          "title": "保留你在对话中的位置",
+          "body": "回到对话时，已加载的较早消息会留在屏幕上，无需再次向上滚动。如果你离开期间对话有变化，Codevalanche 会发现并刷新，而不是显示旧副本。你打开的摘要在回来时仍然保持展开。"
+        },
+        {
+          "title": "几毫秒内停止",
+          "body": "在 Windows 上，点击后 22 毫秒发出停止请求，111 毫秒时智能体被取消，286 毫秒时确认对话已停止。在 Linux 上，使用无网络的本地 Qwen 模型，每次运行都在点击停止后 38–48 毫秒内停下，下一条消息 3 次中 3 次都在同一对话中继续。"
+        },
+        {
+          "title": "最后一刻发送",
+          "body": "当你在回答结束的那一刻发送消息时，Codevalanche 会检查该轮如何结束，然后开始新的一轮或将消息排队。它不再尝试引导已经结束的运行。"
+        },
+        {
+          "title": "输入时更省力",
+          "body": "在长对话中，消息列表不再因每次按键或正在运行的智能体的每一步而重绘。每条消息只在真正变化时才更新。"
+        },
+        {
+          "title": "一致的通知",
+          "body": "已读通知保持已读，即使两个视图显示的数量不同。如果 Windows 没有确认任务栏徽标的更新，Codevalanche 会重试。新的一轮不再重复读取已连接的服务，通过 Claude Code 启动本地模型也不再等待整个模型列表刷新。"
+        },
+        {
+          "title": "可以撤回的更新",
+          "body": "在我们的 Windows Sandbox 测试中，未发送的草稿在从 1.1.87 更新、重新打开以及两次启动中断后自动回到 1.1.87 时都得以保留。桌面外壳升级到 Tauri 2.13.1 和 Wry 0.58.2，修复了 Linux X11 上的次级窗口问题；我们没有测到由此带来的速度变化。来自第二台电脑的访问仍保持关闭。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "headline": "從上次停下的地方繼續",
+      "summary": "回到對話時，先前載入的較舊訊息仍然都在。「停止」在幾毫秒內生效，在回答結束那一刻送出的訊息也會去到正確的位置，長對話在你輸入時做的工作更少。已在 Windows 上以 Claude Code 驗證 15 輪全部通過，在 Linux 上以本機 Qwen 模型驗證 3 次全部通過。",
+      "sections": [
+        {
+          "title": "保留你在對話中的位置",
+          "body": "回到對話時，已載入的較舊訊息會留在畫面上，不必再次往上捲動。如果你離開期間對話有變化，Codevalanche 會發現並重新整理，而不是顯示舊副本。你開啟的摘要在回來時仍保持展開。"
+        },
+        {
+          "title": "幾毫秒內停止",
+          "body": "在 Windows 上，點擊後 22 毫秒送出停止要求，111 毫秒時代理程式被取消，286 毫秒時確認對話已停止。在 Linux 上，使用無網路的本機 Qwen 模型，每次執行都在按下停止後 38–48 毫秒內停下，下一則訊息 3 次中 3 次都在同一對話中繼續。"
+        },
+        {
+          "title": "最後一刻送出",
+          "body": "當你在回答結束的那一刻送出訊息時，Codevalanche 會檢查該輪如何結束，然後開始新的一輪或將訊息排入佇列。它不再嘗試引導已經結束的執行。"
+        },
+        {
+          "title": "輸入時更省力",
+          "body": "在長對話中，訊息清單不再因每次按鍵或執行中代理程式的每一步而重繪。每則訊息只在真正變化時才更新。"
+        },
+        {
+          "title": "一致的通知",
+          "body": "已讀通知會保持已讀，即使兩個畫面顯示的數量不同。如果 Windows 沒有確認工作列徽章的更新，Codevalanche 會重試。新的一輪不再重複讀取已連接的服務，透過 Claude Code 啟動本機模型也不再等待整個模型清單重新整理。"
+        },
+        {
+          "title": "可以撤回的更新",
+          "body": "在我們的 Windows Sandbox 測試中，未送出的草稿在從 1.1.87 更新、重新開啟，以及兩次啟動中斷後自動回到 1.1.87 時都得以保留。桌面外殼升級到 Tauri 2.13.1 與 Wry 0.58.2，修正了 Linux X11 上的次要視窗問題；我們沒有測到由此帶來的速度變化。來自第二台電腦的存取仍維持關閉。"
+        }
+      ]
+    }
+  }
+}
