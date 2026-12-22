@@ -28,15 +28,15 @@
   // local models toggles
   $$('[data-lm]').forEach(function(row){var b=$('button',row), st=$('.state span',row); b.addEventListener('click',function(){var on=row.classList.toggle('run'); st.textContent=on?'Running':'Ready'; b.textContent=on?'Stop':'Start'; b.classList.toggle('solid',!on)})});
 
-  // theme picker: real captures of the four themes, light and dark
-  $$('[data-themes]').forEach(function(box){
-    function show(){var key=box.getAttribute('data-theme-name')+'-'+box.getAttribute('data-theme-mode');
-      $$('[data-theme-shot]',box).forEach(function(img){img.classList.toggle('on',img.getAttribute('data-theme-shot')===key)});
-      $$('[data-pick-theme]',box).forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-pick-theme')===box.getAttribute('data-theme-name')))});
-      $$('[data-pick-mode]',box).forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-pick-mode')===box.getAttribute('data-theme-mode')))})}
-    $$('[data-pick-theme]',box).forEach(function(b){b.addEventListener('click',function(){box.setAttribute('data-theme-name',b.getAttribute('data-pick-theme'));show()})});
-    $$('[data-pick-mode]',box).forEach(function(b){b.addEventListener('click',function(){box.setAttribute('data-theme-mode',b.getAttribute('data-pick-mode'));show()})});
-    show()});
+  // clips: recordings of the app. They play only on screen, never on their own when motion is reduced, and can be paused.
+  $$('[data-clip]').forEach(function(v){
+    var b=$('[data-clip-toggle]',v.parentNode), held=!motion, seen=false;
+    function sync(){b.classList.toggle('playing',!v.paused)}
+    function run(){if(seen&&!held){var p=v.play(); if(p) p.catch(function(){})} else v.pause()}
+    b.hidden=false; v.addEventListener('play',sync); v.addEventListener('pause',sync);
+    b.addEventListener('click',function(){held=!v.paused; seen=true; run()});
+    if('IntersectionObserver' in window) new IntersectionObserver(function(en){seen=en[0].isIntersecting; run()},{threshold:.45}).observe(v);
+  });
 
   // hero demo: the app window is built in the page and answers every click, with sample data. Each conversation runs on its own timers; nothing talks to a server.
   (function(){var root=$('#cvm'); if(!root) return;
@@ -65,7 +65,7 @@
     }
 
     // ---- state shown on cards, tabs, plans
-    function setS(c,s){c.s=s; c.el.dataset.s=s; cards(c.id).forEach(function(n){n.dataset.s=s}); recount(c.proj); health(c.proj); if(c.id===cur) paint()}
+    function setS(c,s){if(c.id==='t-chart'&&s==='run') guide.did('task'); if(c.id==='t-banner'&&c.s==='ok'&&s!=='ok') guide.did('approve'); c.s=s; c.el.dataset.s=s; cards(c.id).forEach(function(n){n.dataset.s=s}); recount(c.proj); health(c.proj); if(c.id===cur) paint()}
     function recount(p){
       all('.cvm-task[data-coord][data-proj="'+p+'"]').forEach(function(card){var ids=card.dataset.agents.split(','), n=ids.filter(function(i){return C[i].s==='ver'}).length;
         $('.cb samp',card).textContent=n+'/'+ids.length});
@@ -110,7 +110,7 @@
       if(which!==acct){acct.hidden=true; me.setAttribute('aria-expanded','false')}}
     function showPane(kind,agentId){
       if(pane==='agent'&&kind!=='agent') closeAside();
-      pane=kind; aside.hidden=false; board(null);
+      pane=kind; aside.hidden=false; board(null); if(kind==='changes') guide.did('changes');
       all('.cvm-hl b',aside).forEach(function(b){b.hidden=b.dataset.kind!==kind});
       all('.cvm-pn',aside).forEach(function(n){n.hidden=!(n.dataset.kind===kind&&(kind==='agent'||n.dataset.proj===proj))});
       all('.cvm-rrail [data-pane]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.pane===kind)});
@@ -161,6 +161,21 @@
       var back=c.s; setS(c,'run'); bottom(c);
       c.t=setTimeout(function(){c.t=null; var a=$('#cvm-canned p').cloneNode(true); c.el.insertBefore(a,$('.cvm-live',c.el)); setS(c,back==='stop'?'done':back); bottom(c)},1500);
     }
+
+    // ---- the guided path: three things to try. It only opens the right place; the visitor does the rest, in any order.
+    var guide=(function(){var g=$('#guide'), steps=['task','approve','changes'], done={};
+      if(!g) return {did:function(){},reset:function(){}};
+      function tell(k){$$('[data-say]',g).forEach(function(n){n.hidden=n.dataset.say!==k})}
+      function draw(on){var next=steps.filter(function(k){return !done[k]})[0];
+        $$('[data-guide]',g).forEach(function(b){var k=b.dataset.guide; b.classList.toggle('done',!!done[k]); b.classList.toggle('next',k===next); b.setAttribute('aria-pressed',String(k===on))})}
+      function go(k){
+        if(k==='changes'){if(proj!=='trail') openProj('trail'); showPane('changes')}
+        else {if(pane) closeAside(); if(proj!=='trail') openProj('trail'); open(k==='task'?'t-chart':'t-banner')}
+        if(!steps.every(function(s){return done[s]})) tell(k); draw(k)}
+      g.addEventListener('click',function(e){var b=e.target.closest('[data-guide]'); if(b) go(b.dataset.guide)});
+      g.hidden=false; draw();
+      return {did:function(k){if(done[k]) return; done[k]=true; if(steps.every(function(s){return done[s]})) tell('end'); draw(k)},
+        reset:function(){done={}; tell('start'); draw()}}})();
 
     // ---- clicks
     root.addEventListener('click',function(e){
@@ -213,7 +228,7 @@
       else if(e.key==='Escape'){menus(); frame.classList.remove('side-open')}
     });
     document.addEventListener('click',function(e){if(!root.contains(e.target)) menus()});
-    var reset=$('#demo-reset'); if(reset) reset.addEventListener('click',function(){Object.keys(C).forEach(function(i){clearTimeout(C[i].t)}); clearTimeout(toastT); root.innerHTML=snapshot; boot(); wake()});
+    var reset=$('#demo-reset'); if(reset) reset.addEventListener('click',function(){Object.keys(C).forEach(function(i){clearTimeout(C[i].t)}); clearTimeout(toastT); root.innerHTML=snapshot; guide.reset(); boot(); wake()});
 
     boot();
     if('IntersectionObserver' in window){new IntersectionObserver(function(en){awake=en[0].isIntersecting; if(awake) wake()},{threshold:.35}).observe(box)} else {awake=true; wake()}

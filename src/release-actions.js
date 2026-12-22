@@ -166,6 +166,8 @@ export function renderReleaseActions(document, manifest, visitor = {}, translate
     note.hidden = !(state.status === 'available' && waiting);
     if (!note.hidden) note.textContent = translate(waiting);
   }
+  // The installer's system and size say nothing to a visitor on another system.
+  for (const detail of document.querySelectorAll('[data-windows-only]')) detail.hidden = platform !== 'windows' && platform !== 'other';
   // The download page's Windows card follows the same manifest as every other button.
   if (state.links.windows) for (const link of document.querySelectorAll('a[data-download-card]')) {
     applyDownload(link, 'windows', state.links.windows, startedPath(document));
