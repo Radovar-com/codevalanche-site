@@ -234,7 +234,7 @@ function escapeXml(value) {
   return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&apos;');
 }
 
-export function buildLocalizedSitemap(docsPages = []) {
+export function buildLocalizedSitemap(docsPages = [], englishPages = []) {
   const urls = [];
   for (const page of MARKETING_PAGES) {
     for (const locale of LOCALES) {
@@ -254,5 +254,6 @@ export function buildLocalizedSitemap(docsPages = []) {
     alternates.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(href(LOCALES[0]))}" />`);
     for (const locale of LOCALES) urls.push(`  <url>\n    <loc>${escapeXml(href(locale))}</loc>\n${alternates.join('\n')}\n    <priority>0.6</priority>\n  </url>`);
   }
+  for (const page of englishPages) urls.push(`  <url>\n    <loc>${escapeXml(new URL(page.path, SITE_ORIGIN).href)}</loc>\n    <priority>0.7</priority>\n  </url>`);
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`;
 }

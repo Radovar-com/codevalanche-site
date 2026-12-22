@@ -95,6 +95,32 @@ function setLabel(link, text, icon) {
   link.append(link.ownerDocument.createTextNode(text));
 }
 
+/** On a phone the button hands the download page to the PC: the share sheet, else the clipboard. */
+function wireSendLink(link, document, translate) {
+  if (link.dataset.sendReady) return;
+  link.dataset.sendReady = 'true';
+  link.addEventListener('click', async event => {
+    const host = document.defaultView;
+    const nav = host?.navigator;
+    if (!('sendLink' in link.dataset) || !(nav?.share || nav?.clipboard)) return;
+    event.preventDefault();
+    const url = new URL(downloadPagePath(document), host.location.origin).href;
+    try {
+      if (nav.share) await nav.share({title: 'Codevalanche', url});
+      else {
+        await nav.clipboard.writeText(url);
+        for (const note of document.querySelectorAll('[data-release-note]')) {
+          note.textContent = translate('Link copied. Open it on your PC to download.');
+          note.hidden = false;
+        }
+        link.lastChild.textContent = translate('Copied');
+      }
+    } catch (error) {
+      if (error?.name !== 'AbortError') host.location.assign(link.href);
+    }
+  });
+}
+
 // Shared DOM rendering never waits for analytics, an account API or a release service.
 export function renderReleaseActions(document, manifest, visitor = {}, translate = (text,variables={}) => text.replace(/\{(\w+)\}/g,(_,name)=>variables[name]??`{${name}}`)) {
   const state = releaseState(manifest, visitor);
@@ -117,17 +143,31 @@ export function renderReleaseActions(document, manifest, visitor = {}, translate
       continue;
     }
     clearDownload(link);
+    delete link.dataset.sendLink;
     if (platform === 'macos') {
-      link.href = downloadPagePath(document, '#platforms');
-      setLabel(link, translate('Coming soon for Mac'), 'macos');
+      link.href = `${localizedMarketingPath('/', document?.documentElement?.lang || 'en')}#demo`;
+      setLabel(link, translate('Try the demo'));
     } else if (platform === 'android' || platform === 'ios') {
       link.href = downloadPagePath(document, '#platforms');
-      setLabel(link, translate('Coming soon for phones'), 'phone');
+      setLabel(link, translate('Send the link to your PC'), 'phone');
+      link.dataset.sendLink = '';
+      wireSendLink(link, document, translate);
+    } else if (platform === 'linux' && state.links.linux) {
+      // Installing a .deb takes one command, so the button leads to the page that shows it.
+      link.href = downloadPagePath(document, '#platforms');
+      setLabel(link, translate('Download for Linux'));
     } else {
       link.href = downloadPagePath(document, '#platforms');
       setLabel(link, translate('See download options'));
     }
   }
+  const waiting = {macos: 'Coming soon for Mac', android: 'Coming soon for phones', ios: 'Coming soon for phones'}[platform];
+  for (const note of document.querySelectorAll('[data-release-note]')) {
+    note.hidden = !(state.status === 'available' && waiting);
+    if (!note.hidden) note.textContent = translate(waiting);
+  }
+  // The installer's system and size say nothing to a visitor on another system.
+  for (const detail of document.querySelectorAll('[data-windows-only]')) detail.hidden = platform !== 'windows' && platform !== 'other';
   // The download page's Windows card follows the same manifest as every other button.
   if (state.links.windows) for (const link of document.querySelectorAll('a[data-download-card]')) {
     applyDownload(link, 'windows', state.links.windows, startedPath(document));

@@ -8,7 +8,7 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 
 const root = path.resolve('dist');
-const types = { '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.webp': 'image/webp', '.json': 'application/json' };
+const types = { '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.webp': 'image/webp', '.json': 'application/json', '.webm': 'video/webm', '.mp4': 'video/mp4' };
 const server = createServer(async (req, res) => {
   let name = new URL(req.url, 'http://localhost').pathname;
   if (name.endsWith('/')) name += 'index.html';
@@ -50,6 +50,41 @@ async function openTask(page, width, id) {
 for (const width of [1280, 390]) {
   const { context, page, errors } = await open(width);
   const at = `${width}px`;
+
+  // the guided path opens the right place and follows what the visitor does; the demo stays free to use
+  {
+    const guided = await open(width);
+    const g = guided.page;
+    const step = name => g.locator(`#guide [data-guide="${name}"]`);
+    const says = () => g.locator('#guide [data-say]:not([hidden])').getAttribute('data-say');
+    const done = name => step(name).evaluate(el => el.classList.contains('done'));
+    same(await says(), 'start', `${at}: the guide starts with an invitation`);
+    await step('task').click();
+    ok(await shown(g, '.cvm-conv[data-conv="t-chart"]'), `${at}: step one opens a conversation`);
+    same(await done('task'), false, `${at}: opening it is not yet a task given`);
+    await tap(g, '#cvm-send');
+    same(await done('task'), true, `${at}: sending the message completes step one`);
+    await step('approve').click();
+    await tap(g, '.cvm-conv[data-conv="t-banner"] [data-allow="once"]');
+    same(await done('approve'), true, `${at}: answering the command completes step two`);
+    await step('changes').click();
+    ok(await shown(g, '.cvm-pn[data-kind="changes"][data-proj="trail"]'), `${at}: step three shows the changed files`);
+    same(await says(), 'end', `${at}: the guide ends with the download`);
+    await tap(g, '#demo-reset');
+    same(await says(), 'start', `${at}: Start again resets the guide`);
+    ok(await g.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${at}: the guide fits the page`);
+
+    // recordings play only on screen and can be paused
+    const clip = g.locator('#annotate video');
+    same(await clip.evaluate(v => v.paused), true, `${at}: a recording off screen does not play`);
+    await clip.scrollIntoViewIfNeeded();
+    await g.evaluate(() => document.querySelector('#annotate video').scrollIntoView({ block: 'center', behavior: 'instant' }));
+    await g.waitForFunction(() => { const v = document.querySelector('#annotate video'); return !v.paused && v.currentTime > 0; });
+    await g.locator('#annotate [data-clip-toggle]').click();
+    same(await clip.evaluate(v => v.paused), true, `${at}: the recording can be paused`);
+    same(guided.errors.join('\n'), '', `${at}: no errors in the guide`);
+    await guided.context.close();
+  }
 
   // the window is full from the first look: three projects, a Coordinator and seven tasks, a conversation on screen
   same(await page.locator('#cvm .cvm-tab').count(), 3, `${at}: three project tabs`);

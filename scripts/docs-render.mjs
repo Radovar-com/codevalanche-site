@@ -141,16 +141,16 @@ export function renderDocsPage(page, pages = docsPagesFor(page.locale ?? ENGLISH
   <meta property="og:url" content="${url}">
   <meta property="og:title" content="${esc(seoTitle)}">
   <meta property="og:description" content="${esc(page.description)}">
-  <meta property="og:image" content="${SITE_ORIGIN}/assets/codevalanche-link-preview.png">
+  <meta property="og:image" content="${SITE_ORIGIN}/assets/codevalanche-link-card.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="${esc(chrome['The Codevalanche logo.'])}">
+  <meta property="og:image:alt" content="${esc(chrome['The Codevalanche app with three tasks and an open conversation.'])}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${esc(seoTitle)}">
   <meta name="twitter:description" content="${esc(page.description)}">
-  <meta name="twitter:image" content="${SITE_ORIGIN}/assets/codevalanche-link-preview.png">
-  <meta name="twitter:image:alt" content="${esc(chrome['The Codevalanche logo.'])}">
+  <meta name="twitter:image" content="${SITE_ORIGIN}/assets/codevalanche-link-card.png">
+  <meta name="twitter:image:alt" content="${esc(chrome['The Codevalanche app with three tasks and an open conversation.'])}">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <script>(function(){document.documentElement.setAttribute("data-theme","dark");document.documentElement.classList.add("js")})()</script>
   <link rel="stylesheet" href="/styles.css">
