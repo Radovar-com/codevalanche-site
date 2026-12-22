@@ -217,7 +217,7 @@ test('email reauthentication is Token-only, reset, invite and email change use a
       assert.ok(bodyText.includes(STRINGS.en.codeHelp), 'Email OTP is distinguished from authenticator TOTP');
     } else if (['recovery', 'invite', 'email_change'].includes(kind)) {
       // Token-hash links to the account page, verified there by an explicit POST.
-      assert.equal(source.split(`href="{{ .SiteURL }}?token_hash={{ .TokenHash }}&amp;type=${kind}"`).length - 1, 2);
+      assert.equal(source.split(`href="https://codevalanche.com/account/?token_hash={{ .TokenHash }}&amp;type=${kind}"`).length - 1, 2);
       assert.doesNotMatch(source, /\{\{\s*\.(?:ConfirmationURL|Token)\s*\}\}/);
       assert.ok(confirmationLinks.length >= 1);
       assert.equal(bodyText.includes(TOKEN), false);

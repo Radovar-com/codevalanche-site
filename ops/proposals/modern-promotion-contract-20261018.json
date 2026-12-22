@@ -52,7 +52,7 @@
   "sources": [
     {
       "path": "deploy/legacy-security/supabase/functions/codevalanche-account/index.ts",
-      "sha256": "d5b2ab81974f8396c05b68eaa585c73993a43252cf99c172a237818ab0535a94"
+      "sha256": "bacf44ee4569808d64f17d8c987cf8b4d728107f8b4b356a91b53fc0804911f6"
     },
     {
       "path": "deploy/legacy-security/supabase/functions/codevalanche-account/security.mjs",
@@ -68,15 +68,15 @@
     },
     {
       "path": "src/account/app.js",
-      "sha256": "e6b970974396f2463abec180e68173358504e4aa126fbd346f3513644d394907"
+      "sha256": "d439f74cb787bf74709a940032a060d57df4776b6dbda8bb0fa98f2242ffc401"
     },
     {
       "path": "src/account/helpers.js",
-      "sha256": "4c8dd9aacf83f245f7bf034d90a5fed3c20fd7c24262df1dcc98d552bb4b6f09"
+      "sha256": "4c22e9c4f6d3d8dc700a3d42db4fa353edaa315d43677040d7c85b495d51c300"
     },
     {
       "path": "src/account/recovery.js",
-      "sha256": "3dc9a75de645ce0a53cc352e571418121adc3f18e5a4eca33262f989f65ccc66"
+      "sha256": "633858ec438faa65f6d9427e8f2843ec0607997f7b89261f4a1030fc124857d9"
     },
     {
       "path": "src/account/security.js",

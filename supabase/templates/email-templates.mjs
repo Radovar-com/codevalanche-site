@@ -55,7 +55,7 @@ function escape(text) {
 // keeps the provider link: its session must count as a full sign-in.
 export const TOKEN_HASH_KINDS = Object.freeze(['recovery', 'invite', 'email_change'])
 export function actionUrl(kind) {
-  return TOKEN_HASH_KINDS.includes(kind) ? `{{ .SiteURL }}?token_hash={{ .TokenHash }}&amp;type=${kind}` : '{{ .ConfirmationURL }}'
+  return TOKEN_HASH_KINDS.includes(kind) ? `https://codevalanche.com/account/?token_hash={{ .TokenHash }}&amp;type=${kind}` : '{{ .ConfirmationURL }}'
 }
 
 function block(kind, s) {
