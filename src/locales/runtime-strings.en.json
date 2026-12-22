@@ -195,5 +195,9 @@
   "{client} will only confirm that it is you.",
   "It also asks for: {scope}",
   "This connection request has expired or is no longer valid. Go back to the app and start connecting again.",
-  "This account cannot connect here. Start again and sign in with an administrator account."
+  "This account cannot connect here. Start again and sign in with an administrator account.",
+  "Try the demo",
+  "Send the link to your PC",
+  "Copied",
+  "Download for Linux"
 ]

@@ -345,6 +345,11 @@
 /* Hooks shared with the release scripts keep the homepage look. */
 .cvx .hero-release-link{min-height:0;text-decoration:none}
 .cvx .hero .hero-availability{line-height:inherit}
+.cvx .hero-facts{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin:16px 0 0;padding:0;list-style:none;color:var(--soft);font-size:14px}
+.cvx .hero-facts li{display:inline-flex;align-items:center;gap:8px}
+.cvx .hero-facts li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--mint)}
+.cvx .hero-note{margin:12px 0 0;color:var(--dim);font-size:14px}
+.cvx .demo{scroll-margin-top:84px}
 .cvx .release-status-card{position:relative;margin:14px 0 0;padding:0;border:0;border-radius:0;background:none;max-width:none;font-size:inherit}
 .cvx .release-status-card a{margin-top:0}
 

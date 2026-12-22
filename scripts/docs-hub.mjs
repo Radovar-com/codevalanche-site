@@ -32,16 +32,16 @@ export function renderHub() {
   <meta property="og:url" content="https://codevalanche.com/docs/">
   <meta property="og:title" content="Documentation | Codevalanche">
   <meta property="og:description" content="${description}">
-  <meta property="og:image" content="https://codevalanche.com/assets/codevalanche-link-preview.png">
+  <meta property="og:image" content="https://codevalanche.com/assets/codevalanche-link-card.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="The Codevalanche logo.">
+  <meta property="og:image:alt" content="The Codevalanche app with three tasks and an open conversation.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Documentation | Codevalanche">
   <meta name="twitter:description" content="${description}">
-  <meta name="twitter:image" content="https://codevalanche.com/assets/codevalanche-link-preview.png">
-  <meta name="twitter:image:alt" content="The Codevalanche logo.">
+  <meta name="twitter:image" content="https://codevalanche.com/assets/codevalanche-link-card.png">
+  <meta name="twitter:image:alt" content="The Codevalanche app with three tasks and an open conversation.">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <script>(function(){document.documentElement.setAttribute("data-theme","dark");document.documentElement.classList.add("js")})()</script>
   <link rel="stylesheet" href="/styles.css">
