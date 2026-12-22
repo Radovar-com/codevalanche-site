@@ -100,7 +100,7 @@
     },
     {
       "path": "supabase/functions/_shared/accountPolicy.ts",
-      "sha256": "ac11feeb1f8875168dfbd039ce3f9cd86f3f72e04195c1833efef0d7cd855619"
+      "sha256": "fb4e4d14a31f39ec9bafb73602a37ae513fe712c12f05660e594c5a5d2c8b1c6"
     },
     {
       "path": "supabase/functions/_shared/accountPrincipal.ts",
@@ -160,7 +160,7 @@
     },
     {
       "path": "supabase/functions/_shared/recoveryPolicy.ts",
-      "sha256": "25feb77592e743b673d8b4908b04bb031f51abf7d36b9653882db01ce0024a3b"
+      "sha256": "a1adaec4398e31169c394505189a47728e33bd2388615a8318eabee2ebd58a91"
     },
     {
       "path": "supabase/functions/_shared/securityEvent.ts",
@@ -176,7 +176,7 @@
     },
     {
       "path": "supabase/functions/codevalanche-account/index.ts",
-      "sha256": "8eff98317a109e76813dd2a0edf9953bee0978dfd52a8bc4fc8fca1aa98306cc"
+      "sha256": "a343c785f132a2bea524487084d86846127b926a97b35967f556bf17034c25ad"
     },
     {
       "path": "supabase/functions/codevalanche-account/mfa.mjs",

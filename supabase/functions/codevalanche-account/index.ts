@@ -27,6 +27,7 @@ import {
 import { requestAccountOperation } from "../_shared/accountLifecycle.ts";
 import { cancelErasure, requestErasure } from "../_shared/erasureJob.ts";
 import { accountReadout } from "../_shared/accountReadouts.ts";
+import { isAppSession } from "../_shared/recoveryPolicy.ts";
 import { recordAccountRefusal } from "../_shared/securityEvent.ts";
 import { reconcileSuspensionExpiry } from "../_shared/suspensionExpiry.ts";
 import { projectBinding } from "../_shared/projectBindings.ts";
@@ -191,7 +192,10 @@ Deno.serve(async (req) => {
     if (recovery && (operatorRead || operatorClaim)) {
       operatorEvidence = await operatorOAuthEvidence(service, principal, claims, operatorClaim ? body : undefined, operatorOAuthClientIds);
     }
-    assertAccountOperation(principal, policy, body.action, { recovery: recovery && !operatorEvidence });
+    assertAccountOperation(principal, policy, body.action, {
+      recovery: recovery && !operatorEvidence,
+      appSession: isAppSession(claims) && !operatorOAuthClientIds.includes(principal.clientId ?? ""),
+    });
     if (operatorClaim) {
       if (!operatorEvidence) throw new AccountError("recovery_restricted", 403);
       return respond({ claimed: true });

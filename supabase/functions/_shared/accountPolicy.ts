@@ -39,11 +39,25 @@ export async function readAccountPolicy(userId: string, service: any) {
   }
   return policyFromState(state);
 }
+// What the installed app does for its own user. Deleting the account and changing
+// two-step verification stay with the website, after a fresh sign-in.
+const APP_SESSION_OPERATIONS = [
+  "profile.update",
+  "update-profile",
+  "feedback.submit",
+  "feedback",
+  "sessions.revoke",
+  "revoke-session",
+  "sessions.revoke-others",
+  "sign-out-others",
+  "analytics.consent",
+  "event.submit",
+];
 export function assertAccountOperation(
   principal: Principal,
   policy: AccountPolicy,
   operation: string,
-  { recovery = false }: any = {},
+  { recovery = false, appSession = false }: any = {},
 ) {
   if (policy.status === "deleted") {
     throw new AccountError("session_revoked", 401);
@@ -64,7 +78,10 @@ export function assertAccountOperation(
   ) throw new AccountError("account_deletion_pending", 403);
   if (
     recovery &&
-    !["account.overview", "get-account", "sign-out-current"].includes(operation)
+    !["account.overview", "get-account", "sign-out-current"].includes(
+      operation,
+    ) &&
+    !(appSession && APP_SESSION_OPERATIONS.includes(operation))
   ) throw new AccountError("recovery_restricted", 403);
   if (operation.startsWith("remote.") && !principal.emailVerified) {
     throw new AccountError("email_verification_required", 403);
