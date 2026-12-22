@@ -5,7 +5,7 @@ import { createServer } from 'node:http'
 import { readFile, mkdir } from 'node:fs/promises'
 import path from 'node:path'
 import assert from 'node:assert/strict'
-const provider = 'https://hvevaxsfeyiikjhcsafi.supabase.co', shots = process.env.ACCOUNT_DESKTOP_SHOTS || ''
+const provider = (await readFile(new URL('../src/config.js', import.meta.url), 'utf8')).match(/supabaseUrl: "([^"]+)"/)[1], shots = process.env.ACCOUNT_DESKTOP_SHOTS || ''
 if (shots) await mkdir(shots, { recursive: true })
 const server = createServer(async (req, res) => { try { let name = new URL(req.url, 'http://x').pathname; if (name.endsWith('/')) name += 'index.html'; const data = await readFile(path.join(process.cwd(), 'dist', name)); res.setHeader('Content-Type', name.endsWith('.js') ? 'text/javascript' : name.endsWith('.css') ? 'text/css' : name.endsWith('.json') ? 'application/json' : name.endsWith('.svg') ? 'image/svg+xml' : 'text/html'); res.end(data) } catch { res.statusCode = 404; res.end() } }).listen(0, '127.0.0.1')
 await new Promise(r => server.once('listening', r))
@@ -57,7 +57,7 @@ function world({ client = APP, redirect = CALLBACK } = {}) {
 async function person(w, signedInAs) {
   const context = await browser.newContext({ locale: 'en-US', viewport: { width: 1280, height: 900 } })
   await w.wire(context)
-  if (signedInAs) await context.addInitScript(([key, value]) => { if (location.protocol !== 'http:') return; if (!sessionStorage.getItem('seeded')) { sessionStorage.setItem('seeded', '1'); localStorage.setItem(key, value) } }, ['sb-hvevaxsfeyiikjhcsafi-auth-token', JSON.stringify(w.session(signedInAs))])
+  if (signedInAs) await context.addInitScript(([key, value]) => { if (location.protocol !== 'http:') return; if (!sessionStorage.getItem('seeded')) { sessionStorage.setItem('seeded', '1'); localStorage.setItem(key, value) } }, [`sb-${new URL(provider).hostname.split('.')[0]}-auth-token`, JSON.stringify(w.session(signedInAs))])
   const page = await context.newPage(); page.setDefaultTimeout(8000)
   return { context, page, clicks: 0, async click(locator) { this.clicks++; await locator.click() } }
 }
