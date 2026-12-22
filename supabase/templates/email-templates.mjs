@@ -47,11 +47,13 @@ function escape(text) {
   return text.split(/(\{\{ \.(?:Email|NewEmail) \}\})/).map((part, i) => i % 2 ? part : part.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')).join('')
 }
 
-// Invitation and email-change links open the account page directly with a
-// token hash. The page verifies it with an explicit POST (verifyOtp), so link
-// scanners that only fetch the URL cannot consume it, and no session token is
-// ever placed in a URL. The other kinds keep the provider confirmation link.
-export const TOKEN_HASH_KINDS = Object.freeze(['invite', 'email_change'])
+// Password-reset, invitation and email-change links open the account page
+// directly with a token hash. The page verifies it with an explicit POST
+// (verifyOtp), so link scanners that only fetch the URL cannot consume it, the
+// link works on any device (a reset asked for on the computer and opened on the
+// phone), and no session token is ever placed in a URL. Sign-up confirmation
+// keeps the provider link: its session must count as a full sign-in.
+export const TOKEN_HASH_KINDS = Object.freeze(['recovery', 'invite', 'email_change'])
 export function actionUrl(kind) {
   return TOKEN_HASH_KINDS.includes(kind) ? `{{ .SiteURL }}?token_hash={{ .TokenHash }}&amp;type=${kind}` : '{{ .ConfirmationURL }}'
 }

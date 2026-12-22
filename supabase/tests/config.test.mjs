@@ -55,7 +55,7 @@ test('every email template is configured, generated from its source and English-
     assert.equal(entry.subject, JSON.stringify(SUBJECTS[kind]));
     const html = (await readFile(new URL(`supabase/templates/${kind}.html`, root), 'utf8')).replace(/\r\n/g, '\n');
     assert.equal(html, renderTemplate(kind), `${kind}.html is regenerated (node supabase/templates/email-templates.mjs)`);
-    if (['invite', 'email_change'].includes(kind)) assert.ok(html.includes(`href="{{ .SiteURL }}?token_hash={{ .TokenHash }}&amp;type=${kind}"`), `${kind} links to the account page with a token hash`);
+    if (['recovery', 'invite', 'email_change'].includes(kind)) assert.ok(html.includes(`href="{{ .SiteURL }}?token_hash={{ .TokenHash }}&amp;type=${kind}"`), `${kind} links to the account page with a token hash`);
     else assert.match(html, kind === 'reauthentication' ? /\{\{ \.Token \}\}/ : /href="\{\{ \.ConfirmationURL \}\}"/);
     for (const locale of Object.keys(STRINGS)) assert.ok(html.includes(STRINGS[locale][kind].title), `${kind} has ${locale}`);
   }
@@ -93,7 +93,7 @@ test('templates remain English for all existing account locale metadata', () => 
       const text = render(html, data);
       assert.ok(text.includes(STRINGS[expected][kind].title.replace(/&/g, '&amp;')), `${kind} ${JSON.stringify(data)} -> ${expected}`);
       for (const other of Object.keys(STRINGS).filter(l => l !== expected)) assert.ok(!text.includes(STRINGS[other][kind].title), `${kind} has no ${other} text for ${expected}`);
-      assert.ok(text.includes(kind === 'reauthentication' ? '123456' : ['invite', 'email_change'].includes(kind) ? `https://x.test/account/?token_hash=hash&amp;type=${kind}` : 'https://x.test/c'));
+      assert.ok(text.includes(kind === 'reauthentication' ? '123456' : ['recovery', 'invite', 'email_change'].includes(kind) ? `https://x.test/account/?token_hash=hash&amp;type=${kind}` : 'https://x.test/c'));
     }
   }
 });

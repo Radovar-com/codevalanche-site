@@ -4,12 +4,14 @@ import { createAccountSessionLifecycle, accountAuthFetch } from './sessionLifecy
 import { createAccountSecurity } from './security.js'
 import { authenticatorQrSource } from './authenticatorQr.js'
 import { operatorStep, accessSummary } from './operatorFlow.js'
-import { emailLinkCallback, exchangeEmailLink, emailLinkFragment, validateNewPassword, recoveryNotice } from './recovery.js'
+import { emailLinkCallback, exchangeEmailLink, emailLinkFragment, EMAIL_LINK_SPENT, providerReturnNotice, unfinishedLinkNotice, validateNewPassword, recoveryNotice } from './recovery.js'
 import { loadTurnstile } from './captcha.js'
 import { createAccountAnalytics } from './analytics.js'
 import { MFA_STRINGS, mfaText, totpCodeFrom } from './mfa-i18n.js'
 import { initializeLocale, localizeDocument } from '../locales/runtime.js'
 import { localizedMarketingPath } from '../locales/manifest.js'
+// GitHub Pages cannot send frame-ancestors: the account never runs inside another page.
+if (window.top !== window.self) { document.documentElement.replaceChildren(); throw new Error('The account page does not run in a frame.') }
 const localeState = await initializeLocale(document)
 localizeDocument(document, localeState.catalog, localeState.locale)
 const t = localeState.translate
@@ -219,7 +221,8 @@ const windowsIcon = () => svgIcon('0 0 16 16', 14, ['M0 2.3 6.5 1.4v6.2H0zM7.3 1
 const deviceIcon = () => svgIcon('0 0 24 24', 18, ['M5 4h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z', 'M8 20h8M12 16v4'], { fill: 'none', stroke: 'currentColor', 'stroke-width': '1.6', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })
 function downloadLink(className) {
   const link = document.createElement('a'); link.className = className; link.href = localizedMarketingPath('/download/', localeState.locale.tag)
-  link.append(windowsIcon(), document.createTextNode(t('Download for Windows')))
+  const linux = desktopPlatform(navigator) === 'linux'
+  link.append(...(linux ? [] : [windowsIcon()]), document.createTextNode(t(linux ? 'Download for Linux' : 'Download for Windows')))
   return link
 }
 function renderDesktopDownload() {
@@ -234,7 +237,7 @@ function renderDesktopDownload() {
   } else box.replaceChildren(pill)
   box.hidden = false
   const text = document.createElement('div'); text.className = 'pf-control pf-control-wide'
-  const title = document.createElement('p'); title.className = 'pf-strong'; title.textContent = t('Codevalanche for Windows')
+  const title = document.createElement('p'); title.className = 'pf-strong'; title.textContent = t(platform === 'linux' ? 'Codevalanche for Linux' : 'Codevalanche for Windows')
   const sub = document.createElement('p'); sub.className = 'pf-text'; sub.textContent = t(platform === 'mac' ? 'The Mac version comes after launch.' : 'Sign in to the app with this account.')
   text.append(title, sub)
   row.replaceChildren(text, downloadLink('cr-btn cr-btn-secondary pf-action'))
@@ -527,7 +530,7 @@ $('auth-form').addEventListener('submit', event => { if (!user && ['signin','sig
   } finally { if (captchaModes.has(captchaMode)) resetCaptcha('captcha') }
   if (result.error) { if (result.error.code === 'email_not_confirmed') $('resend').hidden = false; throw result.error }
   $('password').value = ''
-  if (mode === 'signup' && !result.data.session) { notice('Check your email to confirm your account, then return here to sign in.'); $('resend').hidden = false }
+  if (mode === 'signup' && !result.data.session) { notice('Check your email to confirm your account, then return here to sign in. If this email already has an account, no new email is sent: sign in or reset your password.'); $('resend').hidden = false }
   else if (mode === 'reset') notice(recoveryNotice())
   else if (mode === 'update') { const invited = invite; recovery = false; invite = false; history.replaceState(null, '', redirectTo.pathname + redirectTo.search); await cleanUpLocalSession(); notice(invited ? 'Your account is ready. Sign in with your new password.' : 'Password updated. Sign in again to continue.') }
 }) })
@@ -633,15 +636,32 @@ try {
       await completeExplicitSignin(async () => ({ data: (await exchangeEmailLink(client, callback.type, callback.tokenHash)).data, error: null }), true)
     }
   }
-  const callbackCode = new URL(location.href).searchParams.get('code')
+  const callbackParams = new URL(location.href).searchParams
+  const callbackCode = callbackParams.get('code'), returned = providerReturnNotice(callbackParams)
   if (callbackCode) {
-    await completeExplicitSignin(() => client.auth.exchangeCodeForSession(callbackCode))
     const completedCallback = new URL(redirectTo)
-    if (recovery) completedCallback.searchParams.set('flow', 'recovery')
-    history.replaceState(null, '', completedCallback.pathname + completedCallback.search)
+    let unfinished = ''
+    try { await completeExplicitSignin(() => client.auth.exchangeCodeForSession(callbackCode)) }
+    catch (error) {
+      // The provider answered, but this browser did not start the request: an
+      // email link opened on the phone or in the default browser. The email is
+      // confirmed all the same, so the person signs in here instead.
+      unfinished = unfinishedLinkNotice(error, recovery)
+      if (!unfinished) throw error
+      history.replaceState(null, '', completedCallback.pathname + completedCallback.search)
+      const reset = recovery; recovery = false
+      await readCurrentSession()
+      if (reset && !user) setMode('reset')
+      if (!user) notice(unfinished, reset)
+    }
+    if (!unfinished) {
+      if (recovery) completedCallback.searchParams.set('flow', 'recovery')
+      history.replaceState(null, '', completedCallback.pathname + completedCallback.search)
+    }
   }
   else if (initialGeneration === renderGeneration) { notice(); await readCurrentSession() }
-  if (new URL(location.href).searchParams.has('error') || fragment === 'invalid') notice('This email link is invalid or expired. Request a new link.', true)
+  if (returned) { history.replaceState(null, '', redirectTo.pathname + redirectTo.search); notice(returned, true) }
+  else if (fragment === 'invalid') notice(EMAIL_LINK_SPENT, true)
   else if (fragment === 'outdated') notice(safeError({ code: 'email_link_outdated' }), true)
   else if (emailChange?.state === 'pending' || fragment === 'pending') notice('Confirmed. Now open the link sent to your other email address to finish the change.')
   else if (emailChange?.state === 'session') notice('Your email address is updated.')

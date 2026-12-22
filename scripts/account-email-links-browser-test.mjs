@@ -87,7 +87,7 @@ try {
   assert.deepEqual(t.errors,[]); await t.page.close()
 
   // 7. Fragments from older links are cleared and never adopted.
-  for(const [hash,text] of [['#access_token=fragment-access&refresh_token=fragment-refresh&type=invite','This email link is no longer supported. Request a new link.'],['#error=access_denied&error_code=otp_expired&error_description=expired','This email link is invalid or expired. Request a new link.'],['#message=Confirmation+link+accepted&sb=','Confirmed. Now open the link sent to your other email address to finish the change.']]){
+  for(const [hash,text] of [['#access_token=fragment-access&refresh_token=fragment-refresh&type=invite','This email link is no longer supported. Request a new link.'],['#error=access_denied&error_code=otp_expired&error_description=expired','This email link is invalid or expired. If you already confirmed your email, sign in. Otherwise request a new link.'],['#message=Confirmation+link+accepted&sb=','Confirmed. Now open the link sent to your other email address to finish the change.']]){
     t=await open('/account/'+hash,()=>[500,{}])
     await t.page.getByText(text,{exact:true}).waitFor()
     assert.equal(new URL(t.page.url()).hash,''); assert.deepEqual(await stored(t.page),[])
@@ -95,5 +95,24 @@ try {
     assert.equal(t.calls.some(c=>c.path==='/auth/v1/verify'),false)
     assert.deepEqual(t.errors,[]); await t.page.close()
   }
+  // 8. A link whose request this browser never started: a confirmation opened on
+  // another device tells the person to sign in, a reset offers a new link here.
+  for(const [query,text,heading] of [['?code=other-device&authorization_id=request-1','This link was opened in another browser or was already used. If you just confirmed your email, it worked: sign in here.','Sign in'],['?flow=recovery&code=other-device','This reset link was opened in another browser or was already used. Request a new link here.','Reset password'],['?error=access_denied&error_code=otp_expired','This email link is invalid or expired. If you already confirmed your email, sign in. Otherwise request a new link.','Sign in'],['?error=access_denied&error_description=cancelled','Sign-in was not completed. You can try again.','Sign in']]){
+    t=await open('/account/'+query,()=>[500,{}])
+    await t.page.getByText(text,{exact:true}).waitFor()
+    await t.page.getByRole('heading',{name:heading,exact:true}).waitFor()
+    assert.equal(await t.page.locator('#account-state').isVisible(),false,'the account is not reported as unavailable')
+    assert.equal(new URL(t.page.url()).search,query.includes('authorization_id')?'?authorization_id=request-1':'')
+    assert.deepEqual(await stored(t.page),[]); assert.deepEqual(t.errors,[]); await t.page.close()
+  }
+
+  // 9. A reset link opened on any device: verified by POST, then a new password.
+  t=await open('/account/?token_hash=reset-hash&type=recovery',()=>[200,session(changed)])
+  await t.page.getByRole('heading',{name:'Choose a new password',exact:true}).waitFor()
+  assert.deepEqual(t.errors,[]); await t.page.close()
+
+  // 10. Another site cannot show the account page inside its own.
+  { const page=await browser.newPage(); await page.goto(origin+'/robots.txt'); await page.setContent(`<iframe src="${origin}/account/"></iframe>`)
+    const frame=page.frames()[1]; await frame.waitForLoadState(); await frame.waitForFunction(()=>!document.querySelector('#auth-form')); await page.close() }
   console.log('PASS browser mock: invitation sets a first password, two-step email change (pending and complete), change form, expired and odd links refused, older fragments cleared and never adopted; no page errors')
 } finally { await browser.close(); server.close() }

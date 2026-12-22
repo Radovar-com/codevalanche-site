@@ -94,13 +94,14 @@ export function deviceLabel(userAgent = '') {
   return { browser, os }
 }
 
-// The visitor's desktop platform, for the download link: Windows has the app,
-// macOS follows after launch, anything else is shown the Windows app.
+// The visitor's desktop platform, for the download link: Windows and Linux have
+// the app, macOS follows after launch, anything else is shown the Windows app.
 export function desktopPlatform(navigatorLike = {}) {
   const platform = navigatorLike.userAgentData?.platform || navigatorLike.platform || ''
   const ua = navigatorLike.userAgent || ''
   if (navigatorLike.userAgentData?.mobile || /Android|iPhone|iPad|iPod|Mobile/i.test(ua)) return 'mobile'
   if (/^Win/i.test(platform) || /Windows NT/i.test(ua)) return 'windows'
   if (/Mac/i.test(platform) || /Macintosh|Mac OS X/i.test(ua)) return 'mac'
+  if (/^Linux/i.test(platform) && !/CrOS/i.test(ua)) return 'linux'
   return 'other'
 }

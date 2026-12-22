@@ -28,3 +28,11 @@ test('fragments from older links are classified, never adopted',()=>{
  assert.equal(emailLinkFragment('#error=access_denied&error_code=otp_expired'),'invalid')
  assert.equal(emailLinkFragment(''),null);assert.equal(emailLinkFragment('#section'),null)
 });
+
+test('only an unfinishable link is reported as opened elsewhere', async () => {
+  const { unfinishedLinkNotice } = await import('../src/account/recovery.js')
+  for (const code of ['pkce_code_verifier_not_found', 'flow_state_not_found', 'flow_state_expired']) assert.match(unfinishedLinkNotice({ code }), /sign in here/)
+  assert.match(unfinishedLinkNotice({ code: 'flow_state_expired' }, true), /Request a new link here/)
+  // An outage keeps its own message: the link can still work a moment later.
+  for (const error of [{ status: 503 }, { status: 0, name: 'AuthRetryableFetchError' }, new TypeError('fetch failed'), undefined]) assert.equal(unfinishedLinkNotice(error), '')
+})

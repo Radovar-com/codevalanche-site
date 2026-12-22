@@ -53,3 +53,20 @@ export function emailLinkFragment(hash) {
  if(params.has('message'))return 'pending'
  return null
 }
+// What an email link or a social sign-in came back with instead of a session.
+// Mail scanners open confirmation links first: the person then sees an expired
+// link for an email that is in fact confirmed.
+export const EMAIL_LINK_SPENT='This email link is invalid or expired. If you already confirmed your email, sign in. Otherwise request a new link.'
+export function providerReturnNotice(params) {
+ if(!params.has('error')&&!params.has('error_code'))return ''
+ if(params.get('error_code')==='otp_expired')return EMAIL_LINK_SPENT
+ return 'Sign-in was not completed. You can try again.'
+}
+// A sign-in code this browser cannot finish: the answer names the missing or
+// spent request. Network trouble and server errors are not that and stay ''.
+export function unfinishedLinkNotice(error,recovery=false) {
+ const lost=['pkce_code_verifier_not_found','flow_state_not_found','flow_state_expired','bad_code_verifier','validation_failed']
+ if(!lost.includes(error?.code))return ''
+ return recovery?'This reset link was opened in another browser or was already used. Request a new link here.'
+  :'This link was opened in another browser or was already used. If you just confirmed your email, it worked: sign in here.'
+}
