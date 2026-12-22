@@ -204,5 +204,9 @@
   "Try the demo",
   "Send the link to your PC",
   "Copied",
-  "Download for Linux"
+  "Download for Linux",
+  "This browser is signed in as {email}.",
+  "Open the link we sent to your email. This page then continues by itself. If this email already has an account, no new email is sent: sign in or reset your password.",
+  "Your email is confirmed. Go back to the page where you created your account: it continues by itself.",
+  "This sign-in took too long. Go back to the app and choose Sign in: your account is ready."
 ]

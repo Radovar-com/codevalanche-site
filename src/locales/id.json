@@ -1114,5 +1114,16 @@
   "한국어": "한국어",
   "日本語": "日本語",
   "简体中文": "简体中文",
-  "繁體中文": "繁體中文"
+  "繁體中文": "繁體中文",
+  "Opening sign-in": "Membuka halaman masuk",
+  "If this page stays open, go back to the app and start again.": "Jika halaman ini tetap terbuka, kembali ke aplikasi dan mulai lagi.",
+  "Sign in | Codevalanche": "Masuk | Codevalanche",
+  "This connects the Codevalanche app on this computer. If you did not start it from the app, close this page.": "Ini menghubungkan aplikasi Codevalanche di komputer ini. Jika Anda tidak memulainya dari aplikasi, tutup halaman ini.",
+  "You are already signed in": "Anda sudah masuk",
+  "This browser is signed in as {email}.": "Browser ini masuk sebagai {email}.",
+  "Continue with this account": "Lanjutkan dengan akun ini",
+  "Create another account": "Buat akun lain",
+  "Open the link we sent to your email. This page then continues by itself. If this email already has an account, no new email is sent: sign in or reset your password.": "Buka tautan yang kami kirim ke email Anda. Setelah itu halaman ini berlanjut sendiri. Jika email ini sudah memiliki akun, tidak ada email baru yang dikirim: masuk atau atur ulang kata sandi Anda.",
+  "Your email is confirmed. Go back to the page where you created your account: it continues by itself.": "Email Anda telah dikonfirmasi. Kembali ke halaman tempat Anda membuat akun: halaman itu berlanjut sendiri.",
+  "This sign-in took too long. Go back to the app and choose Sign in: your account is ready.": "Proses masuk ini terlalu lama. Kembali ke aplikasi dan pilih Masuk: akun Anda sudah siap."
 }

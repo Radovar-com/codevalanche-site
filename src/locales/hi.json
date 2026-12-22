@@ -1114,5 +1114,16 @@
   "한국어": "한국어",
   "日本語": "日本語",
   "简体中文": "简体中文",
-  "繁體中文": "繁體中文"
+  "繁體中文": "繁體中文",
+  "Opening sign-in": "साइन-इन खुल रहा है",
+  "If this page stays open, go back to the app and start again.": "अगर यह पेज खुला रहे, तो ऐप पर वापस जाएँ और फिर से शुरू करें।",
+  "Sign in | Codevalanche": "साइन इन | Codevalanche",
+  "This connects the Codevalanche app on this computer. If you did not start it from the app, close this page.": "इससे इस कंप्यूटर का Codevalanche ऐप जुड़ता है। अगर आपने इसे ऐप से शुरू नहीं किया, तो यह पेज बंद कर दें।",
+  "You are already signed in": "आप पहले से साइन इन हैं",
+  "This browser is signed in as {email}.": "इस ब्राउज़र में आप {email} के रूप में साइन इन हैं।",
+  "Continue with this account": "इस खाते से जारी रखें",
+  "Create another account": "दूसरा खाता बनाएँ",
+  "Open the link we sent to your email. This page then continues by itself. If this email already has an account, no new email is sent: sign in or reset your password.": "हमने आपके ईमेल पर जो लिंक भेजा है, उसे खोलें। इसके बाद यह पेज अपने आप आगे बढ़ेगा। अगर इस ईमेल का खाता पहले से है, तो नया ईमेल नहीं भेजा जाता: साइन इन करें या अपना पासवर्ड रीसेट करें।",
+  "Your email is confirmed. Go back to the page where you created your account: it continues by itself.": "आपका ईमेल पक्का हो गया है। उस पेज पर वापस जाएँ जहाँ आपने खाता बनाया था: वह अपने आप आगे बढ़ेगा।",
+  "This sign-in took too long. Go back to the app and choose Sign in: your account is ready.": "इस साइन-इन में बहुत समय लग गया। ऐप पर वापस जाएँ और साइन इन चुनें: आपका खाता तैयार है।"
 }

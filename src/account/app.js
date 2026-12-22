@@ -7,6 +7,7 @@ import { operatorStep, accessSummary } from './operatorFlow.js'
 import { emailLinkCallback, exchangeEmailLink, emailLinkFragment, EMAIL_LINK_SPENT, providerReturnNotice, unfinishedLinkNotice, validateNewPassword, recoveryNotice } from './recovery.js'
 import { loadTurnstile } from './captcha.js'
 import { createAccountAnalytics } from './analytics.js'
+import { desktopSignin, continuesWithoutAsking, isDesktopCallback } from './desktopSignin.js'
 import { MFA_STRINGS, mfaText, totpCodeFrom } from './mfa-i18n.js'
 import { initializeLocale, localizeDocument } from '../locales/runtime.js'
 import { localizedMarketingPath } from '../locales/manifest.js'
@@ -71,6 +72,10 @@ const lifecycle = createAccountSessionLifecycle(storageKey)
 const client = createClient(config.supabaseUrl, config.supabasePublishableKey, { auth: { flowType: 'pkce', detectSessionInUrl: false, persistSession: true, autoRefreshToken: true, storageKey, lock: lifecycle.lock }, global: { fetch: accountAuthFetch } })
 const redirectTo = authCallback(location.href)
 const authorizationId = redirectTo.searchParams.get('authorization_id')
+// Set when the desktop app itself opened this sign-in (/account/start/).
+const started = (() => { try { return desktopSignin(authorizationId, { session: sessionStorage, local: localStorage }) } catch { return null } })()
+// The confirmation link of a new account says so, and is told apart from a social sign-in.
+const confirmTo = new URL(redirectTo); confirmTo.searchParams.set('confirm', '1')
 // Social sign-in returns to /account/?authorization_id. Give that preserved
 // connection context the same explicit reauthentication action as /authorize/.
 if (authorizationId && !$('operator-reauth')) {
@@ -83,6 +88,8 @@ const initialFlow = new URL(location.href).searchParams.get('flow')
 let mode = 'signin', user = null, recovery = ['recovery', 'invite'].includes(initialFlow), invite = initialFlow === 'invite', busy = false
 let accountStatus = 'signed-out', renderGeneration = 0, currentSession = null, operatorConsent = null
 let cleanupPromise = null, cleanupPending = false, ownedSignin = false
+// The person who signed in on this very page, and a new account waiting for its email link.
+let freshUserId = null, awaiting = null, accountChosen = false
 const security = createAccountSecurity(client, { isRecovery: () => recovery, assertRemoval: () => apiV2('security.mfa.remove-authorize') })
 const operatorContext = () => operatorOAuth && Boolean(authorizationId) && !recovery
 const nativeAuthenticatorAllowed = () => !recovery && accountStatus === 'ready' && (v2 || (operatorContext() && operatorConsent === true))
@@ -133,8 +140,9 @@ function updateAuthenticatorPanel() {
 // three-step progress line; a failure replaces the card instead of floating as a toast.
 function updateOperatorSteps() {
   const steps = $('operator-steps'); if (!steps) return
-  const active = operatorContext()
-  steps.hidden = !active; $('stage').classList.toggle('operator-flow', active)
+  // The desktop app has no security-code step of its own.
+  const active = operatorContext() && !started
+  steps.hidden = !active; $('stage').classList.toggle('operator-flow', operatorContext())
   if (!active) return
   const current = operatorStep({ consent: !$('consent').hidden, securityCode: !$('mfa-challenge').hidden || !$('authenticator-section').hidden })
   for (const item of steps.children) {
@@ -288,7 +296,7 @@ function setAccountStatus(next) {
   $('opening').hidden = !opening
   $('opening').lastElementChild.textContent = t(next === 'signing-out' ? 'Signing out…' : 'Opening your account…')
   if (!opening) delete document.documentElement.dataset.accountOpening
-  $('consent').hidden = true
+  $('consent').hidden = true; $('account-choice').hidden = true
   clearOperatorFailure()
   updateAuthenticatorPanel()
   // The sign-in second step is shown only by render(), after this reset.
@@ -309,6 +317,7 @@ function setAccountStatus(next) {
 function invalidateAccountView() {
   operatorConsent = null; clearNativeAuthenticator()
   pendingRecoveryEnrollment = null
+  freshUserId = null
   renderGeneration++
   currentSession = null; user = null
   setAccountStatus('signed-out'); setMode('signin')
@@ -360,7 +369,7 @@ async function completeExplicitSignin(work, unprotected = false) {
   try {
     const result = await (unprotected ? lifecycle.writeUnprotectedSdkSession(work) : work())
     if (result.error) throw result.error
-    if (result.data?.session) { lifecycle.setLogoutIntent(null); await render(result.data.session) }
+    if (result.data?.session) { lifecycle.setLogoutIntent(null); stopAwaiting(); freshUserId = result.data.session.user?.id || null; await render(result.data.session) }
     return result
   } finally { ownedSignin = false }
 }
@@ -382,6 +391,33 @@ function setMode(next) {
   document.querySelectorAll('[data-mode]').forEach(button => button.hidden = update || (next === 'signin' ? button.dataset.mode === 'signin' : button.dataset.mode !== 'signin'))
   $('resend').hidden = true; $('password').value = ''
 }
+// A new account whose email link was opened anywhere, even on the phone: this
+// page signs in with what the person typed here and carries on. The link itself
+// never connects this computer. Off with a CAPTCHA, whose token needs a person.
+const CONFIRM_POLL_MS = 15000, CONFIRM_WAIT_MS = 10 * 60 * 1000
+function stopAwaiting() { if (awaiting) { clearInterval(awaiting.timer); awaiting = null } }
+function awaitConfirmation(email, password) {
+  stopAwaiting()
+  if (siteKey) return
+  const waiting = { email, password, until: Date.now() + CONFIRM_WAIT_MS, checking: false, last: 0, timer: 0 }
+  waiting.timer = setInterval(() => void checkConfirmation(), CONFIRM_POLL_MS)
+  awaiting = waiting
+}
+async function checkConfirmation() {
+  const waiting = awaiting
+  if (!waiting || waiting.checking || busy || cleanupPending) return
+  if (Date.now() > waiting.until) { stopAwaiting(); return }
+  if (Date.now() - waiting.last < 3000) return
+  waiting.checking = true; waiting.last = Date.now()
+  try { await completeExplicitSignin(() => client.auth.signInWithPassword({ email: waiting.email, password: waiting.password }), true) }
+  // Not confirmed yet, or no answer: ask again. Any other refusal ends the wait quietly.
+  catch (error) { if (awaiting === waiting && Number(error?.status) >= 400 && Number(error?.status) < 500 && !['email_not_confirmed', 'over_request_rate_limit'].includes(error?.code)) stopAwaiting() }
+  finally { waiting.checking = false }
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden) void checkConfirmation() })
+window.addEventListener('focus', () => void checkConfirmation())
+$('choice-continue').addEventListener('click', () => void action(async () => { accountChosen = true; await readCurrentSession() }))
+$('choice-new').addEventListener('click', () => void action(async () => { await cleanUpLocalSession(); setMode('signup'); $('name').focus() }))
 async function api(action, data = {}) {
   const generation = renderGeneration, expected = currentSession
   // v1 keeps its legacy action list; only this authorization's operator preflight
@@ -459,7 +495,7 @@ async function render(session) {
   currentSession = session || null
   user = session?.user || null
   setAccountStatus(user ? 'loading' : 'signed-out')
-  if (!user) { setMode('signin'); return }
+  if (!user) { setMode(started?.mode === 'signup' && !recovery ? 'signup' : 'signin'); return }
   // Two-step verification comes before the account, the desktop consent and a password change.
   if (await needsMfa()) { if (generation === renderGeneration) showMfaChallenge(); return }
   if (generation !== renderGeneration) return
@@ -468,7 +504,15 @@ async function render(session) {
     if (generation !== renderGeneration || !user || user.id !== session.user.id) return
     setAccountStatus('ready')
     if (account.policy?.status === 'deletion_pending' && !recovery) { setAccountStatus('deletion-pending'); return }
-    if (authorizationId && !recovery) { await showConsent(generation); return }
+    if (authorizationId && !recovery) {
+      // "Create account" in the app, in a browser that already has an account: the person says which.
+      // Asked before the request is read, because reading it ties it to this account.
+      if (started?.mode === 'signup' && freshUserId !== user.id && !accountChosen) {
+        $('account-choice-text').textContent = t('This browser is signed in as {email}.', { email: user.email || '' })
+        $('account-choice').hidden = false; return
+      }
+      await showConsent(generation); return
+    }
     if (recovery) { setMode('update'); return }
     $('profile-email').textContent = user.email || ''
     list('methods', identityLabels(user.identities).map(label => t(label)))
@@ -524,20 +568,20 @@ $('auth-form').addEventListener('submit', event => { if (!user && ['signin','sig
   if (mode === 'update' && accountStatus !== 'ready') return
   try {
     if (mode === 'signin') result = await completeExplicitSignin(() => client.auth.signInWithPassword({ email, password, options: { captchaToken } }), true)
-    if (mode === 'signup') { validateNewPassword(password); normalizeAccountProfile({ displayName }); result = await completeExplicitSignin(() => client.auth.signUp({ email, password, options: { captchaToken, emailRedirectTo: redirectTo.href, data: { display_name: displayName, locale: emailLocale() } } }), true) }
+    if (mode === 'signup') { validateNewPassword(password); normalizeAccountProfile({ displayName }); result = await completeExplicitSignin(() => client.auth.signUp({ email, password, options: { captchaToken, emailRedirectTo: confirmTo.href, data: { display_name: displayName, locale: emailLocale() } } }), true) }
     if (mode === 'reset') result = await client.auth.resetPasswordForEmail(email, { captchaToken, redirectTo: recoveryRedirect.href })
     if (mode === 'update') { validateNewPassword(password); result = await client.auth.updateUser({ password }) }
   } finally { if (captchaModes.has(captchaMode)) resetCaptcha('captcha') }
   if (result.error) { if (result.error.code === 'email_not_confirmed') $('resend').hidden = false; throw result.error }
   $('password').value = ''
-  if (mode === 'signup' && !result.data.session) { notice('Check your email to confirm your account, then return here to sign in. If this email already has an account, no new email is sent: sign in or reset your password.'); $('resend').hidden = false }
+  if (mode === 'signup' && !result.data.session) { notice(siteKey ? 'Check your email to confirm your account, then return here to sign in. If this email already has an account, no new email is sent: sign in or reset your password.' : 'Open the link we sent to your email. This page then continues by itself. If this email already has an account, no new email is sent: sign in or reset your password.'); $('resend').hidden = false; awaitConfirmation(email, password) }
   else if (mode === 'reset') notice(recoveryNotice())
   else if (mode === 'update') { const invited = invite; recovery = false; invite = false; history.replaceState(null, '', redirectTo.pathname + redirectTo.search); await cleanUpLocalSession(); notice(invited ? 'Your account is ready. Sign in with your new password.' : 'Password updated. Sign in again to continue.') }
 }) })
 $('resend').addEventListener('click', () => void action(async () => {
   const email = $('email').value.trim(), captchaToken = captchaFor('captcha')
   let result
-  try { result = await client.auth.resend({ type: 'signup', email, options: { emailRedirectTo: redirectTo.href, captchaToken } }) } finally { resetCaptcha('captcha') }
+  try { result = await client.auth.resend({ type: 'signup', email, options: { emailRedirectTo: confirmTo.href, captchaToken } }) } finally { resetCaptcha('captcha') }
   if (result.error) throw result.error
   notice('If confirmation is needed, a new email is on its way.')
 }))
@@ -609,6 +653,8 @@ client.auth.onAuthStateChange((event, session) => {
   if (event === 'PASSWORD_RECOVERY' && ownedSignin) recovery = true
   if (['SIGNED_IN', 'SIGNED_OUT', 'PASSWORD_RECOVERY', 'USER_UPDATED', 'TOKEN_REFRESHED'].includes(event)) {
     if (ownedSignin || cleanupPending) return
+    // The email link was opened in another tab of this browser: that tab finishes the sign-in.
+    if (awaiting && event === 'SIGNED_IN') { stopAwaiting(); if (authorizationId) { location.replace('/account/signed-in/'); return } }
     if (lifecycle.logoutIntent()) { void readCurrentSession(); return }
     const generation = ++renderGeneration
     $('profile').hidden = true; $('consent').hidden = true
@@ -616,6 +662,7 @@ client.auth.onAuthStateChange((event, session) => {
     setTimeout(() => { if (generation === renderGeneration) void readCurrentSession() }, 0)
   }
 })
+if (started) { $('desktop-note').hidden = false; $('auth-description').hidden = true }
 const initialGeneration = renderGeneration
 try {
   // Auth material is removed from the address bar before anything else runs.
@@ -638,6 +685,7 @@ try {
   }
   const callbackParams = new URL(location.href).searchParams
   const callbackCode = callbackParams.get('code'), returned = providerReturnNotice(callbackParams)
+  const confirming = callbackParams.has('confirm') && !recovery
   if (callbackCode) {
     const completedCallback = new URL(redirectTo)
     let unfinished = ''
@@ -648,6 +696,9 @@ try {
       // confirmed all the same, so the person signs in here instead.
       unfinished = unfinishedLinkNotice(error, recovery)
       if (!unfinished) throw error
+      // A new account confirmed on the phone or in another browser. This device did not
+      // start the sign-in, so it lets go of the app's request; the first page carries on.
+      if (confirming) { location.replace('/account/?confirmed=1'); await new Promise(() => {}) }
       history.replaceState(null, '', completedCallback.pathname + completedCallback.search)
       const reset = recovery; recovery = false
       await readCurrentSession()
@@ -660,7 +711,13 @@ try {
     }
   }
   else if (initialGeneration === renderGeneration) { notice(); await readCurrentSession() }
+  if (returned && confirming && authorizationId) { location.replace('/account/?confirmed=0'); await new Promise(() => {}) }
   if (returned) { history.replaceState(null, '', redirectTo.pathname + redirectTo.search); notice(returned, true) }
+  else if (callbackParams.has('confirmed')) {
+    history.replaceState(null, '', '/account/')
+    if (callbackParams.get('confirmed') === '0') notice(EMAIL_LINK_SPENT, true)
+    else notice('Your email is confirmed. Go back to the page where you created your account: it continues by itself.')
+  }
   else if (fragment === 'invalid') notice(EMAIL_LINK_SPENT, true)
   else if (fragment === 'outdated') notice(safeError({ code: 'email_link_outdated' }), true)
   else if (emailChange?.state === 'pending' || fragment === 'pending') notice('Confirmed. Now open the link sent to your other email address to finish the change.')
@@ -695,6 +752,13 @@ async function showConsent(generation) {
     if (!operatorConsent) { const result = await client.auth.oauth.getAuthorizationDetails(authorizationId); if (result.error) throw result.error; data = result.data }
     if (generation !== renderGeneration || accountStatus !== 'ready') return
     if (data.redirect_url) { location.assign(data.redirect_url); return }
+    if (continuesWithoutAsking({ started, freshUserId, userId: user.id, details: data })) {
+      const approved = await client.auth.oauth.approveAuthorization(authorizationId, { skipBrowserRedirect: true })
+      if (generation !== renderGeneration) return
+      if (approved.error) throw approved.error
+      if (!isDesktopCallback(approved.data?.redirect_url)) throw { code: 'account_service_unavailable' }
+      location.assign(approved.data.redirect_url); return
+    }
     const clientName = data.client?.name || t('This application'), access = accessSummary(data.scope)
     $('consent').querySelector('.cr-page-title').textContent = t('Connect {client}', { client: clientName })
     $('consent-client').textContent = t(access.sentence, { client: clientName })
@@ -711,7 +775,7 @@ async function showConsent(generation) {
     }
     // A refused role starts again from a fresh sign-in; anything else re-reads this same request.
     else if (error?.code === 'account_forbidden') showOperatorFailure(t('This account cannot connect here. Start again and sign in with an administrator account.'), true)
-    else showOperatorFailure(t('This connection request has expired or is no longer valid. Go back to the app and start connecting again.'))
+    else showOperatorFailure(t(started ? 'This sign-in took too long. Go back to the app and choose Sign in: your account is ready.' : 'This connection request has expired or is no longer valid. Go back to the app and start connecting again.'))
   } }
 }
 for (const decision of ['approve','deny']) $(decision).addEventListener('click', () => void action(async () => {

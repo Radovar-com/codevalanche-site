@@ -51,7 +51,7 @@ test('source extraction includes every registered product page, shared partial a
     await writeFile(output, content);
   };
   try {
-    const files = new Set([...MARKETING_PAGES.map(page => page.file), DOWNLOAD_STARTED_PAGE.file, 'agents/index.html', 'features/multiple-accounts/index.html', 'account.html', 'account/index.html', 'account/authorize/index.html', 'account/signed-in/index.html']);
+    const files = new Set([...MARKETING_PAGES.map(page => page.file), DOWNLOAD_STARTED_PAGE.file, 'agents/index.html', 'features/multiple-accounts/index.html', 'account.html', 'account/index.html', 'account/authorize/index.html', 'account/signed-in/index.html', 'account/start/index.html']);
     for (const file of files) await write(file, `<html><head><title>Source ${file}</title></head><body><!-- site-header --><p>Repeated shared text.</p><!-- site-footer --></body></html>`);
     await write('partials/header.html', '<header><nav>Shared header text.</nav></header>');
     await write('partials/footer.html', '<footer><div class="footer-bottom">Shared footer text.<details class="lang-picker"><summary>Language</summary><ul class="lang-grid"><li>English <em>this site</em></li></ul></details></div></footer>');

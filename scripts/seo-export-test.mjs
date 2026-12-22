@@ -124,7 +124,7 @@ export async function validateSeoExport(destination, docsPages = [], englishPage
   ]);
   requireValue(llms.includes('/llms-full.txt') && llms.includes('/sitemap.xml'), 'llms.txt is missing discovery links');
   requireValue((full.match(/^## /gm) ?? []).length === canonicalUrls.size, 'llms-full.txt does not cover every public route');
-  requireValue(!/\/account\/(?:authorize|signed-in)/i.test(full), 'llms-full.txt includes an account callback route');
+  requireValue(!/\/account\/(?:authorize|signed-in|start)/i.test(full), 'llms-full.txt includes an account callback route');
   return { publicPages: canonicalUrls.size, localeAlternates: LOCALES.length };
 }
 

@@ -1114,5 +1114,16 @@
   "한국어": "한국어",
   "日本語": "日本語",
   "简体中文": "简体中文",
-  "繁體中文": "繁體中文"
+  "繁體中文": "繁體中文",
+  "Opening sign-in": "Oturum açma sayfası açılıyor",
+  "If this page stays open, go back to the app and start again.": "Bu sayfa açık kalırsa uygulamaya dönüp yeniden başlayın.",
+  "Sign in | Codevalanche": "Oturum aç | Codevalanche",
+  "This connects the Codevalanche app on this computer. If you did not start it from the app, close this page.": "Bu, bu bilgisayardaki Codevalanche uygulamasını bağlar. Bunu uygulamadan başlatmadıysanız bu sayfayı kapatın.",
+  "You are already signed in": "Zaten oturum açtınız",
+  "This browser is signed in as {email}.": "Bu tarayıcıda {email} olarak oturum açık.",
+  "Continue with this account": "Bu hesapla devam et",
+  "Create another account": "Başka bir hesap oluştur",
+  "Open the link we sent to your email. This page then continues by itself. If this email already has an account, no new email is sent: sign in or reset your password.": "E-postanıza gönderdiğimiz bağlantıyı açın. Ardından bu sayfa kendiliğinden devam eder. Bu e-postanın zaten bir hesabı varsa yeni e-posta gönderilmez: oturum açın veya parolanızı sıfırlayın.",
+  "Your email is confirmed. Go back to the page where you created your account: it continues by itself.": "E-postanız doğrulandı. Hesabınızı oluşturduğunuz sayfaya dönün: kendiliğinden devam eder.",
+  "This sign-in took too long. Go back to the app and choose Sign in: your account is ready.": "Bu oturum açma işlemi çok uzun sürdü. Uygulamaya dönüp Oturum aç’ı seçin: hesabınız hazır."
 }

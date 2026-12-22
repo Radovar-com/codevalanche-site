@@ -1114,5 +1114,16 @@
   "한국어": "한국어",
   "日本語": "日本語",
   "简体中文": "简体中文",
-  "繁體中文": "繁體中文"
+  "繁體中文": "繁體中文",
+  "Opening sign-in": "جارٍ فتح تسجيل الدخول",
+  "If this page stays open, go back to the app and start again.": "إذا بقيت هذه الصفحة مفتوحة، فارجع إلى التطبيق وابدأ من جديد.",
+  "Sign in | Codevalanche": "تسجيل الدخول | Codevalanche",
+  "This connects the Codevalanche app on this computer. If you did not start it from the app, close this page.": "يؤدي هذا إلى ربط تطبيق Codevalanche على هذا الكمبيوتر. إذا لم تبدأ ذلك من التطبيق، فأغلق هذه الصفحة.",
+  "You are already signed in": "لقد سجّلت الدخول بالفعل",
+  "This browser is signed in as {email}.": "هذا المتصفح مسجّل الدخول بالحساب {email}.",
+  "Continue with this account": "المتابعة بهذا الحساب",
+  "Create another account": "إنشاء حساب آخر",
+  "Open the link we sent to your email. This page then continues by itself. If this email already has an account, no new email is sent: sign in or reset your password.": "افتح الرابط الذي أرسلناه إلى بريدك الإلكتروني. بعد ذلك تتابع هذه الصفحة تلقائيًا. إذا كان لهذا البريد حساب بالفعل، فلن تُرسل رسالة جديدة: سجّل الدخول أو أعد تعيين كلمة المرور.",
+  "Your email is confirmed. Go back to the page where you created your account: it continues by itself.": "تم تأكيد بريدك الإلكتروني. ارجع إلى الصفحة التي أنشأت فيها حسابك: ستتابع تلقائيًا.",
+  "This sign-in took too long. Go back to the app and choose Sign in: your account is ready.": "استغرق تسجيل الدخول هذا وقتًا طويلًا. ارجع إلى التطبيق واختر تسجيل الدخول: حسابك جاهز."
 }

@@ -8,7 +8,7 @@ import { DOWNLOAD_STARTED_PAGE, LOCALES, MARKETING_PAGES } from '../src/locales/
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SOURCE_PAGES = [
   ...MARKETING_PAGES.map(page => page.file), DOWNLOAD_STARTED_PAGE.file, 'account.html',
-  'account/index.html', 'account/authorize/index.html', 'account/signed-in/index.html',
+  'account/index.html', 'account/authorize/index.html', 'account/signed-in/index.html', 'account/start/index.html',
 ];
 const MARKETING_SOURCE_FILES = new Set([...MARKETING_PAGES.map(page => page.file), DOWNLOAD_STARTED_PAGE.file]);
 

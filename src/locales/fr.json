@@ -1114,5 +1114,16 @@
   "한국어": "한국어",
   "日本語": "日本語",
   "简体中文": "简体中文",
-  "繁體中文": "繁體中文"
+  "繁體中文": "繁體中文",
+  "Opening sign-in": "Ouverture de la connexion",
+  "If this page stays open, go back to the app and start again.": "Si cette page reste ouverte, retournez dans l’application et recommencez.",
+  "Sign in | Codevalanche": "Connexion | Codevalanche",
+  "This connects the Codevalanche app on this computer. If you did not start it from the app, close this page.": "Ceci connecte l’application Codevalanche sur cet ordinateur. Si vous ne l’avez pas lancé depuis l’application, fermez cette page.",
+  "You are already signed in": "Vous êtes déjà connecté",
+  "This browser is signed in as {email}.": "Ce navigateur est connecté avec {email}.",
+  "Continue with this account": "Continuer avec ce compte",
+  "Create another account": "Créer un autre compte",
+  "Open the link we sent to your email. This page then continues by itself. If this email already has an account, no new email is sent: sign in or reset your password.": "Ouvrez le lien envoyé à votre adresse e-mail. Cette page continue ensuite toute seule. Si cette adresse a déjà un compte, aucun nouvel e-mail n’est envoyé : connectez-vous ou réinitialisez votre mot de passe.",
+  "Your email is confirmed. Go back to the page where you created your account: it continues by itself.": "Votre adresse e-mail est confirmée. Revenez à la page où vous avez créé votre compte : elle continue toute seule.",
+  "This sign-in took too long. Go back to the app and choose Sign in: your account is ready.": "Cette connexion a pris trop de temps. Retournez dans l’application et choisissez Se connecter : votre compte est prêt."
 }

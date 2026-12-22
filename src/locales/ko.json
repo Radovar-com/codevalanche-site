@@ -1114,5 +1114,16 @@
   "한국어": "한국어",
   "日本語": "日本語",
   "简体中文": "简体中文",
-  "繁體中文": "繁體中文"
+  "繁體中文": "繁體中文",
+  "Opening sign-in": "로그인 화면을 여는 중",
+  "If this page stays open, go back to the app and start again.": "이 페이지가 계속 열려 있으면 앱으로 돌아가 다시 시작하세요.",
+  "Sign in | Codevalanche": "로그인 | Codevalanche",
+  "This connects the Codevalanche app on this computer. If you did not start it from the app, close this page.": "이 컴퓨터의 Codevalanche 앱을 연결합니다. 앱에서 시작하지 않았다면 이 페이지를 닫으세요.",
+  "You are already signed in": "이미 로그인되어 있습니다",
+  "This browser is signed in as {email}.": "이 브라우저에는 {email}(으)로 로그인되어 있습니다.",
+  "Continue with this account": "이 계정으로 계속하기",
+  "Create another account": "다른 계정 만들기",
+  "Open the link we sent to your email. This page then continues by itself. If this email already has an account, no new email is sent: sign in or reset your password.": "이메일로 보낸 링크를 여세요. 그러면 이 페이지가 자동으로 계속됩니다. 이 이메일로 만든 계정이 이미 있으면 새 이메일은 발송되지 않습니다. 로그인하거나 비밀번호를 재설정하세요.",
+  "Your email is confirmed. Go back to the page where you created your account: it continues by itself.": "이메일이 확인되었습니다. 계정을 만든 페이지로 돌아가세요. 자동으로 계속됩니다.",
+  "This sign-in took too long. Go back to the app and choose Sign in: your account is ready.": "로그인 시간이 초과되었습니다. 앱으로 돌아가 로그인을 선택하세요. 계정은 준비되어 있습니다."
 }

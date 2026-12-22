@@ -75,7 +75,7 @@ try {
     assert.equal(authCalls.length, 1, 'a too-short new password never reaches Auth')
     await page.getByLabel('Password', { exact: true }).fill('twelve-chars')
     await page.getByRole('button', { name: 'Create account', exact: true }).click()
-    await page.getByText('Check your email to confirm your account, then return here to sign in. If this email already has an account, no new email is sent: sign in or reset your password.', { exact: true }).waitFor()
+    await page.getByText('Open the link we sent to your email. This page then continues by itself. If this email already has an account, no new email is sent: sign in or reset your password.', { exact: true }).waitFor()
     assert.equal(authCalls[1].body.data.locale, 'ro', 'the confirmation email follows the browser language')
     assert.deepEqual(turnstileLoads, [])
     assert.deepEqual(errors, [])

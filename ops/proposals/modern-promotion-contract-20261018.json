@@ -68,7 +68,7 @@
     },
     {
       "path": "src/account/app.js",
-      "sha256": "d439f74cb787bf74709a940032a060d57df4776b6dbda8bb0fa98f2242ffc401"
+      "sha256": "5e3a4ac3a1b455e14631c92907519135a5555193e431070d4fe1f805ac40d83b"
     },
     {
       "path": "src/account/helpers.js",

@@ -1114,5 +1114,16 @@
   "한국어": "한국어",
   "日本語": "日本語",
   "简体中文": "简体中文",
-  "繁體中文": "繁體中文"
+  "繁體中文": "繁體中文",
+  "Opening sign-in": "Se deschide conectarea",
+  "If this page stays open, go back to the app and start again.": "Dacă pagina rămâne deschisă, întoarce-te în aplicație și începe din nou.",
+  "Sign in | Codevalanche": "Conectare | Codevalanche",
+  "This connects the Codevalanche app on this computer. If you did not start it from the app, close this page.": "Așa conectezi aplicația Codevalanche de pe acest calculator. Dacă nu ai pornit de aici, din aplicație, închide pagina.",
+  "You are already signed in": "Ești deja conectat",
+  "This browser is signed in as {email}.": "În acest browser ești conectat ca {email}.",
+  "Continue with this account": "Continuă cu acest cont",
+  "Create another account": "Creează alt cont",
+  "Open the link we sent to your email. This page then continues by itself. If this email already has an account, no new email is sent: sign in or reset your password.": "Deschide linkul trimis pe emailul tău. Apoi pagina continuă singură. Dacă emailul are deja un cont, nu se trimite un mesaj nou: conectează-te sau resetează parola.",
+  "Your email is confirmed. Go back to the page where you created your account: it continues by itself.": "Emailul tău este confirmat. Întoarce-te la pagina în care ai creat contul: continuă singură.",
+  "This sign-in took too long. Go back to the app and choose Sign in: your account is ready.": "Conectarea a durat prea mult. Întoarce-te în aplicație și alege Conectare: contul tău este gata."
 }
