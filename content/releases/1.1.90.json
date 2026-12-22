@@ -1,0 +1,312 @@
+{
+  "version": "1.1.90",
+  "date": "2026-12-22",
+  "copy": {
+    "en": {
+      "headline": "Answer every waiting agent from one list",
+      "summary": "When agents in several projects wait for you, answer them all from one list at the top of the window. After a repair, Codevalanche can repeat the test on the old code and on the new code, and tell you what it saw. Agents also no longer receive the app’s own settings.",
+      "sections": [
+        {
+          "title": "One list for everything that waits for you",
+          "body": "Open the activity list at the top and you see each request under its project. Allow, deny or answer right there, without switching projects."
+        },
+        {
+          "title": "See whether the repair really worked",
+          "body": "When an agent changes code and adds or changes a test, Codevalanche runs that test again on separate copies of the old code and the new code. If it failed before and passes now, one sentence at the end of the answer says so. If it passes on both, it tells you the test does not prove a fix. When it cannot tell, it adds nothing. It works with Node’s own test runner, pytest installed in the project’s virtual environment and, on Windows, Vitest."
+        },
+        {
+          "title": "Fixed: agents received the app’s own settings",
+          "body": "In 1.1.89, Claude Code and Codex also received settings meant only for Codevalanche, including internal keys of the app. One of them could make npm install skip or remove a project’s development packages. Agents now get your own terminal environment. If packages went missing from a project, run npm install again."
+        }
+      ]
+    },
+    "ro": {
+      "headline": "Răspunzi tuturor agenților dintr-o singură listă",
+      "summary": "Când agenții din mai multe proiecte te așteaptă, le răspunzi tuturor dintr-o listă aflată în partea de sus a ferestrei. După o reparație, Codevalanche poate repeta testul pe codul vechi și pe cel nou și îți spune ce a văzut. În plus, agenții nu mai primesc setările interne ale aplicației.",
+      "sections": [
+        {
+          "title": "O singură listă cu tot ce te așteaptă",
+          "body": "Deschide lista de activitate de sus și vezi fiecare cerere sub proiectul ei. Aprobi, refuzi sau răspunzi chiar acolo, fără să schimbi proiectul."
+        },
+        {
+          "title": "Vezi dacă reparația chiar a mers",
+          "body": "Când un agent schimbă codul și adaugă sau modifică un test, Codevalanche rulează din nou testul pe copii separate ale codului vechi și ale celui nou. Dacă pica înainte și trece acum, o propoziție la finalul răspunsului îți spune asta. Dacă trece pe amândouă, îți spune că testul nu dovedește o reparație. Când nu poate afla, nu adaugă nimic. Merge cu testele incluse în Node, cu pytest instalat în mediul virtual al proiectului și, pe Windows, cu Vitest."
+        },
+        {
+          "title": "Reparat: agenții primeau setările aplicației",
+          "body": "În 1.1.89, Claude Code și Codex primeau și setări destinate doar aplicației Codevalanche, inclusiv chei interne ale ei. Una dintre ele putea face ca npm install să sară peste pachetele de dezvoltare ale unui proiect sau să le șteargă. Acum agenții primesc mediul tău obișnuit din terminal. Dacă dintr-un proiect lipsesc pachete, rulează din nou npm install."
+        }
+      ]
+    },
+    "de": {
+      "headline": "Allen wartenden Agenten aus einer Liste antworten",
+      "summary": "Wenn Agenten in mehreren Projekten auf dich warten, antwortest du allen aus einer Liste oben im Fenster. Nach einer Reparatur kann Codevalanche den Test mit dem alten und dem neuen Code wiederholen und dir sagen, was dabei herauskam. Außerdem erhalten Agenten nicht mehr die eigenen Einstellungen der App.",
+      "sections": [
+        {
+          "title": "Eine Liste für alles, was auf dich wartet",
+          "body": "Öffne oben die Aktivitätsliste, und du siehst jede Anfrage unter ihrem Projekt. Du kannst sie direkt dort erlauben, ablehnen oder beantworten, ohne das Projekt zu wechseln."
+        },
+        {
+          "title": "Sieh, ob die Reparatur wirklich funktioniert hat",
+          "body": "Wenn ein Agent Code ändert und einen Test hinzufügt oder ändert, führt Codevalanche diesen Test noch einmal auf getrennten Kopien des alten und des neuen Codes aus. Ist er vorher fehlgeschlagen und besteht jetzt, sagt dir das ein Satz am Ende der Antwort. Besteht er mit beiden, erfährst du, dass der Test keine Reparatur beweist. Lässt es sich nicht feststellen, wird nichts hinzugefügt. Das funktioniert mit dem Test-Runner von Node, mit pytest in der virtuellen Umgebung des Projekts und unter Windows auch mit Vitest."
+        },
+        {
+          "title": "Behoben: Agenten erhielten Einstellungen der App",
+          "body": "In 1.1.89 erhielten Claude Code und Codex auch Einstellungen, die nur für Codevalanche gedacht waren, darunter interne Schlüssel der App. Eine davon konnte dazu führen, dass npm install die Entwicklungspakete eines Projekts ausließ oder entfernte. Agenten erhalten jetzt deine eigene Terminalumgebung. Falls in einem Projekt Pakete fehlen, führe npm install erneut aus."
+        }
+      ]
+    },
+    "es": {
+      "headline": "Responde a todos los agentes desde una sola lista",
+      "summary": "Cuando agentes de varios proyectos te esperan, puedes responder a todos desde una lista en la parte superior de la ventana. Tras una reparación, Codevalanche puede repetir la prueba con el código antiguo y con el nuevo, y decirte qué ha visto. Además, los agentes ya no reciben los ajustes propios de la app.",
+      "sections": [
+        {
+          "title": "Una lista con todo lo que te espera",
+          "body": "Abre la lista de actividad de arriba y verás cada solicitud bajo su proyecto. Permite, rechaza o responde ahí mismo, sin cambiar de proyecto."
+        },
+        {
+          "title": "Comprueba si la reparación funcionó de verdad",
+          "body": "Cuando un agente cambia código y añade o modifica una prueba, Codevalanche vuelve a ejecutarla en copias separadas del código antiguo y del nuevo. Si antes fallaba y ahora pasa, una frase al final de la respuesta lo dice. Si pasa con ambos, te avisa de que la prueba no demuestra una reparación. Cuando no puede saberlo, no añade nada. Funciona con las pruebas integradas de Node, con pytest instalado en el entorno virtual del proyecto y, en Windows, con Vitest."
+        },
+        {
+          "title": "Corregido: los agentes recibían ajustes de la app",
+          "body": "En la 1.1.89, Claude Code y Codex también recibían ajustes destinados solo a Codevalanche, incluidas claves internas de la app. Uno de ellos podía hacer que npm install omitiera o eliminara los paquetes de desarrollo de un proyecto. Ahora los agentes reciben tu propio entorno de terminal. Si faltan paquetes en un proyecto, vuelve a ejecutar npm install."
+        }
+      ]
+    },
+    "fr": {
+      "headline": "Répondez à tous les agents depuis une seule liste",
+      "summary": "Quand des agents de plusieurs projets vous attendent, répondez-leur à tous depuis une liste en haut de la fenêtre. Après une réparation, Codevalanche peut relancer le test sur l’ancien code et sur le nouveau, puis vous dire ce qu’il a constaté. De plus, les agents ne reçoivent plus les réglages propres à l’application.",
+      "sections": [
+        {
+          "title": "Une seule liste pour tout ce qui vous attend",
+          "body": "Ouvrez la liste d’activité en haut : chaque demande apparaît sous son projet. Autorisez, refusez ou répondez sur place, sans changer de projet."
+        },
+        {
+          "title": "Voyez si la réparation a vraiment fonctionné",
+          "body": "Quand un agent modifie du code et ajoute ou modifie un test, Codevalanche relance ce test sur des copies séparées de l’ancien et du nouveau code. S’il échouait avant et réussit maintenant, une phrase à la fin de la réponse vous le dit. S’il réussit sur les deux, elle vous indique que le test ne prouve pas la réparation. Quand il est impossible de le savoir, rien n’est ajouté. Cela fonctionne avec les tests intégrés à Node, pytest installé dans l’environnement virtuel du projet et, sous Windows, Vitest."
+        },
+        {
+          "title": "Corrigé : les agents recevaient les réglages de l’application",
+          "body": "Dans la version 1.1.89, Claude Code et Codex recevaient aussi des réglages réservés à Codevalanche, dont des clés internes de l’application. L’un d’eux pouvait amener npm install à ignorer ou à supprimer les paquets de développement d’un projet. Les agents reçoivent désormais votre propre environnement de terminal. S’il manque des paquets dans un projet, relancez npm install."
+        }
+      ]
+    },
+    "it": {
+      "headline": "Rispondi a tutti gli agenti da un unico elenco",
+      "summary": "Quando gli agenti di più progetti ti aspettano, puoi rispondere a tutti da un elenco nella parte alta della finestra. Dopo una riparazione, Codevalanche può ripetere il test sul codice vecchio e su quello nuovo e dirti che cosa ha visto. Inoltre, gli agenti non ricevono più le impostazioni interne dell’app.",
+      "sections": [
+        {
+          "title": "Un unico elenco per tutto ciò che ti aspetta",
+          "body": "Apri l’elenco delle attività in alto e vedi ogni richiesta sotto il suo progetto. Consenti, rifiuta o rispondi direttamente lì, senza cambiare progetto."
+        },
+        {
+          "title": "Scopri se la riparazione ha funzionato davvero",
+          "body": "Quando un agente modifica il codice e aggiunge o cambia un test, Codevalanche lo esegue di nuovo su copie separate del codice vecchio e di quello nuovo. Se prima falliva e ora passa, una frase alla fine della risposta te lo dice. Se passa su entrambi, ti avvisa che il test non dimostra una riparazione. Quando non può stabilirlo, non aggiunge nulla. Funziona con i test integrati di Node, con pytest installato nell’ambiente virtuale del progetto e, su Windows, con Vitest."
+        },
+        {
+          "title": "Corretto: gli agenti ricevevano le impostazioni dell’app",
+          "body": "Nella 1.1.89, Claude Code e Codex ricevevano anche impostazioni destinate solo a Codevalanche, comprese chiavi interne dell’app. Una di queste poteva far sì che npm install saltasse o rimuovesse i pacchetti di sviluppo di un progetto. Ora gli agenti ricevono il tuo ambiente di terminale. Se in un progetto mancano dei pacchetti, esegui di nuovo npm install."
+        }
+      ]
+    },
+    "pt-BR": {
+      "headline": "Responda a todos os agentes em uma única lista",
+      "summary": "Quando agentes de vários projetos esperam por você, responda a todos em uma lista no topo da janela. Depois de um reparo, o Codevalanche pode repetir o teste no código antigo e no novo e dizer o que viu. Além disso, os agentes não recebem mais as configurações internas do app.",
+      "sections": [
+        {
+          "title": "Uma lista com tudo o que espera por você",
+          "body": "Abra a lista de atividade no topo e veja cada pedido abaixo do seu projeto. Permita, negue ou responda ali mesmo, sem trocar de projeto."
+        },
+        {
+          "title": "Veja se o reparo funcionou de verdade",
+          "body": "Quando um agente altera o código e adiciona ou altera um teste, o Codevalanche executa esse teste de novo em cópias separadas do código antigo e do novo. Se ele falhava antes e passa agora, uma frase no fim da resposta diz isso. Se passa nos dois, ela avisa que o teste não comprova um reparo. Quando não dá para saber, nada é adicionado. Funciona com os testes integrados do Node, com o pytest instalado no ambiente virtual do projeto e, no Windows, com o Vitest."
+        },
+        {
+          "title": "Corrigido: os agentes recebiam configurações do app",
+          "body": "Na 1.1.89, o Claude Code e o Codex também recebiam configurações destinadas apenas ao Codevalanche, inclusive chaves internas do app. Uma delas podia fazer o npm install ignorar ou remover os pacotes de desenvolvimento de um projeto. Agora os agentes recebem o seu próprio ambiente de terminal. Se faltarem pacotes em um projeto, execute npm install novamente."
+        }
+      ]
+    },
+    "id": {
+      "headline": "Jawab semua agen dari satu daftar",
+      "summary": "Saat agen di beberapa proyek menunggu Anda, jawab semuanya dari satu daftar di bagian atas jendela. Setelah perbaikan, Codevalanche dapat mengulang tes pada kode lama dan kode baru, lalu memberi tahu hasilnya. Agen juga tidak lagi menerima pengaturan internal aplikasi.",
+      "sections": [
+        {
+          "title": "Satu daftar untuk semua yang menunggu Anda",
+          "body": "Buka daftar aktivitas di bagian atas dan lihat setiap permintaan di bawah proyeknya. Izinkan, tolak, atau jawab langsung di sana tanpa berpindah proyek."
+        },
+        {
+          "title": "Lihat apakah perbaikannya benar-benar berhasil",
+          "body": "Saat agen mengubah kode dan menambahkan atau mengubah tes, Codevalanche menjalankan tes itu lagi pada salinan terpisah dari kode lama dan kode baru. Jika sebelumnya gagal dan sekarang lulus, satu kalimat di akhir jawaban menyatakannya. Jika lulus pada keduanya, Anda diberi tahu bahwa tes itu tidak membuktikan perbaikan. Jika tidak dapat dipastikan, tidak ada yang ditambahkan. Ini berfungsi dengan tes bawaan Node, pytest yang terpasang di lingkungan virtual proyek, dan, di Windows, Vitest."
+        },
+        {
+          "title": "Diperbaiki: agen menerima pengaturan aplikasi",
+          "body": "Di 1.1.89, Claude Code dan Codex juga menerima pengaturan yang hanya ditujukan untuk Codevalanche, termasuk kunci internal aplikasi. Salah satunya dapat membuat npm install melewati atau menghapus paket pengembangan proyek. Kini agen menerima lingkungan terminal Anda sendiri. Jika ada paket yang hilang dari proyek, jalankan npm install lagi."
+        }
+      ]
+    },
+    "tr": {
+      "headline": "Bekleyen tüm ajanlara tek listeden yanıt verin",
+      "summary": "Birden fazla projedeki ajanlar sizi beklediğinde, hepsine pencerenin üstündeki tek listeden yanıt verin. Bir onarımdan sonra Codevalanche testi eski ve yeni kodda yineleyip ne gördüğünü söyleyebilir. Ayrıca ajanlar artık uygulamanın kendi ayarlarını almaz.",
+      "sections": [
+        {
+          "title": "Sizi bekleyen her şey için tek liste",
+          "body": "Üstteki etkinlik listesini açın; her isteği kendi projesinin altında görürsünüz. Proje değiştirmeden oradan izin verin, reddedin veya yanıtlayın."
+        },
+        {
+          "title": "Onarımın gerçekten işe yarayıp yaramadığını görün",
+          "body": "Bir ajan kodu değiştirip test eklediğinde veya bir testi değiştirdiğinde, Codevalanche bu testi eski ve yeni kodun ayrı kopyalarında yeniden çalıştırır. Test önce başarısız olup şimdi geçiyorsa, yanıtın sonundaki bir cümle bunu söyler. İkisinde de geçiyorsa, testin bir onarımı kanıtlamadığını belirtir. Emin olunamadığında hiçbir şey eklenmez. Node'un yerleşik testleri, projenin sanal ortamında kurulu pytest ve Windows'ta Vitest ile çalışır."
+        },
+        {
+          "title": "Düzeltildi: ajanlar uygulamanın ayarlarını alıyordu",
+          "body": "1.1.89 sürümünde Claude Code ve Codex, uygulamanın dahili anahtarları dahil, yalnızca Codevalanche için olan ayarları da alıyordu. Bunlardan biri npm install komutunun bir projenin geliştirme paketlerini atlamasına veya kaldırmasına yol açabiliyordu. Ajanlar artık sizin kendi terminal ortamınızı alır. Bir projede eksik paket varsa npm install komutunu yeniden çalıştırın."
+        }
+      ]
+    },
+    "ru": {
+      "headline": "Отвечайте всем агентам из одного списка",
+      "summary": "Когда вас ждут агенты в нескольких проектах, отвечайте всем из одного списка в верхней части окна. После исправления Codevalanche может повторить тест на старом и новом коде и сообщить, что получилось. Кроме того, агенты больше не получают собственные настройки приложения.",
+      "sections": [
+        {
+          "title": "Один список всего, что вас ждёт",
+          "body": "Откройте список активности вверху: каждый запрос показан под своим проектом. Разрешайте, отклоняйте или отвечайте прямо там, не переключая проект."
+        },
+        {
+          "title": "Узнайте, действительно ли исправление сработало",
+          "body": "Когда агент меняет код и добавляет или изменяет тест, Codevalanche снова запускает этот тест на отдельных копиях старого и нового кода. Если раньше он не проходил, а теперь проходит, об этом скажет одно предложение в конце ответа. Если он проходит в обоих случаях, вы узнаете, что тест не доказывает исправление. Если определить это нельзя, ничего не добавляется. Работает со встроенными тестами Node, с pytest, установленным в виртуальном окружении проекта, и, в Windows, с Vitest."
+        },
+        {
+          "title": "Исправлено: агенты получали настройки приложения",
+          "body": "В версии 1.1.89 Claude Code и Codex получали и настройки, предназначенные только для Codevalanche, включая внутренние ключи приложения. Из-за одной из них npm install мог пропустить или удалить пакеты разработки проекта. Теперь агенты получают окружение вашего собственного терминала. Если в проекте не хватает пакетов, снова запустите npm install."
+        }
+      ]
+    },
+    "ar": {
+      "headline": "أجب عن جميع الوكلاء من قائمة واحدة",
+      "summary": "عندما ينتظرك وكلاء في عدة مشاريع، أجب عنهم جميعًا من قائمة واحدة أعلى النافذة. وبعد الإصلاح، يستطيع Codevalanche إعادة الاختبار على الشيفرة القديمة والجديدة وإخبارك بما رآه. كما لم يعد الوكلاء يتلقون إعدادات التطبيق الداخلية.",
+      "sections": [
+        {
+          "title": "قائمة واحدة لكل ما ينتظرك",
+          "body": "افتح قائمة النشاط في الأعلى لترى كل طلب تحت مشروعه. اسمح أو ارفض أو أجب من هناك مباشرةً، دون تبديل المشروع."
+        },
+        {
+          "title": "اعرف هل نجح الإصلاح فعلًا",
+          "body": "عندما يغيّر وكيل الشيفرة ويضيف اختبارًا أو يعدّله، يعيد Codevalanche تشغيل هذا الاختبار على نسختين منفصلتين من الشيفرة القديمة والجديدة. إذا كان يفشل سابقًا وينجح الآن، تخبرك بذلك جملة في نهاية الإجابة. وإذا نجح في الحالتين، تخبرك بأن الاختبار لا يثبت الإصلاح. وعندما يتعذر الحكم، لا يُضاف شيء. يعمل ذلك مع اختبارات Node المدمجة وpytest المثبّت في البيئة الافتراضية للمشروع، وعلى Windows مع Vitest."
+        },
+        {
+          "title": "تم الإصلاح: كان الوكلاء يتلقون إعدادات التطبيق",
+          "body": "في الإصدار 1.1.89، كان Claude Code وCodex يتلقيان أيضًا إعدادات مخصصة لـ Codevalanche فقط، ومنها مفاتيح داخلية للتطبيق. وكان أحدها قد يجعل npm install يتخطى حزم التطوير في المشروع أو يزيلها. يتلقى الوكلاء الآن بيئة الطرفية الخاصة بك. إذا كانت هناك حزم ناقصة في مشروع، فشغّل npm install من جديد."
+        }
+      ]
+    },
+    "hi": {
+      "headline": "सभी एजेंटों को एक ही सूची से जवाब दें",
+      "summary": "जब कई प्रोजेक्ट के एजेंट आपका इंतज़ार कर रहे हों, तो विंडो के ऊपर मौजूद एक ही सूची से सबको जवाब दें। सुधार के बाद Codevalanche पुराने और नए कोड पर टेस्ट दोहराकर बता सकता है कि उसने क्या देखा। साथ ही, एजेंटों को अब ऐप की अपनी सेटिंग नहीं मिलतीं।",
+      "sections": [
+        {
+          "title": "जो कुछ आपका इंतज़ार कर रहा है, सब एक सूची में",
+          "body": "ऊपर गतिविधि सूची खोलें और हर अनुरोध को उसके प्रोजेक्ट के नीचे देखें। प्रोजेक्ट बदले बिना वहीं अनुमति दें, मना करें या जवाब दें।"
+        },
+        {
+          "title": "देखें कि सुधार सचमुच काम कर गया या नहीं",
+          "body": "जब कोई एजेंट कोड बदलता है और टेस्ट जोड़ता या बदलता है, तो Codevalanche उस टेस्ट को पुराने और नए कोड की अलग-अलग कॉपी पर फिर चलाता है। अगर वह पहले फेल होता था और अब पास होता है, तो जवाब के अंत में एक वाक्य यह बताता है। अगर वह दोनों पर पास होता है, तो बताया जाता है कि टेस्ट सुधार साबित नहीं करता। जब पता नहीं चल सकता, तो कुछ नहीं जोड़ा जाता। यह Node के अपने टेस्ट, प्रोजेक्ट के वर्चुअल एनवायरनमेंट में इंस्टॉल pytest और Windows पर Vitest के साथ काम करता है।"
+        },
+        {
+          "title": "ठीक किया गया: एजेंटों को ऐप की सेटिंग मिलती थीं",
+          "body": "1.1.89 में Claude Code और Codex को केवल Codevalanche के लिए बनी सेटिंग भी मिलती थीं, जिनमें ऐप की अंदरूनी कुंजियाँ शामिल थीं। उनमें से एक के कारण npm install किसी प्रोजेक्ट के डेवलपमेंट पैकेज छोड़ या हटा सकता था। अब एजेंटों को आपका अपना टर्मिनल एनवायरनमेंट मिलता है। अगर किसी प्रोजेक्ट में पैकेज गायब हों, तो npm install फिर चलाएँ।"
+        }
+      ]
+    },
+    "ja": {
+      "headline": "待っているすべてのエージェントに 1 つのリストから回答",
+      "summary": "複数のプロジェクトでエージェントがあなたを待っているとき、ウィンドウ上部の 1 つのリストから全員に回答できます。修正後、Codevalanche は古いコードと新しいコードでテストをやり直し、確認した結果を伝えられます。また、エージェントにアプリ自体の設定が渡らなくなりました。",
+      "sections": [
+        {
+          "title": "待っているものをすべて 1 つのリストに",
+          "body": "上部のアクティビティ一覧を開くと、各リクエストがプロジェクトごとに表示されます。プロジェクトを切り替えずに、その場で許可、拒否、回答ができます。"
+        },
+        {
+          "title": "修正が本当に効いたかを確認",
+          "body": "エージェントがコードを変更し、テストを追加または変更すると、Codevalanche は古いコードと新しいコードの別々のコピーでそのテストを再実行します。以前は失敗し、今は成功する場合は、回答の最後の 1 文でお知らせします。両方で成功する場合は、そのテストが修正の証明にならないことを伝えます。判断できないときは何も追加しません。Node 標準のテスト、プロジェクトの仮想環境にインストールされた pytest、Windows では Vitest に対応しています。"
+        },
+        {
+          "title": "修正済み: エージェントにアプリの設定が渡っていた問題",
+          "body": "1.1.89 では、Claude Code と Codex に、アプリの内部キーを含む Codevalanche 専用の設定も渡っていました。そのうちの 1 つが原因で、npm install がプロジェクトの開発用パッケージを省略または削除することがありました。現在、エージェントにはあなた自身のターミナル環境が渡されます。プロジェクトのパッケージが足りない場合は、npm install をもう一度実行してください。"
+        }
+      ]
+    },
+    "ko": {
+      "headline": "기다리는 모든 에이전트에게 한 목록에서 답하기",
+      "summary": "여러 프로젝트의 에이전트가 기다리고 있을 때, 창 위쪽의 목록 하나에서 모두에게 답할 수 있습니다. 수정 후에는 Codevalanche가 이전 코드와 새 코드에서 테스트를 다시 실행하고 확인한 결과를 알려 줄 수 있습니다. 또한 에이전트는 더 이상 앱 자체의 설정을 받지 않습니다.",
+      "sections": [
+        {
+          "title": "기다리는 모든 것을 한 목록에서",
+          "body": "위쪽의 활동 목록을 열면 각 요청이 해당 프로젝트 아래에 표시됩니다. 프로젝트를 바꾸지 않고 바로 허용하거나 거부하거나 답할 수 있습니다."
+        },
+        {
+          "title": "수정이 정말 효과가 있었는지 확인",
+          "body": "에이전트가 코드를 변경하고 테스트를 추가하거나 변경하면, Codevalanche가 이전 코드와 새 코드의 별도 사본에서 그 테스트를 다시 실행합니다. 전에는 실패했고 지금은 통과하면 답변 끝의 한 문장이 이를 알려 줍니다. 둘 다 통과하면 테스트가 수정을 증명하지 못한다고 알려 줍니다. 판단할 수 없으면 아무것도 추가하지 않습니다. Node 기본 테스트, 프로젝트 가상 환경에 설치된 pytest, Windows에서는 Vitest에서 작동합니다."
+        },
+        {
+          "title": "수정됨: 에이전트가 앱 설정을 받던 문제",
+          "body": "1.1.89에서는 Claude Code와 Codex가 앱의 내부 키를 포함해 Codevalanche 전용 설정도 받았습니다. 그중 하나 때문에 npm install이 프로젝트의 개발 패키지를 건너뛰거나 제거할 수 있었습니다. 이제 에이전트는 사용자의 터미널 환경을 받습니다. 프로젝트에 빠진 패키지가 있으면 npm install을 다시 실행하세요."
+        }
+      ]
+    },
+    "vi": {
+      "headline": "Trả lời mọi tác nhân từ một danh sách",
+      "summary": "Khi các tác nhân ở nhiều dự án đang chờ bạn, hãy trả lời tất cả từ một danh sách ở đầu cửa sổ. Sau khi sửa lỗi, Codevalanche có thể chạy lại bài kiểm thử trên mã cũ và mã mới rồi cho bạn biết kết quả. Các tác nhân cũng không còn nhận cài đặt riêng của ứng dụng.",
+      "sections": [
+        {
+          "title": "Một danh sách cho mọi thứ đang chờ bạn",
+          "body": "Mở danh sách hoạt động ở phía trên để xem từng yêu cầu bên dưới dự án của nó. Cho phép, từ chối hoặc trả lời ngay tại đó mà không cần chuyển dự án."
+        },
+        {
+          "title": "Xem bản sửa có thực sự hiệu quả không",
+          "body": "Khi một tác nhân thay đổi mã và thêm hoặc sửa bài kiểm thử, Codevalanche chạy lại bài kiểm thử đó trên các bản sao riêng của mã cũ và mã mới. Nếu trước đây thất bại và giờ đã đạt, một câu ở cuối câu trả lời sẽ cho biết điều đó. Nếu đạt trên cả hai, bạn sẽ biết rằng bài kiểm thử không chứng minh được bản sửa. Khi không thể xác định, ứng dụng không thêm gì. Tính năng này hoạt động với bộ kiểm thử có sẵn của Node, pytest được cài trong môi trường ảo của dự án và, trên Windows, Vitest."
+        },
+        {
+          "title": "Đã sửa: tác nhân nhận cài đặt của ứng dụng",
+          "body": "Trong 1.1.89, Claude Code và Codex còn nhận cả những cài đặt chỉ dành cho Codevalanche, gồm cả khóa nội bộ của ứng dụng. Một trong số đó có thể khiến npm install bỏ qua hoặc xóa các gói phát triển của dự án. Giờ đây, các tác nhân nhận môi trường terminal của chính bạn. Nếu dự án bị thiếu gói, hãy chạy lại npm install."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "headline": "在一个列表中回复所有等待的代理",
+      "summary": "当多个项目中的代理都在等您时，可以在窗口顶部的一个列表中全部回复。修复之后，Codevalanche 可以在旧代码和新代码上重新运行测试，并告诉您结果。此外，代理不再收到应用自身的设置。",
+      "sections": [
+        {
+          "title": "所有等待您的事项都在一个列表中",
+          "body": "打开顶部的活动列表，每个请求都显示在所属项目下方。无需切换项目，直接在那里允许、拒绝或回答。"
+        },
+        {
+          "title": "看看修复是否真的有效",
+          "body": "当代理修改代码并添加或修改测试时，Codevalanche 会在旧代码和新代码的独立副本上再次运行该测试。如果之前失败、现在通过，回答末尾会用一句话说明。如果两者都通过，它会告诉您该测试不能证明修复有效。无法判断时，不会添加任何内容。支持 Node 自带的测试、安装在项目虚拟环境中的 pytest，在 Windows 上还支持 Vitest。"
+        },
+        {
+          "title": "已修复：代理会收到应用的设置",
+          "body": "在 1.1.89 中，Claude Code 和 Codex 还会收到仅供 Codevalanche 使用的设置，包括应用的内部密钥。其中一项可能导致 npm install 跳过或删除项目的开发依赖包。现在，代理使用的是您自己的终端环境。如果某个项目缺少依赖包，请重新运行 npm install。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "headline": "在一份清單中回覆所有等待的代理程式",
+      "summary": "當多個專案中的代理程式都在等您時，可以在視窗頂端的一份清單中全部回覆。修正之後，Codevalanche 可以在舊程式碼和新程式碼上重新執行測試，並告訴您結果。此外，代理程式不會再收到應用程式本身的設定。",
+      "sections": [
+        {
+          "title": "所有等待您的事項都在一份清單中",
+          "body": "開啟頂端的活動清單，每個要求都顯示在所屬專案下方。不必切換專案，直接在那裡允許、拒絕或回答。"
+        },
+        {
+          "title": "看看修正是否真的有效",
+          "body": "當代理程式修改程式碼並新增或修改測試時，Codevalanche 會在舊程式碼和新程式碼的獨立副本上再次執行該測試。如果之前失敗、現在通過，回答結尾會用一句話說明。如果兩者都通過，它會告訴您該測試無法證明修正有效。無法判斷時，不會加入任何內容。支援 Node 內建的測試、安裝在專案虛擬環境中的 pytest，在 Windows 上也支援 Vitest。"
+        },
+        {
+          "title": "已修正：代理程式會收到應用程式的設定",
+          "body": "在 1.1.89 中，Claude Code 和 Codex 還會收到僅供 Codevalanche 使用的設定，包括應用程式的內部金鑰。其中一項可能導致 npm install 略過或移除專案的開發套件。現在，代理程式使用的是您自己的終端機環境。如果某個專案缺少套件，請重新執行 npm install。"
+        }
+      ]
+    }
+  }
+}
