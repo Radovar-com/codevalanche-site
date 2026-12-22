@@ -38,7 +38,7 @@ export function validateSitemapLocations(sitemap, canonicalUrls) {
   for (const url of canonicalUrls) requireValue(locations.includes(url), `sitemap is missing ${url}`);
 }
 
-export async function validateSeoExport(destination, docsPages = []) {
+export async function validateSeoExport(destination, docsPages = [], englishPages = []) {
   const canonicalUrls = new Set();
   for (const page of MARKETING_PAGES) {
     for (const locale of LOCALES) {
@@ -91,13 +91,14 @@ export async function validateSeoExport(destination, docsPages = []) {
   }
 
   // Docs pages in every language: own canonical, title, description, social tags, schema and CSP.
-  for (const page of docsPages) {
+  for (const page of [...docsPages, ...englishPages]) {
     const document = parse(await readFile(path.join(destination, page.file), 'utf8'));
     const canonicalUrl = new URL(page.path, SITE_ORIGIN).href;
     const htmlRoot = walk(document, node => node.tagName === 'html')[0];
     requireValue(attrs(htmlRoot ?? {}).get('lang') === (page.locale?.tag ?? 'en'), `${page.file} has wrong lang`);
     const hreflangs = walk(document, node => node.tagName === 'link' && attrs(node).has('hreflang')).map(node => attrs(node).get('hreflang'));
-    requireValue(LOCALES.every(locale => hreflangs.includes(locale.tag)) && hreflangs.includes('x-default'), `${page.file} is missing language alternates`);
+    if (englishPages.includes(page)) requireValue(hreflangs.length === 0, `${page.file} is English only and must not name other languages`);
+    else requireValue(LOCALES.every(locale => hreflangs.includes(locale.tag)) && hreflangs.includes('x-default'), `${page.file} is missing language alternates`);
     const canonicalNodes = walk(document, node => node.tagName === 'link' && (attrs(node).get('rel') ?? '').split(/\s+/).includes('canonical'));
     requireValue(canonicalNodes.length === 1 && attrs(canonicalNodes[0]).get('href') === canonicalUrl, `${page.file} has wrong canonical`);
     requireValue(Boolean(text(walk(document, node => node.tagName === 'title')[0] ?? {}).trim()), `${page.file} has no title`);
