@@ -47,6 +47,26 @@
 .docs-article .guide-try a.button-primary{color:var(--paper);text-decoration:none;white-space:nowrap}
 .guide-next{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
 .docs-article .guide-next a{color:var(--ink);text-decoration:none}
+/* Before and after bars. Every value is written out, so the bars only show the ratio. */
+.gbars{margin:26px 0 24px;display:grid;gap:22px}
+.gbars figure{margin:0;padding:0}
+.gbars figcaption{color:var(--ink);font-size:15px;margin-bottom:8px}
+.gbar{display:grid;grid-template-columns:64px minmax(0,1fr) 84px;align-items:center;gap:12px;font-size:13.5px;color:var(--ink-muted);line-height:1;padding:3px 0}
+.gbar i{display:block;height:12px;min-width:3px;border-radius:0 4px 4px 0;background:#6b7276}
+.gbar.now{color:var(--ink)}.gbar.now i{background:var(--accent)}
+.gbar b{font-weight:500;text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
+.gline{margin:26px 0;padding:22px 20px 18px;border:1px solid var(--line-strong);border-radius:14px}
+.gline ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gline li b{display:block;font-size:clamp(24px,4vw,36px);font-weight:500;color:var(--ink);letter-spacing:-.02em}
+.gline li{font-size:14px;line-height:1.45}
+.gaxis{position:relative;height:26px;margin:4px 8px 16px;border-bottom:2px solid var(--line-strong)}
+.gaxis i{position:absolute;bottom:-7px;width:12px;height:12px;margin-inline-start:-6px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px var(--paper)}
+.groad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0}
+.groad>div{padding:18px 20px;border:1px solid var(--line-strong);border-radius:16px}
+.groad h3{margin:0 0 6px}
+.groad p{margin:0;font-size:15px}
+.groad .on{border-color:rgba(110,231,208,.35);background:rgba(110,231,208,.035)}
+@media (max-width:700px){.groad{grid-template-columns:1fr}.gbar{grid-template-columns:52px minmax(0,1fr) 78px}}
 @media (max-width:1100px){.guide-shell,.guide-shell.wide{grid-template-columns:minmax(0,760px)}.guide-shell.wide{grid-template-columns:minmax(0,940px)}}
 @media (max-width:900px){.guide-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:700px){
