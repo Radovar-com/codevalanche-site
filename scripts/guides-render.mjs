@@ -120,7 +120,7 @@ function renderArticle(page) {
       <h1>${esc(page.title)}</h1>
       <p class="docs-lede">${esc(page.lede)}</p>
       <p class="docs-meta">${minutes(page.body)} min read · Updated ${dateLabel} · By the Codevalanche team</p>
-      <div class="guide-answer"><span class="guide-art">${ART[page.art]}</span><div><strong>The short answer</strong><p>${esc(page.answer)}</p></div></div>
+      <div class="guide-answer"><div><strong>The short answer</strong><p>${esc(page.answer)}</p></div></div>
       ${page.body}
       ${sources}
       <aside class="guide-try"><div><strong>Try it with your own project</strong><span>Free and open source. No account needed.</span></div><a class="button button-primary" data-release-primary href="/download/">Download</a></aside>

@@ -59,11 +59,10 @@ export const roadmap = {
   nav: 'What is next',
   description: 'The public list for Codevalanche: what shipped recently, what is in work now, what comes after it, and the gaps we know about. No dates that we cannot keep.',
   lede: 'You should not have to guess whether the thing you are missing is coming. This is our list, including the parts that do not look good.',
-  answer: 'In work now: a Mac version, and one list where you answer all your agents. After that: the phone and signed Windows installers. We do not give dates, because we would only have to break them.',
+  answer: 'In work now: a Mac version. After that: the phone and signed Windows installers. We do not give dates, because we would only have to break them.',
   body: [
     h2('now', 'In work now'),
     road([
-      ['One list for every agent that needs you', 'When several agents wait for an answer or a permission, you answer all of them from one place.', true],
       ['Codevalanche for Mac', 'The same app on macOS.', true],
     ]),
     h2('next', 'After that'),
@@ -73,6 +72,7 @@ export const roadmap = {
     ]),
     h2('done', 'Done recently'),
     table([
+      ['1.1.90', 'One list where you answer every waiting agent. A check that shows whether a repair really worked.'],
       ['1.1.89', 'New Claude models appear without an app update. More local models, and local models that read images.'],
       ['1.1.88', 'Stop within milliseconds. Your place in a long conversation is kept.'],
       ['1.1.87', 'Queued messages can be corrected before they go. Coming back to a project is almost twice as fast.'],

@@ -145,7 +145,7 @@ export const linux = {
       ['Computer use', 'Not yet. Agents cannot see or control other apps.'],
       ['Built-in terminal', 'Not yet. Agents still run commands; you do not get a terminal pane of your own.'],
       ['Our engine for local models', 'Not yet. The engine that the app downloads and runs for you is packaged for Windows only.'],
-    ], ['Feature', 'On Linux, version 1.1.89']),
+    ], ['Feature', 'On Linux, version 1.1.90']),
     h2('install', 'Install it'),
     p('You need a 64-bit Intel or AMD computer with Debian, Ubuntu or a distribution based on them, and a desktop. We test on Ubuntu 24.04. Debian should work and we have not tested it as thoroughly.'),
     steps([
