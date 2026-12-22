@@ -1,0 +1,448 @@
+{
+  "version": "1.1.89",
+  "date": "2026-12-22",
+  "copy": {
+    "en": {
+      "headline": "New models show up on their own",
+      "summary": "Opus 5.6 and Sonnet 5.6 are here, and the next Claude models appear in the list once Claude Code offers them, without waiting for a new version of Codevalanche. More local models run too, and they can read your images.",
+      "sections": [
+        {
+          "title": "Opus 5.6, Sonnet 5.6 and what comes next",
+          "body": "Codevalanche now lists every model your Claude Code offers. On Windows, while it is idle, the app also brings Claude Code up to date, so new models arrive without a new version of Codevalanche. If you turned CLI updates off, the app leaves it alone."
+        },
+        {
+          "title": "API keys follow along",
+          "body": "For providers connected with an API key, Codevalanche reads the list of models in the background and offers the new ones directly in the chat."
+        },
+        {
+          "title": "More local models",
+          "body": "On Windows, the app can bring a newer local engine from a signed list, without reinstalling, and it refuses a list that was altered. We ran Muse-Glimmer 1.5 30B and NemoChonk Nano 95B on a PC with 64 GB of memory."
+        },
+        {
+          "title": "Local models that read images",
+          "body": "Attach an image and a local model with vision support can read it. In our test, both models above read the text in a screenshot correctly. The first image can take about two minutes."
+        },
+        {
+          "title": "Limits at a glance",
+          "body": "The Limits left bar now shows how much you have left, not how much you used."
+        }
+      ]
+    },
+    "ro": {
+      "headline": "Modelele noi apar singure",
+      "summary": "Opus 5.6 și Sonnet 5.6 sunt aici, iar următoarele modele Claude apar în listă imediat ce le oferă Claude Code, fără să aștepți o versiune nouă de Codevalanche. Rulează și mai multe modele locale, care îți pot citi imaginile.",
+      "sections": [
+        {
+          "title": "Opus 5.6, Sonnet 5.6 și ce urmează",
+          "body": "Codevalanche arată acum toate modelele pe care le oferă Claude Code de la tine. Pe Windows, când nu lucrează, aplicația aduce și Claude Code la zi, așa că modelele noi ajung fără o versiune nouă de Codevalanche. Dacă ai oprit actualizările CLI, aplicația nu se atinge de el."
+        },
+        {
+          "title": "La fel și cu cheile API",
+          "body": "Pentru furnizorii conectați cu o cheie API, Codevalanche citește în fundal lista de modele și le oferă pe cele noi direct în chat."
+        },
+        {
+          "title": "Mai multe modele locale",
+          "body": "Pe Windows, aplicația poate aduce un motor local mai nou dintr-o listă semnată, fără reinstalare, și refuză o listă modificată. Am rulat Muse-Glimmer 1.5 30B și NemoChonk Nano 95B pe un PC cu 64 GB de memorie."
+        },
+        {
+          "title": "Modele locale care citesc imagini",
+          "body": "Atașează o imagine, iar un model local cu suport pentru imagini o poate citi. În testul nostru, ambele modele de mai sus au citit corect textul dintr-o captură de ecran. Prima imagine poate dura cam două minute."
+        },
+        {
+          "title": "Limitele, dintr-o privire",
+          "body": "Bara cu limitele rămase arată acum cât mai ai, nu cât ai folosit."
+        }
+      ]
+    },
+    "de": {
+      "headline": "Neue Modelle erscheinen von selbst",
+      "summary": "Opus 5.6 und Sonnet 5.6 sind da, und die nächsten Claude-Modelle erscheinen in der Liste, sobald Claude Code sie anbietet, ohne auf eine neue Codevalanche-Version zu warten. Auch mehr lokale Modelle laufen, und sie können deine Bilder lesen.",
+      "sections": [
+        {
+          "title": "Opus 5.6, Sonnet 5.6 und was danach kommt",
+          "body": "Codevalanche zeigt jetzt jedes Modell, das dein Claude Code anbietet. Unter Windows bringt die App im Leerlauf auch Claude Code auf den neuesten Stand, sodass neue Modelle ohne eine neue Codevalanche-Version ankommen. Wenn du CLI-Updates ausgeschaltet hast, lässt die App es in Ruhe."
+        },
+        {
+          "title": "API-Schlüssel ziehen mit",
+          "body": "Bei Anbietern, die mit einem API-Schlüssel verbunden sind, liest Codevalanche die Modellliste im Hintergrund und bietet die neuen direkt im Chat an."
+        },
+        {
+          "title": "Mehr lokale Modelle",
+          "body": "Unter Windows kann die App eine neuere lokale Engine aus einer signierten Liste holen, ohne Neuinstallation, und sie lehnt eine veränderte Liste ab. Wir haben Muse-Glimmer 1.5 30B und NemoChonk Nano 95B auf einem PC mit 64 GB Arbeitsspeicher ausgeführt."
+        },
+        {
+          "title": "Lokale Modelle, die Bilder lesen",
+          "body": "Hänge ein Bild an, und ein lokales Modell mit Bildunterstützung kann es lesen. In unserem Test haben beide oben genannten Modelle den Text in einem Screenshot richtig gelesen. Das erste Bild kann etwa zwei Minuten dauern."
+        },
+        {
+          "title": "Limits auf einen Blick",
+          "body": "Der Balken für verbleibende Limits zeigt jetzt, wie viel du noch hast, nicht, wie viel du verbraucht hast."
+        }
+      ]
+    },
+    "es": {
+      "headline": "Los modelos nuevos aparecen solos",
+      "summary": "Opus 5.6 y Sonnet 5.6 ya están aquí, y los próximos modelos de Claude aparecen en la lista en cuanto Claude Code los ofrece, sin esperar a una nueva versión de Codevalanche. También funcionan más modelos locales, y pueden leer tus imágenes.",
+      "sections": [
+        {
+          "title": "Opus 5.6, Sonnet 5.6 y lo que venga",
+          "body": "Codevalanche muestra ahora todos los modelos que ofrece tu Claude Code. En Windows, cuando está inactiva, la app también pone al día Claude Code, así que los modelos nuevos llegan sin una nueva versión de Codevalanche. Si desactivaste las actualizaciones de CLI, la app no lo toca."
+        },
+        {
+          "title": "Las claves API también",
+          "body": "Para los proveedores conectados con una clave API, Codevalanche lee la lista de modelos en segundo plano y ofrece los nuevos directamente en el chat."
+        },
+        {
+          "title": "Más modelos locales",
+          "body": "En Windows, la app puede traer un motor local más reciente desde una lista firmada, sin reinstalar, y rechaza una lista alterada. Hemos ejecutado Muse-Glimmer 1.5 30B y NemoChonk Nano 95B en un PC con 64 GB de memoria."
+        },
+        {
+          "title": "Modelos locales que leen imágenes",
+          "body": "Adjunta una imagen y un modelo local con soporte de visión puede leerla. En nuestra prueba, los dos modelos anteriores leyeron bien el texto de una captura de pantalla. La primera imagen puede tardar unos dos minutos."
+        },
+        {
+          "title": "Los límites de un vistazo",
+          "body": "La barra de límites restantes muestra ahora cuánto te queda, no cuánto has usado."
+        }
+      ]
+    },
+    "fr": {
+      "headline": "Les nouveaux modèles arrivent tout seuls",
+      "summary": "Opus 5.6 et Sonnet 5.6 sont là, et les prochains modèles Claude apparaissent dans la liste dès que Claude Code les propose, sans attendre une nouvelle version de Codevalanche. Davantage de modèles locaux fonctionnent aussi, et ils peuvent lire vos images.",
+      "sections": [
+        {
+          "title": "Opus 5.6, Sonnet 5.6 et la suite",
+          "body": "Codevalanche affiche désormais tous les modèles que propose votre Claude Code. Sous Windows, quand elle est inactive, l’application met aussi Claude Code à jour : les nouveaux modèles arrivent donc sans nouvelle version de Codevalanche. Si vous avez désactivé les mises à jour des CLI, l’application n’y touche pas."
+        },
+        {
+          "title": "Les clés API suivent aussi",
+          "body": "Pour les fournisseurs connectés avec une clé API, Codevalanche lit la liste des modèles en arrière-plan et propose les nouveaux directement dans le chat."
+        },
+        {
+          "title": "Davantage de modèles locaux",
+          "body": "Sous Windows, l’application peut récupérer un moteur local plus récent depuis une liste signée, sans réinstallation, et elle refuse une liste modifiée. Nous avons exécuté Muse-Glimmer 1.5 30B et NemoChonk Nano 95B sur un PC doté de 64 Go de mémoire."
+        },
+        {
+          "title": "Des modèles locaux qui lisent les images",
+          "body": "Joignez une image et un modèle local prenant en charge la vision peut la lire. Dans notre test, les deux modèles ci-dessus ont lu correctement le texte d’une capture d’écran. La première image peut prendre environ deux minutes."
+        },
+        {
+          "title": "Vos limites en un coup d’œil",
+          "body": "La barre des limites restantes montre maintenant ce qu’il vous reste, et non ce que vous avez utilisé."
+        }
+      ]
+    },
+    "it": {
+      "headline": "I nuovi modelli arrivano da soli",
+      "summary": "Opus 5.6 e Sonnet 5.6 sono qui, e i prossimi modelli Claude compaiono nell’elenco appena Claude Code li offre, senza aspettare una nuova versione di Codevalanche. Funzionano anche più modelli locali, e possono leggere le tue immagini.",
+      "sections": [
+        {
+          "title": "Opus 5.6, Sonnet 5.6 e quelli che verranno",
+          "body": "Codevalanche ora mostra tutti i modelli offerti dal tuo Claude Code. Su Windows, quando è inattiva, l’app aggiorna anche Claude Code, così i nuovi modelli arrivano senza una nuova versione di Codevalanche. Se hai disattivato gli aggiornamenti delle CLI, l’app non lo tocca."
+        },
+        {
+          "title": "Anche con le chiavi API",
+          "body": "Per i provider collegati con una chiave API, Codevalanche legge l’elenco dei modelli in background e propone quelli nuovi direttamente nella chat."
+        },
+        {
+          "title": "Più modelli locali",
+          "body": "Su Windows l’app può scaricare un motore locale più recente da un elenco firmato, senza reinstallare, e rifiuta un elenco alterato. Abbiamo eseguito Muse-Glimmer 1.5 30B e NemoChonk Nano 95B su un PC con 64 GB di memoria."
+        },
+        {
+          "title": "Modelli locali che leggono le immagini",
+          "body": "Allega un’immagine e un modello locale con supporto visivo può leggerla. Nel nostro test, entrambi i modelli qui sopra hanno letto correttamente il testo di uno screenshot. La prima immagine può richiedere circa due minuti."
+        },
+        {
+          "title": "I limiti a colpo d’occhio",
+          "body": "La barra dei limiti rimanenti ora mostra quanto ti resta, non quanto hai usato."
+        }
+      ]
+    },
+    "pt-BR": {
+      "headline": "Os modelos novos aparecem sozinhos",
+      "summary": "Opus 5.6 e Sonnet 5.6 chegaram, e os próximos modelos do Claude aparecem na lista assim que o Claude Code os oferece, sem esperar uma nova versão do Codevalanche. Mais modelos locais também funcionam, e eles podem ler suas imagens.",
+      "sections": [
+        {
+          "title": "Opus 5.6, Sonnet 5.6 e os próximos",
+          "body": "O Codevalanche agora mostra todos os modelos que o seu Claude Code oferece. No Windows, quando está ocioso, o app também atualiza o Claude Code, então os modelos novos chegam sem uma nova versão do Codevalanche. Se você desativou as atualizações de CLI, o app não mexe nele."
+        },
+        {
+          "title": "As chaves de API também",
+          "body": "Para provedores conectados com uma chave de API, o Codevalanche lê a lista de modelos em segundo plano e oferece os novos direto no chat."
+        },
+        {
+          "title": "Mais modelos locais",
+          "body": "No Windows, o app pode trazer um motor local mais novo de uma lista assinada, sem reinstalar, e recusa uma lista alterada. Rodamos o Muse-Glimmer 1.5 30B e o NemoChonk Nano 95B em um PC com 64 GB de memória."
+        },
+        {
+          "title": "Modelos locais que leem imagens",
+          "body": "Anexe uma imagem e um modelo local com suporte a visão pode lê-la. No nosso teste, os dois modelos acima leram corretamente o texto de uma captura de tela. A primeira imagem pode levar cerca de dois minutos."
+        },
+        {
+          "title": "Limites num relance",
+          "body": "A barra de limites restantes agora mostra quanto você ainda tem, não quanto usou."
+        }
+      ]
+    },
+    "id": {
+      "headline": "Model baru muncul dengan sendirinya",
+      "summary": "Opus 5.6 dan Sonnet 5.6 sudah hadir, dan model Claude berikutnya muncul di daftar begitu Claude Code menawarkannya, tanpa menunggu versi baru Codevalanche. Lebih banyak model lokal juga bisa berjalan, dan model itu bisa membaca gambarmu.",
+      "sections": [
+        {
+          "title": "Opus 5.6, Sonnet 5.6, dan yang berikutnya",
+          "body": "Codevalanche kini menampilkan semua model yang ditawarkan Claude Code milikmu. Di Windows, saat tidak sibuk, aplikasi juga memperbarui Claude Code, sehingga model baru tiba tanpa versi baru Codevalanche. Jika kamu mematikan pembaruan CLI, aplikasi tidak menyentuhnya."
+        },
+        {
+          "title": "Kunci API juga ikut",
+          "body": "Untuk penyedia yang terhubung dengan kunci API, Codevalanche membaca daftar model di latar belakang dan menawarkan yang baru langsung di obrolan."
+        },
+        {
+          "title": "Lebih banyak model lokal",
+          "body": "Di Windows, aplikasi bisa mengambil mesin lokal yang lebih baru dari daftar yang ditandatangani, tanpa instal ulang, dan menolak daftar yang diubah. Kami menjalankan Muse-Glimmer 1.5 30B dan NemoChonk Nano 95B di PC dengan memori 64 GB."
+        },
+        {
+          "title": "Model lokal yang membaca gambar",
+          "body": "Lampirkan gambar dan model lokal dengan dukungan visual bisa membacanya. Dalam pengujian kami, kedua model di atas membaca teks pada tangkapan layar dengan benar. Gambar pertama bisa memakan waktu sekitar dua menit."
+        },
+        {
+          "title": "Sisa limit sekilas",
+          "body": "Bilah sisa limit kini menunjukkan berapa yang masih kamu punya, bukan berapa yang sudah dipakai."
+        }
+      ]
+    },
+    "tr": {
+      "headline": "Yeni modeller kendiliğinden geliyor",
+      "summary": "Opus 5.6 ve Sonnet 5.6 burada; sıradaki Claude modelleri de Claude Code onları sunduğunda, yeni bir Codevalanche sürümü beklemeden listede görünür. Daha fazla yerel model de çalışıyor ve görsellerini okuyabiliyor.",
+      "sections": [
+        {
+          "title": "Opus 5.6, Sonnet 5.6 ve sıradakiler",
+          "body": "Codevalanche artık Claude Code'unun sunduğu tüm modelleri gösteriyor. Windows'ta uygulama boştayken Claude Code'u da güncelliyor; böylece yeni modeller yeni bir Codevalanche sürümü olmadan geliyor. CLI güncellemelerini kapattıysan uygulama ona dokunmaz."
+        },
+        {
+          "title": "API anahtarları da aynı şekilde",
+          "body": "API anahtarıyla bağlı sağlayıcılar için Codevalanche model listesini arka planda okur ve yenilerini doğrudan sohbette sunar."
+        },
+        {
+          "title": "Daha fazla yerel model",
+          "body": "Windows'ta uygulama, yeniden kurulum olmadan imzalı bir listeden daha yeni bir yerel motor getirebilir ve değiştirilmiş bir listeyi reddeder. Muse-Glimmer 1.5 30B ve NemoChonk Nano 95B'yi 64 GB bellekli bir bilgisayarda çalıştırdık."
+        },
+        {
+          "title": "Görsel okuyan yerel modeller",
+          "body": "Bir görsel ekle; görsel desteği olan yerel bir model onu okuyabilir. Testimizde yukarıdaki iki model de bir ekran görüntüsündeki metni doğru okudu. İlk görsel yaklaşık iki dakika sürebilir."
+        },
+        {
+          "title": "Limitler bir bakışta",
+          "body": "Kalan limit çubuğu artık ne kadar kullandığını değil, ne kadar kaldığını gösteriyor."
+        }
+      ]
+    },
+    "ru": {
+      "headline": "Новые модели появляются сами",
+      "summary": "Opus 5.6 и Sonnet 5.6 уже здесь, а следующие модели Claude появятся в списке, как только их предложит Claude Code, без ожидания новой версии Codevalanche. Работает и больше локальных моделей, и они могут читать ваши изображения.",
+      "sections": [
+        {
+          "title": "Opus 5.6, Sonnet 5.6 и следующие",
+          "body": "Codevalanche теперь показывает все модели, которые предлагает ваш Claude Code. В Windows приложение в простое также обновляет Claude Code, поэтому новые модели приходят без новой версии Codevalanche. Если вы отключили обновления CLI, приложение его не трогает."
+        },
+        {
+          "title": "С ключами API то же самое",
+          "body": "Для провайдеров, подключённых по ключу API, Codevalanche читает список моделей в фоне и предлагает новые прямо в чате."
+        },
+        {
+          "title": "Больше локальных моделей",
+          "body": "В Windows приложение может получить более новый локальный движок из подписанного списка без переустановки и отклоняет изменённый список. Мы запустили Muse-Glimmer 1.5 30B и NemoChonk Nano 95B на ПК с 64 ГБ памяти."
+        },
+        {
+          "title": "Локальные модели, читающие изображения",
+          "body": "Прикрепите изображение, и локальная модель с поддержкой зрения сможет его прочитать. В нашем тесте обе модели выше правильно прочитали текст на снимке экрана. Первое изображение может занять около двух минут."
+        },
+        {
+          "title": "Лимиты с одного взгляда",
+          "body": "Полоса оставшихся лимитов теперь показывает, сколько у вас осталось, а не сколько вы израсходовали."
+        }
+      ]
+    },
+    "ar": {
+      "headline": "النماذج الجديدة تظهر من تلقاء نفسها",
+      "summary": "وصل Opus 5.6 و Sonnet 5.6، وستظهر نماذج Claude القادمة في القائمة فور أن يوفرها Claude Code، دون انتظار إصدار جديد من Codevalanche. كما يعمل عدد أكبر من النماذج المحلية، ويمكنها قراءة صورك.",
+      "sections": [
+        {
+          "title": "Opus 5.6 و Sonnet 5.6 وما بعدهما",
+          "body": "يعرض Codevalanche الآن كل النماذج التي يوفرها Claude Code لديك. وعلى Windows، عندما يكون التطبيق خاملاً، يحدّث Claude Code أيضًا، فتصل النماذج الجديدة دون إصدار جديد من Codevalanche. وإذا أوقفت تحديثات CLI فلن يمسّه التطبيق."
+        },
+        {
+          "title": "مفاتيح API أيضًا",
+          "body": "بالنسبة إلى المزوّدين المتصلين بمفتاح API، يقرأ Codevalanche قائمة النماذج في الخلفية ويعرض الجديد منها مباشرة في المحادثة."
+        },
+        {
+          "title": "المزيد من النماذج المحلية",
+          "body": "على Windows، يستطيع التطبيق جلب محرك محلي أحدث من قائمة موقّعة دون إعادة تثبيت، ويرفض أي قائمة جرى تعديلها. شغّلنا Muse-Glimmer 1.5 30B و NemoChonk Nano 95B على حاسوب بذاكرة 64 غيغابايت."
+        },
+        {
+          "title": "نماذج محلية تقرأ الصور",
+          "body": "أرفق صورة، ويمكن لنموذج محلي يدعم الرؤية أن يقرأها. في اختبارنا قرأ النموذجان المذكوران أعلاه النص في لقطة شاشة قراءة صحيحة. قد تستغرق الصورة الأولى نحو دقيقتين."
+        },
+        {
+          "title": "الحدود في لمحة",
+          "body": "يعرض شريط الحدود المتبقية الآن ما بقي لك، لا ما استخدمته."
+        }
+      ]
+    },
+    "hi": {
+      "headline": "नए मॉडल अपने आप दिखते हैं",
+      "summary": "Opus 5.6 और Sonnet 5.6 आ गए हैं, और अगले Claude मॉडल सूची में तब दिखते हैं जब Claude Code उन्हें देता है, Codevalanche के नए संस्करण का इंतज़ार किए बिना। अब ज़्यादा लोकल मॉडल भी चलते हैं और वे आपकी तस्वीरें पढ़ सकते हैं।",
+      "sections": [
+        {
+          "title": "Opus 5.6, Sonnet 5.6 और आगे के मॉडल",
+          "body": "Codevalanche अब वे सभी मॉडल दिखाता है जो आपका Claude Code देता है। Windows पर खाली समय में ऐप Claude Code को भी अपडेट करता है, इसलिए नए मॉडल Codevalanche के नए संस्करण के बिना आ जाते हैं। अगर आपने CLI अपडेट बंद किए हैं, तो ऐप उसे नहीं छूता।"
+        },
+        {
+          "title": "API कुंजियों के साथ भी",
+          "body": "API कुंजी से जुड़े प्रदाताओं के लिए Codevalanche पृष्ठभूमि में मॉडलों की सूची पढ़ता है और नए मॉडल सीधे चैट में देता है।"
+        },
+        {
+          "title": "ज़्यादा लोकल मॉडल",
+          "body": "Windows पर ऐप दोबारा इंस्टॉल किए बिना, हस्ताक्षरित सूची से नया लोकल इंजन ला सकता है और बदली गई सूची को अस्वीकार करता है। हमने 64 GB मेमोरी वाले PC पर Muse-Glimmer 1.5 30B और NemoChonk Nano 95B चलाए।"
+        },
+        {
+          "title": "तस्वीरें पढ़ने वाले लोकल मॉडल",
+          "body": "तस्वीर जोड़ें और विज़न सपोर्ट वाला लोकल मॉडल उसे पढ़ सकता है। हमारे परीक्षण में ऊपर के दोनों मॉडलों ने स्क्रीनशॉट का टेक्स्ट सही पढ़ा। पहली तस्वीर में करीब दो मिनट लग सकते हैं।"
+        },
+        {
+          "title": "सीमाएँ एक नज़र में",
+          "body": "बची हुई सीमा की पट्टी अब दिखाती है कि कितना बाकी है, न कि कितना इस्तेमाल हुआ।"
+        }
+      ]
+    },
+    "ja": {
+      "headline": "新しいモデルが自動で表示されます",
+      "summary": "Opus 5.6 と Sonnet 5.6 が使えるようになりました。今後の Claude モデルも、Claude Code が提供を始めると一覧に表示され、Codevalanche の新しいバージョンを待つ必要はありません。動作するローカルモデルも増え、画像を読み取れるようになりました。",
+      "sections": [
+        {
+          "title": "Opus 5.6、Sonnet 5.6、そしてその先",
+          "body": "Codevalanche は、お使いの Claude Code が提供するすべてのモデルを表示します。Windows では、アイドル中に Claude Code も最新の状態に更新するため、新しいモデルは Codevalanche の新しいバージョンなしで届きます。CLI の更新をオフにしている場合は変更しません。"
+        },
+        {
+          "title": "API キーでも同じように",
+          "body": "API キーで接続したプロバイダーについては、Codevalanche がバックグラウンドでモデルの一覧を読み取り、新しいモデルをチャットで直接選べるようにします。"
+        },
+        {
+          "title": "ローカルモデルがさらに充実",
+          "body": "Windows では、再インストールなしで、署名付きの一覧から新しいローカルエンジンを取得できます。改変された一覧は拒否します。メモリ 64 GB の PC で Muse-Glimmer 1.5 30B と NemoChonk Nano 95B を動かしました。"
+        },
+        {
+          "title": "画像を読めるローカルモデル",
+          "body": "画像を添付すると、画像に対応したローカルモデルが読み取れます。テストでは、上の 2 つのモデルがどちらもスクリーンショットの文字を正しく読み取りました。最初の画像には 2 分ほどかかることがあります。"
+        },
+        {
+          "title": "残りの上限がひと目でわかる",
+          "body": "残りの上限を示すバーは、使った量ではなく残っている量を表示するようになりました。"
+        }
+      ]
+    },
+    "ko": {
+      "headline": "새 모델이 알아서 나타납니다",
+      "summary": "Opus 5.6과 Sonnet 5.6이 추가되었습니다. 앞으로 나올 Claude 모델도 Claude Code가 제공하면 Codevalanche의 새 버전을 기다리지 않고 목록에 나타납니다. 더 많은 로컬 모델이 실행되고, 이미지도 읽을 수 있습니다.",
+      "sections": [
+        {
+          "title": "Opus 5.6, Sonnet 5.6, 그리고 그다음",
+          "body": "이제 Codevalanche는 사용 중인 Claude Code가 제공하는 모든 모델을 보여 줍니다. Windows에서는 유휴 상태일 때 Claude Code도 최신으로 업데이트하므로 Codevalanche 새 버전 없이도 새 모델이 도착합니다. CLI 업데이트를 꺼 두었다면 건드리지 않습니다."
+        },
+        {
+          "title": "API 키도 마찬가지",
+          "body": "API 키로 연결한 제공업체의 경우 Codevalanche가 백그라운드에서 모델 목록을 읽고 새 모델을 채팅에서 바로 제공합니다."
+        },
+        {
+          "title": "더 많은 로컬 모델",
+          "body": "Windows에서는 다시 설치하지 않고도 서명된 목록에서 더 새로운 로컬 엔진을 가져올 수 있으며, 변조된 목록은 거부합니다. 메모리 64GB PC에서 Muse-Glimmer 1.5 30B와 NemoChonk Nano 95B를 실행했습니다."
+        },
+        {
+          "title": "이미지를 읽는 로컬 모델",
+          "body": "이미지를 첨부하면 이미지 인식을 지원하는 로컬 모델이 읽을 수 있습니다. 테스트에서 위의 두 모델 모두 스크린샷의 글자를 정확히 읽었습니다. 첫 이미지는 2분 정도 걸릴 수 있습니다."
+        },
+        {
+          "title": "한눈에 보는 한도",
+          "body": "남은 한도 막대가 이제 사용한 양이 아니라 남은 양을 보여 줍니다."
+        }
+      ]
+    },
+    "vi": {
+      "headline": "Mô hình mới tự xuất hiện",
+      "summary": "Opus 5.6 và Sonnet 5.6 đã có mặt, và các mô hình Claude tiếp theo sẽ xuất hiện trong danh sách khi Claude Code cung cấp, không cần chờ phiên bản Codevalanche mới. Nhiều mô hình cục bộ hơn cũng chạy được và có thể đọc hình ảnh của bạn.",
+      "sections": [
+        {
+          "title": "Opus 5.6, Sonnet 5.6 và những mô hình tiếp theo",
+          "body": "Codevalanche giờ hiển thị mọi mô hình mà Claude Code của bạn cung cấp. Trên Windows, khi rảnh, ứng dụng cũng cập nhật Claude Code, nên mô hình mới đến mà không cần phiên bản Codevalanche mới. Nếu bạn đã tắt cập nhật CLI, ứng dụng sẽ không đụng tới nó."
+        },
+        {
+          "title": "Khóa API cũng vậy",
+          "body": "Với các nhà cung cấp kết nối bằng khóa API, Codevalanche đọc danh sách mô hình trong nền và đưa mô hình mới ngay vào cuộc trò chuyện."
+        },
+        {
+          "title": "Nhiều mô hình cục bộ hơn",
+          "body": "Trên Windows, ứng dụng có thể lấy bộ máy cục bộ mới hơn từ một danh sách đã ký mà không cần cài lại, và từ chối danh sách bị sửa đổi. Chúng tôi đã chạy Muse-Glimmer 1.5 30B và NemoChonk Nano 95B trên một PC có bộ nhớ 64 GB."
+        },
+        {
+          "title": "Mô hình cục bộ đọc được hình ảnh",
+          "body": "Đính kèm một hình ảnh và mô hình cục bộ có hỗ trợ thị giác có thể đọc nó. Trong thử nghiệm của chúng tôi, cả hai mô hình trên đều đọc đúng chữ trong một ảnh chụp màn hình. Hình đầu tiên có thể mất khoảng hai phút."
+        },
+        {
+          "title": "Xem nhanh giới hạn",
+          "body": "Thanh giới hạn còn lại giờ cho biết bạn còn bao nhiêu, thay vì đã dùng bao nhiêu."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "headline": "新模型会自动出现",
+      "summary": "Opus 5.6 和 Sonnet 5.6 已经可用。今后的 Claude 模型在 Claude Code 提供后就会出现在列表中，无需等待 Codevalanche 的新版本。能运行的本地模型也更多了，而且可以读取你的图片。",
+      "sections": [
+        {
+          "title": "Opus 5.6、Sonnet 5.6 以及后续模型",
+          "body": "Codevalanche 现在会列出你的 Claude Code 提供的所有模型。在 Windows 上，应用空闲时还会更新 Claude Code，因此新模型无需新版 Codevalanche 就能到达。如果你关闭了 CLI 更新，应用不会改动它。"
+        },
+        {
+          "title": "API 密钥也一样",
+          "body": "对于通过 API 密钥连接的提供商，Codevalanche 会在后台读取模型列表，并直接在聊天中提供新模型。"
+        },
+        {
+          "title": "更多本地模型",
+          "body": "在 Windows 上，应用可以从已签名的列表获取更新的本地引擎，无需重新安装，并会拒绝被篡改的列表。我们在一台 64 GB 内存的电脑上运行了 Muse-Glimmer 1.5 30B 和 NemoChonk Nano 95B。"
+        },
+        {
+          "title": "能读图的本地模型",
+          "body": "附上一张图片，支持视觉的本地模型就能读取它。在我们的测试中，上述两个模型都正确读出了截图中的文字。第一张图片可能需要大约两分钟。"
+        },
+        {
+          "title": "剩余额度一目了然",
+          "body": "剩余额度条现在显示你还剩多少，而不是已经用了多少。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "headline": "新模型會自動出現",
+      "summary": "Opus 5.6 和 Sonnet 5.6 已經可用。今後的 Claude 模型在 Claude Code 提供後就會出現在清單中，不必等待 Codevalanche 的新版本。能執行的本機模型也更多了，而且可以讀取你的圖片。",
+      "sections": [
+        {
+          "title": "Opus 5.6、Sonnet 5.6 以及後續模型",
+          "body": "Codevalanche 現在會列出你的 Claude Code 提供的所有模型。在 Windows 上，應用程式閒置時還會更新 Claude Code，因此新模型不需要新版 Codevalanche 就能送達。如果你關閉了 CLI 更新，應用程式不會更動它。"
+        },
+        {
+          "title": "API 金鑰也一樣",
+          "body": "對於透過 API 金鑰連線的供應商，Codevalanche 會在背景讀取模型清單，並直接在聊天中提供新模型。"
+        },
+        {
+          "title": "更多本機模型",
+          "body": "在 Windows 上，應用程式可以從已簽署的清單取得較新的本機引擎，不必重新安裝，並會拒絕遭竄改的清單。我們在一台 64 GB 記憶體的電腦上執行了 Muse-Glimmer 1.5 30B 和 NemoChonk Nano 95B。"
+        },
+        {
+          "title": "能讀圖的本機模型",
+          "body": "附上一張圖片，支援視覺的本機模型就能讀取它。在我們的測試中，上述兩個模型都正確讀出了螢幕截圖中的文字。第一張圖片可能需要大約兩分鐘。"
+        },
+        {
+          "title": "剩餘額度一目了然",
+          "body": "剩餘額度列現在顯示你還剩多少，而不是已經用了多少。"
+        }
+      ]
+    }
+  }
+}
