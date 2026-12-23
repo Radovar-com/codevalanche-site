@@ -38,6 +38,14 @@
     if('IntersectionObserver' in window) new IntersectionObserver(function(en){seen=en[0].isIntersecting; run()},{threshold:.45}).observe(v);
   });
 
+  // the film: nothing is downloaded or played until it is asked for.
+  $$('[data-film]').forEach(function(v){
+    var b=$('[data-film-play]',v.parentNode);
+    b.hidden=false;
+    b.addEventListener('click',function(){b.hidden=true; v.controls=true; v.focus(); var p=v.play(); if(p) p.catch(function(){})});
+    v.addEventListener('ended',function(){v.controls=false; b.hidden=false; v.load()});
+  });
+
   // hero demo: the app window is built in the page and answers every click, with sample data. Each conversation runs on its own timers; nothing talks to a server.
   (function(){var root=$('#cvm'); if(!root) return;
     var snapshot=root.innerHTML, box=$('#demo'), live=$('#demo-live'), awake=false, toastT=null;

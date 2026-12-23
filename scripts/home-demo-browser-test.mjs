@@ -14,7 +14,16 @@ const server = createServer(async (req, res) => {
   if (name.endsWith('/')) name += 'index.html';
   const file = path.resolve(root, `.${name}`);
   if (!file.startsWith(root + path.sep)) { res.writeHead(400); res.end(); return; }
-  try { const data = await readFile(file); res.setHeader('Content-Type', types[path.extname(file)] || 'text/html'); res.end(data); }
+  try { const data = await readFile(file);
+    res.setHeader('Content-Type', types[path.extname(file)] || 'text/html');
+    // videos are read in parts, as on the real host
+    const range = /^bytes=(\d+)-(\d*)$/.exec(req.headers.range || '');
+    res.setHeader('Accept-Ranges', 'bytes');
+    if (!range) { res.end(data); return; }
+    const from = Number(range[1]), to = range[2] ? Math.min(Number(range[2]), data.length - 1) : data.length - 1;
+    res.writeHead(206, { 'Content-Range': `bytes ${from}-${to}/${data.length}`, 'Content-Length': to - from + 1 });
+    res.end(data.subarray(from, to + 1));
+  }
   catch { res.writeHead(404); res.end(); }
 }).listen(0, '127.0.0.1');
 await new Promise(resolve => server.once('listening', resolve));
@@ -82,6 +91,16 @@ for (const width of [1280, 390]) {
     await g.waitForFunction(() => { const v = document.querySelector('#annotate video'); return !v.paused && v.currentTime > 0; });
     await g.locator('#annotate [data-clip-toggle]').click();
     same(await clip.evaluate(v => v.paused), true, `${at}: the recording can be paused`);
+
+    // the film waits for a click: nothing is downloaded before it, then it plays with the browser's controls
+    const film = g.locator('#film video');
+    await film.scrollIntoViewIfNeeded();
+    same(await film.evaluate(v => v.paused && v.readyState === 0 && !v.controls), true, `${at}: the film waits for a click`);
+    await g.locator('[data-film-play]').click();
+    await g.waitForFunction(() => { const v = document.querySelector('#film video'); return !v.paused && v.currentTime > 0; });
+    same(await film.evaluate(v => v.controls && document.querySelector('[data-film-play]').hidden), true, `${at}: the film plays with controls`);
+    await film.evaluate(v => { v.pause(); v.currentTime = v.duration - 0.2; return v.play(); });
+    await g.waitForFunction(() => !document.querySelector('[data-film-play]').hidden);
     same(guided.errors.join('\n'), '', `${at}: no errors in the guide`);
     await guided.context.close();
   }
