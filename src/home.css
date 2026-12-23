@@ -905,7 +905,6 @@ html:not(.js) .cvx .demo-hint{display:none}
 .cvx .latest .rel{border-bottom:0}
 @media (max-width:900px){.cvx .feat-copy{grid-template-columns:1fr}.cvx .feat{margin-top:56px}.cvx .clip{border-radius:12px}.cvx .feat-voice,.cvx .sub{margin-top:72px}}
 @media (max-width:640px){.cvx .latest{grid-template-columns:1fr;gap:4px}}
-@media (max-width:640px){.cvx #annotate .clip video{aspect-ratio:1;object-fit:cover;object-position:left}}
 /* English home page: three guides under the latest release. */
 .home-guides{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:12px;align-items:stretch;margin-top:34px}
 .home-guides>b{grid-column:1/-1;font-weight:500;font-size:17px}
