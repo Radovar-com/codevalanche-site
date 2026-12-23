@@ -200,24 +200,25 @@ for (const privateSource of ["en.json", "glossary.json", "runtime-strings.en.jso
 // Partials are build inputs, not standalone public documents.
 await rm(path.join(destination, "partials"), { recursive: true, force: true })
 
-for (const page of ["account/index.html", "account/authorize/index.html", "account/signed-in/index.html"]) {
+for (const page of ["account/index.html", "account/authorize/index.html", "account/signed-in/index.html", "account/start/index.html"]) {
   const output = path.join(destination, page)
   let html = await readFile(output, "utf8")
   html = html.replace("</head>", '<script src="/locales/preload.js"></script></head>')
-  if (page === "account/signed-in/index.html") html = html.replace("</body>", '<script type="module" src="/locales/bootstrap.js"></script></body>')
+  if (["account/signed-in/index.html", "account/start/index.html"].includes(page)) html = html.replace("</body>", '<script type="module" src="/locales/bootstrap.js"></script></body>')
   await writeFile(output, html)
 }
+await build({ entryPoints: [path.join(source, "account/start.js")], outfile: path.join(destination, "account/start.js"), bundle: true, format: "esm", minify: true, target: ["es2022"], legalComments: "eof" })
 const llms = englishPreviewOnly ? { pages: 0 } : await buildLlmsFull(destination, undefined, [...publishedDocsPages, ...GUIDE_PAGES])
 
 await build({ entryPoints: [path.join(source, "account/app.js")], outfile: path.join(destination, "account/app.js"), bundle: true, format: "esm", minify: true, target: ["es2022"], legalComments: "eof" })
 // Version the completed bundle, styles and public configuration so a new page
 // cannot reuse an older cached account implementation after deployment.
-const assets = ["/account/app.js", "/account/account.css", "/config.js"]
+const assets = ["/account/app.js", "/account/start.js", "/account/account.css", "/config.js"]
 const versions = await Promise.all(assets.map(async (asset) => {
   const content = await readFile(path.join(destination, asset))
   return [asset, createHash("sha256").update(content).digest("hex").slice(0, 16)]
 }))
-for (const page of ["account/index.html", "account/authorize/index.html"]) {
+for (const page of ["account/index.html", "account/authorize/index.html", "account/start/index.html"]) {
   const output = path.join(destination, page)
   let html = await readFile(output, "utf8")
   for (const [asset, version] of versions) html = html.replaceAll(`"${asset}"`, `"${asset}?v=${version}"`)

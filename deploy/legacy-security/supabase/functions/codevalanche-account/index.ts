@@ -25,6 +25,9 @@ Deno.serve(async (req) => {
   const token = req.headers.get('authorization')?.match(/^Bearer (\S+)$/i)?.[1];
   if(!token || token.length>12000) return respond({error:'Authentication required'},401);
   const {data:{user},error} = await service.auth.getUser(token);
+  // Only the provider's own refusal ends a session. Its outage or rate limit is
+  // answered as one: a 401 here signs the person out of the desktop app.
+  if(error && ![401,403].includes(error.status ?? 0) && error.name!=='AuthSessionMissingError') return respond({error:'Account service unavailable'},503);
   if(error || !user) return respond({error:'Invalid authentication'},401);
   let claims;try{claims=readClaims(token);}catch{return respond({error:'Invalid session'},401);}
   if(!validateLegacyClaims(claims,user.id,`${url.replace(/\/$/,'')}/auth/v1`)) return respond({error:'Invalid session'},401);

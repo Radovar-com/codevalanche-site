@@ -19,7 +19,7 @@ export const STRINGS = {
     footer: 'You received this email because this address was used with a Codevalanche account. If that was not you, you can ignore it.',
     linkHelp: 'If the button does not work, copy this link into your browser:',
     confirmation: { title: 'Confirm your email', preheader: 'One step to finish creating your Codevalanche account.', body: 'Welcome to Codevalanche. Confirm this email address to finish creating your account.', action: 'Confirm email' },
-    recovery: { title: 'Reset your password', preheader: 'Choose a new password for your Codevalanche account.', body: 'Someone asked to reset the password of your Codevalanche account. Open the link in the same browser to choose a new password. If it was not you, ignore this email; your password stays the same.', action: 'Choose a new password' },
+    recovery: { title: 'Reset your password', preheader: 'Choose a new password for your Codevalanche account.', body: 'Someone asked to reset the password of your Codevalanche account. Open the link to choose a new password. If it was not you, ignore this email; your password stays the same.', action: 'Choose a new password' },
     magic_link: { title: 'Your sign-in link', preheader: 'Your link to sign in to Codevalanche.', body: 'Use this link to sign in to Codevalanche. It works once and expires soon.', action: 'Sign in' },
     invite: { title: 'You are invited to Codevalanche', preheader: 'Accept your invitation and set up your account.', body: 'You have been invited to create a Codevalanche account. Accept the invitation to choose your password.', action: 'Accept invitation' },
     email_change: { title: 'Confirm your new email', preheader: 'Confirm the email address change for your Codevalanche account.', body: 'Confirm the change to the email address on your Codevalanche account.', action: 'Confirm new email' },
@@ -47,13 +47,15 @@ function escape(text) {
   return text.split(/(\{\{ \.(?:Email|NewEmail) \}\})/).map((part, i) => i % 2 ? part : part.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')).join('')
 }
 
-// Invitation and email-change links open the account page directly with a
-// token hash. The page verifies it with an explicit POST (verifyOtp), so link
-// scanners that only fetch the URL cannot consume it, and no session token is
-// ever placed in a URL. The other kinds keep the provider confirmation link.
-export const TOKEN_HASH_KINDS = Object.freeze(['invite', 'email_change'])
+// Password-reset, invitation and email-change links open the account page
+// directly with a token hash. The page verifies it with an explicit POST
+// (verifyOtp), so link scanners that only fetch the URL cannot consume it, the
+// link works on any device (a reset asked for on the computer and opened on the
+// phone), and no session token is ever placed in a URL. Sign-up confirmation
+// keeps the provider link: its session must count as a full sign-in.
+export const TOKEN_HASH_KINDS = Object.freeze(['recovery', 'invite', 'email_change'])
 export function actionUrl(kind) {
-  return TOKEN_HASH_KINDS.includes(kind) ? `{{ .SiteURL }}?token_hash={{ .TokenHash }}&amp;type=${kind}` : '{{ .ConfirmationURL }}'
+  return TOKEN_HASH_KINDS.includes(kind) ? `https://codevalanche.com/account/?token_hash={{ .TokenHash }}&amp;type=${kind}` : '{{ .ConfirmationURL }}'
 }
 
 function block(kind, s) {

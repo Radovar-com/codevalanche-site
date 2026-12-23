@@ -202,7 +202,7 @@ test('the real email-change template preserves hostile recipient text and create
   }
 });
 
-test('email reauthentication is Token-only, invite and email change use account-page token-hash links, the others the confirmation link', () => {
+test('email reauthentication is Token-only, reset, invite and email change use account-page token-hash links, the others the confirmation link', () => {
   for (const kind of KINDS) for (const locale of ['en', 'ro']) {
     const source = renderTemplate(kind);
     const html = renderPreview(kind, locale);
@@ -215,9 +215,9 @@ test('email reauthentication is Token-only, invite and email change use account-
       assert.ok(bodyText.includes(TOKEN));
       assert.equal(confirmationLinks.length, 0);
       assert.ok(bodyText.includes(STRINGS.en.codeHelp), 'Email OTP is distinguished from authenticator TOTP');
-    } else if (kind === 'invite' || kind === 'email_change') {
+    } else if (['recovery', 'invite', 'email_change'].includes(kind)) {
       // Token-hash links to the account page, verified there by an explicit POST.
-      assert.equal(source.split(`href="{{ .SiteURL }}?token_hash={{ .TokenHash }}&amp;type=${kind}"`).length - 1, 2);
+      assert.equal(source.split(`href="https://codevalanche.com/account/?token_hash={{ .TokenHash }}&amp;type=${kind}"`).length - 1, 2);
       assert.doesNotMatch(source, /\{\{\s*\.(?:ConfirmationURL|Token)\s*\}\}/);
       assert.ok(confirmationLinks.length >= 1);
       assert.equal(bodyText.includes(TOKEN), false);

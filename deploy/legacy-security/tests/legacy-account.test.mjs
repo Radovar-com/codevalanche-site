@@ -158,3 +158,10 @@ test('fresh MFA after stable factor creation remains valid when provider verific
   assert.equal((await f.handler(request('admin-list-users',{},claims))).status,200,updated);assert.equal(f.adminReads,1);
  }
 });
+
+test('a provider outage is reported as one, only a refusal is an authentication failure',async()=>{
+ for(const [error,status] of [[{status:503,name:'AuthRetryableFetchError'},503],[{status:0},503],[{},503],[{status:429},503],[{status:401},401],[{status:403,code:'session_not_found'},401],[{status:400,name:'AuthSessionMissingError'},401]]){
+  const f=await legacyFixture();f.db.auth.getUser=async()=>({data:{user:null},error});
+  assert.equal((await f.handler(request('get-account'))).status,status,JSON.stringify(error));assert.deepEqual(f.writes,[]);
+ }
+});

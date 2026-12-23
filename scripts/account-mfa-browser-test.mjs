@@ -134,7 +134,7 @@ try {
   await page.getByRole('heading', { name: 'Two-step verification', exact: true }).waitFor()
   assert.equal(await page.locator('#consent').isHidden(), true, 'no consent before the second step')
   await page.locator('#mfa-challenge-code').fill('123456'); await page.getByRole('button', { name: 'Verify', exact: true }).click()
-  await page.getByText('Codevalanche Desktop wants to access your Codevalanche account.', { exact: true }).waitFor()
+  await page.getByText('Codevalanche Desktop will see your email address.', { exact: true }).waitFor()
   await page.close()
   // 7. Romanian page (the site language cookie): the second step speaks Romanian.
   state.factors = [verifiedFactor]; state.aal = 'aal1'
