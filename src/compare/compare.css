@@ -1,5 +1,5 @@
 /* Comparison pages. The home page's world (.cvx in home.css), plus the finder, the duel and the tables. */
-.cmp{--t:110,231,208;padding-top:1px}
+.cvx.cmp{--t:110,231,208;padding-top:1px;overflow:clip}
 .cmp .lead{color:var(--lead)}
 .cmp .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .cmp .band>.frame{padding-block:96px}
