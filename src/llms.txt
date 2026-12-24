@@ -28,6 +28,7 @@ The English site is available at `/`. Localized versions are generated for the l
 - [What Codevalanche connects to: every address, when and what is sent](/docs/privacy/network/)
 - [Check it yourself: steps to verify what Codevalanche sends](/docs/privacy/check/)
 - [Guides to working with coding agents, in English](/guides/)
+- [Codevalanche compared with other apps for coding agents, in English](/compare/)
 - [Changelog](/changelog.html)
 - [Privacy and cookies](/privacy.html)
 - [Terms](/terms.html)

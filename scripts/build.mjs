@@ -19,6 +19,7 @@ import { DOCS_PAGES, allDocsPages, docsPagesFor, docsSearchIndex, localizeDocsLi
 import { checkLocale as checkDocsTranslation } from "./docs-i18n.mjs"
 import { hubIsCurrent } from "./docs-hub.mjs"
 import { GUIDE_PAGES, GUIDES_HEADER_LINK, checkGuideLinks, guidesForHome, removeEnglishOnly, renderGuidePage } from "./guides-render.mjs"
+import { COMPARE_HEADER_LINK, COMPARE_PAGES, checkCompareLinks, compareFooterColumn, compareForHome, renderComparePage } from "./compare-render.mjs"
 import { describeRelease, downloadTranslations, fillDownload, linuxDownload, publicDownloadCount, redirectPage, selectDownloadVariant, windowsDownload } from "./download-page.mjs"
 await buildAnalytics()
 
@@ -43,7 +44,7 @@ await build({entryPoints:[path.join(source,"downloads.js")],outfile:path.join(de
 // Render the same navigation on every marketing page so account access cannot drift.
 // The thank-you page after a download click shares it, but is not indexed.
 const PAGES_WITH_NAVIGATION = [...MARKETING_PAGES, DOWNLOAD_STARTED_PAGE]
-const withGuidesLink = html => html.replaceAll("<!-- guides-link -->", GUIDES_HEADER_LINK)
+const withGuidesLink = html => html.replaceAll("<!-- guides-link -->", GUIDES_HEADER_LINK).replaceAll("<!-- compare-link -->", COMPARE_HEADER_LINK).replace("<!-- compare-column -->", compareFooterColumn())
 const sharedHeader = withGuidesLink(await readFile(path.join(source, "partials/header.html"), "utf8"))
 const sharedFooter = withGuidesLink(await readFile(path.join(source, "partials/footer.html"), "utf8"))
 for (const page of PAGES_WITH_NAVIGATION) {
@@ -51,7 +52,7 @@ for (const page of PAGES_WITH_NAVIGATION) {
   const html = await readFile(output, "utf8")
   const header = prepareMarketingPartial(sharedHeader, page.path)
   const footer = prepareMarketingPartial(sharedFooter, page.path)
-  await writeFile(output, html.replace("<!-- site-header -->", header).replace("<!-- site-footer -->", footer).replace("<!-- guides-home -->", guidesForHome()))
+  await writeFile(output, html.replace("<!-- site-header -->", header).replace("<!-- site-footer -->", footer).replace("<!-- guides-home -->", `${compareForHome()}${guidesForHome()}`))
 }
 
 // Only published versions appear; until the first one, the page says it is on its way.
@@ -181,7 +182,7 @@ for (const locale of docsLocales) {
   await writeFile(path.join(destination, locale.slug, "docs", "search-index.json"), JSON.stringify(docsSearchIndex(pages)))
 }
 // Guides are written in English only; their language menu leads to the home page.
-const guideTargets = new Set([...docsPaths, ...GUIDE_PAGES.map(page => page.path), ...MARKETING_PAGES.map(page => page.path)])
+const guideTargets = new Set([...docsPaths, ...GUIDE_PAGES.map(page => page.path), ...COMPARE_PAGES.map(page => page.path), ...MARKETING_PAGES.map(page => page.path)])
 for (const page of GUIDE_PAGES) {
   checkGuideLinks(page, guideTargets)
   let html = renderGuidePage(page)
@@ -192,8 +193,21 @@ for (const page of GUIDE_PAGES) {
   await mkdir(path.dirname(output), { recursive: true })
   await writeFile(output, includeLocaleBootstrap(html))
 }
+// The comparison pages follow the same rule as the guides.
+for (const page of COMPARE_PAGES) {
+  let html = renderComparePage(page)
+  checkCompareLinks(html, guideTargets)
+  html = html
+    .replace("<!-- site-header -->", () => prepareMarketingPartial(sharedHeader, page.path))
+    .replace("<!-- site-footer -->", () => prepareMarketingPartial(sharedFooter, page.path))
+  html = rewriteFooterLanguageLinks(ensureLanguagePicker(html, languagePicker), "/", "en")
+  const output = path.join(destination, page.file)
+  await mkdir(path.dirname(output), { recursive: true })
+  await writeFile(output, includeLocaleBootstrap(html))
+}
+const englishOnlyPages = [...GUIDE_PAGES, ...COMPARE_PAGES]
 const publishedDocsPages = englishPreviewOnly ? DOCS_PAGES : allDocsPages()
-await writeFile(path.join(destination, "sitemap.xml"), buildLocalizedSitemap(DOCS_PAGES, GUIDE_PAGES))
+await writeFile(path.join(destination, "sitemap.xml"), buildLocalizedSitemap(DOCS_PAGES, englishOnlyPages))
 for (const privateSource of ["en.json", "glossary.json", "runtime-strings.en.json"]) {
   await rm(path.join(destination, "locales", privateSource), { force: true })
 }
@@ -208,7 +222,7 @@ for (const page of ["account/index.html", "account/authorize/index.html", "accou
   await writeFile(output, html)
 }
 await build({ entryPoints: [path.join(source, "account/start.js")], outfile: path.join(destination, "account/start.js"), bundle: true, format: "esm", minify: true, target: ["es2022"], legalComments: "eof" })
-const llms = englishPreviewOnly ? { pages: 0 } : await buildLlmsFull(destination, undefined, [...publishedDocsPages, ...GUIDE_PAGES])
+const llms = englishPreviewOnly ? { pages: 0 } : await buildLlmsFull(destination, undefined, [...publishedDocsPages, ...englishOnlyPages])
 
 await build({ entryPoints: [path.join(source, "account/app.js")], outfile: path.join(destination, "account/app.js"), bundle: true, format: "esm", minify: true, target: ["es2022"], legalComments: "eof" })
 // Version the completed bundle, styles and public configuration so a new page
@@ -230,5 +244,5 @@ const security = await applyPostbuildSecurity(destination)
 // only publish it as a file, so it is written on request. The header CSP carries
 // only frame-ancestors/base-uri/object-src/form-action; scripts stay with the meta CSP.
 if (process.env.CODEVALANCHE_HEADERS_FILE === "1") await writeFile(path.join(destination, "_headers"), headersFile())
-const seo = englishPreviewOnly ? { publicPages: "English preview only, not" } : await validateSeoExport(destination, publishedDocsPages, GUIDE_PAGES)
+const seo = englishPreviewOnly ? { publicPages: "English preview only, not" } : await validateSeoExport(destination, publishedDocsPages, englishOnlyPages)
 console.log(`Built static site to ${destination} (${security.htmlFiles} HTML pages passed CSP; ${seo.publicPages} public routes; ${llms.pages} discovery pages)`)
