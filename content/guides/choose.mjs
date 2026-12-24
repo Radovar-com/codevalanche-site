@@ -29,6 +29,7 @@ export const compared = {
       ['Usage data sent to the maker', 'Off unless you turn it on', 'On by default, can be turned off', 'Collected, can be turned off', 'See Anthropic’s privacy pages'],
     ], ['', 'Codevalanche', 'T3 Code', 'Orca', 'Claude Desktop']),
     note('These apps change every week. If a cell is out of date, write to <a href="mailto:info@radovar.com">info@radovar.com</a> and we will correct it, including when the correction is not in our favour.'),
+    p('Tell us what you need and <a href="/compare/">see which app fits</a>. That page also has the Codex app, Cursor, Conductor and Synara.'),
     h2('t3', 'T3 Code: pick it to work from anywhere'),
     p('T3 Code is built around one server with many clients. The agents run on your machine, and the desktop, the browser and the phone show the same threads. If you want to approve a step from your phone, or run agents on a machine in another room, it does this today and Codevalanche does not.'),
     p('It is clear about what it leaves out: its FAQ says that it does not support local models and focuses on frontier agents. By default it sends usage events with hashed IDs; Settings has an Off choice.'),
@@ -53,7 +54,7 @@ export const compared = {
       'We are a small team and a young project. Fewer people have tried Codevalanche than the others here.',
     ]),
     h2('method', 'How we compared'),
-    p('We read each project’s README and documentation on 22 December 2026. We did not run speed tests, and we do not claim that one app is faster than another. “Not mentioned” means that we did not find it in those pages, not that it is impossible.'),
+    p('We read each project’s README and documentation on 22 December 2026. This is about what the apps can do. We do not claim that ours is the fastest. “Not mentioned” means that we did not find it in those pages, not that it is impossible.'),
   ].join('\n'),
   sources: [
     ['T3 Code: README', 'https://github.com/pingdotgg/t3code'],

@@ -1,0 +1,217 @@
+/* Comparison pages. The home page's world (.cvx in home.css), plus the finder, the duel and the tables. */
+.cmp{--t:110,231,208;padding-top:1px}
+.cmp .lead{color:var(--lead)}
+.cmp .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.cmp .band>.frame{padding-block:96px}
+.cmp .cmp-hero{position:relative;overflow:hidden}
+.cmp .cmp-hero>.frame{padding-top:120px;padding-bottom:88px}
+.cmp .cmp-hero h1{max-width:17ch;margin:18px 0 0}
+.cmp .cmp-lede{max-width:56ch;margin-top:22px;color:var(--soft);font-size:18px}
+.cmp .cmp-note{max-width:78ch;margin-top:26px;color:var(--dim);font-size:14px}
+.cmp .cmp-note a,.cmp .cmp-sources a{color:var(--mint)}
+.cmp .sec-head{margin-bottom:48px}
+.cmp h2.small{font-size:24px;margin:72px 0 22px}
+
+/* Level marks: shape and colour both carry the meaning. */
+.cmp .lv{flex:none;display:inline-block;width:14px;height:14px;border-radius:50%;border:1.5px solid var(--mint);background:var(--mint)}
+.cmp .lv.p{background:linear-gradient(90deg,var(--mint) 50%,transparent 50%)}
+.cmp .lv.n{border-color:#666e70;background:transparent}
+.cmp .lv.u{border:0;background:none;border-radius:0;position:relative}
+.cmp .lv.u::after{content:"?";position:absolute;inset:0;display:grid;place-items:center;font:500 13px/1 var(--mono);color:#8a9193}
+.cmp .key{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:18px;font-size:13px;color:var(--dim)}
+.cmp .key span{display:inline-flex;align-items:center;gap:8px}
+.cmp .key .lv{width:11px;height:11px}
+
+/* Finder */
+.finder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);margin-top:52px;border:1px solid var(--line-2);border-radius:24px;background:#0d0f10;overflow:clip;box-shadow:0 70px 140px -70px rgba(110,231,208,.35)}
+.finder .needs{padding:28px;margin:0}
+.finder fieldset{border:0;margin:0;padding:0}
+.finder fieldset+fieldset{margin-top:22px}
+.finder legend{padding:0;margin-bottom:10px;font-size:13px;color:var(--dim)}
+.finder fieldset>div,.finder .presets{display:flex;flex-wrap:wrap;gap:8px}
+.finder .presets{align-items:center;padding-bottom:22px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+.finder .presets[hidden]{display:none}
+.finder .presets>span{flex-basis:100%;font-size:13px;color:var(--dim)}
+.finder .presets button{padding:8px 13px;border:1px solid transparent;border-radius:10px;background:rgba(122,167,255,.12);color:#cfdcff;font:500 13.5px/1.3 var(--display);cursor:pointer;transition:background .2s}
+.finder .presets button:hover{background:rgba(122,167,255,.22)}
+.finder .presets button[aria-pressed=true]{border-color:rgba(122,167,255,.7)}
+.finder label{position:relative;cursor:pointer}
+.finder label input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.finder label span{display:block;padding:9px 14px;border:1px solid var(--line-2);border-radius:999px;color:var(--soft);font-size:14px;line-height:1.3;transition:background .2s,border-color .2s,color .2s}
+.finder label:hover span{border-color:rgba(255,255,255,.34)}
+.finder label input:checked+span{background:var(--mint);border-color:var(--mint);color:#06231d;font-weight:500}
+.finder label input:focus-visible+span{outline:2px solid var(--mint);outline-offset:3px}
+.finder .ranking{padding:28px;border-left:1px solid var(--line);background:radial-gradient(90% 60% at 80% 0,rgba(110,231,208,.09),transparent 70%)}
+.finder .ranking-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;min-height:62px}
+.finder .ranking-head p{font-size:22px;line-height:1.3;letter-spacing:-.02em;color:var(--dim)}
+.finder .ranking-head strong{font-weight:500;color:var(--ink)}
+.finder .ranking-head button{flex:none;padding:5px 2px;border:0;background:none;color:var(--dim);font-size:13.5px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+/* Where the ranking sits below the choices, its first line stays in view. */
+.finder .live{display:none}
+.finder ol{list-style:none;margin:12px 0 0;padding:0}
+.finder li{border-radius:12px}
+.finder li a{display:grid;grid-template-columns:minmax(0,1fr) auto 62px;align-items:center;gap:14px;min-height:62px;padding:8px 14px;border:1px solid transparent;border-radius:12px;color:var(--dim);transition:background .3s,color .3s,border-color .3s}
+.finder li a:hover{background:rgba(255,255,255,.045);color:var(--ink)}
+.finder li b{font-weight:500;font-size:16px}
+.finder li em{font-style:normal;font-size:13.5px;text-align:right;font-variant-numeric:tabular-nums}
+.finder li.top a{color:var(--ink);background:rgba(var(--t),.1);border-color:rgba(var(--t),.42)}
+.finder .pips{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:5px;max-width:190px}
+.finder .pips .lv{width:12px;height:12px}
+
+/* Cards */
+.cmp .vs-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.cmp .vs-card{position:relative;display:flex;flex-direction:column;min-height:236px;padding:20px;border:1px solid var(--line-2);border-radius:18px;background:radial-gradient(110% 70% at 100% 0,rgba(var(--t),.17),transparent 70%),#0e1011;transition:transform .25s var(--ease),border-color .25s}
+.cmp .vs-card:hover{transform:translateY(-4px);border-color:rgba(var(--t),.6)}
+.cmp .vs-card small{font-size:13px;color:var(--dim)}
+.cmp .vs-card strong{margin-top:3px;font-weight:500;font-size:25px;line-height:1.15;letter-spacing:-.03em}
+.cmp .vs-card>span:not(.tally){margin:12px 0 20px;color:var(--soft);font-size:14.5px;line-height:1.5}
+.cmp .vs-card em{display:flex;align-items:center;justify-content:space-between;margin-top:12px;font-style:normal;font-size:13px;color:var(--dim)}
+.cmp .vs-card.to-guide{background:none;border-style:dashed}.cmp .vs-card.to-guide em{margin-top:auto}
+.cmp .tally{display:flex;gap:3px;margin-top:auto}
+.cmp .tally i{flex:1;height:8px;border-radius:2px;background:#33393b}
+.cmp .tally .us{background:var(--mint)}
+.cmp .tally .them{background:rgb(var(--t))}
+.cmp .tally .unknown{background:repeating-linear-gradient(135deg,#454c4e 0 2px,transparent 2px 4px)}
+
+/* Matrix */
+.cmp .matrix-wrap{overflow-x:auto;border:1px solid var(--line-2);border-radius:18px;background:#0d0f10}
+.cmp .matrix-wrap:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+.cmp .matrix{width:100%;min-width:980px;border-collapse:separate;border-spacing:0;font-size:14px}
+.cmp .matrix th,.cmp .matrix td{position:relative;padding:12px 8px;border-bottom:1px solid var(--line);text-align:center;font-weight:400}
+.cmp .matrix thead th{padding-block:18px;font-weight:500;font-size:13.5px;color:var(--soft)}
+.cmp .matrix thead a{text-decoration:underline;text-decoration-color:rgba(255,255,255,.25);text-underline-offset:4px}
+.cmp .matrix tr>:first-child{position:sticky;left:0;z-index:1;padding-left:20px;background:#0d0f10;text-align:left;color:var(--soft)}
+.cmp .matrix .us{background:rgba(110,231,208,.065);color:var(--ink)}
+.cmp .matrix tbody tr:last-child>*{border-bottom:0}
+.cmp .matrix tbody tr:hover>*{background-color:#15191a}
+.cmp .matrix .lv{vertical-align:middle}
+
+/* One against one */
+.cmp .vs h1{max-width:none;font-size:clamp(44px,8vw,104px);line-height:.98;letter-spacing:-.055em}
+.cmp .vs h1 span{display:block}
+.cmp .vs h1 .b{color:rgb(var(--t))}
+.cmp .vs h1 i{font:400 .24em/1 var(--display);letter-spacing:0;color:var(--dim);display:block;margin:.55em 0 .4em .2em}
+.cmp .vs::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(50% 70% at 4% 0,rgba(110,231,208,.15),transparent 70%),radial-gradient(56% 80% at 100% 30%,rgba(var(--t),.17),transparent 70%)}
+.cmp .vs>.frame{position:relative}
+.cmp .cmp-crumbs{display:flex;gap:8px;margin:0 0 30px;padding:0;list-style:none;font-size:14px;color:var(--dim)}
+.cmp .cmp-crumbs li+li::before{content:"/";margin-right:8px;color:var(--lead)}
+.cmp .cmp-crumbs a:hover{color:var(--ink)}
+.cmp .vs .cmp-lede{font-size:clamp(19px,2.2vw,25px);line-height:1.4;color:var(--ink);letter-spacing:-.015em}
+.cmp .duel{display:grid;grid-template-columns:1fr 1fr;margin-top:48px;border:1px solid var(--line-2);border-radius:22px;overflow:hidden;background:#0d0f10}
+.cmp .side{padding:28px 30px 32px}
+.cmp .side.a{background:linear-gradient(150deg,rgba(110,231,208,.13),transparent 62%)}
+.cmp .side.b{border-left:1px solid var(--line-2);background:linear-gradient(210deg,rgba(var(--t),.14),transparent 62%)}
+.cmp .side small{font-size:14px;font-weight:500;color:var(--mint)}
+.cmp .side.b small{color:rgb(var(--t))}
+.cmp .side p{margin-top:10px;font-size:19px;line-height:1.45;letter-spacing:-.012em}
+.cmp .score{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:30px;font-size:14px;color:var(--dim)}
+.cmp .score b{font-weight:500;font-size:22px;color:var(--ink);font-variant-numeric:tabular-nums}
+.cmp .score .mid b{font-size:16px}
+.cmp .score p{align-self:end}
+.cmp .score .mid{text-align:center}.cmp .score .end{text-align:right}
+.cmp .score .tally{grid-column:1/-1;margin:0}
+.cmp .score .tally i{height:12px;border-radius:3px}
+
+.cmp .why{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:56px;align-items:center}
+.cmp .why+.why{margin-top:104px}
+.cmp .why.flip{grid-template-columns:minmax(0,1.28fr) minmax(0,.72fr)}
+.cmp .why.flip .why-copy{order:1}
+.cmp .why h3{margin:14px 0 16px;font-size:clamp(25px,2.7vw,33px);line-height:1.14;letter-spacing:-.034em}
+.cmp .why p{color:var(--soft);font-size:16.5px}
+.cmp .more{display:inline-flex;align-items:center;gap:8px;margin-top:22px;color:var(--mint);font-size:14.5px}
+.cmp .more:hover .ui,.cmp .vs-card:hover em .ui{transform:translateX(3px)}
+.cmp .ui{transition:transform .2s}
+.cmp figure{margin:0;min-width:0}
+.cmp figcaption{margin-top:12px;color:var(--dim);font-size:13px}
+.cmp .vstage{margin:0;max-width:none}
+.cmp .stage button:disabled{opacity:1;cursor:default}
+.cmp .cmp-art .ga{height:330px;border:1px solid var(--line-2);border-radius:22px;font-size:15.5px}
+.cmp .cmp-art .ga-panel{inset:44px 40px auto}
+.cmp .cmp-art .ga-row{padding:15px 22px}.cmp .cmp-art .ga-row:last-child{border:0}
+.cmp .cmp-art .ga-head{padding:14px 22px}
+
+.cmp .eyebrow.them{color:rgb(var(--t))}
+.cmp .ahead{display:grid;grid-template-columns:1fr 1fr;margin:0;padding:0;list-style:none;border:1px solid var(--line-2);border-radius:20px;overflow:hidden;background:linear-gradient(200deg,rgba(var(--t),.1),transparent 60%)}
+.cmp .ahead li{padding:26px 28px;border-top:1px solid var(--line)}
+.cmp .ahead li:nth-child(-n+2){border-top:0}.cmp .ahead li:nth-child(even){border-left:1px solid var(--line)}
+.cmp .ahead b{font-weight:500;font-size:19px;letter-spacing:-.02em}
+.cmp .ahead p{margin-top:7px;color:var(--soft)}
+
+.cmp .only{position:relative;display:inline-flex;align-items:center;gap:12px;justify-self:end;font-size:14.5px;color:var(--soft);cursor:pointer}
+.cmp .only[hidden]{display:none}
+.cmp .only input{appearance:none;width:42px;height:24px;margin:0;border-radius:99px;background:#33393b;cursor:pointer;transition:background .2s}
+.cmp .only input::before{content:"";display:block;width:18px;height:18px;margin:3px;border-radius:50%;background:#fff;transition:transform .2s var(--ease)}
+.cmp .only input:checked{background:#2a9d88}.cmp .only input:checked::before{transform:translateX(18px)}
+.cmp .points{width:100%;table-layout:fixed;border-collapse:collapse;font-size:15px}
+.cmp .points th,.cmp .points td{padding:15px 18px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-weight:400;overflow-wrap:break-word}
+.cmp .points th:first-child{width:25%;padding-left:0;color:var(--dim)}
+.cmp .points thead th{font-weight:500;color:var(--ink)}
+.cmp .points thead th:nth-child(2){color:var(--mint)}.cmp .points thead th:nth-child(3){color:rgb(var(--t))}
+.cmp .points td .lv{float:left;margin:5px 12px 0 0}
+.cmp .points td>span{display:block;overflow:hidden;color:var(--soft)}
+.cmp .points td a{text-decoration:underline;text-underline-offset:3px}
+.cmp .points tr.us td:nth-child(2){background:rgba(110,231,208,.08)}.cmp .points tr.us td:nth-child(2)>span{color:var(--ink)}
+.cmp .points tr.them td:nth-child(3){background:rgba(var(--t),.09)}.cmp .points tr.them td:nth-child(3)>span{color:var(--ink)}
+.cmp .points.differences tr.even{display:none}
+
+.cmp .cmp-two{display:grid;grid-template-columns:1fr 1fr;gap:72px}
+.cmp .cmp-two h2{font-size:clamp(26px,3vw,36px)}
+.cmp .moves{margin:26px 0 0;padding:0 0 0 1.3em;color:var(--soft)}
+.cmp .moves li{padding:0 0 16px 8px}.cmp .moves li::marker{color:var(--mint)}
+.cmp .moves b{font-weight:500;color:var(--ink)}
+.cmp .moves code{font:.9em var(--mono);color:var(--ink)}
+.cmp .cmp-faq details{border-bottom:1px solid var(--line)}
+.cmp .cmp-faq h2{margin-bottom:12px}
+.cmp .cmp-faq summary{padding:16px 0;font-weight:500;cursor:pointer}
+.cmp .cmp-faq summary::marker{color:var(--mint)}
+.cmp .cmp-faq details p{padding:0 0 18px;color:var(--soft)}
+.cmp .cmp-sources h2{font-size:24px}
+.cmp .cmp-sources p{max-width:72ch;margin-top:10px;color:var(--dim);font-size:14.5px}
+.cmp .cmp-sources ul{columns:3;column-gap:32px;margin:18px 0 0;padding:0;list-style:none;font-size:14.5px}
+.cmp .cmp-sources li{padding:5px 0;break-inside:avoid}
+.cmp .cmp-sources a:hover{text-decoration:underline}
+
+.cmp .cmp-final{text-align:center;background:radial-gradient(50% 90% at 50% 100%,rgba(110,231,208,.13),transparent 70%)}
+.cmp .cmp-final h2{max-width:20ch;margin-inline:auto}
+.cmp .cmp-final p{max-width:56ch;margin:20px auto 0;color:var(--soft)}
+.cmp .cmp-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
+
+@media (max-width:1000px){
+  .cmp .vs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .finder{grid-template-columns:1fr}
+  .finder .live:not([hidden]){position:sticky;bottom:12px;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:22px;padding:13px 16px;border:1px solid rgba(110,231,208,.45);border-radius:12px;background:#10201d;font-size:15px;font-weight:500}
+  .finder .live .ui{transform:rotate(90deg)}
+  .finder .ranking{scroll-margin-top:80px;border-left:0;border-top:1px solid var(--line)}
+  .cmp .why,.cmp .why.flip{grid-template-columns:1fr;gap:28px}
+  .cmp .why.flip .why-copy{order:0}
+  .cmp .why+.why{margin-top:76px}
+  .cmp .cmp-two{grid-template-columns:1fr;gap:56px}
+}
+@media (max-width:700px){
+  .cmp .band>.frame{padding-block:68px}
+  .cmp .cmp-hero>.frame{padding-top:96px;padding-bottom:60px}
+  .finder{margin-top:34px;border-radius:18px}
+  .finder .needs,.finder .ranking{padding:20px 16px}
+  .finder li a{grid-template-columns:minmax(0,1fr) auto 52px;gap:10px;min-height:50px;padding-inline:10px}
+  .finder li b{font-size:15px}.finder .pips{max-width:102px;gap:4px}.finder .pips .lv{width:11px;height:11px}
+  .cmp .duel,.cmp .ahead{grid-template-columns:1fr}
+  .cmp .side{padding:22px 20px 24px}.cmp .side.b{border-left:0;border-top:1px solid var(--line-2)}
+  .cmp .side p{font-size:17.5px}
+  .cmp .score{gap:10px;font-size:12.5px}
+  .cmp .ahead li{padding:20px}.cmp .ahead li:nth-child(2){border-top:1px solid var(--line)}.cmp .ahead li:nth-child(even){border-left:0}
+  .cmp .only{justify-self:start}
+  .cmp .cmp-sources ul{columns:1}
+  .cmp .cmp-art .ga{height:290px;font-size:14px}.cmp .cmp-art .ga-panel{inset:26px 14px auto}.cmp .cmp-art .ga-row{padding:12px 14px}
+  .cmp .matrix{min-width:860px}.cmp .matrix tr>:first-child{width:128px;padding-left:14px;font-size:13px;border-right:1px solid var(--line)}
+  /* Each point becomes a small card, so nothing scrolls sideways. */
+  .cmp .points,.cmp .points tbody{display:block}
+  .cmp .points thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .cmp .points tr{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);padding:14px 0}
+  .cmp .points th:first-child{grid-column:1/-1;width:auto;padding:0 0 8px;border:0}
+  .cmp .points td{border:0;padding:10px;border-radius:8px;font-size:14px}
+  .cmp .points td::before{display:block;margin-bottom:5px;font-size:12px;color:var(--dim)}
+  .cmp .points td:nth-child(2)::before{content:"Codevalanche"}.cmp .points td:nth-child(3)::before{content:attr(data-name)}
+  .cmp .points td .lv{margin-right:8px}
+}
+@media (max-width:460px){.cmp .vs-grid{grid-template-columns:1fr}.cmp .vs-card{min-height:200px}}
+@media (prefers-reduced-motion:reduce){.cmp *{transition:none!important}.cmp .vs-card:hover{transform:none}}
