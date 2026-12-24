@@ -162,7 +162,7 @@ function schema(page) {
   const crumbs = [{ '@type': 'ListItem', position: 1, name: 'Compare', item: `${SITE_ORIGIN}/compare/` }];
   if (page.faq) crumbs.push({ '@type': 'ListItem', position: 2, name: page.title, item: url });
   return { '@context': 'https://schema.org', '@graph': [
-    { '@type': page.faq ? 'WebPage' : 'CollectionPage', '@id': `${url}#webpage`, url, name: page.title, description: page.description, inLanguage: 'en', dateModified: COMPARE_UPDATED, publisher, isPartOf: { '@id': `${SITE_ORIGIN}/#website` } },
+    { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: page.title, description: page.description, inLanguage: 'en', dateModified: COMPARE_UPDATED, publisher, isPartOf: { '@id': `${SITE_ORIGIN}/#website` } },
     { '@type': 'BreadcrumbList', itemListElement: crumbs },
     ...(page.faq ? [{ '@type': 'FAQPage', mainEntity: page.faq.map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })) }] : []),
   ] };
