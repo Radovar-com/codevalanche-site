@@ -30,5 +30,5 @@ for (const app of APPS) {
   const bar = ['us', 'even', 'unknown', 'them'].flatMap(key => result[key].map(() => `<u class="${key}"></u>`)).join('');
   await draw(app.slug, frame(app.tint, `<h1>Codevalanche<i>vs</i><b>${app.name}</b></h1><p class="count"><span>${result.us.length} more in Codevalanche</span><span>${result.them.length} more in ${app.name}</span></p><div class="bar">${bar}</div>`));
 }
-await draw('index', frame('122,167,255', `<h1 style="font-size:104px"><em>Eight apps for<br>coding agents.</em><br>Which one is yours?</h1>`));
+await draw('index', frame('122,167,255', `<h1 style="font-size:104px"><em>Eight apps<br>want your code.</em><br>Which one deserves it?</h1>`));
 await browser.close();

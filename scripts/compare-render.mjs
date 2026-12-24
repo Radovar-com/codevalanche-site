@@ -6,7 +6,6 @@ import { ART } from '../content/guides/art.mjs';
 import { APPS, COMPARE_UPDATED, OUR_VERSION, ROWS, US, tally } from '../content/compare/apps.mjs';
 import { SITE_ORIGIN } from './guides-render.mjs';
 
-export const COMPARE_HEADER_LINK = '<a href="/compare/" data-english-only>Compare</a>';
 export const compareFooterColumn = () => `<div class="footer-links" data-english-only><p class="footer-col-title">Compare</p>${APPS.map(app => `<a href="/compare/${app.slug}/">vs ${esc(app.name)}</a>`).join('')}<a href="/compare/">Find your app</a></div><!-- /english-only -->`;
 export const compareForHome = () => `<div class="home-guides rev" data-english-only><b>Compare</b>${['claude-desktop', 'codex-app', 'cursor'].map(slug => APPS.find(app => app.slug === slug)).map(app => `<a href="/compare/${app.slug}/"><small>Codevalanche vs</small>${esc(app.name)}</a>`).join('')}<a class="more" href="/compare/">Find your app</a></div><!-- /english-only -->`;
 
@@ -14,7 +13,7 @@ const esc = value => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').
 const strip = html => html.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&');
 const dateLabel = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${COMPARE_UPDATED}T00:00:00Z`));
 const EVERYONE = [US, ...APPS];
-const DEFAULT_NEEDS = ['windows', 'agents', 'local'];
+const DEFAULT_NEEDS = ['agents', 'local', 'windows'];
 const PRESETS = [
   ['My code stays on my PC', ['windows', 'local', 'telemetry', 'source']],
   ['I work on a Mac', ['mac', 'agents', 'source']],
@@ -64,7 +63,7 @@ const SCENES = {
 };
 
 const cell = ([level, text]) => `${mark(level)}<span>${text}</span>`;
-const cta = `<section class="band cmp-final"><div class="frame"><h2><span class="lead">Do not take our word for it.</span> Try it on one task.</h2><p>Open a folder you already have, sign in with a plan you already pay for, and give it something small. Free and open source, no account needed.</p><div class="cmp-actions"><a class="btn btn-primary" data-release-primary href="/download/"><span>Download</span></a><a class="btn btn-ghost" href="https://github.com/Radovar-com/Codevalanche" rel="noopener">Read the code</a></div></div></section>`;
+const cta = `<section class="band cmp-final"><div class="frame"><h2><span class="lead">Do not take our word for it.</span> Give it one task.</h2><p>Open a folder you already have, sign in with a plan you already pay for, and watch your agents get to work. Free, open source, no account needed.</p><div class="cmp-actions"><a class="btn btn-primary" data-release-primary href="/download/"><span>Download</span></a><a class="btn btn-ghost" href="https://github.com/Radovar-com/Codevalanche" rel="noopener">Read the code</a></div></div></section>`;
 const correction = `Something out of date or unfair? Write to <a href="mailto:info@radovar.com" data-contact-id="info">info@radovar.com</a>. We correct it, also when the correction is not in our favour.`;
 
 const bar = app => {
@@ -107,14 +106,14 @@ export function verdictFor(ranked, count) {
 const matrix = () => `<div class="matrix-wrap" tabindex="0" role="region" aria-label="All apps, all points"><table class="matrix"><thead><tr><th scope="col"><span class="sr">Point</span></th>${EVERYONE.map(app => `<th scope="col"${app === US ? ' class="us"' : ''}>${app === US ? esc(app.name) : `<a href="/compare/${app.slug}/">${esc(app.name)}</a>`}</th>`).join('')}</tr></thead><tbody>${ROWS.map(row => `<tr><th scope="row">${row.name}</th>${EVERYONE.map(app => `<td${app === US ? ' class="us"' : ''} title="${esc(app.name)}: ${esc(strip(app.cells[row.id][1]))}">${mark(app.cells[row.id][0])}<span class="sr">${esc(strip(app.cells[row.id][1]))}</span></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 
 const renderHub = () => shell(HUB, `<section class="cmp-hero"><div class="frame">
-    <span class="eyebrow">Compare</span><h1><span class="lead">Eight apps for coding agents.</span> Which one is yours?</h1>
-    <p class="cmp-lede">Say what you need and watch the order change. We make one of the eight, and it does not always win.</p>
+    <span class="eyebrow">Compare</span><h1><span class="lead">Eight apps want your code.</span> Which one deserves it?</h1>
+    <p class="cmp-lede">Tap what matters to you and watch the ranking move. We make one of the eight, and when it loses, you will see that too.</p>
     ${finder()}
   </div></section>
-  <section class="band"><div class="frame"><div class="sec-head"><div><span class="eyebrow">Side by side</span><h2><span class="lead">One at a time.</span> With what they do better.</h2></div><p>Each page has the short answer first, then the differences, then the sources.</p></div>
+  <section class="band"><div class="frame"><div class="sec-head"><div><span class="eyebrow">Side by side</span><h2><span class="lead">Pick a rival.</span> We will be honest.</h2></div><p>What you gain, what they do better, and where we read it.</p></div>
     <div class="vs-grid">${APPS.map(card).join('')}<a class="vs-card to-guide" href="/guides/multi-agent-apps-compared/"><small>Guide</small><strong>How to choose</strong><span>Four of these apps in one longer read.</span><em>Read the guide${ARROW}</em></a></div>
   </div></section>
-  <section class="band"><div class="frame"><div class="sec-head"><div><span class="eyebrow">Everything at once</span><h2><span class="lead">${ROWS.length} points,</span> eight apps.</h2></div><p>Point at a mark to read the detail. The words and the sources are on each app’s page.</p></div>
+  <section class="band"><div class="frame"><div class="sec-head"><div><span class="eyebrow">Everything at once</span><h2><span class="lead">${ROWS.length} points. Eight apps.</span> Nothing hidden.</h2></div><p>Point at a mark to read the detail. The words and the sources are on each app’s page.</p></div>
     ${matrix()}
     <p class="key wide">${['y', 'p', 'n', 'u'].map(level => `<span>${mark(level)}${level === 'u' ? 'Not mentioned in the pages we read' : levelName[level]}</span>`).join('')}</p>
     <p class="cmp-note">Read on ${dateLabel} from each maker’s own pages. The Codevalanche column is the public version, ${OUR_VERSION}. This is about what the apps can do. We do not claim that ours is the fastest. ${correction}</p>
@@ -125,6 +124,7 @@ function renderApp(page) {
   const app = APPS.find(item => item.slug === page.slug);
   const result = tally(app);
   const name = esc(app.name);
+  const names = key => result[key].map(id => `<li>${ROWS.find(row => row.id === id).name}</li>`).join('');
   const others = APPS.filter(item => item !== app);
   const reasons = app.reasons.map(([id, title, text], index) => {
     const [eyebrow, scene, href, link, caption] = SCENES[id];
@@ -139,10 +139,10 @@ function renderApp(page) {
     <h1><span class="a">Codevalanche</span> <i>vs</i> <span class="b">${name}</span></h1>
     <p class="cmp-lede">${esc(app.line)}</p>
     <div class="duel"><div class="side a"><small>Pick Codevalanche if</small><p>${esc(app.us)}</p></div><div class="side b"><small>Pick ${name} if</small><p>${esc(app.them)}</p></div></div>
-    <div class="score"><p><b>${result.us.length}</b> more in Codevalanche</p><p class="mid"><b>${result.even.length}</b> about the same${result.unknown.length ? `, <b>${result.unknown.length}</b> not known` : ''}</p><p class="end"><b>${result.them.length}</b> more in ${name}</p>${bar(app)}</div>
+    <div class="score"><p><b>${result.us.length}</b> more in Codevalanche</p><p class="mid"><b>${result.even.length}</b> about the same${result.unknown.length ? `, <b>${result.unknown.length}</b> not known` : ''}</p><p class="end"><b>${result.them.length}</b> more in ${name}</p>${bar(app)}<ul>${names('us')}</ul><ul class="end">${names('them')}</ul></div>
     <p class="cmp-note">${esc(app.note)} We make Codevalanche, so read this with that in mind. Checked on ${dateLabel} in ${name}’s own pages, <a href="#sources">listed below</a>.</p>
   </div></section>
-  <section class="band"><div class="frame"><div class="sec-head"><div><span class="eyebrow">Our side</span><h2><span class="lead">Three reasons</span> to pick Codevalanche.</h2></div></div>${reasons}</div></section>
+  <section class="band"><div class="frame"><div class="sec-head"><div><span class="eyebrow">Our side</span><h2><span class="lead">What changes</span> the day you switch.</h2></div></div>${reasons}</div></section>
   <section class="band" style="--t:${app.tint}"><div class="frame"><div class="sec-head"><div><span class="eyebrow them">The other side</span><h2><span class="lead">Where ${name}</span> is ahead of us.</h2></div><p>If one of these is a must for you, it is the better choice today.</p></div>
     <ul class="ahead">${app.ahead.map(([title, text]) => `<li><b>${esc(title)}</b><p>${esc(text)}</p></li>`).join('')}</ul></div></section>
   <section class="band" id="table" style="--t:${app.tint}"><div class="frame"><div class="sec-head"><div><span class="eyebrow">Point by point</span><h2><span class="lead">The whole list,</span> nothing left out.</h2></div><label class="only" hidden data-only><input type="checkbox"><span>Only the differences</span></label></div>
@@ -172,7 +172,7 @@ function shell(page, main) {
   const url = `${SITE_ORIGIN}${page.path}`;
   const title = page.path === HUB.path ? `${page.title} | Codevalanche` : `${page.title}: an honest comparison`;
   const image = `${SITE_ORIGIN}/assets/compare/${page.slug}.jpg`;
-  const alt = page.path === HUB.path ? 'Eight apps for coding agents. Which one is yours?' : `${page.title}. ${page.line}`;
+  const alt = page.path === HUB.path ? 'Eight apps want your code. Which one deserves it?' : `${page.title}. ${page.line}`;
   return `<!doctype html>
 <html lang="en" dir="ltr">
 <head>
