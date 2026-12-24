@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 import { APPS, COMPARE_UPDATED, OUR_VERSION, ROWS, US, tally } from '../content/compare/apps.mjs';
-import { COMPARE_HEADER_LINK, COMPARE_PAGES, compareFooterColumn, compareForHome, rank, renderComparePage } from './compare-render.mjs';
+import { COMPARE_PAGES, compareFooterColumn, compareForHome, rank, renderComparePage } from './compare-render.mjs';
 import { removeEnglishOnly } from './guides-render.mjs';
 
 test('every app answers every point, and names where it was read', () => {
@@ -46,5 +46,5 @@ test('the finder does not favour us', () => {
 });
 
 test('comparisons stay out of the other languages', () => {
-  assert.equal(removeEnglishOnly(`<nav>${COMPARE_HEADER_LINK}</nav><i>${compareFooterColumn()}</i>${compareForHome()}<p>after</p>`), '<nav></nav><i></i><p>after</p>');
+  assert.equal(removeEnglishOnly(`<i>${compareFooterColumn()}</i>${compareForHome()}<p>after</p>`), '<i></i><p>after</p>');
 });

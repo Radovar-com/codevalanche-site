@@ -19,7 +19,7 @@ import { DOCS_PAGES, allDocsPages, docsPagesFor, docsSearchIndex, localizeDocsLi
 import { checkLocale as checkDocsTranslation } from "./docs-i18n.mjs"
 import { hubIsCurrent } from "./docs-hub.mjs"
 import { GUIDE_PAGES, GUIDES_HEADER_LINK, checkGuideLinks, guidesForHome, removeEnglishOnly, renderGuidePage } from "./guides-render.mjs"
-import { COMPARE_HEADER_LINK, COMPARE_PAGES, checkCompareLinks, compareFooterColumn, compareForHome, renderComparePage } from "./compare-render.mjs"
+import { COMPARE_PAGES, checkCompareLinks, compareFooterColumn, compareForHome, renderComparePage } from "./compare-render.mjs"
 import { describeRelease, downloadTranslations, fillDownload, linuxDownload, publicDownloadCount, redirectPage, selectDownloadVariant, windowsDownload } from "./download-page.mjs"
 await buildAnalytics()
 
@@ -44,7 +44,7 @@ await build({entryPoints:[path.join(source,"downloads.js")],outfile:path.join(de
 // Render the same navigation on every marketing page so account access cannot drift.
 // The thank-you page after a download click shares it, but is not indexed.
 const PAGES_WITH_NAVIGATION = [...MARKETING_PAGES, DOWNLOAD_STARTED_PAGE]
-const withGuidesLink = html => html.replaceAll("<!-- guides-link -->", GUIDES_HEADER_LINK).replaceAll("<!-- compare-link -->", COMPARE_HEADER_LINK).replace("<!-- compare-column -->", compareFooterColumn())
+const withGuidesLink = html => html.replaceAll("<!-- guides-link -->", GUIDES_HEADER_LINK).replace("<!-- compare-column -->", compareFooterColumn())
 const sharedHeader = withGuidesLink(await readFile(path.join(source, "partials/header.html"), "utf8"))
 const sharedFooter = withGuidesLink(await readFile(path.join(source, "partials/footer.html"), "utf8"))
 for (const page of PAGES_WITH_NAVIGATION) {
