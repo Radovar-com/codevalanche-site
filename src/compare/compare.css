@@ -3,7 +3,7 @@
 .cmp .lead{color:var(--lead)}
 .cmp .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .cmp .band>.frame{padding-block:96px}
-.cmp .cmp-hero{position:relative;overflow:hidden}
+.cmp .cmp-hero{position:relative;overflow:clip}
 .cmp .cmp-hero>.frame{padding-top:120px;padding-bottom:88px}
 .cmp .cmp-hero h1{max-width:17ch;margin:18px 0 0}
 .cmp .cmp-lede{max-width:56ch;margin-top:22px;color:var(--soft);font-size:18px}
