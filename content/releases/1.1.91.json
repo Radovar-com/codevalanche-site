@@ -1,0 +1,380 @@
+{
+  "version": "1.1.91",
+  "date": "2026-12-26",
+  "copy": {
+    "en": {
+      "headline": "See your pages and tasks at a glance",
+      "summary": "Pages now sit in the left menu with a preview of each one, and the Tasks page shows your work in columns. Stop works from the first moment, a message that does not get through comes back with its files, and the app now speaks Tamil too.",
+      "sections": [
+        {
+          "title": "Pages, with a preview of each one",
+          "body": "Pages have their own place in the left menu. You see what is in each page before you open it."
+        },
+        {
+          "title": "Your tasks, in columns",
+          "body": "The Tasks page sorts your conversations into columns, so you see which ones wait for you and which ones are still working. A project opens with one click on its card."
+        },
+        {
+          "title": "Agents that keep going, limits you can see",
+          "body": "With the Codex models that offer it, choose Persistent and the agent works until the job is done. Settings also show your Claude limits and when they reset."
+        },
+        {
+          "title": "Fixed: Stop, messages and moved projects",
+          "body": "Stop works from the first moment of an answer. It also stops the helper agents that Codex started. A message that does not get through comes back to its own conversation, with its files. With Codex on Automatic and full access, the first message in a new Git project is no longer refused. On Automatic, the agents a Coordinator starts now begin their work. If you move a project’s folder, the project stays open, tells you what happened and lets you choose the new place."
+        }
+      ]
+    },
+    "ro": {
+      "headline": "Vezi dintr-o privire paginile și sarcinile",
+      "summary": "Paginile au acum locul lor în meniul din stânga, fiecare cu o previzualizare, iar pagina Sarcini îți arată munca pe coloane. Stop merge din prima clipă, un mesaj care nu ajunge la agent se întoarce cu fișierele lui, iar aplicația vorbește acum și tamila.",
+      "sections": [
+        {
+          "title": "Pagini, fiecare cu o previzualizare",
+          "body": "Paginile au locul lor în meniul din stânga. Vezi ce conține fiecare pagină înainte să o deschizi."
+        },
+        {
+          "title": "Sarcinile tale, pe coloane",
+          "body": "Pagina Sarcini îți așază conversațiile pe coloane, ca să vezi care te așteaptă și care încă lucrează. Un proiect se deschide cu un singur clic pe cardul lui."
+        },
+        {
+          "title": "Agenți care merg până la capăt, limite la vedere",
+          "body": "La modelele Codex care oferă opțiunea, alegi Persistent, iar agentul lucrează până termină treaba. În plus, Setările îți arată limitele Claude și când se resetează."
+        },
+        {
+          "title": "Reparat: Stop, mesaje și proiecte mutate",
+          "body": "Stop merge din prima clipă a unui răspuns. Oprește și agenții ajutători porniți de Codex. Un mesaj care nu ajunge la agent se întoarce în conversația lui, cu fișierele lui. Cu Codex pe Automat și acces complet, primul mesaj într-un proiect Git nou nu mai este refuzat. Pe Automat, agenții porniți de Coordonator își încep acum treaba. Dacă muți folderul unui proiect, proiectul rămâne deschis, îți spune ce s-a întâmplat și te lasă să alegi noul loc."
+        }
+      ]
+    },
+    "de": {
+      "headline": "Deine Seiten und Aufgaben auf einen Blick",
+      "summary": "Seiten haben jetzt ihren Platz im linken Menü, jede mit einer Vorschau, und die Seite „Aufgaben“ zeigt deine Arbeit in Spalten. Stopp wirkt vom ersten Moment an, eine Nachricht, die nicht ankommt, kehrt mit ihren Dateien zurück, und die App spricht jetzt auch Tamil.",
+      "sections": [
+        {
+          "title": "Seiten, jede mit einer Vorschau",
+          "body": "Seiten haben ihren eigenen Platz im linken Menü. Du siehst, was auf einer Seite steht, bevor du sie öffnest."
+        },
+        {
+          "title": "Deine Aufgaben in Spalten",
+          "body": "Die Seite „Aufgaben“ ordnet deine Unterhaltungen in Spalten. So siehst du, welche auf dich warten und welche noch arbeiten. Ein Projekt öffnet sich mit einem Klick auf seine Karte."
+        },
+        {
+          "title": "Agenten, die dranbleiben, und sichtbare Limits",
+          "body": "Bei den Codex-Modellen, die es anbieten, wählst du „Ausdauernd“, und der Agent arbeitet, bis die Aufgabe erledigt ist. Die Einstellungen zeigen außerdem deine Claude-Limits und wann sie zurückgesetzt werden."
+        },
+        {
+          "title": "Behoben: Stopp, Nachrichten und verschobene Projekte",
+          "body": "Stopp wirkt vom ersten Moment einer Antwort an. Er stoppt auch die Hilfsagenten, die Codex gestartet hat. Eine Nachricht, die nicht ankommt, kehrt mit ihren Dateien in ihre eigene Unterhaltung zurück. Mit Codex auf „Automatisch“ und Vollzugriff wird die erste Nachricht in einem neuen Git-Projekt nicht mehr abgelehnt. Auf „Automatisch“ beginnen die vom Koordinator gestarteten Agenten jetzt ihre Arbeit. Wenn du den Ordner eines Projekts verschiebst, bleibt das Projekt geöffnet, sagt dir, was passiert ist, und lässt dich den neuen Ort wählen."
+        }
+      ]
+    },
+    "es": {
+      "headline": "Tus páginas y tareas, de un vistazo",
+      "summary": "Las páginas tienen ahora su sitio en el menú izquierdo, cada una con una vista previa, y la página Tareas muestra tu trabajo en columnas. Detener funciona desde el primer momento, un mensaje que no llega vuelve con sus archivos y la app ya habla también tamil.",
+      "sections": [
+        {
+          "title": "Páginas, cada una con su vista previa",
+          "body": "Las páginas tienen su propio sitio en el menú izquierdo. Ves lo que hay en cada una antes de abrirla."
+        },
+        {
+          "title": "Tus tareas, en columnas",
+          "body": "La página Tareas ordena tus conversaciones en columnas, para que veas cuáles te esperan y cuáles siguen trabajando. Un proyecto se abre con un clic en su tarjeta."
+        },
+        {
+          "title": "Agentes que siguen hasta el final y límites a la vista",
+          "body": "Con los modelos de Codex que lo ofrecen, elige Persistente y el agente trabaja hasta terminar la tarea. Además, los ajustes muestran tus límites de Claude y cuándo se restablecen."
+        },
+        {
+          "title": "Corregido: detener, mensajes y proyectos movidos",
+          "body": "Detener funciona desde el primer momento de una respuesta. También detiene los agentes auxiliares que inició Codex. Un mensaje que no llega vuelve a su propia conversación, con sus archivos. Con Codex en Automático y acceso completo, el primer mensaje en un proyecto Git nuevo ya no se rechaza. En Automático, los agentes que inicia el Coordinador ahora empiezan su trabajo. Si mueves la carpeta de un proyecto, el proyecto sigue abierto, te dice qué ha pasado y te deja elegir la nueva ubicación."
+        }
+      ]
+    },
+    "fr": {
+      "headline": "Vos pages et vos tâches en un coup d’œil",
+      "summary": "Les pages ont maintenant leur place dans le menu de gauche, chacune avec un aperçu, et la page Tâches présente votre travail en colonnes. L’arrêt fonctionne dès le premier instant, un message qui n’arrive pas revient avec ses fichiers, et l’application parle désormais aussi le tamoul.",
+      "sections": [
+        {
+          "title": "Des pages, chacune avec son aperçu",
+          "body": "Les pages ont leur propre place dans le menu de gauche. Vous voyez le contenu de chacune avant de l’ouvrir."
+        },
+        {
+          "title": "Vos tâches, en colonnes",
+          "body": "La page Tâches range vos conversations en colonnes : vous voyez lesquelles vous attendent et lesquelles travaillent encore. Un projet s’ouvre d’un clic sur sa carte."
+        },
+        {
+          "title": "Des agents qui vont au bout, des limites visibles",
+          "body": "Avec les modèles Codex qui le proposent, choisissez Continu et l’agent travaille jusqu’à ce que la tâche soit terminée. Les réglages affichent aussi vos limites Claude et le moment où elles se réinitialisent."
+        },
+        {
+          "title": "Corrigé : arrêt, messages et projets déplacés",
+          "body": "L’arrêt fonctionne dès le premier instant d’une réponse. Il arrête aussi les agents auxiliaires lancés par Codex. Un message qui n’arrive pas revient dans sa propre conversation, avec ses fichiers. Avec Codex en mode Automatique et accès complet, le premier message d’un nouveau projet Git n’est plus refusé. En mode Automatique, les agents lancés par le Coordinateur commencent maintenant leur travail. Si vous déplacez le dossier d’un projet, le projet reste ouvert, vous dit ce qui s’est passé et vous laisse choisir le nouvel emplacement."
+        }
+      ]
+    },
+    "it": {
+      "headline": "Pagine e attività a colpo d’occhio",
+      "summary": "Le pagine hanno ora il loro posto nel menu a sinistra, ognuna con un’anteprima, e la pagina Attività mostra il tuo lavoro in colonne. L’interruzione funziona dal primo istante, un messaggio che non arriva torna indietro con i suoi file e l’app ora parla anche tamil.",
+      "sections": [
+        {
+          "title": "Pagine, ognuna con la sua anteprima",
+          "body": "Le pagine hanno un posto tutto loro nel menu a sinistra. Vedi che cosa contiene ognuna prima di aprirla."
+        },
+        {
+          "title": "Le tue attività, in colonne",
+          "body": "La pagina Attività dispone le conversazioni in colonne, così vedi quali ti aspettano e quali stanno ancora lavorando. Un progetto si apre con un clic sulla sua scheda."
+        },
+        {
+          "title": "Agenti che vanno fino in fondo, limiti in vista",
+          "body": "Con i modelli Codex che lo offrono, scegli Persistente e l’agente lavora finché il compito non è finito. Inoltre, le impostazioni mostrano i tuoi limiti di Claude e quando si azzerano."
+        },
+        {
+          "title": "Corretto: interruzione, messaggi e progetti spostati",
+          "body": "L’interruzione funziona dal primo istante di una risposta. Ferma anche gli agenti ausiliari avviati da Codex. Un messaggio che non arriva torna nella sua conversazione, con i suoi file. Con Codex su Automatico e accesso completo, il primo messaggio in un nuovo progetto Git non viene più rifiutato. Su Automatico, gli agenti avviati dal Coordinatore ora iniziano il loro lavoro. Se sposti la cartella di un progetto, il progetto resta aperto, ti dice che cosa è successo e ti lascia scegliere la nuova posizione."
+        }
+      ]
+    },
+    "pt-BR": {
+      "headline": "Suas páginas e tarefas de relance",
+      "summary": "As páginas agora têm seu lugar no menu à esquerda, cada uma com uma prévia, e a página Tarefas mostra seu trabalho em colunas. Parar funciona desde o primeiro instante, uma mensagem que não chega volta com seus arquivos, e o app agora também fala tâmil.",
+      "sections": [
+        {
+          "title": "Páginas, cada uma com sua prévia",
+          "body": "As páginas têm um lugar próprio no menu à esquerda. Você vê o que há em cada uma antes de abri-la."
+        },
+        {
+          "title": "Suas tarefas, em colunas",
+          "body": "A página Tarefas organiza suas conversas em colunas, para você ver quais esperam por você e quais ainda estão trabalhando. Um projeto abre com um clique no cartão dele."
+        },
+        {
+          "title": "Agentes que vão até o fim, limites à vista",
+          "body": "Com os modelos do Codex que oferecem a opção, escolha Persistente e o agente trabalha até concluir a tarefa. As configurações também mostram seus limites do Claude e quando eles são redefinidos."
+        },
+        {
+          "title": "Corrigido: parar, mensagens e projetos movidos",
+          "body": "Parar funciona desde o primeiro instante de uma resposta. Isso também interrompe os agentes auxiliares iniciados pelo Codex. Uma mensagem que não chega volta para a própria conversa, com seus arquivos. Com o Codex em Automático e acesso total, a primeira mensagem em um projeto Git novo não é mais recusada. Em Automático, os agentes iniciados pelo Coordenador agora começam o trabalho. Se você mover a pasta de um projeto, ele continua aberto, diz o que aconteceu e deixa você escolher o novo local."
+        }
+      ]
+    },
+    "id": {
+      "headline": "Lihat halaman dan tugas Anda sekilas",
+      "summary": "Halaman kini punya tempat sendiri di menu kiri, masing-masing dengan pratinjau, dan halaman Tugas menampilkan pekerjaan Anda dalam kolom. Hentikan berfungsi sejak saat pertama, pesan yang tidak sampai kembali bersama filenya, dan aplikasi kini juga tersedia dalam bahasa Tamil.",
+      "sections": [
+        {
+          "title": "Halaman, masing-masing dengan pratinjau",
+          "body": "Halaman punya tempat sendiri di menu kiri. Anda melihat isi setiap halaman sebelum membukanya."
+        },
+        {
+          "title": "Tugas Anda, dalam kolom",
+          "body": "Halaman Tugas menata percakapan Anda dalam kolom, sehingga terlihat mana yang menunggu Anda dan mana yang masih bekerja. Proyek terbuka dengan satu klik pada kartunya."
+        },
+        {
+          "title": "Agen yang bekerja sampai selesai, batas yang terlihat",
+          "body": "Dengan model Codex yang menyediakannya, pilih Persisten dan agen bekerja sampai tugas selesai. Pengaturan juga menampilkan batas Claude Anda dan kapan batas itu direset."
+        },
+        {
+          "title": "Diperbaiki: Hentikan, pesan, dan proyek yang dipindahkan",
+          "body": "Hentikan berfungsi sejak saat pertama jawaban. Ini juga menghentikan agen pembantu yang dijalankan Codex. Pesan yang tidak sampai kembali ke percakapannya sendiri, bersama filenya. Dengan Codex pada Otomatis dan akses penuh, pesan pertama di proyek Git baru tidak lagi ditolak. Pada Otomatis, agen yang dijalankan Koordinator kini mulai bekerja. Jika Anda memindahkan folder proyek, proyek tetap terbuka, memberi tahu apa yang terjadi, dan memungkinkan Anda memilih lokasi baru."
+        }
+      ]
+    },
+    "tr": {
+      "headline": "Sayfalarınızı ve görevlerinizi bir bakışta görün",
+      "summary": "Sayfalar artık sol menüde, her biri bir önizlemeyle yer alıyor; Görevler sayfası da işinizi sütunlar halinde gösteriyor. Durdurma ilk andan itibaren çalışıyor, ulaşmayan mesaj dosyalarıyla birlikte geri geliyor ve uygulama artık Tamilce de konuşuyor.",
+      "sections": [
+        {
+          "title": "Her biri önizlemeli sayfalar",
+          "body": "Sayfaların sol menüde kendi yeri var. Bir sayfayı açmadan önce içinde ne olduğunu görürsünüz."
+        },
+        {
+          "title": "Görevleriniz sütunlarda",
+          "body": "Görevler sayfası konuşmalarınızı sütunlara ayırır; hangilerinin sizi beklediğini, hangilerinin hâlâ çalıştığını görürsünüz. Bir proje, kartına tek tıklamayla açılır."
+        },
+        {
+          "title": "İşi bitirene kadar çalışan ajanlar, görünen sınırlar",
+          "body": "Bunu sunan Codex modellerinde Sürekli seçeneğini belirleyin; ajan iş bitene kadar çalışır. Ayarlar ayrıca Claude sınırlarınızı ve ne zaman sıfırlanacaklarını gösterir."
+        },
+        {
+          "title": "Düzeltildi: durdurma, mesajlar ve taşınan projeler",
+          "body": "Durdurma, yanıtın ilk anından itibaren çalışır. Codex’in başlattığı yardımcı ajanları da durdurur. Ulaşmayan bir mesaj, dosyalarıyla birlikte kendi konuşmasına geri döner. Codex Otomatik ve Tam erişim ile çalışırken yeni bir Git projesindeki ilk mesaj artık reddedilmez. Otomatik seçiliyken Koordinatörün başlattığı ajanlar artık işe başlar. Bir projenin klasörünü taşırsanız proje açık kalır, ne olduğunu söyler ve yeni yeri seçmenize izin verir."
+        }
+      ]
+    },
+    "ru": {
+      "headline": "Страницы и задачи видны с первого взгляда",
+      "summary": "Страницы теперь находятся в меню слева, и у каждой есть предпросмотр, а раздел «Задачи» показывает работу по столбцам. Остановка срабатывает с первого мгновения, недоставленное сообщение возвращается вместе с файлами, а приложение теперь говорит и на тамильском.",
+      "sections": [
+        {
+          "title": "Страницы с предпросмотром",
+          "body": "У страниц есть своё место в меню слева. Вы видите содержимое каждой ещё до того, как откроете её."
+        },
+        {
+          "title": "Задачи по столбцам",
+          "body": "Раздел «Задачи» раскладывает беседы по столбцам: видно, какие ждут вас, а какие ещё работают. Проект открывается одним нажатием на его карточку."
+        },
+        {
+          "title": "Агенты, которые доводят дело до конца, и лимиты на виду",
+          "body": "В моделях Codex, где это доступно, выберите «Непрерывный», и агент будет работать, пока задача не будет выполнена. В настройках также видны лимиты Claude и время их сброса."
+        },
+        {
+          "title": "Исправлено: остановка, сообщения и перемещённые проекты",
+          "body": "Остановка срабатывает с первого мгновения ответа. Она останавливает и вспомогательных агентов, запущенных Codex. Недоставленное сообщение возвращается в свою беседу вместе с файлами. С Codex в режиме «Автоматически» и с полным доступом первое сообщение в новом проекте Git больше не отклоняется. В режиме «Автоматически» агенты, запущенные Координатором, теперь приступают к работе. Если вы переместите папку проекта, он останется открытым, сообщит, что произошло, и позволит выбрать новое место."
+        }
+      ]
+    },
+    "ar": {
+      "headline": "صفحاتك ومهامك بنظرة واحدة",
+      "summary": "أصبح للصفحات مكانها في القائمة اليسرى مع معاينة لكل صفحة، وتعرض صفحة المهام عملك في أعمدة. يعمل الإيقاف من اللحظة الأولى، والرسالة التي لا تصل تعود مع ملفاتها، وأصبح التطبيق يتحدث التاميلية أيضًا.",
+      "sections": [
+        {
+          "title": "صفحات، لكل منها معاينة",
+          "body": "للصفحات مكانها الخاص في القائمة اليسرى. ترى ما في كل صفحة قبل أن تفتحها."
+        },
+        {
+          "title": "مهامك في أعمدة",
+          "body": "ترتّب صفحة المهام محادثاتك في أعمدة، فترى أيها ينتظرك وأيها لا يزال يعمل. ويُفتح المشروع بنقرة واحدة على بطاقته."
+        },
+        {
+          "title": "وكلاء يواصلون حتى النهاية، وحدود واضحة أمامك",
+          "body": "مع نماذج Codex التي توفر هذا الخيار، اختر «مستمر» ليعمل الوكيل حتى تنتهي المهمة. كما تعرض الإعدادات حدود Claude لديك وموعد إعادة ضبطها."
+        },
+        {
+          "title": "تم الإصلاح: الإيقاف والرسائل والمشاريع المنقولة",
+          "body": "يعمل الإيقاف من اللحظة الأولى للإجابة. ويوقف أيضًا الوكلاء المساعدين الذين شغّلهم Codex. والرسالة التي لا تصل تعود إلى محادثتها مع ملفاتها. ومع Codex على «تلقائي» والوصول الكامل، لم تعد الرسالة الأولى في مشروع Git جديد تُرفض. وعلى «تلقائي»، يبدأ الآن الوكلاء الذين يشغّلهم المنسّق عملهم. وإذا نقلت مجلد مشروع، يبقى المشروع مفتوحًا ويخبرك بما حدث ويتيح لك اختيار المكان الجديد."
+        }
+      ]
+    },
+    "hi": {
+      "headline": "अपने पेज और कार्य एक नज़र में देखें",
+      "summary": "पेज अब बाएँ मेन्यू में हैं, हर एक के प्रीव्यू के साथ, और कार्य पेज आपका काम कॉलम में दिखाता है। रोकना पहले ही पल से काम करता है, जो संदेश नहीं पहुँचता वह अपनी फ़ाइलों के साथ लौट आता है, और ऐप अब तमिल भी बोलता है।",
+      "sections": [
+        {
+          "title": "पेज, हर एक के प्रीव्यू के साथ",
+          "body": "पेजों की बाएँ मेन्यू में अपनी जगह है। खोलने से पहले ही आप देख लेते हैं कि किस पेज में क्या है।"
+        },
+        {
+          "title": "आपके कार्य, कॉलम में",
+          "body": "कार्य पेज आपकी बातचीत को कॉलम में सजाता है, ताकि आप देख सकें कि कौन-सी आपका इंतज़ार कर रही है और कौन-सी अभी काम कर रही है। प्रोजेक्ट उसके कार्ड पर एक क्लिक से खुल जाता है।"
+        },
+        {
+          "title": "काम पूरा होने तक चलने वाले एजेंट, सामने दिखती सीमाएँ",
+          "body": "जिन Codex मॉडलों में यह विकल्प है, उनमें “लगातार” चुनें और एजेंट काम पूरा होने तक लगा रहता है। सेटिंग में आपकी Claude सीमाएँ और उनके रीसेट होने का समय भी दिखता है।"
+        },
+        {
+          "title": "ठीक किया गया: रोकना, संदेश और दूसरी जगह ले जाए गए प्रोजेक्ट",
+          "body": "रोकना जवाब के पहले ही पल से काम करता है। यह Codex के शुरू किए सहायक एजेंटों को भी रोकता है। जो संदेश नहीं पहुँचता, वह अपनी फ़ाइलों के साथ अपनी ही बातचीत में लौट आता है। Codex “ऑटोमैटिक” और पूर्ण पहुँच पर हो, तो नए Git प्रोजेक्ट का पहला संदेश अब अस्वीकार नहीं होता। “ऑटोमैटिक” पर, समन्वयक के शुरू किए एजेंट अब अपना काम शुरू करते हैं। अगर आप किसी प्रोजेक्ट का फ़ोल्डर दूसरी जगह ले जाते हैं, तो प्रोजेक्ट खुला रहता है, बताता है कि क्या हुआ और आपको नई जगह चुनने देता है।"
+        }
+      ]
+    },
+    "ja": {
+      "headline": "ページとタスクをひと目で確認",
+      "summary": "ページが左のメニューに入り、それぞれにプレビューが付きました。タスクページでは作業が列に分かれて表示されます。停止は最初の瞬間から効き、届かなかったメッセージはファイルごと戻ってきます。アプリはタミル語にも対応しました。",
+      "sections": [
+        {
+          "title": "プレビュー付きのページ",
+          "body": "ページは左のメニューに専用の場所があります。開く前に、それぞれの内容を確認できます。"
+        },
+        {
+          "title": "タスクを列で表示",
+          "body": "タスクページは会話を列に分けて並べるので、あなたを待っているものと作業中のものがわかります。プロジェクトはカードを 1 回クリックするだけで開きます。"
+        },
+        {
+          "title": "最後までやり抜くエージェントと、見える上限",
+          "body": "対応する Codex モデルで「パーシステント」を選ぶと、エージェントは作業が終わるまで続けます。設定では、Claude の上限とリセットの時刻も確認できます。"
+        },
+        {
+          "title": "修正済み: 停止、メッセージ、移動したプロジェクト",
+          "body": "停止は回答の最初の瞬間から効きます。Codex が起動した補助エージェントも停止します。届かなかったメッセージは、ファイルごと元の会話に戻ります。Codex を「自動」とフルアクセスで使うとき、新しい Git プロジェクトの最初のメッセージが拒否されなくなりました。「自動」のとき、コーディネーターが起動したエージェントが作業を始めるようになりました。プロジェクトのフォルダーを移動しても、プロジェクトは開いたままで、何が起きたかを知らせ、新しい場所を選べます。"
+        }
+      ]
+    },
+    "ko": {
+      "headline": "페이지와 작업을 한눈에",
+      "summary": "이제 페이지가 왼쪽 메뉴에 미리보기와 함께 표시되고, 작업 페이지는 일을 열로 나누어 보여 줍니다. 중지는 첫 순간부터 작동하고, 전달되지 않은 메시지는 파일과 함께 돌아오며, 앱이 이제 타밀어도 지원합니다.",
+      "sections": [
+        {
+          "title": "미리보기가 있는 페이지",
+          "body": "페이지가 왼쪽 메뉴에 따로 자리를 갖습니다. 열기 전에 각 페이지에 무엇이 있는지 볼 수 있습니다."
+        },
+        {
+          "title": "열로 보는 작업",
+          "body": "작업 페이지가 대화를 열로 나누어 보여 주므로, 어떤 대화가 나를 기다리고 어떤 대화가 아직 진행 중인지 알 수 있습니다. 프로젝트는 카드를 한 번 클릭하면 열립니다."
+        },
+        {
+          "title": "끝까지 일하는 에이전트, 눈에 보이는 한도",
+          "body": "이 옵션을 제공하는 Codex 모델에서 ‘지속’을 선택하면 에이전트가 일을 마칠 때까지 작업합니다. 설정에서는 Claude 한도와 초기화 시점도 볼 수 있습니다."
+        },
+        {
+          "title": "수정됨: 중지, 메시지, 옮긴 프로젝트",
+          "body": "중지는 답변의 첫 순간부터 작동합니다. Codex가 시작한 보조 에이전트도 함께 중지합니다. 전달되지 않은 메시지는 파일과 함께 원래 대화로 돌아옵니다. Codex를 ‘자동’과 전체 액세스로 사용할 때 새 Git 프로젝트의 첫 메시지가 더 이상 거부되지 않습니다. ‘자동’에서 코디네이터가 시작한 에이전트가 이제 작업을 시작합니다. 프로젝트 폴더를 옮겨도 프로젝트는 열린 상태로 남아 무슨 일이 있었는지 알려 주고, 새 위치를 선택할 수 있게 합니다."
+        }
+      ]
+    },
+    "vi": {
+      "headline": "Xem nhanh các trang và tác vụ của bạn",
+      "summary": "Các trang giờ có chỗ riêng trong menu bên trái, mỗi trang kèm bản xem trước, và trang Tác vụ hiển thị công việc của bạn theo cột. Nút dừng có tác dụng ngay từ khoảnh khắc đầu tiên, tin nhắn không gửi được sẽ quay lại cùng các tệp, và ứng dụng nay có cả tiếng Tamil.",
+      "sections": [
+        {
+          "title": "Các trang, mỗi trang có bản xem trước",
+          "body": "Các trang có chỗ riêng trong menu bên trái. Bạn thấy nội dung của từng trang trước khi mở."
+        },
+        {
+          "title": "Tác vụ của bạn, theo cột",
+          "body": "Trang Tác vụ xếp các cuộc trò chuyện thành cột, để bạn biết cuộc nào đang chờ mình và cuộc nào vẫn đang làm việc. Dự án mở ra chỉ với một cú nhấp vào thẻ."
+        },
+        {
+          "title": "Tác nhân làm đến cùng, giới hạn hiện rõ",
+          "body": "Với các mô hình Codex có tùy chọn này, hãy chọn Liên tục và tác nhân sẽ làm việc cho đến khi xong. Phần cài đặt cũng cho thấy giới hạn Claude của bạn và thời điểm đặt lại."
+        },
+        {
+          "title": "Đã sửa: dừng, tin nhắn và dự án đã di chuyển",
+          "body": "Nút dừng có tác dụng ngay từ khoảnh khắc đầu tiên của câu trả lời. Nút này cũng dừng các tác nhân phụ trợ do Codex khởi động. Tin nhắn không gửi được sẽ quay lại đúng cuộc trò chuyện của nó, cùng các tệp. Khi Codex ở chế độ Tự động và có toàn quyền truy cập, tin nhắn đầu tiên trong một dự án Git mới không còn bị từ chối. Ở chế độ Tự động, các tác nhân do Điều phối viên khởi động nay bắt đầu làm việc. Nếu bạn di chuyển thư mục của dự án, dự án vẫn mở, cho biết điều gì đã xảy ra và để bạn chọn vị trí mới."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "headline": "页面和任务，一目了然",
+      "summary": "页面现在位于左侧菜单中，每个页面都有预览；任务页面按列显示您的工作。停止从第一刻起就有效，未送达的消息会连同文件一起退回，应用现在还支持泰米尔语。",
+      "sections": [
+        {
+          "title": "页面，每个都有预览",
+          "body": "页面在左侧菜单中有了自己的位置。打开之前，您就能看到每个页面的内容。"
+        },
+        {
+          "title": "按列显示的任务",
+          "body": "任务页面将您的对话分列显示，让您看清哪些在等您，哪些仍在工作。单击项目卡片即可打开项目。"
+        },
+        {
+          "title": "坚持到底的代理，清晰可见的限额",
+          "body": "在提供该选项的 Codex 模型上选择“持续”，代理会一直工作到任务完成。设置中还会显示您的 Claude 限额及其重置时间。"
+        },
+        {
+          "title": "已修复：停止、消息和移动过的项目",
+          "body": "停止从回答的第一刻起就有效。它也会停止 Codex 启动的辅助代理。未送达的消息会连同文件一起回到它自己的对话中。Codex 设为“自动”并使用完全访问时，新 Git 项目中的第一条消息不再被拒绝。设为“自动”时，协调员启动的代理现在会开始工作。如果您移动了项目文件夹，项目会保持打开，告诉您发生了什么，并让您选择新位置。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "headline": "頁面與任務，一目了然",
+      "summary": "頁面現在位於左側選單中，每個頁面都有預覽；任務頁面以欄位顯示您的工作。停止從第一刻起就有效，未送達的訊息會連同檔案一起退回，應用程式現在也支援坦米爾語。",
+      "sections": [
+        {
+          "title": "頁面，每個都有預覽",
+          "body": "頁面在左側選單中有了自己的位置。開啟之前，您就能看到每個頁面的內容。"
+        },
+        {
+          "title": "以欄位顯示的任務",
+          "body": "任務頁面將您的對話分欄顯示，讓您看清哪些在等您，哪些仍在工作。按一下專案卡片即可開啟專案。"
+        },
+        {
+          "title": "堅持到底的代理程式，清楚可見的限額",
+          "body": "在提供此選項的 Codex 模型上選擇「持續」，代理程式會一直工作到任務完成。設定中也會顯示您的 Claude 限額及其重設時間。"
+        },
+        {
+          "title": "已修正：停止、訊息和移動過的專案",
+          "body": "停止從回答的第一刻起就有效。它也會停止 Codex 啟動的協助代理程式。未送達的訊息會連同檔案一起回到它自己的對話中。Codex 設為「自動」並使用完整存取時，新 Git 專案中的第一則訊息不再被拒絕。設為「自動」時，協調員啟動的代理程式現在會開始工作。如果您移動了專案資料夾，專案會保持開啟，告訴您發生了什麼事，並讓您選擇新位置。"
+        }
+      ]
+    }
+  }
+}

@@ -33,7 +33,7 @@ ${p(`${keys('Ctrl', 'K')} opens the command palette: search and run every Codeva
 ${h2('follow', 'Follow the work')}
 ${list([
   'Progress, commands and file changes appear as the agent works.',
-  'When an agent starts its own helper agents (subagents), each appears in the conversation with what it returned. For Codex you can stop or message one of them.',
+  'When an agent starts its own helper agents (subagents), each appears in the conversation with what it returned. With current versions of Codex, the card shows only its name and status.',
   `${ui('Changes')} (${keys('Ctrl', '2')}) shows every changed file. ${ui('Files')} (${keys('Ctrl', '1')}), ${ui('Browser')} (${keys('Ctrl', '3')}), ${ui('Terminal')} (${keys('Ctrl', '4')}) and the side chat (${keys('Ctrl', '5')}) open beside the conversation.`,
   'A shortcut opens the next conversation that needs you: questions and approvals first, then new results, across all projects.',
 ])}
@@ -102,7 +102,7 @@ ${p(`With <a href="/docs/agents/computer-use/">Computer use</a>, the first time 
 ${h2('never', 'Things that always wait for you')}
 ${p('Approvals, permission requests, destructive actions, sign-ins, payments and messages sent outside are never continued for you, even by features that keep work going on their own.')}
 ${h2('coordinator', 'With the Coordinator')}
-${p(`By default the Coordinator and its agents run in ${ui('Autonomous')} mode: they change files and run commands without asking (Bypass permissions in Claude Code, Full access in Codex). To get approval cards, choose ${ui('Controlled')} in <a href="/docs/projects/settings/">Project settings</a> › ${ui('Action approvals')}. See <a href="/docs/projects/coordinator/#needs-you">When it needs you</a>.`)}`,
+${p(`By default the Coordinator and its agents run in ${ui('Autonomous')} mode: they change files and run commands without asking (Bypass permissions in Claude Code, Full access in Codex). This version has no setting that makes them ask first. See <a href="/docs/projects/coordinator/#needs-you">When it needs you</a>.`)}`,
     },
     {
       slug: 'agents/undo',
@@ -129,7 +129,7 @@ ${table([
 ${p('If the app closes during a turn, the record is recovered on the next start (“Interrupted turn recovered”).')}
 ${h2('git', 'Fine-grained changes')}
 ${p(`The ${ui('Changes')} pane (${keys('Ctrl', '2')}) shows each changed file. You can discard a single change (a hunk) or a whole file. Discarding cannot be undone, so the app asks first.`)}
-${tip('Projects in git give you a second safety net: every change is also visible in git, and the Coordinator merges agents’ branches only when it is safe.')}
+${tip('Projects in git give you a second safety net: every change is also visible in git. Work that passes the Coordinator’s check is merged into your local project by itself, without asking you first.')}
 ${h2('space', 'Disk space')}
 ${p('Undo snapshots are kept with the AI tools’ sessions. Settings › Storage shows how much space they use.')}`,
     },

@@ -171,7 +171,7 @@ ${faq([
   ['Can I use several Claude or ChatGPT accounts?', 'Yes. See <a href="/docs/your-ais/multiple-accounts/">Several accounts</a>.'],
   ['What does the Coordinator do?', 'It takes one goal, splits it into tasks for several agents, checks their work and asks you only when needed. See <a href="/docs/projects/coordinator/">The Coordinator</a>.'],
   ['Can an agent break my project?', 'Agents ask before actions you have not allowed, and each turn can be undone. See <a href="/docs/agents/approvals/">Approvals</a> and <a href="/docs/agents/undo/">Undo</a>.'],
-  ['Which languages does the app speak?', '17. See <a href="/docs/app/languages/">Languages</a>.'],
+  ['Which languages does the app speak?', '18. See <a href="/docs/app/languages/">Languages</a>.'],
   ['Is there a Mac version?', 'Not yet. Codevalanche runs on Windows 11.'],
 ])}`,
     },

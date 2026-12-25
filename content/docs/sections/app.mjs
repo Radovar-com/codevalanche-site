@@ -5,12 +5,12 @@ export const app = {
   pages: [
     {
       slug: 'app/languages',
-      nav: '17 languages',
-      title: 'Use Codevalanche in 17 languages',
-      seoTitle: 'Codevalanche in 17 languages',
-      description: 'Codevalanche speaks 17 languages, from English and Romanian to Arabic, Hindi, Japanese and Chinese. Change the interface language in Settings.',
+      nav: '18 languages',
+      title: 'Use Codevalanche in 18 languages',
+      seoTitle: 'Codevalanche in 18 languages',
+      description: 'Codevalanche speaks 18 languages, from English and Romanian to Arabic, Hindi, Japanese and Chinese. Change the interface language in Settings.',
       body: `
-${p('The whole app is translated into 17 languages, including right-to-left Arabic.')}
+${p('The whole app is translated into 18 languages, including right-to-left Arabic.')}
 ${h2('list', 'The languages')}
 ${table([
   ['English', 'العربية الفصحى (Arabic)', 'Deutsch'],
@@ -18,7 +18,7 @@ ${table([
   ['Bahasa Indonesia', 'Italiano', '日本語 (Japanese)'],
   ['한국어 (Korean)', 'Português (Brasil)', 'Română'],
   ['Русский', 'Türkçe', 'Tiếng Việt'],
-  ['简体中文', '繁體中文', ''],
+  ['简体中文', '繁體中文', 'தமிழ் (Tamil)'],
 ])}
 ${h2('change', 'Change the language')}
 ${steps([
@@ -27,7 +27,7 @@ ${steps([
 ])}
 ${h2('agents', 'The agents’ language')}
 ${p('The interface language changes Codevalanche’s own words. The agents answer in the language you write to them in. Dictation understands 99 languages and can detect yours automatically; see <a href="/docs/agents/voice/">Voice</a>.')}
-${note('This website is available in the same 17 languages from the language menu at the bottom of each page, including these docs.')}`,
+${note('This website is available in 17 of them, all except Tamil, from the language menu at the bottom of each page, including these docs.')}`,
     },
     {
       slug: 'app/updates',

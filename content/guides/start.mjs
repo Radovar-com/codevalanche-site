@@ -178,7 +178,7 @@ export const parallel = {
     ]),
     h2('coordinator', 'Or let a coordinator do it'),
     p('The <a href="/docs/projects/coordinator/">Coordinator</a> in Codevalanche takes one goal, splits it into tasks, starts an agent for each and checks the results. When agents work on their own branches it merges them back, and it never forces a merge: on a conflict it stops, shows you the files and asks who should resolve it.'),
-    warn('By default the Coordinator and its agents change files and run commands without asking. Choose Controlled in Project settings if you want to approve each action, and use it on a folder that is in git.'),
+    warn('By default the Coordinator and its agents change files and run commands without asking. This version has no setting that makes them ask first. Work that passes the Coordinator’s check is merged by itself, so use it on a folder that is in git.'),
     h2('how-many', 'How many agents at once?'),
     p('As many as you can review. Two or three with clear, separate jobs usually teach you more than ten. The agents are rarely the slow part; reading what they did is.'),
     faq([

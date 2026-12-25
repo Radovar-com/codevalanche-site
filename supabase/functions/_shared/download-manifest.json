@@ -9,30 +9,30 @@
       "siteId": "codevalanche",
       "platform": "windows",
       "architecture": "x64",
-      "releaseId": "1.1.90",
+      "releaseId": "1.1.91",
       "artifactId": "windows-x64-setup",
       "qualified": true,
-      "targetUrl": "https://github.com/Radovar-com/codevalanche-desktop-releases/releases/download/v1.1.90/Codevalanche-Setup-1.1.90.exe",
+      "targetUrl": "https://github.com/Radovar-com/codevalanche-desktop-releases/releases/download/v1.1.91/Codevalanche-Setup-1.1.91.exe",
       "display": {
-        "version": "1.1.90",
-        "fileName": "Codevalanche-Setup-1.1.90.exe",
-        "sizeBytes": 369284073,
-        "sha256": "8d660cc6f5019e6dd64bcf7a2eb031fb202c9be6cb3ce9ebb073d991c544b31d"
+        "version": "1.1.91",
+        "fileName": "Codevalanche-Setup-1.1.91.exe",
+        "sizeBytes": 384304046,
+        "sha256": "59e53908dc855854f6dfa59d06a7852816eea89613a658e8092983a95cb73f6b"
       }
     },
     {
       "siteId": "codevalanche",
       "platform": "linux",
       "architecture": "x64",
-      "releaseId": "1.1.90",
+      "releaseId": "1.1.91",
       "artifactId": "linux-x64-deb",
       "qualified": true,
-      "targetUrl": "https://github.com/Radovar-com/codevalanche-desktop-releases/releases/download/v1.1.90/codevalanche_1.1.90-1_amd64.deb",
+      "targetUrl": "https://github.com/Radovar-com/codevalanche-desktop-releases/releases/download/v1.1.91/codevalanche_1.1.91-1_amd64.deb",
       "display": {
-        "version": "1.1.90",
-        "fileName": "codevalanche_1.1.90-1_amd64.deb",
-        "sizeBytes": 378884502,
-        "sha256": "678f9e4c1476719d0679ef4f875c5381b5c15883c101fcbde0dce476dd8fc067"
+        "version": "1.1.91",
+        "fileName": "codevalanche_1.1.91-1_amd64.deb",
+        "sizeBytes": 396049676,
+        "sha256": "19a86579187421b23e52fd92232e00d4f2371929c1e7304503b1deea4c090422"
       }
     }
   ]

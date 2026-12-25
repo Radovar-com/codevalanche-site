@@ -72,6 +72,7 @@ export const roadmap = {
     ]),
     h2('done', 'Done recently'),
     table([
+      ['1.1.91', 'Pages with previews in the left menu. Tasks in columns. Stop from the first moment of an answer. A project whose folder was moved stays open.'],
       ['1.1.90', 'One list where you answer every waiting agent. A check that shows whether a repair really worked.'],
       ['1.1.89', 'New Claude models appear without an app update. More local models, and local models that read images.'],
       ['1.1.88', 'Stop within milliseconds. Your place in a long conversation is kept.'],
