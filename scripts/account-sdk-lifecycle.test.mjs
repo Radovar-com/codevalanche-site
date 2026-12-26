@@ -21,7 +21,8 @@ async function bundle() {
   }).then(result => result.outputFiles[0].text))
 }
 async function until(page, check) {
-  for (let i = 0; i < 24; i++) { if (await page.evaluate(check)) return; await page.clock.runFor(4000); await new Promise(resolve => setTimeout(resolve, 10)) }
+  // Only for waits that depend on the page clock, such as the delay before a failed refresh is retried.
+  for (let i = 0; i < 96; i++) { if (await page.evaluate(check)) return; await page.clock.runFor(1000); await new Promise(resolve => setTimeout(resolve, 10)) }
   throw new Error('actual SDK lifecycle did not settle')
 }
 async function untilIO(page, check) {
@@ -138,22 +139,22 @@ test('actual SDK initial refresh outage preserves credentials and exposes a work
 
 test('actual SDK recovery form closes after a newly received suspension', async t => {
   const f = await fixture(t, { query: '?flow=recovery' }); await f.load()
-  await until(f.page, () => !document.getElementById('auth').hidden && document.getElementById('auth-submit').textContent === 'Save password')
+  await untilIO(f.page, () => !document.getElementById('auth').hidden && document.getElementById('auth-submit').textContent === 'Save password')
   f.status(403)
   await f.page.evaluate(async () => { await window.__sdkClient.auth.refreshSession() })
-  await until(f.page, () => !document.getElementById('account-state').hidden)
+  await untilIO(f.page, () => !document.getElementById('account-state').hidden)
   assert.equal(await f.page.locator('#auth').isVisible(), false)
   assert.equal(f.calls.filter(call => call.path.endsWith('/user') && call.body.password).length, 0)
 })
 
 test('actual SDK password recovery preserves validated authorization context across reload', async t => {
   const f = await fixture(t, { query: '?authorization_id=fixture-consent&flow=recovery' }); await f.load()
-  await until(f.page, () => !document.getElementById('auth').hidden && document.getElementById('auth-submit').textContent === 'Save password')
+  await untilIO(f.page, () => !document.getElementById('auth').hidden && document.getElementById('auth-submit').textContent === 'Save password')
   await f.page.locator('#password').fill('fixture-new-password'); await f.page.locator('#auth-submit').click()
-  await until(f.page, () => document.getElementById('status').textContent.includes('Password updated'))
+  await untilIO(f.page, () => document.getElementById('status').textContent.includes('Password updated'))
   assert.equal(new URL(f.page.url()).searchParams.get('authorization_id'), 'fixture-consent')
   assert.equal(new URL(f.page.url()).searchParams.get('flow'), null)
-  await f.page.reload(); await until(f.page, () => !document.getElementById('auth').hidden && document.getElementById('auth-submit').textContent === 'Sign in')
+  await f.page.reload(); await untilIO(f.page, () => !document.getElementById('auth').hidden && document.getElementById('auth-submit').textContent === 'Sign in')
   assert.equal(await f.page.locator('#consent').isVisible(), false)
 })
 
@@ -164,10 +165,10 @@ test('actual SDK MFA verification uses its public credential lock without nestin
     const data = url.endsWith('/verify') ? sessionFor(USER_A) : url.endsWith('/challenge') ? { id: 'fixture-challenge' } : { id: 'fixture-factor', totp: { secret: 'synthetic-setup-secret' } }
     await route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(data) })
   })
-  await f.load(); await until(f.page, () => !document.getElementById('profile').hidden)
-  await f.page.locator('#authenticator-add').click(); await until(f.page, () => !document.getElementById('authenticator-verify').hidden)
+  await f.load(); await untilIO(f.page, () => !document.getElementById('profile').hidden)
+  await f.page.locator('#authenticator-add').click(); await untilIO(f.page, () => !document.getElementById('authenticator-verify').hidden)
   await f.page.locator('#mfa-code').fill('123456'); await f.page.locator('#mfa-form button[type=submit]').click()
-  await until(f.page, () => document.getElementById('status').textContent.includes('Authenticator verified'))
+  await untilIO(f.page, () => document.getElementById('status').textContent.includes('Authenticator verified'))
   assert.equal(await f.page.locator('#authenticator-secret').textContent(), '')
 })
 
@@ -178,7 +179,7 @@ test('deletion pending exposes restricted cancellation and closes profile mutati
     const result = body.action === 'cancel-deletion' ? { ok: true } : { user: { displayName: 'A', bio: '' }, sessions: [], policy: { status: 'deletion_pending' }, deletion: { scheduledFor: '2026-11-10T00:00:00Z' } }
     await route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(result) })
   })
-  await f.load(); await until(f.page, () => document.getElementById('account-state-title').textContent === 'Account deletion pending')
+  await f.load(); await untilIO(f.page, () => document.getElementById('account-state-title').textContent === 'Account deletion pending')
   assert.equal(await f.page.locator('#profile').isVisible(), false)
   assert.equal(await f.page.locator('#account-state-cancel').isVisible(), true)
   assert.equal(await f.page.locator('#authenticator-add').isEnabled(), false)
@@ -201,17 +202,17 @@ test('accepted self deletion immediately closes profile mutations and cancellati
     else result = { user: { id: USER_A.id, displayName: 'A', bio: '' }, sessions: [], policy: { status: deleted ? 'deletion_pending' : 'active' }, deletion: null }
     await route.fulfill({ status, contentType: 'application/json', body: JSON.stringify(result) })
   })
-  await f.load(); await until(f.page, () => !document.getElementById('profile').hidden)
+  await f.load(); await untilIO(f.page, () => !document.getElementById('profile').hidden)
   await f.page.locator('#delete-form').evaluate(form => form.closest('details').open = true)
   await f.page.locator('#delete-confirm').fill('DELETE'); await f.page.locator('#delete-form button').click()
-  await until(f.page, () => document.getElementById('status').textContent.length > 0 && !document.getElementById('account-state-logout').disabled)
+  await untilIO(f.page, () => document.getElementById('status').textContent.length > 0 && !document.getElementById('account-state-logout').disabled)
   assert.equal(await f.page.locator('#profile').isVisible(), false, 'accepted deletion must withdraw editable profile immediately')
   assert.equal(await f.page.locator('#account-state-title').innerText(), 'Account deletion pending')
   assert.equal(await f.page.locator('#profile-form button[type=submit]').isEnabled(), false)
   assert.equal(await f.page.locator('#account-state-cancel').isVisible(), true)
   assert.match(await f.page.locator('#account-state-description').innerText(), /Local projects are preserved/)
   await f.page.locator('#account-state-cancel').click()
-  await until(f.page, () => document.getElementById('account-state-title').textContent === 'Account suspended' && !document.getElementById('account-state-logout').disabled)
+  await untilIO(f.page, () => document.getElementById('account-state-title').textContent === 'Account suspended' && !document.getElementById('account-state-logout').disabled)
   assert.equal(await f.page.locator('#profile').isVisible(), false, 'cancellation must not lift a separate suspension')
   assert.deepEqual(mutations, ['request-deletion', 'cancel-deletion'])
 })
@@ -262,7 +263,7 @@ test('deletion cancellation without a cancelled state cannot claim that deletion
 test('an account read for a different UUID cannot populate the current profile', async t => {
   const f = await fixture(t)
   await f.page.route('https://account.fixture.invalid/functions/**', route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ user: { id: USER_B.id, displayName: 'B', bio: 'other account' }, sessions: [], deletion: null }) }))
-  await f.load(); await until(f.page, () => !document.getElementById('account-state-retry').disabled)
+  await f.load(); await untilIO(f.page, () => !document.getElementById('account-state-retry').disabled)
   assert.equal(await f.page.locator('#profile').isVisible(), false, 'response identity must match the current account UUID')
   assert.equal(await f.page.locator('#account-state-title').innerText(), 'Account temporarily unavailable')
   assert.equal(await f.page.evaluate(() => !!localStorage.getItem('sb-account-auth-token')), true)
@@ -278,7 +279,7 @@ test('a password reset response from the previous account cannot publish into th
     resetBodies.push(route.request().postDataJSON()); started(); await held
     await route.fulfill({ status: 200, contentType: 'application/json', body: '{}' })
   })
-  await f.load(); await until(f.page, () => !document.getElementById('profile').hidden)
+  await f.load(); await untilIO(f.page, () => !document.getElementById('profile').hidden)
   await f.page.locator('#change-password').click(); await requested
   await f.page.evaluate(async () => { await window.__sdkClient.auth.signInWithPassword({ email: 'b@example.test', password: 'fixture-password' }) })
   await f.page.clock.runFor(0)
@@ -313,20 +314,21 @@ test('a late consent lookup failure cannot publish after logout', async t => {
 })
 
 test('actual SDK stale peer snapshot cannot replace the currently stored session view', async t => {
-  const f = await fixture(t); await f.load(); await until(f.page, () => !document.getElementById('profile').hidden)
+  const f = await fixture(t); await f.load(); await untilIO(f.page, () => !document.getElementById('profile').hidden)
   await f.page.evaluate(async () => { await window.__sdkClient.auth.signInWithPassword({ email: 'b@example.test', password: 'fixture-password' }) })
-  await until(f.page, () => document.getElementById('profile-email').textContent === 'b@example.test')
+  await untilIO(f.page, () => document.getElementById('profile-email').textContent === 'b@example.test')
   await f.page.evaluate(old => {
     const peer = new BroadcastChannel('sb-account-auth-token')
     peer.postMessage({ event: 'TOKEN_REFRESHED', session: old }); setTimeout(() => peer.close(), 1000)
   }, sessionFor(USER_A))
   for (let i = 0; i < 4; i++) { await f.page.clock.runFor(0); await new Promise(resolve => setTimeout(resolve, 10)) }
+  await untilIO(f.page, () => !document.getElementById('profile').hidden)
   assert.equal(await f.page.locator('#profile').isVisible(), true)
   assert.equal(await f.page.locator('#profile-email').innerText(), USER_B.email)
 })
 
 test('actual SDK refresh after failed expired-token logout cannot resurrect the withdrawn view or its next boot', async t => {
-  const f = await fixture(t); await f.load(); await until(f.page, () => !document.getElementById('profile').hidden)
+  const f = await fixture(t); await f.load(); await untilIO(f.page, () => !document.getElementById('profile').hidden)
   f.refreshStatus(503)
   await f.page.evaluate(() => { const session = JSON.parse(localStorage.getItem('sb-account-auth-token')); session.expires_at = 1; localStorage.setItem('sb-account-auth-token', JSON.stringify(session)) })
   await f.page.locator('#logout').click()
@@ -337,7 +339,7 @@ test('actual SDK refresh after failed expired-token logout cannot resurrect the 
   for (let i = 0; i < 4; i++) { await f.page.clock.runFor(0); await new Promise(resolve => setTimeout(resolve, 10)) }
   assert.equal(await f.page.locator('#profile').isVisible(), false)
   await f.page.reload()
-  await until(f.page, () => window.__sdkClient != null)
+  await untilIO(f.page, () => window.__sdkClient != null)
   assert.equal(await f.page.locator('#profile').isVisible(), false)
 })
 
@@ -374,11 +376,11 @@ for (const view of ['profile', 'consent']) test(`actual SDK peer logout immediat
 
 test('actual SDK logout event withdraws a peer account view when storage notifications are unavailable', async t => {
   const f = await fixture(t)
-  await f.load(); await until(f.page, () => !document.getElementById('profile').hidden)
+  await f.load(); await untilIO(f.page, () => !document.getElementById('profile').hidden)
   const peer = await f.openPeer('', { ignoreStorageEvents: true })
-  await until(peer, () => !document.getElementById('profile').hidden)
+  await untilIO(peer, () => !document.getElementById('profile').hidden)
   await f.page.locator('#logout').click()
-  await until(f.page, () => document.getElementById('status').textContent === 'Signed out.')
+  await untilIO(f.page, () => document.getElementById('status').textContent === 'Signed out.')
   for (let i = 0; i < 3; i++) { await peer.clock.runFor(0); await new Promise(resolve => setTimeout(resolve, 10)) }
   assert.equal(await peer.locator('#profile').isVisible(), false, 'SDK SIGNED_OUT must withdraw a peer view independently of storage notifications')
   assert.equal(await peer.locator('#profile-form button[type=submit]').isEnabled(), false)
@@ -409,7 +411,7 @@ test('actual SDK sign-in deadline includes a streamed partial JSON body and rele
   t.after(async () => { await context.close(); server.closeAllConnections(); await new Promise(resolve => server.close(resolve)) })
   await context.addInitScript(url => { window.CODEVALANCHE_CONFIG = { supabaseUrl: url, supabasePublishableKey: 'fixture-public', accountServer: 'v2' } }, origin)
   await page.clock.install(); await page.goto(`${origin}/account/`)
-  await until(page, () => !document.getElementById('auth').hidden && !document.getElementById('auth-submit').disabled)
+  await untilIO(page, () => !document.getElementById('auth').hidden && !document.getElementById('auth-submit').disabled)
   await page.locator('#email').fill(USER_A.email); await page.locator('#password').fill('fixture-password')
   await page.locator('#auth-submit').click(); await partialBody
   await page.clock.runFor(16000); await new Promise(resolve => setTimeout(resolve, 30))
@@ -417,7 +419,7 @@ test('actual SDK sign-in deadline includes a streamed partial JSON body and rele
   assert.equal(await page.locator('#status').getAttribute('data-error'), 'true')
   assert.equal(await page.evaluate(() => localStorage.getItem('sb-127-auth-token')), null)
   await page.locator('#auth-submit').click()
-  await until(page, () => !document.getElementById('profile').hidden)
+  await untilIO(page, () => !document.getElementById('profile').hidden)
   assert.equal(await page.locator('#profile-email').innerText(), USER_A.email)
   assert.equal(tokenRequests, 2, 'retry must acquire the credential lock and finish a fresh sign-in')
 })
@@ -444,7 +446,7 @@ test('actual app Google settings deadline includes a streamed partial body and p
   t.after(async () => { await context.close(); server.closeAllConnections(); await new Promise(resolve => server.close(resolve)) })
   await context.addInitScript(url => { window.CODEVALANCHE_CONFIG = { supabaseUrl: url, supabasePublishableKey: 'fixture-public', accountServer: 'v2' } }, origin)
   await page.clock.install(); await page.goto(`${origin}/account/`)
-  await until(page, () => !document.getElementById('auth').hidden && !document.getElementById('google-signin').disabled)
+  await untilIO(page, () => !document.getElementById('auth').hidden && !document.getElementById('google-signin').disabled)
   await page.locator('#google-signin').click(); await partialBody
   await page.clock.runFor(8000); await new Promise(resolve => setTimeout(resolve, 30))
   assert.equal(await page.locator('#google-signin').isEnabled(), true, 'unfinished settings JSON must release the Google action after its deadline')
@@ -636,7 +638,7 @@ test(prefix+'actual authorize page exposes parent MFA and resumes consent after 
  await f.load();assert.equal(await f.page.locator('#authenticator-section').count(),1);
  await f.page.locator('#mfa-step-up').waitFor({state:'visible'});assert.equal(await f.page.locator('#consent').isVisible(),false);assert.equal(providerDetails,0);
  await f.page.locator('#mfa-step-up').click();await f.page.locator('#mfa-code').fill('000000');await f.page.locator('#mfa-form button[type=submit]').click();
- try{await until(f.page,()=>document.getElementById('status').textContent.includes('could not be verified'))}catch{throw new Error(`MFA retry status: ${await f.page.locator('#status').textContent()}; verify calls ${verifyCalls}`)}assert.equal(await f.page.locator('#consent').isVisible(),false);
+ try{await untilIO(f.page,()=>document.getElementById('status').textContent.includes('could not be verified'))}catch{throw new Error(`MFA retry status: ${await f.page.locator('#status').textContent()}; verify calls ${verifyCalls}`)}assert.equal(await f.page.locator('#consent').isVisible(),false);
  await f.page.locator('#mfa-code').fill('123456');await f.page.locator('#mfa-form button[type=submit]').click();await f.page.locator('#consent').waitFor({state:'visible'});
  assert.equal(verifyCalls,2);assert.equal(providerDetails,0);assert.equal(new URL(f.page.url()).searchParams.get('authorization_id'),'fixture-consent');
 });
