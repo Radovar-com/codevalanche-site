@@ -5,6 +5,8 @@ export const app = {
   pages: [
     {
       slug: 'app/languages',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: '18 languages',
       title: 'Use Codevalanche in 18 languages',
       seoTitle: 'Codevalanche in 18 languages',
@@ -23,7 +25,7 @@ ${table([
 ${h2('change', 'Change the language')}
 ${steps([
   ['Open Settings', `(${keys('Ctrl', ',')}).`],
-  [`Choose ${ui('Interface language')}.`, `Pick a language, or ${ui('System language')} to follow Windows. If Windows uses a language the app does not offer, it says which one it uses instead.`],
+  [`Choose ${ui('Interface language')}.`, `Pick a language, or ${ui('System language')} to follow your system. If your system uses a language the app does not offer, it says which one it uses instead.`],
 ])}
 ${h2('agents', 'The agents’ language')}
 ${p('The interface language changes Codevalanche’s own words. The agents answer in the language you write to them in. Dictation understands 99 languages and can detect yours automatically; see <a href="/docs/agents/voice/">Voice</a>.')}
@@ -31,30 +33,35 @@ ${note('This website is available in 17 of them, all except Tamil, from the lang
     },
     {
       slug: 'app/updates',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'Updates',
       title: 'Updates',
       seoTitle: 'How Codevalanche updates itself',
       description: 'How Codevalanche finds, downloads, verifies and installs updates, how required updates work, and where to read the release notes.',
       body: `
 ${p('Codevalanche checks a public, signed update file regularly. It sends nothing that identifies you.')}
+${note('On Linux the app does not update itself: download the new <code>.deb</code> package from the <a href="/download/">download page</a> and install it the same way. The rest of this page is about Windows.')}
 ${h2('flow', 'How an update arrives')}
 ${steps([
-  [`${ui('Update available')}.`, 'Codevalanche waits for you to start the download.'],
+  [`${ui('Update available')}.`, `With ${ui('Update automatically')} on, Codevalanche downloads the update in the background. With it off, you start the download.`],
   ['Download.', 'You can keep working. If the connection drops, the verified part is kept and the download resumes.'],
   ['Verification.', 'The downloaded installer is checked against the checksum published for the release. If it does not match, it is quarantined and never installed. A release without a checksum is not installed either.'],
-  [`${ui('Ready to install')}.`, 'Codevalanche closes, installs the update silently and reopens.'],
+  [`${ui('Ready to install')}.`, `The update installs when you quit Codevalanche. To have it now, choose ${ui('Restart to update')}: the app closes, installs it and reopens.`],
 ])}
 ${h2('required', 'Required updates')}
 ${p(`A version that is no longer supported shows ${ui('Required update')}. Install it to keep using Codevalanche.`)}
 ${h2('notes', 'Release notes')}
-${p('After an update Codevalanche shows what changed. Settings › About lets you read the same notes again, with the full release history. The <a href="/changelog.html">changelog</a> on this site has them too.')}
+${p('After an update Codevalanche shows what changed. Settings › Help & About lets you read the same notes again, with the full release history. The <a href="/changelog.html">changelog</a> on this site has them too.')}
 ${h2('agents', 'Updates of the AI apps')}
-${p('Codex updates on its own while idle. For Claude Code, Gemini CLI and other agents, AI apps on this PC shows when an update is available and installs it for you when it can. See <a href="/docs/your-ais/">Connect your AIs</a>.')}
+${p('On Windows, Codex, Gemini CLI and Kimi Code can update on their own while idle. For Claude Code, Gemini CLI and other agents, AI apps on this PC shows when an update is available and installs it for you when it can. See <a href="/docs/your-ais/">Connect your AIs</a>.')}
 ${h2('problems', 'If an update fails')}
-${p('Your installed app stays as it was. See <a href="/docs/troubleshooting/install-and-updates/">Install and update problems</a>.')}`,
+${p('Your installed app stays as it was. If a new version fails to start twice in a row, Codevalanche goes back to the previous one by itself. See <a href="/docs/troubleshooting/install-and-updates/">Install and update problems</a>.')}`,
     },
     {
       slug: 'app/account',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'Your account',
       title: 'Your Codevalanche account',
       seoTitle: 'Your Codevalanche account and Guest mode',
@@ -74,17 +81,19 @@ ${p('Your email address, display name, optional short bio and sign-in method. Ne
     },
     {
       slug: 'app/import',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'Import conversations',
       title: 'Import conversations from other AI apps',
       seoTitle: 'Import Claude Code, Codex and ChatGPT conversations',
       description: 'Bring your existing conversations from other AI apps on your PC, or from a ChatGPT export, into Codevalanche and keep them in sync.',
       body: `
-${p(`${ui('Bring conversations from other AI apps')} in Settings finds AI apps on this PC whose conversations can be imported.`)}
+${p(`Settings › Data & Storage › Import finds the conversations you have in Claude Code, Codex and Cursor on this PC.`)}
 ${h2('apps', 'From apps on this PC')}
 ${steps([
   ['Open the import settings.', 'Codevalanche lists the apps it found.'],
-  ['Choose what to import.', ''],
-  ['Keep in sync (optional).', 'While Codevalanche runs, it imports new conversations from those apps shortly after they appear.'],
+  ['Choose what to import.', 'Each conversation comes with its last 100 text messages.'],
+  ['Keep in sync (optional).', 'It is off until you turn it on. While Codevalanche runs, it imports new conversations from those apps shortly after they appear.'],
 ])}
 ${h2('chatgpt', 'From ChatGPT')}
 ${steps([
@@ -95,6 +104,8 @@ ${note('Continuing an imported conversation keeps your local changes; it continu
     },
     {
       slug: 'app/shortcuts',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'Keyboard shortcuts',
       title: 'Keyboard shortcuts',
       seoTitle: 'Codevalanche keyboard shortcuts',
@@ -109,7 +120,10 @@ ${table([
   [keys('Ctrl', 'Shift', 'N'), 'New window'],
   [keys('Ctrl', 'O'), 'Open folder'],
   [keys('Ctrl', ','), 'Open settings'],
+  [keys('Ctrl', '/'), 'Keyboard shortcuts'],
   [keys('Ctrl', 'F'), 'Search chats'],
+  [keys('Ctrl', 'Shift', 'A'), 'Next conversation waiting for you'],
+  [keys('Ctrl', 'Shift', '['), 'Previous chat'],
   [keys('Ctrl', 'Shift', 'Space'), 'Start or stop voice mode'],
 ], ['Keys', 'Action'])}
 ${h2('panes', 'Panes and layout')}
@@ -125,10 +139,16 @@ ${table([
   [keys('Ctrl', 'P'), 'Open the Files panel'],
   [keys('Ctrl', 'T'), 'Open the Browser panel'],
   [keys('Ctrl', 'Alt', 'S'), 'Open the side chat'],
+  [keys('Ctrl', 'Alt', 'B'), 'Toggle the side panel'],
+  [keys('Ctrl', 'Shift', 'E'), 'Toggle the file tree'],
+  [keys('Ctrl', '`'), 'Open the terminal'],
+  [keys('Ctrl', 'R'), 'Reload the preview page'],
+  [keys('Ctrl', 'Shift', 'X'), 'Annotate the page'],
 ], ['Keys', 'Action'])}
 ${h2('composer', 'In the message box')}
 ${table([
-  [keys('Enter'), 'Send, or queue if a run is in progress'],
+  [keys('Enter'), 'Send. While the agent works, the message goes to it or waits its turn'],
+  [keys('Ctrl', 'Enter'), 'While the agent works, send the other way: wait instead of going in, or the reverse'],
   [keys('Shift', 'Enter'), 'New line'],
   [keys('Esc'), 'Stop the run'],
   [keys('Ctrl', 'U'), 'Add photos and files'],
