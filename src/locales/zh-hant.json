@@ -367,7 +367,7 @@
   "Enter the six-digit code shown for Codevalanche in your authenticator app.": "輸入驗證器應用程式中為 Codevalanche 顯示的六位數驗證碼。",
   "Enter your security code": "輸入你的安全碼",
   "Error": "錯誤",
-  "Error reports: the operating system, an error code, the screen and step where it happened, the kind of AI in use (from a fixed list) and the hour, with no text from your chats, no file paths and no ID of you or your installation. The same error is sent at most once a day. If the app fails to start after an update, a short start-up report: app version, platform, the start-up step and the error. Both only under the same switch as usage statistics (off by default). Why: to find and fix problems. Legal basis: consent.": "錯誤報告：作業系統、錯誤代碼、發生錯誤的畫面和步驟、所用 AI 的類型（來自固定清單）以及時間（精確到小時），不含您的聊天文字、檔案路徑，也不含您或您的安裝的任何 ID。同一錯誤每天最多傳送一次。如果應用程式在更新後無法啟動，會傳送一份簡短的啟動報告：應用程式版本、平台、啟動步驟和錯誤。兩者都只在與使用統計相同的開關開啟時傳送（預設關閉）。原因：找出並修正問題。法律依據：同意。",
+  "Error reports: the app version, the operating system, an error code, the screen and step where it happened, the kind of AI in use (from a fixed list) and the hour, with no text from your chats, no file paths and no ID of you or your installation. The same error is sent at most once a day. If the app fails to start after an update, a short start-up report: app version, platform, the start-up step and the error. Both only under the same switch as usage statistics (off by default). Why: to find and fix problems. Legal basis: consent.": "錯誤報告：應用程式版本、作業系統、錯誤代碼、發生錯誤的畫面和步驟、所用 AI 的類型（來自固定清單）以及時間（精確到小時），不含您的聊天文字、檔案路徑，也不含您或您的安裝的任何 ID。同一錯誤每天最多傳送一次。如果應用程式在更新後無法啟動，會傳送一份簡短的啟動報告：應用程式版本、平台、啟動步驟和錯誤。兩者都只在與使用統計相同的開關開啟時傳送（預設關閉）。原因：找出並修正問題。法律依據：同意。",
   "es": "es",
   "Español": "西班牙語",
   "Essential storage and your choice": "必要儲存與自主選擇",
