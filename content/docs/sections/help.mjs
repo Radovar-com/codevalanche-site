@@ -7,6 +7,8 @@ export default {
   pages: [
     {
       slug: 'troubleshooting',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'Fix a problem',
       title: 'Fix a problem',
       seoTitle: 'Troubleshooting Codevalanche',
@@ -23,7 +25,7 @@ ${h2('codes', 'Error codes')}
 ${p('Many messages end with a code such as <code>CV-VOICE-E07</code>. The middle part says where the problem is:')}
 ${table([
   ['CV-VOICE', 'Dictation, speech engines and voice mode'],
-  ['CV-BROWSER', 'The built-in Browser pane'],
+  ['CV-BROWSER', 'The built-in Browser pane and access from another device'],
   ['CV-PR', 'Publishing to GitHub (branches and pull requests)'],
   ['CV-IMPORT', 'Importing conversations'],
   ['CV-CHAT', 'Conversations and side chats'],
@@ -36,7 +38,7 @@ ${h2('diagnostics', 'Diagnostics')}
 ${p('Some messages suggest opening Diagnostics. It shows technical details and can create a diagnostic pack you can attach to a report. Diagnostics stay on your computer unless you send them.')}
 ${h2('report', 'Report a problem')}
 ${steps([
-  [`Open Settings › ${ui('Send feedback')}.`, 'Choose a category and describe what you did, what you expected and what happened.'],
+  [`Open Settings › Help & About › ${ui('Send feedback')}.`, 'Choose a category and describe what you did, what you expected and what happened.'],
   ['Review the text.', 'Any prefilled diagnostics are shown in the text before you send. Keys, tokens, email addresses and personal folder paths are removed.'],
   ['Tick the consent box and send.', 'You can also copy or save the report locally instead.'],
 ])}
@@ -44,6 +46,8 @@ ${p('You can also write to <a href="mailto:info@radovar.com" data-contact-id="in
     },
     {
       slug: 'troubleshooting/install-and-updates',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'Install and updates',
       title: 'Install and update problems',
       seoTitle: 'Fix Codevalanche install and update problems',
@@ -52,10 +56,11 @@ ${p('You can also write to <a href="mailto:info@radovar.com" data-contact-id="in
 ${h2('install', 'Installing')}
 ${fix([
   ['Windows protected your PC (SmartScreen)', `Choose ${ui('More info')}, then ${ui('Run anyway')}.`],
-  ['The installer does not start', 'Check that you are on Windows 11, 64-bit, and that the download finished. Download it again from the <a href="/download/">download page</a>.'],
-  ['Only a little space left on the drive', 'Free some space. Settings › Storage shows what Codevalanche uses.'],
+  ['The installer does not start', 'Check that you are on Windows 11, 64-bit, and that the download finished. Download it again from the <a href="/download/">download page</a>. For Linux, see <a href="/docs/install/">Install Codevalanche</a>.'],
+  ['Only a little space left on the drive', 'Free some space. Settings › Data & Storage shows what Codevalanche uses.'],
 ])}
 ${h2('updates', 'Updating')}
+${note('These messages appear on Windows. On Linux you install each new package yourself.')}
 ${fix([
   ['The update feed could not be reached', 'Check your connection and try again. Nothing was downloaded and the installed app is unchanged.'],
   ['The connection was lost', 'Retry. The verified partial download was kept and resumes.'],
@@ -65,11 +70,13 @@ ${fix([
 ])}
 ${h2('start', 'Starting')}
 ${fix([
-  ['Codevalanche does not open after an update', 'Restart Windows and open it from the Start menu. If it still does not open, write to us with what you see (see <a href="/docs/troubleshooting/#report">Report a problem</a>).'],
+  ['Codevalanche does not open after an update', 'On Windows, open it again: after two failed starts it goes back to the previous version by itself. If that does not help, restart the computer. If it still does not open, write to us with what you see (see <a href="/docs/troubleshooting/#report">Report a problem</a>).'],
 ])}`,
     },
     {
       slug: 'troubleshooting/ai-connections',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'AI connections',
       title: 'AI connection and sign-in problems',
       seoTitle: 'Fix Claude Code, Codex and API key connection problems',
@@ -77,20 +84,20 @@ ${fix([
       body: `
 ${h2('agents', 'Agent apps')}
 ${fix([
-  [`${ui('Agent is missing')} / Claude Code not found`, 'Install it from AI apps on this PC (Codevalanche can install Claude Code), or install it yourself, then check again.'],
+  [ui('Not installed'), 'Install it from AI apps on this PC (Codevalanche can install Claude Code), or install it yourself, then check again.'],
   [ui('Sign-in required'), 'The app is installed but not signed in. Sign in, then re-run the check.'],
   ['Its saved sign-in no longer works', `Select ${ui('Sign in')} to sign in again.`],
   [ui('Update required'), 'The installed version is too old. Update it from AI apps on this PC, then check again.'],
   ['Close any terminal or app that is using …', 'An update could not replace the app while it was in use. Close it and try again.'],
   ['Sign-in opened in a separate window', 'Finish there; the list checks again when you come back.'],
-  ['The browser does not open for sign-in', 'Sign in with a code on another device.'],
+  ['The browser does not open for sign-in', 'For Codex, sign in with a code on another device.'],
 ])}
 ${h2('keys', 'API keys')}
 ${fix([
-  ['… did not accept this key', 'Paste a new key from your account with that provider.'],
+  ['Your key was not accepted', 'Paste a new key from your account with that provider.'],
   ['This format is shared by OpenAI and DeepSeek', 'Choose the provider from the list.'],
   ['We can’t tell which provider this key is for', 'Choose it from the list.'],
-  ['Your OS secure storage isn’t available', 'Codevalanche refuses to store keys unprotected. Sign in to Windows normally and try again.'],
+  ['Your OS secure storage isn’t available', 'Codevalanche refuses to store keys unprotected. Sign in to Windows normally and try again. On Linux, install and unlock a keyring such as GNOME Keyring.'],
   ['The key was saved, but Codevalanche could not restart its AI connection', 'Restart Codevalanche, then set up this AI again.'],
 ])}
 ${h2('limits', 'Limits')}
@@ -102,37 +109,39 @@ ${fix([
     },
     {
       slug: 'troubleshooting/local-models',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'Local models and voice',
       title: 'Local model and voice problems',
       seoTitle: 'Fix local AI model and voice dictation problems',
-      description: 'Fixes for local models that do not download or start, a busy port, low memory, and speech engines or microphones that do not work.',
+      description: 'Fixes for local models that do not download or start, low memory, and speech engines or microphones that do not work.',
       body: `
+${note('Local models, speech engines and voice conversation work only on Windows. On Linux you can dictate with your own Groq or OpenAI key.')}
 ${h2('models', 'Local models')}
 ${fix([
   ['Not enough disk space', 'Free some space. What downloaded so far is kept and the download resumes.'],
   ['Download interrupted, no connection', 'Retry; it resumes where it stopped.'],
-  ['Another program is using Local AI’s port', 'Close other Codevalanche windows or development servers, then try again.'],
-  ['Local AI couldn’t start on this PC', 'Restart Codevalanche; if it keeps happening, reinstall it. Your models and downloads are untouched.'],
   ['The memory requirements might exceed your machine', 'Choose a smaller model or file; the app marks what fits.'],
   ['This model can’t start on this computer yet', 'Remove it to free the space, or use a cloud AI instead.'],
   ['This file publishes no SHA-256 digest', 'Codevalanche never downloads without one. Choose another file.'],
 ])}
 ${h2('servers', 'LM Studio and local servers')}
 ${fix([
-  ['The local server’s address is not valid', 'Check it under Your AIs.'],
+  ['The local server’s address is not valid', 'Use the address of a server on this computer, for example <code>http://127.0.0.1:1234/v1</code>. Servers on other computers are not supported.'],
   ['This local server can’t be used with this AI app', 'Choose another server or model.'],
 ])}
 ${h2('voice', 'Voice')}
 ${fix([
-  ['Voice mode needs a speech engine', 'Download a speech engine in Settings › Voice, or add your own Groq or OpenAI key.'],
+  ['Voice mode needs a speech engine', 'Download a speech engine in Settings › Voice. For dictation only, you can use your own Groq or OpenAI key instead.'],
   ['The microphone did not open', 'Check Windows Settings › Privacy › Microphone, then try again.'],
   ['No speech was detected', 'Check the microphone in the voice menu and speak again.'],
-  ['Voice conversation needs Claude Code (CV-VOICE-D03)', 'Choose a Claude Code model, then start voice mode again.'],
   ['Not enough disk space to download this speech engine (CV-VOICE-E07)', 'Free some space on the drive that holds your models.'],
 ])}`,
     },
     {
       slug: 'troubleshooting/agents',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'Agents and runs',
       title: 'Agent and run problems',
       seoTitle: 'Fix AI agent runs that stop, wait or fail',
@@ -152,10 +161,12 @@ ${fix([
   ['An agent of the Coordinator went silent', 'The Coordinator nudges it, then restarts it once. If it is still silent, it waits for you.'],
 ])}
 ${h2('stop', 'Stop a run')}
-${p(`${keys('Esc')} in the message box stops a run at any time. Your queued messages stay queued.`)}`,
+${p(`${keys('Esc')} in the message box stops a run at any time. Waiting messages are paused, not lost.`)}`,
     },
     {
       slug: 'faq',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'Questions',
       title: 'Questions',
       seoTitle: 'Codevalanche questions and answers',
@@ -164,13 +175,13 @@ ${p(`${keys('Esc')} in the message box stops a run at any time. Your queued mess
 ${p('Short answers, with links to the full page.')}
 ${faq([
   ['What is Codevalanche?', 'An app for Windows and Linux where AI coding agents such as Claude Code, Codex and Gemini CLI, or models on your own PC, work on your code with the same approvals, history and undo.'],
-  ['Which AIs can I use?', 'Claude Code, Codex, Gemini CLI, ZCode, OpenCode, Grok Build, Kimi Code and Pi, API keys from Anthropic, OpenAI, Google, DeepSeek, Z.ai, xAI, Moonshot and Meta, and local models. See <a href="/docs/your-ais/">Connect your AIs</a>.'],
+  ['Which AIs can I use?', 'Claude Code, Codex, Gemini CLI, Antigravity and ZCode; OpenCode, Grok Build, Kimi Code, Pi and local models on Windows; and API keys from Anthropic, OpenAI, Google, DeepSeek, Z.ai, xAI and Moonshot. See <a href="/docs/your-ais/">Connect your AIs</a>.'],
   ['Do I need to pay for AI separately?', 'You use your own AI accounts, keys or local models. Codevalanche does not resell AI access.'],
   ['Does my code go to Codevalanche?', 'No. It goes straight from your PC to the AI you chose, or stays on your PC with a local model. See <a href="/docs/privacy/">Where your code goes</a>.'],
-  ['Can I work offline?', 'Yes, with local models and the speech engine on your PC.'],
+  ['Can I work offline?', 'Yes, on Windows, with local models and the speech engine on your PC.'],
   ['Can I use several Claude or ChatGPT accounts?', 'Yes. See <a href="/docs/your-ais/multiple-accounts/">Several accounts</a>.'],
   ['What does the Coordinator do?', 'It takes one goal, splits it into tasks for several agents, checks their work and asks you only when needed. See <a href="/docs/projects/coordinator/">The Coordinator</a>.'],
-  ['Can an agent break my project?', 'Agents ask before actions you have not allowed, and each turn can be undone. See <a href="/docs/agents/approvals/">Approvals</a> and <a href="/docs/agents/undo/">Undo</a>.'],
+  ['Can an agent break my project?', 'In your own conversations, the permission mode decides what agents may do without asking, and you can undo the edits of a turn. The Coordinator’s agents work without asking. See <a href="/docs/agents/approvals/">Approvals</a> and <a href="/docs/agents/undo/">Undo</a>.'],
   ['Which languages does the app speak?', '18. See <a href="/docs/app/languages/">Languages</a>.'],
   ['Is there a Mac version?', 'Not yet. Codevalanche runs on Windows 11 and Linux.'],
 ])}`,
