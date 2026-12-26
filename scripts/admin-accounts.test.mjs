@@ -101,9 +101,7 @@ test('operator directory and selected account link to SOL8 while commands remain
   assert.deepEqual(await page.evaluate(() => window.fixtureState.calls.map(call => call.action)), ['admin.operator.session', 'admin.users.list', 'admin.users.detail'])
   await page.setViewportSize({ width: 390, height: 844 })
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true)
-  await page.screenshot({ path: 'D:/Codevalanche-Users-Builds-20261011/users-remainders-20261013/SOL7-admin-390.png', fullPage: true })
   await page.setViewportSize({ width: 1280, height: 900 })
-  await page.screenshot({ path: 'D:/Codevalanche-Users-Builds-20261011/users-remainders-20261013/SOL7-admin-1280.png', fullPage: true })
 })
 
 test('support role can inspect an account and cannot prepare account mutations', async t => {
