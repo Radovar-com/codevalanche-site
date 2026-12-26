@@ -72,7 +72,7 @@
       <p>Your own actions are respected. If you close, reopen, rename or delete an agent's conversation, the Coordinator records it and plans around it.</p>
 
       <h2 id="branches">Branches and merging</h2>
-      <p>Work that passes the Coordinator’s check is merged into your local project by itself, without asking you first. If you want to decide each time, tell the Coordinator to ask before it merges. Codevalanche does not push your project by itself.</p>
+      <p>Work that passes the Coordinator’s check is merged into your local project by itself. To decide each time, turn on <span class="ui-term">Ask me before merging</span> in <a href="/docs/projects/settings/">Project settings</a>. An agent’s work is then merged only after you press <span class="ui-term">Merge</span>. Codevalanche does not push your project by itself.</p>
       <p>When several agents start together on the same repository, their work is combined and checked as a whole, and you choose <span class="ui-term">Apply</span> or <span class="ui-term">Discard</span>.</p>
       <p>When agents work on their own git branches, the Coordinator merges each finished branch back and says so, for example “branch … was merged into main”. It never forces a merge:</p>
       <ul>
@@ -94,6 +94,7 @@
           <tr><td><strong>Coordinator model</strong></td><td>The model that splits the work and starts the conversations.</td></tr>
           <tr><td><strong>Model for agents</strong></td><td>Used by the agents it starts from now on. Conversations you open yourself use what you choose in the composer.</td></tr>
           <tr><td><strong>Continue on its own after the limit resets</strong></td><td>On: an agent that hits its plan's limit waits and continues by itself. Off: it stops and tells you.</td></tr>
+          <tr><td><strong>Ask me before merging</strong></td><td>On: an agent’s work is merged only after you press Merge. Off: it is merged by itself once the Coordinator has checked it.</td></tr>
           <tr><td><strong>Instructions for the coordinator</strong></td><td>What you want it to achieve and how to work. It reads them with every message.</td></tr>
         </tbody>
       </table>

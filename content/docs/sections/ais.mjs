@@ -5,7 +5,7 @@ export default {
   pages: [
     {
       slug: 'your-ais',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Connect your AIs',
       title: 'Connect your AIs',
@@ -21,10 +21,10 @@ ${table([
 ], ['Way in', 'What it means'])}
 ${p('Models that run on your own computer are set up separately, in <a href="/docs/local-models/">Local models</a>.')}
 ${h2('pc-apps', 'AI apps on this PC')}
-${p(`Agents such as Claude Code or Gemini CLI are programs on your computer. ${ui('AI apps on this PC')} lists which ones are installed, their version, whether you are signed in and whether an update is available. From there you can open their sign-in, update Claude Code and, on Windows, install it.`)}
+${p(`Agents such as Claude Code or Gemini CLI are programs on your computer. ${ui('AI apps on this PC')} lists which ones are installed, their version, whether you are signed in and whether an update is available. From there you can open their sign-in, and install or update Claude Code.`)}
 ${table([
   ['Codex', 'Included with Codevalanche. On Windows it updates by itself; on Linux it updates together with Codevalanche.'],
-  ['Claude Code', 'Installed separately. On Windows, Codevalanche can install it for you, then you press Sign in.'],
+  ['Claude Code', 'Installed separately. Codevalanche can install it for you, then you press Sign in.'],
   ['Gemini CLI', 'Installed separately.'],
   ['ZCode', 'Installed separately, with the official ZCode install guide and sign-in steps.'],
   ['OpenCode, Grok Build, Kimi Code, Pi, Antigravity', `Only on Windows. Added in ${ui('Your AIs')} with ${ui('Add connection')}.`],
@@ -54,7 +54,7 @@ ${list([
     },
     {
       slug: 'your-ais/claude-code',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Claude Code',
       title: 'Claude Code',
@@ -65,7 +65,7 @@ ${p('Claude Code is Anthropic’s app that runs your Claude subscription on your
 ${h2('install', 'Install and sign in')}
 ${steps([
   ['Open Your AIs.', `Find Claude in ${ui('With your subscription or account')}.`],
-  ['Install Claude Code if it is missing.', 'On Windows, Codevalanche offers to install it. On Linux, follow Anthropic’s official instructions.'],
+  ['Install Claude Code if it is missing.', 'Codevalanche offers to install it, with Anthropic’s official installer.'],
   [`Press ${ui('Sign in')}.`, 'Finish the official Claude sign-in in your browser. On Linux you can also copy the sign-in link, if no browser opens.'],
   ['Check the state.', `When it shows ${ui('Signed in')}, Claude models appear in the model picker.`],
 ])}
@@ -94,7 +94,7 @@ ${faq([
     },
     {
       slug: 'your-ais/codex',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Codex',
       title: 'Codex',
@@ -122,7 +122,7 @@ ${p(`On Windows, Codex updates in the background while idle. If an update is wai
     },
     {
       slug: 'your-ais/gemini-cli',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Gemini CLI',
       title: 'Gemini CLI',
@@ -149,7 +149,7 @@ ${note('Some features use their own connection: Computer use stays off for Gemin
     },
     {
       slug: 'your-ais/other-agents',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'ZCode, Antigravity and other agents',
       title: 'ZCode, Antigravity and other agents',
@@ -167,7 +167,7 @@ ${p('According to Z.ai, the plan has a 5-hour limit and a weekly limit.')}
 ${h2('catalog-agents', 'Antigravity, OpenCode, Grok Build, Kimi Code and Pi')}
 ${p(`These agents are available only on Windows. In ${ui('Your AIs')}, press ${ui('Add connection')}, pick one, install it, then sign in to it.`)}
 ${table([
-  ['Antigravity', 'Google’s agent, with your Google account. In Codevalanche it offers Gemini models.'],
+  ['Antigravity', 'Google’s agent, with your Google account. In Codevalanche it lists every model your account has.'],
   ['Grok Build', 'xAI’s agent. xAI does not publish fixed limits for Grok Build.'],
   ['Kimi Code', 'Moonshot’s agent. According to Kimi, the plan has a rolling 5-hour limit and a monthly total; older plans also have a weekly limit.'],
   ['OpenCode', 'An agent that works with many model providers.'],
@@ -186,7 +186,7 @@ ${p(`${ui('Manual agent (ACP)')} connects any ACP agent: choose its executable, 
     },
     {
       slug: 'your-ais/api-keys',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'API keys',
       title: 'API keys',
@@ -223,7 +223,7 @@ ${p(`Use ${ui('Add another account or key')} to add a second key for the same pr
     },
     {
       slug: 'your-ais/multiple-accounts',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Several accounts',
       title: 'Several accounts for one AI',
@@ -247,7 +247,7 @@ ${p('Removing a connection makes Codevalanche forget it and its model choices. Y
     },
     {
       slug: 'your-ais/usage-limits',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Usage limits',
       title: 'Usage limits',

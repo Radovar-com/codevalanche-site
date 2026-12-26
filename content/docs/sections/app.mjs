@@ -5,35 +5,52 @@ export const app = {
   pages: [
     {
       slug: 'app/languages',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
-      nav: '18 languages',
-      title: 'Use Codevalanche in 18 languages',
-      seoTitle: 'Codevalanche in 18 languages',
-      description: 'Codevalanche speaks 18 languages, from English and Romanian to Arabic, Hindi, Japanese and Chinese. Change the interface language in Settings.',
+      nav: '66 languages',
+      title: 'Use Codevalanche in 66 languages',
+      seoTitle: 'Codevalanche in 66 languages',
+      description: 'Codevalanche speaks 66 languages, from English and Spanish to Hindi, Swahili, Persian and Japanese. Change the interface language in Settings.',
       body: `
-${p('The whole app is translated into 18 languages, including right-to-left Arabic.')}
+${p('The whole app is translated into 66 languages, including Arabic, Hebrew, Persian, Urdu, Pashto and Sindhi, which are written from right to left.')}
 ${h2('list', 'The languages')}
 ${table([
-  ['English', 'العربية الفصحى (Arabic)', 'Deutsch'],
-  ['Español', 'Français', 'हिन्दी (Hindi)'],
-  ['Bahasa Indonesia', 'Italiano', '日本語 (Japanese)'],
-  ['한국어 (Korean)', 'Português (Brasil)', 'Română'],
-  ['Русский', 'Türkçe', 'Tiếng Việt'],
-  ['简体中文', '繁體中文', 'தமிழ் (Tamil)'],
+  ['አማርኛ (Amharic)', 'العربية الفصحى (Arabic)', 'Azərbaycan (Azerbaijani)'],
+  ['বাংলা (Bangla)', 'Български (Bulgarian)', 'မြန်မာ (Burmese)'],
+  ['简体中文 (Chinese, Simplified)', '繁體中文 (Chinese, Traditional)', 'Hrvatski (Croatian)'],
+  ['Čeština (Czech)', 'Dansk (Danish)', 'Nederlands (Dutch)'],
+  ['English', 'Filipino', 'Suomi (Finnish)'],
+  ['Français (French)', 'Deutsch (German)', 'Ελληνικά (Greek)'],
+  ['ગુજરાતી (Gujarati)', 'Hausa', 'עברית (Hebrew)'],
+  ['हिन्दी (Hindi)', 'Magyar (Hungarian)', 'Igbo'],
+  ['Bahasa Indonesia (Indonesian)', 'Italiano (Italian)', '日本語 (Japanese)'],
+  ['Basa Jawa (Javanese)', 'ಕನ್ನಡ (Kannada)', 'Қазақ тілі (Kazakh)'],
+  ['ខ្មែរ (Khmer)', '한국어 (Korean)', 'Malagasy'],
+  ['Bahasa Melayu (Malay)', 'മലയാളം (Malayalam)', 'मराठी (Marathi)'],
+  ['नेपाली (Nepali)', 'Norsk bokmål (Norwegian Bokmål)', 'ଓଡ଼ିଆ (Odia)'],
+  ['Oromoo (Oromo)', 'پښتو (Pashto)', 'فارسی (Persian)'],
+  ['Polski (Polish)', 'Português do Brasil (Portuguese, Brazil)', 'Português de Portugal (Portuguese, Portugal)'],
+  ['ਪੰਜਾਬੀ (Punjabi)', 'Română (Romanian)', 'Русский (Russian)'],
+  ['Српски (Serbian)', 'سنڌي (Sindhi)', 'සිංහල (Sinhala)'],
+  ['Slovenčina (Slovak)', 'Español (Spanish)', 'Español de Latinoamérica (Spanish, Latin America)'],
+  ['Kiswahili (Swahili)', 'Svenska (Swedish)', 'தமிழ் (Tamil)'],
+  ['తెలుగు (Telugu)', 'ไทย (Thai)', 'Türkçe (Turkish)'],
+  ['Українська (Ukrainian)', 'اردو (Urdu)', 'O‘zbek (Uzbek)'],
+  ['Tiếng Việt (Vietnamese)', 'Èdè Yorùbá (Yoruba)', 'isiZulu (Zulu)'],
 ])}
+${note('All languages except English were translated automatically, and Settings says so. People who speak Tamil and Korean have already corrected some texts. You can correct a text on <a href="https://github.com/Radovar-com/Codevalanche/blob/main/CONTRIBUTING.md#translations">GitHub</a>.')}
 ${h2('change', 'Change the language')}
 ${steps([
   ['Open Settings', `(${keys('Ctrl', ',')}).`],
-  [`Choose ${ui('Interface language')}.`, `Pick a language, or ${ui('System language')} to follow your system. If your system uses a language the app does not offer, it says which one it uses instead.`],
+  [`Choose ${ui('Interface language')}.`, `Pick a language, or ${ui('System language')} to follow your system. If your system uses a language the app does not offer, it says which one it uses instead. Type in the list to search it.`],
 ])}
 ${h2('agents', 'The agents’ language')}
 ${p('The interface language changes Codevalanche’s own words. The agents answer in the language you write to them in. Dictation understands 99 languages and can detect yours automatically; see <a href="/docs/agents/voice/">Voice</a>.')}
-${note('This website is available in 17 of them, all except Tamil, from the language menu at the bottom of each page, including these docs.')}`,
+${note('This website is available in 17 of them, from the language menu at the bottom of each page, including these docs.')}`,
     },
     {
       slug: 'app/updates',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Updates',
       title: 'Updates',
@@ -60,7 +77,7 @@ ${p('Your installed app stays as it was. If a new version fails to start twice i
     },
     {
       slug: 'app/account',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Your account',
       title: 'Your Codevalanche account',
@@ -81,7 +98,7 @@ ${p('Your email address, display name, optional short bio and sign-in method. Ne
     },
     {
       slug: 'app/import',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Import conversations',
       title: 'Import conversations from other AI apps',
@@ -104,7 +121,7 @@ ${note('Continuing an imported conversation keeps your local changes; it continu
     },
     {
       slug: 'app/shortcuts',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Keyboard shortcuts',
       title: 'Keyboard shortcuts',
@@ -163,7 +180,7 @@ export const privacy = {
   pages: [
     {
       slug: 'privacy',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Where your code goes',
       title: 'Where your code goes',
@@ -195,7 +212,50 @@ ${list([
 ${p('Codevalanche never receives your prompts, conversations, files, code, API keys or screenshots.')}
 ${h2('downloads', 'What the app downloads')}
 ${p('A public, signed update file and model list; AI tools, local models, engines and voices when you ask for them. Those servers see your IP address, as with any download. Updates, local engines and voices are downloaded on Windows only.')}
-${p('Full details are in the <a href="/privacy.html">privacy policy</a>. For how the app is protected, see <a href="/security/">Security</a>.')}`,
+${p('Full details are in the <a href="/privacy.html">privacy policy</a>. For how the app is protected, see <a href="/security/">Security</a>. Error reports, log export, service connections and merge checks are explained in <a href="/docs/privacy/details/">Privacy and permissions in detail</a>.')}`,
+    },
+    {
+      slug: 'privacy/details',
+      version: '1.1.92',
+      platforms: 'Windows, Linux',
+      nav: 'Privacy and permissions in detail',
+      title: 'Privacy and permissions in detail',
+      seoTitle: 'Privacy and permissions in detail: Codevalanche',
+      description: 'What an error report, feedback or a log export contains, what a connected service can do, which project settings can run programs and why a merge can be held back.',
+      body: `
+${p('The app keeps its messages short. This page has the details behind them.')}
+${h2('reports', 'Error reports')}
+${p(`Error reports are off until you turn on ${ui('Help improve the app')} in Settings. When something fails, a report contains:`)}
+${list([
+  'the app version and the operating system',
+  'which error happened, and on which screen and step',
+  'the type of AI in use',
+  'the hour, not the exact time',
+])}
+${p('It never contains your conversations, files, folders, keys or email. Turning reports off stops sending and deletes the ones still waiting on your computer.')}
+${h2('feedback', 'Feedback')}
+${p('Feedback contains the description you write, the category you pick and the part of the app you were in. Technical reports stay on your computer, and the sign-ins saved by the app are not shared. Before you send, the app says whether the feedback is anonymous or linked to the account you are signed in with.')}
+${h2('logs', 'Exporting logs')}
+${p(`${ui('Export logs')} puts recent logs, versions and the state of local models into one zip file on your computer. The app does not upload it. Keys, tokens, email addresses and personal paths are removed; your prompts, conversations and files are never included.`)}
+${h2('dictation', 'Dictation with a cloud service')}
+${p(`If no speech engine is installed on your computer, the app can offer a cloud service instead. If you accept, each clip you dictate goes to that provider, with your own key and under its terms. This lasts until a speech engine is installed on your computer, or until you turn it off in Settings › Voice.`)}
+${h2('services', 'Connecting Supabase and Vercel')}
+${table([
+  ['Supabase', 'You sign in with your browser. The app stores the sign-in securely until you disconnect, and it never appears in the chat. An operation that fails is not tried again on its own.'],
+  ['Vercel', 'The token stays encrypted on your computer until you disconnect. The app checks the team and the project before it saves the connection. Connecting publishes nothing.'],
+], ['Service', 'What happens'])}
+${p('In both cases, agents working in the folders you linked can use the connection.')}
+${h2('claude-settings', 'Trusting a project’s Claude settings')}
+${p('A project can carry its own Claude settings: rules, commands and instructions. Some of them can run programs on your computer. Trust them only if you know where the project comes from.')}
+${h2('merge', 'When a merge is held back')}
+${p('Codevalanche holds a merge back in two cases, and nothing is merged until you decide:')}
+${table([
+  ['Something git runs on its own has changed', `The app compares it with the version it kept for the project. The change can come from an agent or from you, and it would run with your rights. If you trust it, press ${ui('Merge with them')}.`],
+  ['An agent’s work holds files that probably do not belong there', 'Files that look like secrets, are larger than 5 MB or are build output. The merge is held even if a later commit removed them, because they stay in the history. The check does not promise to catch every secret.'],
+], ['Case', 'What it means'])}
+${h2('force-push', 'Make every Push a force push')}
+${p(`With this setting on, ${ui('Push')} and ${ui('Commit and push')} replace the remote branch with yours. The app refuses when the remote has commits you never pulled, so other people’s work is not overwritten.`)}
+${p('To delete your account, see <a href="/docs/app/account/">Your account</a>. For how long Codevalanche keeps data, see the <a href="/privacy.html">privacy policy</a>.')}`,
     },
   ],
 };
