@@ -12,7 +12,7 @@ export const HUB_FILE = path.join(ROOT, 'src', 'docs', 'index.html');
 const esc = value => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 const PATHS = [
-  ['/docs/install/', 'Install on Windows', 'Download, install and connect your first AI in a few minutes.'],
+  ['/docs/install/', 'Install Codevalanche', 'Download, install and connect your first AI in a few minutes.'],
   ['/docs/your-ais/', 'Connect your AIs', 'Claude Code, Codex, Gemini CLI, API keys and several accounts.'],
   ['/docs/projects/coordinator/', 'The Coordinator', 'Give one goal; several agents do the work and it gets checked.'],
   ['/docs/local-models/', 'Local models', 'Run models on your own PC, private and offline.'],

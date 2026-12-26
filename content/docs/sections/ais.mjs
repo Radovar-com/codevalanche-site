@@ -5,6 +5,8 @@ export default {
   pages: [
     {
       slug: 'your-ais',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'Connect your AIs',
       title: 'Connect your AIs',
       seoTitle: 'Connect Claude Code, Codex, Gemini CLI and API keys',
@@ -14,37 +16,37 @@ ${p(`Everything that does the thinking is set up in ${ui('Your AIs')}. Codevalan
 ${h2('three-ways', 'Three ways to connect')}
 ${table([
   [ui('With your subscription or account'), 'Sign in through the official flow of the AI app: Claude Code for a Claude subscription, Codex for ChatGPT, ZCode for a Z.ai Coding Plan, and others.'],
-  [ui('With an API key'), 'Paste a key from Anthropic, OpenAI, Google, DeepSeek, Z.ai, xAI, Moonshot or Meta, or connect an OpenAI-compatible cloud API.'],
+  [ui('With an API key'), 'Paste a key from Anthropic, OpenAI, Google, DeepSeek, Z.ai, xAI or Moonshot.'],
   [ui('More agents from the public ACP catalog'), 'Install more agent programs from the public catalog of the open ACP standard.'],
 ], ['Way in', 'What it means'])}
 ${p('Models that run on your own computer are set up separately, in <a href="/docs/local-models/">Local models</a>.')}
 ${h2('pc-apps', 'AI apps on this PC')}
-${p(`Agents such as Claude Code or Gemini CLI are programs on your computer. ${ui('AI apps on this PC')} lists which ones are installed, their version, whether you are signed in and whether an update is available. From there you can install a missing app, update one, or open its sign-in.`)}
+${p(`Agents such as Claude Code or Gemini CLI are programs on your computer. ${ui('AI apps on this PC')} lists which ones are installed, their version, whether you are signed in and whether an update is available. From there you can open their sign-in, update Claude Code and, on Windows, install it.`)}
 ${table([
-  ['Codex', 'Included with Codevalanche. Updates automatically.'],
-  ['Claude Code', 'Installed separately. Codevalanche can install it for you, then you press Sign in.'],
+  ['Codex', 'Included with Codevalanche. On Windows it updates by itself; on Linux it updates together with Codevalanche.'],
+  ['Claude Code', 'Installed separately. On Windows, Codevalanche can install it for you, then you press Sign in.'],
   ['Gemini CLI', 'Installed separately.'],
   ['ZCode', 'Installed separately, with the official ZCode install guide and sign-in steps.'],
-  ['OpenCode, Grok Build, Kimi Code, Pi', 'Added from the agent catalog.'],
+  ['OpenCode, Grok Build, Kimi Code, Pi, Antigravity', `Only on Windows. Added in ${ui('Your AIs')} with ${ui('Add connection')}.`],
 ], ['Agent', 'How it gets on your PC'])}
 ${h2('statuses', 'What the connection states mean')}
 ${table([
-  [ui('Agent is missing'), 'The program is not installed on this PC.'],
+  [ui('Not installed'), 'The program is not installed on this PC.'],
   [ui('Sign-in required'), 'Installed, but no signed-in session was found. Sign in again.'],
   [ui('Update required'), 'The installed version is too old for Codevalanche. Update it, then check again.'],
-  [ui('Account verified'), 'Signed in and confirmed.'],
-  [ui('Models discovered'), 'The AI reported which models you can use.'],
-  [ui('Disabled for new runs'), 'You turned it off. Conversations already running are not affected.'],
+  [ui('Signed in'), 'Your account is connected and ready.'],
+  [ui('Connected'), 'Your API key works.'],
+  [ui('Check failed'), 'Codevalanche could not check the program. Check again.'],
 ])}
 ${h2('choose', 'Choosing a model in a conversation')}
 ${p(`The model picker in the message box lists the models of every connected AI. You can hide models you never use. New conversations start on the default you choose; conversations you already have keep their model.`)}
-${tip(`Use ${ui('Disable for new runs')} to take an AI out of use without signing out. Turn it back on with ${ui('Enable for new runs')}.`)}
+${tip(`Use ${ui('Disable for new runs')} to take an AI out of use without signing out. Turn it back on with ${ui('Enable for new runs')}. Conversations already running are not affected.`)}
 ${h2('pages', 'Step-by-step guides')}
 ${list([
   '<a href="/docs/your-ais/claude-code/">Claude Code</a>',
   '<a href="/docs/your-ais/codex/">Codex</a>',
   '<a href="/docs/your-ais/gemini-cli/">Gemini CLI</a>',
-  '<a href="/docs/your-ais/other-agents/">ZCode, OpenCode, Grok Build, Kimi Code and Pi</a>',
+  '<a href="/docs/your-ais/other-agents/">ZCode, Antigravity, OpenCode, Grok Build, Kimi Code and Pi</a>',
   '<a href="/docs/your-ais/api-keys/">API keys</a>',
   '<a href="/docs/your-ais/multiple-accounts/">Several accounts for one AI</a>',
   '<a href="/docs/your-ais/usage-limits/">Usage limits</a>',
@@ -52,18 +54,20 @@ ${list([
     },
     {
       slug: 'your-ais/claude-code',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'Claude Code',
       title: 'Claude Code',
-      seoTitle: 'Use Claude Code in Codevalanche on Windows',
+      seoTitle: 'Use Claude Code in Codevalanche',
       description: 'Install Claude Code, sign in with your Claude subscription, choose permission modes and use Claude Code with projects and the Coordinator.',
       body: `
 ${p('Claude Code is Anthropic’s app that runs your Claude subscription on your computer. Codevalanche starts Claude Code with your own sign-in, so your Claude plan and its limits apply as usual.')}
 ${h2('install', 'Install and sign in')}
 ${steps([
   ['Open Your AIs.', `Find Claude in ${ui('With your subscription or account')}.`],
-  ['Install Claude Code if it is missing.', 'If it is not on this computer, Codevalanche offers to install it.'],
-  [`Press ${ui('Sign in')}.`, 'Finish the official Claude sign-in in your browser. If the browser does not open on this PC, you can sign in with a code on another device.'],
-  ['Check the state.', `When it shows ${ui('Account verified')}, Claude models appear in the model picker.`],
+  ['Install Claude Code if it is missing.', 'On Windows, Codevalanche offers to install it. On Linux, follow Anthropic’s official instructions.'],
+  [`Press ${ui('Sign in')}.`, 'Finish the official Claude sign-in in your browser. On Linux you can also copy the sign-in link, if no browser opens.'],
+  ['Check the state.', `When it shows ${ui('Signed in')}, Claude models appear in the model picker.`],
 ])}
 ${note('Prefer an API key? Choose the Anthropic API key option instead. See <a href="/docs/your-ais/api-keys/">API keys</a>.')}
 ${h2('permissions', 'Permission modes')}
@@ -73,7 +77,6 @@ ${table([
   [ui('Auto'), 'Claude handles permission decisions.'],
   [ui('Accept edits'), 'Accepts file edits automatically and still asks for the rest.'],
   [ui('Plan'), 'Creates a plan before making changes.'],
-  [ui('Don’t ask'), 'Proceeds without asking for permission.'],
   [ui('Bypass permissions'), 'Accepts all permissions. Use only in folders where that is safe.'],
 ], ['Mode', 'What Claude Code does'])}
 ${p('More in <a href="/docs/agents/approvals/">Approvals and permissions</a>.')}
@@ -91,12 +94,14 @@ ${faq([
     },
     {
       slug: 'your-ais/codex',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'Codex',
       title: 'Codex',
       seoTitle: 'Use OpenAI Codex with your ChatGPT account in Codevalanche',
       description: 'Codex is included with Codevalanche. Sign in with ChatGPT or an OpenAI API key, pick a permission mode and see your plan limits.',
       body: `
-${p('Codex is OpenAI’s coding agent. It is included with Codevalanche, so there is nothing else to install, and it updates automatically while it is idle.')}
+${p('Codex is OpenAI’s coding agent. It is included with Codevalanche, so there is nothing else to install.')}
 ${h2('sign-in', 'Sign in')}
 ${steps([
   ['Open Your AIs.', 'Find OpenAI.'],
@@ -105,20 +110,20 @@ ${steps([
 ])}
 ${h2('permissions', 'Permission modes')}
 ${table([
-  [ui('Read only'), 'Reads the project but cannot change any file.'],
-  [ui('Ask for approval'), 'Asks you before actions.'],
+  [ui('Ask for approval'), 'Asks you before each action that changes files or uses the internet.'],
   [ui('Approve for me'), 'Only asks for actions detected as potentially unsafe.'],
-  [ui('Edit project, never ask'), 'Changes files and runs commands in the project without asking; never asks for more.'],
   [ui('Full access'), 'Unrestricted access to the internet and any file on your computer.'],
 ], ['Mode', 'What Codex may do'])}
 ${p('With some modes Codex’s own automatic reviewer decides on requests; a request it refuses is shown as “Denied by Codex’s automatic reviewer”, with the reason.')}
 ${h2('limits', 'Plan limits and saved resets')}
 ${p(`Codevalanche shows how much of your Codex plan is left and when it resets. If your plan has saved resets, they are listed with their expiry date. You decide when to use one: in Codex with <code>/usage</code>, or from ${ui('Your AIs')}. Codevalanche never uses them for you. See <a href="/docs/your-ais/usage-limits/">Usage limits</a>.`)}
 ${h2('updates', 'Updates')}
-${p(`Codex updates in the background while idle. If an update is waiting, the app shows ${ui('Update staged')}; restart Codevalanche to use it.`)}`,
+${p(`On Windows, Codex updates in the background while idle. If an update is waiting, the app tells you to restart Codevalanche to use it. You can turn this off with ${ui('Update CLIs automatically')} in Your AIs. On Linux, Codex updates together with Codevalanche.`)}`,
     },
     {
       slug: 'your-ais/gemini-cli',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'Gemini CLI',
       title: 'Gemini CLI',
       seoTitle: 'Use Gemini CLI in Codevalanche',
@@ -144,10 +149,12 @@ ${note('Some features use their own connection: Computer use stays off for Gemin
     },
     {
       slug: 'your-ais/other-agents',
-      nav: 'ZCode, OpenCode, Grok Build, Kimi Code, Pi',
-      title: 'ZCode, OpenCode, Grok Build, Kimi Code and Pi',
-      seoTitle: 'ZCode, OpenCode, Grok Build, Kimi Code and Pi agents',
-      description: 'Use ZCode with a Z.ai Coding Plan and add OpenCode, Grok Build, Kimi Code, Pi or any agent from the public ACP catalog.',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
+      nav: 'ZCode, Antigravity and other agents',
+      title: 'ZCode, Antigravity and other agents',
+      seoTitle: 'ZCode, Antigravity, OpenCode, Grok Build, Kimi Code and Pi',
+      description: 'Use ZCode with a Z.ai Coding Plan and add Antigravity, OpenCode, Grok Build, Kimi Code, Pi or an agent from the public ACP catalog.',
       body: `
 ${h2('zcode', 'ZCode (Z.ai Coding Plan)')}
 ${p('ZCode uses your Z.ai account and its GLM models. It is installed separately.')}
@@ -157,9 +164,10 @@ ${steps([
   ['Check again', 'in AI apps on this PC.'],
 ])}
 ${p('According to Z.ai, the plan has a 5-hour limit and a weekly limit.')}
-${h2('catalog-agents', 'OpenCode, Grok Build, Kimi Code and Pi')}
-${p('These agents come from the agent catalog. Pick one, install it, then sign in to it.')}
+${h2('catalog-agents', 'Antigravity, OpenCode, Grok Build, Kimi Code and Pi')}
+${p(`These agents are available only on Windows. In ${ui('Your AIs')}, press ${ui('Add connection')}, pick one, install it, then sign in to it.`)}
 ${table([
+  ['Antigravity', 'Google’s agent, with your Google account. In Codevalanche it offers Gemini models.'],
   ['Grok Build', 'xAI’s agent. xAI does not publish fixed limits for Grok Build.'],
   ['Kimi Code', 'Moonshot’s agent. According to Kimi, the plan has a rolling 5-hour limit and a monthly total; older plans also have a weekly limit.'],
   ['OpenCode', 'An agent that works with many model providers.'],
@@ -178,16 +186,18 @@ ${p(`${ui('Manual agent (ACP)')} connects any ACP agent: choose its executable, 
     },
     {
       slug: 'your-ais/api-keys',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'API keys',
       title: 'API keys',
       seoTitle: 'Use API keys from Anthropic, OpenAI, DeepSeek, Z.ai, xAI and more',
-      description: 'Paste an API key from Anthropic, OpenAI, Google, DeepSeek, Z.ai, xAI, Moonshot or Meta. Keys are encrypted on your computer.',
+      description: 'Paste an API key from Anthropic, OpenAI, Google, DeepSeek, Z.ai, xAI or Moonshot. Keys are encrypted on your computer.',
       body: `
 ${p('An API key lets you use a provider’s models and pay that provider directly. Codevalanche never sees your bill.')}
 ${h2('add', 'Add a key')}
 ${steps([
   ['Open Your AIs.', ''],
-  [`Paste the key into ${ui('Paste any API key and we detect the provider')}.`, 'Codevalanche recognizes most providers from the key. If a format is shared (OpenAI and DeepSeek use the same one), choose the provider.'],
+  [`Paste the key into ${ui('Paste any API key and we detect the provider')}.`, 'Codevalanche recognizes keys from Anthropic, OpenAI, Google and xAI. For the others, or if a format is shared (OpenAI and DeepSeek use the same one), choose the provider.'],
   ['Wait for the models.', 'Your models show up as soon as the key works.'],
 ])}
 ${h2('providers', 'Providers you can use with a key')}
@@ -195,12 +205,10 @@ ${table([
   ['Anthropic', 'Claude models.'],
   ['OpenAI', 'GPT models.'],
   ['Google', 'Gemini models.'],
-  ['DeepSeek', 'DeepSeek chat and reasoning models.'],
+  ['DeepSeek', 'DeepSeek text models, and agents through Claude Code.'],
   ['Z.ai', 'GLM text models, and agents through Claude Code.'],
-  ['Moonshot', 'Kimi models, and agents through Claude Code.'],
-  ['xAI', 'Grok models.'],
-  ['Meta', 'Muse models, and agents through Codex.'],
-  ['OpenAI-compatible cloud API', 'Any cloud endpoint with Bearer authentication and Chat Completions. Text chat only.'],
+  ['Moonshot', 'Kimi text models, and agents through Claude Code.'],
+  ['xAI', 'Grok text models, and agents through Codex.'],
 ], ['Provider', 'What you get'])}
 ${h2('security', 'How keys are kept')}
 ${list([
@@ -215,6 +223,8 @@ ${p(`Use ${ui('Add another account or key')} to add a second key for the same pr
     },
     {
       slug: 'your-ais/multiple-accounts',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'Several accounts',
       title: 'Several accounts for one AI',
       seoTitle: 'Use several Claude or ChatGPT accounts in one app',
@@ -237,6 +247,8 @@ ${p('Removing a connection makes Codevalanche forget it and its model choices. Y
     },
     {
       slug: 'your-ais/usage-limits',
+      version: '1.1.91',
+      platforms: 'Windows, Linux',
       nav: 'Usage limits',
       title: 'Usage limits',
       seoTitle: 'See your Claude Code and Codex usage limits',
@@ -244,9 +256,10 @@ ${p('Removing a connection makes Codevalanche forget it and its model choices. Y
       body: `
 ${p('Subscriptions come with limits, usually a 5-hour window and a weekly one. Codevalanche reads them from the official apps with your own sign-in and shows them in one place.')}
 ${h2('where', 'Where to see them')}
-${p(`${ui('Settings')} › Limits shows <em>what is left of your Codex and Claude Code plan</em>: the percentage left for each window and when it resets, in your time zone. Each value says when it was checked; an old value is marked “may be out of date”.`)}
+${p(`Open the connection in ${ui('Your AIs')} and look at ${ui('Limits left')}: the percentage left for each window and when it resets, in your time zone. Each value says when it was checked.`)}
 ${list([
   'Claude Code reports its limits only while it works, so they appear after your first message.',
+  'Small rings in the project window show the same limits at a glance. Point at one for details.',
   'Codex limits appear once you are signed in to Codex in Your AIs.',
   'Other AIs (Z.ai, Kimi, Gemini, Grok Build) do not share their limits with other apps. Codevalanche shows what the provider publishes about the plan and links to its usage page.',
 ])}
