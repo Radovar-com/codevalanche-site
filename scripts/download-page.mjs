@@ -135,7 +135,7 @@ export function describeRelease(html, download, linux = null) {
     const app = schema['@graph']?.find(node => node['@type'] === 'SoftwareApplication');
     if (!app) return match;
     Object.assign(app, {
-      description: 'A Windows desktop app for coding with Claude Code, Codex and local models in one window: give a task to an agent, follow every step and review the changes.',
+      description: 'A desktop app for Windows and Linux for coding with Claude Code, Codex and local models in one window: give a task to an agent, follow every step and review the changes.',
       operatingSystem: linux ? 'Windows 11 (64-bit), Linux (64-bit, Debian and Ubuntu)' : 'Windows 11 (64-bit)',
       softwareVersion: download.version,
       fileSize: download.size,

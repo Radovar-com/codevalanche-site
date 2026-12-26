@@ -163,7 +163,7 @@ ${p(`${keys('Esc')} in the message box stops a run at any time. Your queued mess
       body: `
 ${p('Short answers, with links to the full page.')}
 ${faq([
-  ['What is Codevalanche?', 'A Windows app where AI coding agents such as Claude Code, Codex and Gemini CLI, or models on your own PC, work on your code with the same approvals, history and undo.'],
+  ['What is Codevalanche?', 'An app for Windows and Linux where AI coding agents such as Claude Code, Codex and Gemini CLI, or models on your own PC, work on your code with the same approvals, history and undo.'],
   ['Which AIs can I use?', 'Claude Code, Codex, Gemini CLI, ZCode, OpenCode, Grok Build, Kimi Code and Pi, API keys from Anthropic, OpenAI, Google, DeepSeek, Z.ai, xAI, Moonshot and Meta, and local models. See <a href="/docs/your-ais/">Connect your AIs</a>.'],
   ['Do I need to pay for AI separately?', 'You use your own AI accounts, keys or local models. Codevalanche does not resell AI access.'],
   ['Does my code go to Codevalanche?', 'No. It goes straight from your PC to the AI you chose, or stays on your PC with a local model. See <a href="/docs/privacy/">Where your code goes</a>.'],

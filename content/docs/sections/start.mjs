@@ -51,7 +51,7 @@ ${faq([
       seoTitle: 'Core ideas: projects, conversations, agents and the Coordinator',
       description: 'The handful of ideas behind Codevalanche: your AIs, projects, conversations, agents, the Coordinator, approvals and undo.',
       body: `
-${p('Codevalanche is a Windows app where AI coding agents work on your code. You bring the AI: your Claude, ChatGPT or other subscription, an API key, or a model on your own PC. The app gives every agent the same place to work, the same approvals and the same history.')}
+${p('Codevalanche is an app for Windows and Linux where AI coding agents work on your code. You bring the AI: your Claude, ChatGPT or other subscription, an API key, or a model on your own PC. The app gives every agent the same place to work, the same approvals and the same history.')}
 ${h2('your-ais', 'Your AIs')}
 ${p(`Everything that thinks for you is connected in ${ui('Your AIs')}. There are three ways in: <strong>with your subscription or account</strong> (Claude Code, Codex, ZCode and others), <strong>with an API key</strong> (Anthropic, OpenAI, Google, DeepSeek, Z.ai, xAI, Moonshot and more), and <strong>models that run on this PC</strong>. You can add several accounts for the same AI. <a href="/docs/your-ais/">Connect your AIs</a>.`)}
 ${h2('agents', 'Agents')}
