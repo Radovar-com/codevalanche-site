@@ -32,6 +32,8 @@ export function docsSections(locale = ENGLISH) {
         const localize = html => (prefix ? html.replace(/href="\/docs\//g, `href="${prefix}/docs/`) : html);
         return {
           slug: page.slug,
+          version: page.version,
+          platforms: page.platforms,
           nav: text.nav,
           title: text.title,
           seoTitle: text.seoTitle,
@@ -170,7 +172,7 @@ export function renderDocsPage(page, pages = docsPagesFor(page.locale ?? ENGLISH
       <p class="kicker">${esc(page.section)}</p>
       <h1>${esc(page.title)}</h1>
       <p class="docs-lede">${page.lede ?? esc(page.description)}</p>
-      <p class="docs-meta">${esc(chrome['{n} min read'].replace('{n}', readingMinutes(page.body, locale.tag)))} · Codevalanche ${DOCS_VERSION} · ${esc(chrome.Windows)}</p>
+      <p class="docs-meta">${esc(chrome['{n} min read'].replace('{n}', readingMinutes(page.body, locale.tag)))} · Codevalanche ${page.version ?? DOCS_VERSION} · ${esc(page.platforms ?? chrome.Windows)}</p>
       ${page.body.trim()}
       <nav class="docs-pager" aria-label="${esc(chrome['Previous and next page'])}">
         ${previous ? `<a href="${previous.path}"><span>${esc(chrome.Previous)}</span>${esc(previous.nav)}</a>` : `<a href="${hub}"><span>${esc(chrome.Previous)}</span>${esc(chrome['Docs home'])}</a>`}

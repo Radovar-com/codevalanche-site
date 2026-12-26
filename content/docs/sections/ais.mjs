@@ -204,7 +204,7 @@ ${table([
 ], ['Provider', 'What you get'])}
 ${h2('security', 'How keys are kept')}
 ${list([
-  'Keys are encrypted with your Windows secure storage and saved only in the desktop app on this computer.',
+  'Keys are encrypted and saved only in the desktop app on this computer. On Windows the app uses Windows secure storage; on Linux, a key kept in your desktop keyring.',
   'If secure storage is not available, Codevalanche refuses to save the key rather than store it unprotected.',
   'After saving, a key is hidden; only its last four characters and the date are shown.',
   'Saving or removing a key restarts Codevalanche’s AI connection and stops any AI request in progress.',
