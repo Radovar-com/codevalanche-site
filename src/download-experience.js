@@ -33,11 +33,11 @@ export function countDownload(metric, platform, {window: host = globalThis.windo
 
 const DETECTED = {
   windows: 'We detected Windows. The recommended download is highlighted below.',
-  macos: 'We detected a Mac. The Mac app is coming soon; the Windows app is ready today.',
-  android: 'You are on a phone. Codevalanche runs on a Windows PC, and the phone app is coming soon.',
-  ios: 'You are on a phone. Codevalanche runs on a Windows PC, and the phone app is coming soon.',
+  macos: 'We detected a Mac. The Mac app is coming soon; the Windows and Linux apps are ready today.',
+  android: 'You are on a phone. Codevalanche runs on a Windows or Linux PC, and the phone app is coming soon.',
+  ios: 'You are on a phone. Codevalanche runs on a Windows or Linux PC, and the phone app is coming soon.',
   linux: 'We detected Linux. The recommended download is highlighted below.',
-  other: 'Codevalanche is available for Windows 11 today.',
+  other: 'Codevalanche is available for Windows 11 and Linux today.',
 };
 const CARD = {windows: 'windows', linux: 'linux', macos: 'macos', android: 'mobile', ios: 'mobile'};
 

@@ -39,7 +39,7 @@ ${p(`Your project folders stay where they are. Codevalanche keeps its own data (
 ${h2('uninstall', 'Uninstall')}
 ${p('Remove Codevalanche like any Windows app, from Settings › Apps › Installed apps. Your project folders are not touched.')}
 ${faq([
-  ['Is there a Mac version?', 'Not yet. Codevalanche is available for Windows 11 today.'],
+  ['Is there a Mac version?', 'Not yet. Codevalanche is available for Windows 11 and Linux today.'],
   ['Do I need to install Codex separately?', 'No. Codex is included with Codevalanche. Claude Code, Gemini CLI and ZCode are installed separately; the app tells you when one is missing and helps you install it.'],
   ['Do I need an account?', 'You can continue as Guest. To use an AI you connect your own AI account, API key or local model.'],
 ])}`,
