@@ -1,10 +1,10 @@
 // Facts for /compare/. Everything about another product comes from its own pages
 // (the sources at the end of each entry), read on COMPARE_UPDATED.
-// Codevalanche cells describe the public version, 1.1.90.
+// Codevalanche cells describe the public version, 1.1.91.
 //
 // A cell is [level, text]: y = yes, p = partly, n = no, u = not mentioned in the pages we read.
 export const COMPARE_UPDATED = '2026-12-24';
-export const OUR_VERSION = '1.1.90';
+export const OUR_VERSION = '1.1.91';
 
 // What the app does comes first, where it runs comes last.
 export const ROWS = [
