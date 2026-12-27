@@ -5,7 +5,7 @@ export default {
   pages: [
     {
       slug: 'install',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Install Codevalanche',
       title: 'Install Codevalanche',
@@ -49,13 +49,13 @@ ${h2('uninstall', 'Uninstall')}
 ${p('On Windows, remove Codevalanche like any app, from Settings › Apps › Installed apps. On Linux, run <code>sudo apt remove codevalanche</code>. Your project folders are not touched.')}
 ${faq([
   ['Is there a Mac version?', 'Not yet. Codevalanche is available for Windows 11 and Linux today.'],
-  ['Do I need to install Codex separately?', 'No. Codex is included with Codevalanche. Claude Code, Gemini CLI and ZCode are installed separately; the app shows when one is missing. On Windows it can install Claude Code for you.'],
+  ['Do I need to install Codex separately?', 'No. Codex is included with Codevalanche. Claude Code, Gemini CLI and ZCode are installed separately; the app shows when one is missing. It can install Claude Code for you.'],
   ['Do I need an account?', 'You can continue as Guest. To use an AI you connect your own AI account, API key or local model.'],
 ])}`,
     },
     {
       slug: 'concepts',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Core ideas',
       title: 'Core ideas',
@@ -85,7 +85,7 @@ ${cards([
     },
     {
       slug: 'first-task',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Your first task',
       title: 'Your first task',

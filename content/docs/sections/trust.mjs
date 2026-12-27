@@ -1,5 +1,5 @@
 // Trust pages: every address the app talks to, and how to check our claims.
-// Facts come from the app's code (read 26 Dec 2026 for 1.1.91).
+// Facts come from the app's code (read 26 Dec 2026 for 1.1.92).
 // Write only what can be checked; no promise the code does not keep.
 import { h2, p, list, steps, table, ui, note, faq } from '../kit.mjs';
 
@@ -7,14 +7,14 @@ const ADDR = text => `<code>${text}</code>`;
 
 export const network = {
   slug: 'privacy/network',
-  version: '1.1.91',
+  version: '1.1.92',
   platforms: 'Windows, Linux',
   nav: 'What connects to the internet',
   title: 'What Codevalanche connects to',
   seoTitle: 'The internet connections Codevalanche makes',
   description: 'The addresses the Codevalanche desktop app contacts: when, why and what is sent. Error reports are off until you turn them on.',
   body: `
-${p('This page lists the addresses the Codevalanche desktop app contacts, as found in the app’s code on 26 December 2026, for version 1.1.91.')}
+${p('This page lists the addresses the Codevalanche desktop app contacts, as found in the app’s code on 26 December 2026, for version 1.1.92.')}
 ${list([
   'Error reports are off until you turn them on. The app sends no usage statistics.',
   'Your prompts, conversations, files and code do not pass through Codevalanche’s servers. They go from your PC to the AI provider you pick.',
@@ -84,7 +84,7 @@ ${note('Want to check this list yourself? See <a href="/docs/privacy/check/">Che
 
 export const check = {
   slug: 'privacy/check',
-  version: '1.1.91',
+  version: '1.1.92',
   nav: 'Check it yourself',
   title: 'Check it yourself',
   seoTitle: 'How to check what Codevalanche sends',
@@ -127,7 +127,7 @@ ${list([
 ])}
 ${faq([
   ['Found something that does not match?', 'Write to <a href="mailto:security@radovar.com">security@radovar.com</a>. See <a href="/security/#report">Report a security issue</a>.'],
-  ['Which version does this describe?', 'Codevalanche 1.1.91, checked on 26 December 2026. When a release changes what the app sends, this page changes with it.'],
+  ['Which version does this describe?', 'Codevalanche 1.1.92, checked on 26 December 2026. When a release changes what the app sends, this page changes with it.'],
 ])}`,
 };
 

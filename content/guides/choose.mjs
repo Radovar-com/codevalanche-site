@@ -43,7 +43,7 @@ export const compared = {
       '<strong>Undo for a whole turn.</strong> When the earlier state was recorded, one click puts the files back.',
       '<strong>Pages you can point at.</strong> Click an element on your running page and the agent gets the exact spot.',
       '<strong>No usage data unless you turn it on,</strong> and <a href="/docs/privacy/check/">steps to check it yourself</a>.',
-      '<strong>18 languages.</strong>',
+      '<strong>66 languages.</strong>',
     ]),
     h3('Where we are behind'),
     list([
@@ -146,7 +146,7 @@ export const linux = {
       ['Computer use', 'Not yet. Agents cannot see or control other apps.'],
       ['Built-in terminal', 'Works since 1.1.91. We checked it on X11.'],
       ['Our engine for local models', 'Not yet. The engine that the app downloads and runs for you is packaged for Windows only.'],
-    ], ['Feature', 'On Linux, version 1.1.91']),
+    ], ['Feature', 'On Linux, version 1.1.92']),
     h2('install', 'Install it'),
     p('You need a 64-bit Intel or AMD computer with Debian, Ubuntu or a distribution based on them, and a desktop. We test on Ubuntu 24.04. Debian should work and we have not tested it as thoroughly.'),
     steps([

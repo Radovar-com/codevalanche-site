@@ -1,0 +1,380 @@
+{
+  "version": "1.1.92",
+  "date": "2026-12-27",
+  "copy": {
+    "en": {
+      "headline": "The app now speaks 66 languages",
+      "summary": "48 languages are new, and you find yours with a search in Settings. A project can ask you before it merges an agent’s work, and new models appear without connecting again.",
+      "sections": [
+        {
+          "title": "66 languages, with a search",
+          "body": "48 languages are new, among them Bangla, Urdu, Polish, Ukrainian, Swahili and Persian. The translations are automatic, and Settings says so. You can correct a text on GitHub."
+        },
+        {
+          "title": "You decide when work is merged",
+          "body": "Turn on “Ask me before merging” in Project settings, and an agent’s work waits until you press Merge."
+        },
+        {
+          "title": "Your models, up to date",
+          "body": "A new model appears in the list without connecting your account again. Antigravity shows every model your account has. With Antigravity, Grok and Kimi you choose the reasoning level. On Linux, the app can now install Claude Code too."
+        },
+        {
+          "title": "Fixed: Undo, messages and restarts",
+          "body": "Undo leaves the files you changed later as they are and tells you which ones. An answer that was complete when the app closed no longer shows as stopped. A sent message no longer comes back in the box. VS Code, Cursor and Windsurf open without a warning."
+        }
+      ]
+    },
+    "ro": {
+      "headline": "Aplicația vorbește acum 66 de limbi",
+      "summary": "48 de limbi sunt noi, iar pe a ta o găsești cu o căutare în Setări. Un proiect te poate întreba înainte să unească munca unui agent, iar modelele noi apar fără să te conectezi din nou.",
+      "sections": [
+        {
+          "title": "66 de limbi, cu căutare",
+          "body": "48 de limbi sunt noi, printre ele bengaleza, urdu, poloneza, ucraineana, swahili și persana. Traducerile sunt automate, iar Setările spun asta. Un text greșit îl poți corecta pe GitHub."
+        },
+        {
+          "title": "Tu hotărăști când se unește munca",
+          "body": "Pornește „Întreabă-mă înainte de unire” în setările proiectului, iar munca unui agent așteaptă până apeși Unește."
+        },
+        {
+          "title": "Modelele tale, la zi",
+          "body": "Un model nou apare în listă fără să îți conectezi din nou contul. Antigravity arată toate modelele contului tău. La Antigravity, Grok și Kimi alegi nivelul de gândire. Pe Linux, aplicația poate instala acum și Claude Code."
+        },
+        {
+          "title": "Reparat: Anulare, mesaje și reporniri",
+          "body": "Anularea lasă neatinse fișierele pe care le-ai schimbat ulterior și îți spune care sunt. Un răspuns care era gata când s-a închis aplicația nu mai apare ca oprit. Un mesaj trimis nu se mai întoarce în casetă. VS Code, Cursor și Windsurf se deschid fără avertisment."
+        }
+      ]
+    },
+    "de": {
+      "headline": "Die App spricht jetzt 66 Sprachen",
+      "summary": "48 Sprachen sind neu, und deine findest du in den Einstellungen per Suche. Ein Projekt kann dich fragen, bevor es die Arbeit eines Agenten mergt, und neue Modelle erscheinen ohne erneutes Verbinden.",
+      "sections": [
+        {
+          "title": "66 Sprachen, mit Suche",
+          "body": "48 Sprachen sind neu, darunter Bengalisch, Urdu, Polnisch, Ukrainisch, Swahili und Persisch. Die Übersetzungen sind automatisch, und die Einstellungen weisen darauf hin. Du kannst einen Text auf GitHub korrigieren."
+        },
+        {
+          "title": "Du entscheidest, wann gemergt wird",
+          "body": "Schalte in den Projekteinstellungen „Vor dem Mergen fragen“ ein, und die Arbeit eines Agenten wartet, bis du auf „Mergen“ klickst."
+        },
+        {
+          "title": "Deine Modelle, immer aktuell",
+          "body": "Ein neues Modell erscheint in der Liste, ohne dass du dein Konto neu verbindest. Antigravity zeigt alle Modelle deines Kontos. Bei Antigravity, Grok und Kimi wählst du die Denkstufe. Unter Linux kann die App jetzt auch Claude Code installieren."
+        },
+        {
+          "title": "Behoben: Rückgängig, Nachrichten und Neustarts",
+          "body": "„Rückgängig“ lässt Dateien, die du später geändert hast, unverändert und nennt sie dir. Eine Antwort, die beim Schließen der App fertig war, gilt nicht mehr als gestoppt. Eine gesendete Nachricht kehrt nicht mehr ins Eingabefeld zurück. VS Code, Cursor und Windsurf öffnen sich ohne Warnung."
+        }
+      ]
+    },
+    "es": {
+      "headline": "La app ya habla 66 idiomas",
+      "summary": "48 idiomas son nuevos, y encuentras el tuyo con una búsqueda en Configuración. Un proyecto puede preguntarte antes de fusionar el trabajo de un agente, y los modelos nuevos aparecen sin volver a conectarte.",
+      "sections": [
+        {
+          "title": "66 idiomas, con búsqueda",
+          "body": "48 idiomas son nuevos, entre ellos el bengalí, el urdu, el polaco, el ucraniano, el suajili y el persa. Las traducciones son automáticas, y Configuración lo indica. Puedes corregir un texto en GitHub."
+        },
+        {
+          "title": "Tú decides cuándo se fusiona el trabajo",
+          "body": "Activa «Preguntarme antes de fusionar» en los ajustes del proyecto, y el trabajo de un agente espera hasta que pulses Fusionar."
+        },
+        {
+          "title": "Tus modelos, al día",
+          "body": "Un modelo nuevo aparece en la lista sin volver a conectar tu cuenta. Antigravity muestra todos los modelos de tu cuenta. Con Antigravity, Grok y Kimi eliges el nivel de razonamiento. En Linux, la app ya puede instalar también Claude Code."
+        },
+        {
+          "title": "Corregido: Deshacer, mensajes y reinicios",
+          "body": "Deshacer deja como están los archivos que cambiaste después y te dice cuáles son. Una respuesta que estaba completa al cerrarse la app ya no aparece como detenida. Un mensaje enviado ya no vuelve al cuadro de texto. VS Code, Cursor y Windsurf se abren sin advertencia."
+        }
+      ]
+    },
+    "fr": {
+      "headline": "L’app parle désormais 66 langues",
+      "summary": "48 langues sont nouvelles, et vous trouvez la vôtre par une recherche dans les Paramètres. Un projet peut vous demander avant de fusionner le travail d’un agent, et les nouveaux modèles apparaissent sans reconnexion.",
+      "sections": [
+        {
+          "title": "66 langues, avec recherche",
+          "body": "48 langues sont nouvelles, dont le bengali, l’ourdou, le polonais, l’ukrainien, le swahili et le persan. Les traductions sont automatiques, et les Paramètres l’indiquent. Vous pouvez corriger un texte sur GitHub."
+        },
+        {
+          "title": "Vous décidez quand le travail est fusionné",
+          "body": "Activez « Me demander avant de fusionner » dans les paramètres du projet, et le travail d’un agent attend que vous cliquiez sur Fusionner."
+        },
+        {
+          "title": "Vos modèles, à jour",
+          "body": "Un nouveau modèle apparaît dans la liste sans reconnecter votre compte. Antigravity affiche tous les modèles de votre compte. Avec Antigravity, Grok et Kimi, vous choisissez le niveau de raisonnement. Sous Linux, l’app peut maintenant installer aussi Claude Code."
+        },
+        {
+          "title": "Corrigé : Annuler, messages et redémarrages",
+          "body": "Annuler laisse tels quels les fichiers que vous avez modifiés ensuite et vous dit lesquels. Une réponse terminée au moment où l’app s’est fermée n’apparaît plus comme arrêtée. Un message envoyé ne revient plus dans la zone de saisie. VS Code, Cursor et Windsurf s’ouvrent sans avertissement."
+        }
+      ]
+    },
+    "it": {
+      "headline": "L’app ora parla 66 lingue",
+      "summary": "48 lingue sono nuove, e trovi la tua con una ricerca nelle Impostazioni. Un progetto può chiederti prima di unire il lavoro di un agente, e i nuovi modelli compaiono senza ricollegarti.",
+      "sections": [
+        {
+          "title": "66 lingue, con la ricerca",
+          "body": "48 lingue sono nuove, tra cui bengalese, urdu, polacco, ucraino, swahili e persiano. Le traduzioni sono automatiche, e le Impostazioni lo dicono. Puoi correggere un testo su GitHub."
+        },
+        {
+          "title": "Decidi tu quando unire il lavoro",
+          "body": "Attiva «Chiedimi prima di unire» nelle impostazioni del progetto, e il lavoro di un agente aspetta finché non premi Unisci."
+        },
+        {
+          "title": "I tuoi modelli, aggiornati",
+          "body": "Un nuovo modello compare nell’elenco senza ricollegare l’account. Antigravity mostra tutti i modelli del tuo account. Con Antigravity, Grok e Kimi scegli il livello di ragionamento. Su Linux l’app ora può installare anche Claude Code."
+        },
+        {
+          "title": "Corretto: Annulla, messaggi e riavvii",
+          "body": "Annulla lascia come sono i file che hai modificato dopo e ti dice quali sono. Una risposta già completa quando l’app si è chiusa non risulta più interrotta. Un messaggio inviato non torna più nella casella. VS Code, Cursor e Windsurf si aprono senza avviso."
+        }
+      ]
+    },
+    "pt-BR": {
+      "headline": "O app agora fala 66 idiomas",
+      "summary": "48 idiomas são novos, e você encontra o seu com uma busca em Configurações. Um projeto pode perguntar antes de mesclar o trabalho de um agente, e modelos novos aparecem sem reconectar.",
+      "sections": [
+        {
+          "title": "66 idiomas, com busca",
+          "body": "48 idiomas são novos, entre eles bengali, urdu, polonês, ucraniano, suaíli e persa. As traduções são automáticas, e as Configurações dizem isso. Você pode corrigir um texto no GitHub."
+        },
+        {
+          "title": "Você decide quando o trabalho é mesclado",
+          "body": "Ative “Perguntar antes de mesclar” nas configurações do projeto, e o trabalho de um agente espera até você clicar em Mesclar."
+        },
+        {
+          "title": "Seus modelos, em dia",
+          "body": "Um modelo novo aparece na lista sem você reconectar a conta. O Antigravity mostra todos os modelos da sua conta. No Antigravity, no Grok e no Kimi, você escolhe o nível de raciocínio. No Linux, o app agora também pode instalar o Claude Code."
+        },
+        {
+          "title": "Corrigido: Desfazer, mensagens e reinícios",
+          "body": "Desfazer deixa como estão os arquivos que você mudou depois e diz quais são. Uma resposta que já estava completa quando o app fechou não aparece mais como interrompida. Uma mensagem enviada não volta mais para a caixa. VS Code, Cursor e Windsurf abrem sem aviso."
+        }
+      ]
+    },
+    "id": {
+      "headline": "Aplikasi kini berbicara dalam 66 bahasa",
+      "summary": "48 bahasa baru ditambahkan, dan Anda menemukan bahasa Anda lewat pencarian di Pengaturan. Proyek bisa bertanya sebelum menggabungkan pekerjaan agen, dan model baru muncul tanpa menghubungkan ulang.",
+      "sections": [
+        {
+          "title": "66 bahasa, dengan pencarian",
+          "body": "48 bahasa baru ditambahkan, antara lain Bengali, Urdu, Polandia, Ukraina, Swahili, dan Persia. Terjemahannya otomatis, dan Pengaturan menyebutkannya. Anda bisa memperbaiki teks di GitHub."
+        },
+        {
+          "title": "Anda yang memutuskan kapan pekerjaan digabungkan",
+          "body": "Aktifkan “Tanya saya sebelum menggabungkan” di pengaturan proyek, dan pekerjaan agen menunggu sampai Anda menekan Gabungkan."
+        },
+        {
+          "title": "Model Anda, selalu terbaru",
+          "body": "Model baru muncul di daftar tanpa menghubungkan ulang akun Anda. Antigravity menampilkan semua model di akun Anda. Untuk Antigravity, Grok, dan Kimi, Anda bisa memilih tingkat penalaran. Di Linux, aplikasi kini juga bisa menginstal Claude Code."
+        },
+        {
+          "title": "Diperbaiki: Urungkan, pesan, dan mulai ulang",
+          "body": "Urungkan membiarkan file yang Anda ubah setelahnya dan menyebutkan namanya. Jawaban yang sudah lengkap saat aplikasi ditutup tidak lagi tampak terhenti. Pesan yang sudah terkirim tidak lagi kembali ke kotak. VS Code, Cursor, dan Windsurf terbuka tanpa peringatan."
+        }
+      ]
+    },
+    "tr": {
+      "headline": "Uygulama artık 66 dil konuşuyor",
+      "summary": "48 dil yeni ve kendi dilinizi Ayarlar’daki aramayla bulursunuz. Proje, bir ajanın işini birleştirmeden önce size sorabilir; yeni modeller yeniden bağlanmadan görünür.",
+      "sections": [
+        {
+          "title": "66 dil, aramayla birlikte",
+          "body": "48 dil yeni; aralarında Bengalce, Urduca, Lehçe, Ukraynaca, Svahili ve Farsça var. Çeviriler otomatiktir ve Ayarlar bunu belirtir. Bir metni GitHub’da düzeltebilirsiniz."
+        },
+        {
+          "title": "İşin ne zaman birleştirileceğine siz karar verirsiniz",
+          "body": "Proje ayarlarında “Birleştirmeden önce bana sor” seçeneğini açın; bir ajanın işi siz Birleştir’e basana kadar bekler."
+        },
+        {
+          "title": "Modelleriniz güncel",
+          "body": "Yeni bir model, hesabınızı yeniden bağlamadan listede görünür. Antigravity hesabınızdaki tüm modelleri gösterir. Antigravity, Grok ve Kimi için akıl yürütme düzeyini seçersiniz. Linux’ta uygulama artık Claude Code’u da yükleyebilir."
+        },
+        {
+          "title": "Düzeltildi: Geri alma, mesajlar ve yeniden başlatma",
+          "body": "Geri alma, sonradan değiştirdiğiniz dosyalara dokunmaz ve adlarını söyler. Uygulama kapandığında tamamlanmış olan bir yanıt artık durdurulmuş görünmez. Gönderilen bir mesaj artık kutuya geri dönmez. VS Code, Cursor ve Windsurf uyarı olmadan açılır."
+        }
+      ]
+    },
+    "ru": {
+      "headline": "Приложение теперь говорит на 66 языках",
+      "summary": "Добавлено 48 языков, и свой легко найти поиском в Настройках. Проект может спрашивать вас перед слиянием работы агента, а новые модели появляются без повторного подключения.",
+      "sections": [
+        {
+          "title": "66 языков с поиском",
+          "body": "Добавлено 48 языков, среди них бенгальский, урду, польский, украинский, суахили и персидский. Переводы автоматические, и в Настройках об этом сказано. Исправить текст можно на GitHub."
+        },
+        {
+          "title": "Вы решаете, когда сливать работу",
+          "body": "Включите «Спрашивать меня перед слиянием» в настройках проекта, и работа агента будет ждать, пока вы не нажмёте «Слить»."
+        },
+        {
+          "title": "Ваши модели всегда актуальны",
+          "body": "Новая модель появляется в списке без повторного подключения учётной записи. Antigravity показывает все модели вашей учётной записи. Для Antigravity, Grok и Kimi можно выбрать уровень рассуждений. В Linux приложение теперь может установить и Claude Code."
+        },
+        {
+          "title": "Исправлено: отмена, сообщения и перезапуск",
+          "body": "Отмена не трогает файлы, которые вы изменили позже, и называет их. Ответ, готовый к моменту закрытия приложения, больше не выглядит остановленным. Отправленное сообщение больше не возвращается в поле ввода. VS Code, Cursor и Windsurf открываются без предупреждения."
+        }
+      ]
+    },
+    "ar": {
+      "headline": "التطبيق يتحدث الآن 66 لغة",
+      "summary": "أُضيفت 48 لغة جديدة، وتجد لغتك بالبحث في الإعدادات. يمكن للمشروع أن يسألك قبل دمج عمل الوكيل، وتظهر النماذج الجديدة دون إعادة الاتصال.",
+      "sections": [
+        {
+          "title": "66 لغة مع البحث",
+          "body": "أُضيفت 48 لغة جديدة، منها البنغالية والأردية والبولندية والأوكرانية والسواحيلية والفارسية. الترجمات آلية، والإعدادات توضّح ذلك. يمكنك تصحيح أي نص على GitHub."
+        },
+        {
+          "title": "أنت تقرر متى يُدمج العمل",
+          "body": "شغّل «اسألني قبل الدمج» في إعدادات المشروع، فينتظر عمل الوكيل حتى تضغط على «دمج»."
+        },
+        {
+          "title": "نماذجك محدّثة دائمًا",
+          "body": "يظهر النموذج الجديد في القائمة دون إعادة ربط حسابك. يعرض Antigravity كل نماذج حسابك. ومع Antigravity وGrok وKimi تختار مستوى التفكير. وعلى Linux يستطيع التطبيق الآن تثبيت Claude Code أيضًا."
+        },
+        {
+          "title": "إصلاحات: التراجع والرسائل وإعادة التشغيل",
+          "body": "يترك التراجع الملفات التي غيّرتها لاحقًا كما هي ويذكر أسماءها. الإجابة التي كانت مكتملة عند إغلاق التطبيق لم تعد تظهر كأنها متوقفة. والرسالة المرسلة لم تعد ترجع إلى مربع الكتابة. وتفتح VS Code وCursor وWindsurf دون تحذير."
+        }
+      ]
+    },
+    "hi": {
+      "headline": "ऐप अब 66 भाषाएँ बोलता है",
+      "summary": "48 भाषाएँ नई हैं, और सेटिंग्स में खोजकर आप अपनी भाषा पा सकते हैं। एजेंट का काम मर्ज करने से पहले प्रोजेक्ट आपसे पूछ सकता है, और नए मॉडल दोबारा कनेक्ट किए बिना दिखते हैं।",
+      "sections": [
+        {
+          "title": "खोज के साथ 66 भाषाएँ",
+          "body": "48 भाषाएँ नई हैं, जिनमें बांग्ला, उर्दू, पोलिश, यूक्रेनी, स्वाहिली और फ़ारसी शामिल हैं। अनुवाद अपने आप किए गए हैं, और सेटिंग्स में यह लिखा है। आप किसी टेक्स्ट को GitHub पर सुधार सकते हैं।"
+        },
+        {
+          "title": "काम कब मर्ज हो, यह आप तय करते हैं",
+          "body": "प्रोजेक्ट सेटिंग्स में “मर्ज करने से पहले मुझसे पूछें” चालू करें, और एजेंट का काम तब तक रुका रहेगा जब तक आप “मर्ज करें” न दबाएँ।"
+        },
+        {
+          "title": "आपके मॉडल, हमेशा ताज़ा",
+          "body": "नया मॉडल खाता दोबारा कनेक्ट किए बिना सूची में दिखता है। Antigravity आपके खाते के सभी मॉडल दिखाता है। Antigravity, Grok और Kimi में आप रीज़निंग का स्तर चुन सकते हैं। Linux पर अब ऐप Claude Code भी इंस्टॉल कर सकता है।"
+        },
+        {
+          "title": "ठीक किया गया: वापस करना, संदेश और रीस्टार्ट",
+          "body": "बदलाव वापस करते समय, आपकी बाद में बदली हुई फ़ाइलें वैसी ही रहती हैं और ऐप उनके नाम बताता है। ऐप बंद होते समय जो जवाब पूरा हो चुका था, वह अब रुका हुआ नहीं दिखता। भेजा गया संदेश अब बॉक्स में वापस नहीं आता। VS Code, Cursor और Windsurf बिना चेतावनी के खुलते हैं।"
+        }
+      ]
+    },
+    "ja": {
+      "headline": "アプリが 66 言語に対応しました",
+      "summary": "48 言語が加わり、設定の検索で自分の言語を見つけられます。エージェントの作業をマージする前に確認させることができ、新しいモデルは再接続なしで表示されます。",
+      "sections": [
+        {
+          "title": "検索できる 66 言語",
+          "body": "ベンガル語、ウルドゥー語、ポーランド語、ウクライナ語、スワヒリ語、ペルシア語など、48 言語が加わりました。翻訳は自動で、設定にもそう表示されます。テキストは GitHub で修正できます。"
+        },
+        {
+          "title": "マージのタイミングはあなたが決める",
+          "body": "プロジェクト設定で「マージ前に確認する」をオンにすると、エージェントの作業は、あなたが「マージ」を押すまで待ちます。"
+        },
+        {
+          "title": "いつも最新のモデル",
+          "body": "新しいモデルは、アカウントを接続し直さなくても一覧に表示されます。Antigravity はアカウントのすべてのモデルを表示します。Antigravity、Grok、Kimi では推論レベルを選べます。Linux でも、アプリから Claude Code をインストールできるようになりました。"
+        },
+        {
+          "title": "修正：取り消し、メッセージ、再起動",
+          "body": "取り消しは、あなたが後から変更したファイルをそのまま残し、どのファイルかを知らせます。アプリが閉じたときに完了していた回答は、停止と表示されなくなりました。送信済みのメッセージが入力欄に戻ることもなくなりました。VS Code、Cursor、Windsurf は警告なしで開きます。"
+        }
+      ]
+    },
+    "ko": {
+      "headline": "이제 앱이 66개 언어를 지원합니다",
+      "summary": "48개 언어가 새로 추가되었고, 설정에서 검색해 내 언어를 찾을 수 있습니다. 에이전트의 작업을 병합하기 전에 프로젝트가 먼저 물을 수 있고, 새 모델은 다시 연결하지 않아도 나타납니다.",
+      "sections": [
+        {
+          "title": "검색할 수 있는 66개 언어",
+          "body": "벵골어, 우르두어, 폴란드어, 우크라이나어, 스와힐리어, 페르시아어를 포함해 48개 언어가 새로 추가되었습니다. 번역은 자동이며 설정에도 그렇게 표시됩니다. 문구는 GitHub에서 수정할 수 있습니다."
+        },
+        {
+          "title": "언제 병합할지는 사용자가 결정",
+          "body": "프로젝트 설정에서 ‘병합 전에 나에게 묻기’를 켜면, 에이전트의 작업은 ‘병합’을 누를 때까지 기다립니다."
+        },
+        {
+          "title": "항상 최신인 모델 목록",
+          "body": "새 모델은 계정을 다시 연결하지 않아도 목록에 나타납니다. Antigravity는 계정의 모든 모델을 보여 줍니다. Antigravity, Grok, Kimi에서는 추론 수준을 고를 수 있습니다. 이제 Linux에서도 앱이 Claude Code를 설치할 수 있습니다."
+        },
+        {
+          "title": "수정됨: 실행 취소, 메시지, 다시 시작",
+          "body": "실행 취소는 나중에 직접 바꾼 파일을 그대로 두고 어떤 파일인지 알려 줍니다. 앱이 닫힐 때 이미 완료된 답변은 더 이상 중지된 것으로 표시되지 않습니다. 보낸 메시지가 입력란으로 되돌아오지 않습니다. VS Code, Cursor, Windsurf가 경고 없이 열립니다."
+        }
+      ]
+    },
+    "vi": {
+      "headline": "Ứng dụng nay nói được 66 ngôn ngữ",
+      "summary": "Có thêm 48 ngôn ngữ, và bạn tìm ngôn ngữ của mình bằng ô tìm kiếm trong Cài đặt. Dự án có thể hỏi bạn trước khi hợp nhất phần việc của tác nhân, và mô hình mới xuất hiện mà không cần kết nối lại.",
+      "sections": [
+        {
+          "title": "66 ngôn ngữ, có tìm kiếm",
+          "body": "Có thêm 48 ngôn ngữ, trong đó có tiếng Bengal, Urdu, Ba Lan, Ukraina, Swahili và Ba Tư. Các bản dịch là tự động, và Cài đặt có ghi rõ điều đó. Bạn có thể sửa một câu trên GitHub."
+        },
+        {
+          "title": "Bạn quyết định khi nào hợp nhất",
+          "body": "Bật “Hỏi tôi trước khi hợp nhất” trong cài đặt dự án, và phần việc của tác nhân sẽ chờ đến khi bạn nhấn Hợp nhất."
+        },
+        {
+          "title": "Các mô hình của bạn, luôn cập nhật",
+          "body": "Mô hình mới xuất hiện trong danh sách mà không cần kết nối lại tài khoản. Antigravity hiển thị mọi mô hình trong tài khoản của bạn. Với Antigravity, Grok và Kimi, bạn chọn được mức suy luận. Trên Linux, ứng dụng nay cũng có thể cài Claude Code."
+        },
+        {
+          "title": "Đã sửa: Hoàn tác, tin nhắn và khởi động lại",
+          "body": "Hoàn tác giữ nguyên các tệp bạn đã sửa sau đó và cho biết đó là tệp nào. Câu trả lời đã hoàn tất khi ứng dụng đóng không còn hiện là đã dừng. Tin nhắn đã gửi không còn quay lại ô nhập. VS Code, Cursor và Windsurf mở ra mà không có cảnh báo."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "headline": "应用现已支持 66 种语言",
+      "summary": "新增 48 种语言，在设置中搜索即可找到你的语言。项目可以在合并智能体的工作前先询问你，新模型无需重新连接就会出现。",
+      "sections": [
+        {
+          "title": "66 种语言，可搜索",
+          "body": "新增 48 种语言，包括孟加拉语、乌尔都语、波兰语、乌克兰语、斯瓦希里语和波斯语。译文由机器自动翻译，设置中也有说明。你可以在 GitHub 上更正文字。"
+        },
+        {
+          "title": "何时合并，由你决定",
+          "body": "在项目设置中开启“合并前先问我”，智能体的工作就会等到你按下“合并”。"
+        },
+        {
+          "title": "你的模型，保持最新",
+          "body": "新模型无需重新连接账户就会出现在列表中。Antigravity 显示你账户中的所有模型。使用 Antigravity、Grok 和 Kimi 时，你可以选择推理级别。在 Linux 上，应用现在也能安装 Claude Code。"
+        },
+        {
+          "title": "已修复：撤销、消息和重新启动",
+          "body": "撤销会保留你之后改动过的文件，并告诉你是哪些文件。应用关闭时已经完成的回答不再显示为已停止。已发送的消息不再回到输入框。VS Code、Cursor 和 Windsurf 打开时不再出现警告。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "headline": "應用程式現已支援 66 種語言",
+      "summary": "新增 48 種語言，在設定中搜尋即可找到你的語言。專案可以在合併智慧體的工作前先詢問你，新模型無需重新連線就會出現。",
+      "sections": [
+        {
+          "title": "66 種語言，可搜尋",
+          "body": "新增 48 種語言，包括孟加拉文、烏爾都文、波蘭文、烏克蘭文、斯瓦希里文和波斯文。譯文由機器自動翻譯，設定中也有說明。你可以在 GitHub 上更正文字。"
+        },
+        {
+          "title": "何時合併，由你決定",
+          "body": "在專案設定中開啟「合併前先問我」，智慧體的工作就會等到你按下「合併」。"
+        },
+        {
+          "title": "你的模型，保持最新",
+          "body": "新模型無需重新連接帳號就會出現在清單中。Antigravity 會顯示你帳號中的所有模型。使用 Antigravity、Grok 和 Kimi 時，你可以選擇推理等級。在 Linux 上，應用程式現在也能安裝 Claude Code。"
+        },
+        {
+          "title": "已修正：復原、訊息與重新啟動",
+          "body": "復原會保留你之後改過的檔案，並告訴你是哪些檔案。應用程式關閉時已完成的回答不再顯示為已停止。已傳送的訊息不再回到輸入框。VS Code、Cursor 和 Windsurf 開啟時不再出現警告。"
+        }
+      ]
+    }
+  }
+}

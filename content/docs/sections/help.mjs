@@ -7,7 +7,7 @@ export default {
   pages: [
     {
       slug: 'troubleshooting',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Fix a problem',
       title: 'Fix a problem',
@@ -46,7 +46,7 @@ ${p('You can also write to <a href="mailto:info@radovar.com" data-contact-id="in
     },
     {
       slug: 'troubleshooting/install-and-updates',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Install and updates',
       title: 'Install and update problems',
@@ -75,7 +75,7 @@ ${fix([
     },
     {
       slug: 'troubleshooting/ai-connections',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'AI connections',
       title: 'AI connection and sign-in problems',
@@ -109,7 +109,7 @@ ${fix([
     },
     {
       slug: 'troubleshooting/local-models',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Local models and voice',
       title: 'Local model and voice problems',
@@ -140,7 +140,7 @@ ${fix([
     },
     {
       slug: 'troubleshooting/agents',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Agents and runs',
       title: 'Agent and run problems',
@@ -165,7 +165,7 @@ ${p(`${keys('Esc')} in the message box stops a run at any time. Waiting messages
     },
     {
       slug: 'faq',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Questions',
       title: 'Questions',
@@ -182,7 +182,7 @@ ${faq([
   ['Can I use several Claude or ChatGPT accounts?', 'Yes. See <a href="/docs/your-ais/multiple-accounts/">Several accounts</a>.'],
   ['What does the Coordinator do?', 'It takes one goal, splits it into tasks for several agents, checks their work and asks you only when needed. See <a href="/docs/projects/coordinator/">The Coordinator</a>.'],
   ['Can an agent break my project?', 'In your own conversations, the permission mode decides what agents may do without asking, and you can undo the edits of a turn. The Coordinator’s agents work without asking. See <a href="/docs/agents/approvals/">Approvals</a> and <a href="/docs/agents/undo/">Undo</a>.'],
-  ['Which languages does the app speak?', '18. See <a href="/docs/app/languages/">Languages</a>.'],
+  ['Which languages does the app speak?', '66. See <a href="/docs/app/languages/">Languages</a>.'],
   ['Is there a Mac version?', 'Not yet. Codevalanche runs on Windows 11 and Linux.'],
 ])}`,
     },

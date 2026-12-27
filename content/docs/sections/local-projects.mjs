@@ -8,7 +8,7 @@ export const localModels = {
   pages: [
     {
       slug: 'local-models',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows',
       nav: 'Run models on your PC',
       title: 'Run AI models on your own PC',
@@ -56,7 +56,7 @@ ${faq([
     },
     {
       slug: 'local-models/local-servers',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'LM Studio and local servers',
       title: 'LM Studio and other local servers',
@@ -87,7 +87,7 @@ export const projects = {
   pages: [
     {
       slug: 'projects',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Projects',
       title: 'Projects',
@@ -124,7 +124,7 @@ ${list([
     },
     {
       slug: 'projects/coordinator',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'The Coordinator',
       title: 'The Coordinator',
@@ -135,7 +135,7 @@ ${list([
     },
     {
       slug: 'projects/settings',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Project settings',
       title: 'Project settings',
@@ -155,6 +155,7 @@ ${table([
   [ui('Coordinator model'), 'The model that splits the work and starts the conversations.'],
   [ui('Model for agents'), `Used by the agents it starts from now on. ${ui('Same as the coordinator')} is the default.`],
   [ui('Continue on its own after the limit resets'), 'For the Coordinator’s agents. Off: an agent that reaches its plan’s limit stops and tells you.'],
+  [ui('Ask me before merging'), 'On: an agent’s work is merged only after you press Merge. Off: it is merged by itself once the Coordinator has checked it.'],
   [ui('Check commands'), 'The commands the Coordinator uses to check the work, such as your tests.'],
   [ui('Budget'), 'A limit in tokens or in % of your plan. You get a notice at 80% and when it is passed; agents are never stopped.'],
 ])}

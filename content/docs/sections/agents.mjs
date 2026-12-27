@@ -5,7 +5,7 @@ export default {
   pages: [
     {
       slug: 'agents/conversations',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Conversations and the composer',
       title: 'Conversations and the message box',
@@ -21,7 +21,7 @@ ${list([
 ])}
 ${h2('message-box', 'The message box')}
 ${table([
-  ['Model picker', 'Choose the model, and with it the account and the AI app that runs it. A model that cannot run here says why, for example that no app on this computer can run it yet.'],
+  ['Model picker', 'Choose the model, and with it the account and the AI app that runs it. A model that cannot run here says why, for example that no app on this computer can run it yet. If the model offers reasoning levels, choose one there too.'],
   ['Permission button', 'Choose what the agent may do without asking. The modes come from the AI app itself. See <a href="/docs/agents/approvals/">Approvals and permissions</a>.'],
   ['Attach', `Add pictures and files (${keys('Ctrl', 'U')}). See <a href="/docs/agents/attachments/">Attachments</a>.`],
   ['Microphone', 'Dictate instead of typing. See <a href="/docs/agents/voice/">Voice</a>.'],
@@ -35,7 +35,7 @@ ${p(`${keys('Ctrl', 'K')} opens the command palette: search and run every Codeva
 ${h2('follow', 'Follow the work')}
 ${list([
   'Progress, commands and file changes appear as the agent works.',
-  'When an agent starts its own helper agents (subagents), each appears in the conversation with what it returned. With current versions of Codex, the card shows only its name and status.',
+  'When an agent starts its own helper agents (subagents), each appears in the conversation with what it returned. For a Codex helper, the card also shows its report; Codex does not share the text of the task it was given.',
   `${ui('Changes')} (${keys('Ctrl', '2')}) shows every changed file. ${ui('Files')} (${keys('Ctrl', '1')}), ${ui('Browser')} (${keys('Ctrl', '3')}), ${ui('Terminal')} (${keys('Ctrl', '4')}) and the side chat (${keys('Ctrl', '5')}) open beside the conversation.`,
   `${keys('Ctrl', 'Shift', 'A')} opens the next conversation that needs you: questions and approvals first, then new results, across all projects.`,
 ])}
@@ -44,7 +44,7 @@ ${p('Archived conversations are kept read-only under Archived chats; restore one
     },
     {
       slug: 'agents/attachments',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Attachments and annotations',
       title: 'Attachments and annotations',
@@ -76,7 +76,7 @@ ${tip(`${keys('Esc')} clears the picked element, or closes the note without send
     },
     {
       slug: 'agents/approvals',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Approvals and permissions',
       title: 'Approvals and permissions',
@@ -112,7 +112,7 @@ ${p(`By default the Coordinator and its agents run in ${ui('Autonomous')} mode: 
     },
     {
       slug: 'agents/undo',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Undo changes',
       title: 'Undo an agent’s changes',
@@ -138,13 +138,13 @@ ${table([
 ${p('If the app closes during a turn, the next start shows “Interrupted turn recovered” and you can restore the files.')}
 ${h2('git', 'Fine-grained changes')}
 ${p(`The ${ui('Changes')} pane (${keys('Ctrl', '2')}) shows each changed file. You can discard a single change (a hunk) or a whole file. Discarding cannot be undone, so the app asks first.`)}
-${tip('Projects in git give you a second safety net: every change is also visible in git. Work that passes the Coordinator’s check is merged into your local project by itself, without asking you first.')}
+${tip('Projects in git give you a second safety net: every change is also visible in git. Work that passes the Coordinator’s check is merged into your local project by itself. To decide each time, turn on “Ask me before merging” in Project settings.')}
 ${h2('space', 'Disk space')}
 ${p('Undo snapshots are kept with the AI tools’ sessions. Settings › Data & Storage shows how much space they use.')}`,
     },
     {
       slug: 'agents/steering',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Steer and queue messages',
       title: 'Steer the agent and queue messages',
@@ -167,7 +167,7 @@ ${p(`${keys('Esc')} in the message box stops the run. Waiting messages are pause
     },
     {
       slug: 'agents/side-chats',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Side chats, forks and handoffs',
       title: 'Side chats, forks and handoffs',
@@ -193,7 +193,7 @@ ${note('Save or discard your unsaved file edits, and send or clear your message,
     },
     {
       slug: 'agents/voice',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Voice conversation',
       title: 'Voice: dictation and voice conversation',
@@ -230,7 +230,7 @@ ${p('Choose the microphone from the voice menu. If it does not open, check that 
     },
     {
       slug: 'agents/automations',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Automations',
       title: 'Automations',
@@ -258,7 +258,7 @@ ${p('Only a failed or canceled run can be retried. A run waiting for your review
     },
     {
       slug: 'agents/computer-use',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows',
       nav: 'Computer use',
       title: 'Computer use',
@@ -281,7 +281,7 @@ ${note('Computer use is not offered through Gemini CLI.')}`,
     },
     {
       slug: 'agents/plugins',
-      version: '1.1.91',
+      version: '1.1.92',
       platforms: 'Windows, Linux',
       nav: 'Plugins, MCP and skills',
       title: 'Plugins, MCP servers and skills',
