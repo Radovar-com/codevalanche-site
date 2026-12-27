@@ -1,17 +1,32 @@
 # Codevalanche
 
-> Codevalanche is a local-first workspace for coding agents, real repositories, visible changes and evidence-driven review. It is made by Radovar.
+> Codevalanche is a free, open source desktop app for AI coding agents, for Windows 11 and Linux (Debian and Ubuntu). It runs Claude Code, Codex, Gemini CLI and local models side by side on the user's own computer, shows what they change, and can undo it. It is made by Radovar.
 
 The desktop app is open source under the Apache 2.0 license: https://github.com/Radovar-com/Codevalanche
 
 The English site is available at `/`. Localized versions are generated for the languages listed in the footer. Account and authentication routes are private service flows and are not part of the public discovery content.
 
-## Data and privacy facts (Codevalanche 1.1.77, checked 27 November 2026)
+## Local models (Codevalanche 1.1.92)
 
-- The published app (1.1.77) sends no usage statistics and no error reports. If a later version adds them, they will be off by default.
-- Prompts, conversations, files and code go from the user's PC to the AI provider the user picked. They do not pass through Codevalanche's servers.
+- Claude Code and Codex can run on a local model instead of a cloud one, with no subscription.
+- Built-in engine, based on llama.cpp: the app recommends a GGUF model that fits the computer, downloads it and runs it. Windows only for now.
+- LM Studio, or another server with an OpenAI-compatible API on the same computer: Windows and Linux.
+- Once downloaded, a model works offline. The agent around it can still use the network, for example when it runs a command or opens a web page.
+- Local models are smaller than large cloud ones. They suit short, clear tasks and can be slow.
+
+## Limits (Codevalanche 1.1.92)
+
+- There is no macOS version yet.
+- The Windows installer is not signed with a certificate yet, so SmartScreen may show a warning.
+- Not on Linux yet: the built-in engine for local models, dictation on the computer, voice conversation, computer use and automatic updates.
+
+## Data and privacy facts (Codevalanche 1.1.92, checked 27 December 2026)
+
+- The app sends no usage statistics. Error reports are off until the user turns them on.
+- Prompts, conversations, files and code go from the user's PC to the AI provider the user picked. They do not pass through Codevalanche's servers. The one exception is remote access from a phone, if the user turns it on: its messages pass through a relay, encrypted.
 - The app contains no third-party analytics or tracking code.
-- Without an account, the app itself downloads public files from GitHub (updates and the signed model list, with no account and no installation ID). When you open local models, it also looks them up on huggingface.co. It also keeps AI apps installed from it up to date, on by default.
+- Without an account, the app itself downloads public files from GitHub (updates on Windows and the signed model list, with no account and no installation ID). When you open local models, it also looks them up on huggingface.co. It also keeps AI apps installed from it up to date, on by default.
+- When the What's new window is shown, the app also downloads public notes from codevalanche.com. The request carries no account, cookie or identifier.
 - The app reads which Claude Code or Codex account is signed in only to show it. That information stays on the user's PC.
 - Security reports: security@radovar.com (policy at /security/#report).
 
@@ -22,6 +37,10 @@ The English site is available at `/`. Localized versions are generated for the l
 - [Agents and connections](/agents/)
 - [Multiple Claude Code and Codex accounts](/features/multiple-accounts/)
 - [Local AI in Codevalanche](/local-ai/)
+- [Run AI models on your own PC](/docs/local-models/)
+- [LM Studio and other local servers](/docs/local-models/local-servers/)
+- [Run a local model in Claude Code or Codex](/guides/local-model-in-claude-code/)
+- [Codevalanche on Linux](/guides/claude-code-linux-app/)
 - [Getting started](/docs/)
 - [Download and release status](/download/)
 - [Security and data boundaries](/security/)
@@ -34,4 +53,3 @@ The English site is available at `/`. Localized versions are generated for the l
 - [Terms](/terms.html)
 - [All public page content](/llms-full.txt)
 - [Sitemap](/sitemap.xml)
-- When the What's new window is shown, the app also downloads public notes from codevalanche.com. The request carries no account, cookie or identifier.
