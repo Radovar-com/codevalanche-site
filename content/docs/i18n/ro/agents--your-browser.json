@@ -1,0 +1,8 @@
+{
+  "source": "c166bd445ba5a450",
+  "nav": "Browserul tău",
+  "title": "Lasă un agent să lucreze în browserul tău",
+  "seoTitle": "Agenți AI în propriul tău Chrome, Edge sau Brave",
+  "description": "Conectează Chrome, Edge sau Brave cu extensia Codevalanche, ca să lucreze Claude Code, Codex sau Gemini CLI pe site-urile aprobate de tine.",
+  "body": "<p>Browserul inclus este separat de al tău. Când o sarcină are nevoie de un site în care ești deja conectat, îți poți lega propriul Chrome, Edge sau Brave. Merge cu Claude Code, Codex și Gemini CLI, într-o conversație obișnuită.</p>\n<h2 id=\"connect\">Conectează-l</h2>\n<ol class=\"docs-steps\"><li><strong>Într-o conversație, deschide + și alege <span class=\"ui-term\">Conectează browserul</span>.</strong> Apasă <span class=\"ui-term\">Configurează</span> lângă browserul tău. Aplicația îți arată dosarul extensiei.</li><li><strong>Încarcă extensia.</strong> În pagina de extensii a browserului, pornește modul pentru dezvoltatori, alege „Load unpacked” și indică dosarul.</li><li><strong>Înapoi în aplicație, apasă <span class=\"ui-term\">Folosește profilul</span>.</strong> Trimite următorul mesaj în cel mult cinci minute.</li></ol>\n<h2 id=\"control\">Ce hotărăști tu</h2>\n<ul><li>Aprobi fiecare site în extensie înainte ca agentul să lucreze pe el.</li><li>Parolele și codurile de conectare le scrii tu.</li><li>Poți opri agentul din conversație sau din extensie.</li></ul>\n<div class=\"docs-callout warn\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3 2 20h20zM12 10v4M12 17h.01\"/></svg><p>Ca să lucreze pe site-urile aprobate, extensia are nevoie de acces la toate site-urile, iar browserul te avertizează. Dacă nu vrei asta, folosește browserul inclus.</p></div>"
+}

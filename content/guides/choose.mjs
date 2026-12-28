@@ -144,9 +144,11 @@ export const linux = {
       ['Automatic updates', 'Not yet. You install the new .deb yourself. The Codex inside the app changes only with a new Codevalanche.'],
       ['Dictation on your computer', 'Not yet. A cloud option with your own key is available.'],
       ['Computer use', 'Not yet. Agents cannot see or control other apps.'],
+      ['Arcade', 'Works'],
+      ['Video editor', 'You can edit. We have not confirmed the MP4 export yet, and recording a window is Windows only.'],
       ['Built-in terminal', 'Works since 1.1.91. We checked it on X11.'],
       ['Our engine for local models', 'Not yet. The engine that the app downloads and runs for you is packaged for Windows only.'],
-    ], ['Feature', 'On Linux, version 1.1.92']),
+    ], ['Feature', 'On Linux, version 1.1.93']),
     h2('install', 'Install it'),
     p('You need a 64-bit Intel or AMD computer with Debian, Ubuntu or a distribution based on them, and a desktop. We test on Ubuntu 24.04. Debian should work and we have not tested it as thoroughly.'),
     steps([

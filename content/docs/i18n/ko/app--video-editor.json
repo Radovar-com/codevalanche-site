@@ -1,0 +1,8 @@
+{
+  "source": "e8a5806446ac5943",
+  "nav": "동영상 편집기",
+  "title": "동영상 편집기",
+  "seoTitle": "출시 영상을 위한 편집기, Codevalanche 안에",
+  "description": "프로젝트 안에서 동영상을 편집하세요. 레이어, 제목, 자막, 소리, 효과, 에이전트의 편집 제안, 그리고 내 컴퓨터에서 만드는 MP4.",
+  "body": "<p>프로젝트 오른쪽 막대에서 <span class=\"ui-term\">동영상</span>을(를) 열거나 동영상 유형의 새 프로젝트를 시작하세요. 편집기는 대화 옆에 있습니다.</p>\n<h2 id=\"edit\">할 수 있는 일</h2>\n<div class=\"docs-table-wrap\"><table class=\"docs-table\"><tbody><tr><td>레이어</td><td>동영상, 이미지, 소리, 제목, 효과를 각각의 트랙에 놓고 불투명도와 혼합 모드 여섯 가지를 쓸 수 있습니다.</td></tr><tr><td>자르기</td><td>나누고, 다듬고, 순서와 속도를 바꾸세요. 최대 100단계까지 되돌릴 수 있습니다.</td></tr><tr><td>효과</td><td>흑백, 따뜻함, 선명함, 비네트. 크로스페이드, 또는 검정이나 흰색을 거치는 전환.</td></tr><tr><td>소리</td><td>음량, 페이드, 자동 레벨. 소리 편집기는 멈춤 구간을 찾고 WAV로 내보냅니다.</td></tr><tr><td>자막</td><td>직접 쓰거나 SRT 파일을 가져오세요. Windows에서는 말을 내 컴퓨터에서 자막으로 바꿀 수 있습니다.</td></tr><tr><td>내 앱 녹화</td><td>직접 고른 창 하나를 최대 5분까지 녹화합니다. Windows 전용입니다.</td></tr></tbody></table></div>\n<h2 id=\"agent\">에이전트와 함께 편집하기</h2>\n<ul><li>에이전트의 편집은 내 버전 옆에 나타납니다. 하나씩 적용하거나 뺄 수 있습니다.</li><li>그대로 두어야 할 것은 <span class=\"ui-term\">AI 편집 방지</span>(으)로 표시하세요.</li><li>동영상과 오디오는 내 컴퓨터에 남습니다. 온라인 모델을 쓰면 내가 승인한 텍스트만 전달됩니다.</li></ul>\n<h2 id=\"export\">내보내기</h2>\n<p>Windows에서는 MP4가 내 컴퓨터에서 초당 30프레임으로 만들어집니다. TikTok, Reels, Shorts용은 1080 × 1920, YouTube용은 1920 × 1080입니다.</p>\n<div class=\"docs-callout note\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 8h.01M11 12h1v5h1\"/></svg><p>Linux에서도 편집할 수 있지만, 이 버전에서는 MP4 내보내기와 일부 효과가 없을 수 있습니다.</p></div>\n<h2 id=\"limits\">사용 한도</h2>\n<ul><li>동영상은 최대 5분, 파일은 최대 320 MiB까지입니다.</li><li>H.264 MP4 파일이 가장 잘 됩니다. MOV와 WebM은 시스템이 읽을 수 있는 경우에 됩니다.</li></ul>\n<p>프로젝트는 앱을 닫을 때도 내 컴퓨터에 저장됩니다.</p>"
+}

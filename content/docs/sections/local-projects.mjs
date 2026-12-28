@@ -8,7 +8,7 @@ export const localModels = {
   pages: [
     {
       slug: 'local-models',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows',
       nav: 'Run models on your PC',
       title: 'Run AI models on your own PC',
@@ -56,7 +56,7 @@ ${faq([
     },
     {
       slug: 'local-models/local-servers',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'LM Studio and local servers',
       title: 'LM Studio and other local servers',
@@ -87,7 +87,7 @@ export const projects = {
   pages: [
     {
       slug: 'projects',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Projects',
       title: 'Projects',
@@ -98,6 +98,7 @@ ${p('A project is one piece of work: the folders it uses on your PC and every co
 ${h2('create', 'Create a project')}
 ${steps([
   ['Open “New project”', 'from the left bar.'],
+  ['Choose what you want to make:', 'code, a video, a game, a document or an empty project. The choice only changes which tools open first.'],
   ['Name it', '(1 to 120 characters) and, if you like, choose an icon.'],
   ['Add context.', `${ui('Add a folder')} for code already on your PC, or ${ui('Clone a GitHub repository')}. With no folder, the project gets a new folder of its own.`],
   ['Write a goal (optional).', 'With a goal the Coordinator starts on it as soon as the project opens.'],
@@ -124,7 +125,7 @@ ${list([
     },
     {
       slug: 'projects/coordinator',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'The Coordinator',
       title: 'The Coordinator',
@@ -135,7 +136,7 @@ ${list([
     },
     {
       slug: 'projects/settings',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Project settings',
       title: 'Project settings',
@@ -156,6 +157,7 @@ ${table([
   [ui('Model for agents'), `Used by the agents it starts from now on. ${ui('Same as the coordinator')} is the default.`],
   [ui('Continue on its own after the limit resets'), 'For the Coordinator’s agents. Off: an agent that reaches its plan’s limit stops and tells you.'],
   [ui('Ask me before merging'), 'On: an agent’s work is merged only after you press Merge. Off: it is merged by itself once the Coordinator has checked it.'],
+  [ui('Let this project and other projects message each other'), 'On: Coordinators can ask each other and answer. You allow the first message between two projects. Off: they cannot.'],
   [ui('Check commands'), 'The commands the Coordinator uses to check the work, such as your tests.'],
   [ui('Budget'), 'A limit in tokens or in % of your plan. You get a notice at 80% and when it is passed; agents are never stopped.'],
 ])}

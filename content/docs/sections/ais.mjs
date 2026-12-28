@@ -5,7 +5,7 @@ export default {
   pages: [
     {
       slug: 'your-ais',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Connect your AIs',
       title: 'Connect your AIs',
@@ -54,7 +54,7 @@ ${list([
     },
     {
       slug: 'your-ais/claude-code',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Claude Code',
       title: 'Claude Code',
@@ -94,7 +94,7 @@ ${faq([
     },
     {
       slug: 'your-ais/codex',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Codex',
       title: 'Codex',
@@ -122,7 +122,7 @@ ${p(`On Windows, Codex updates in the background while idle. If an update is wai
     },
     {
       slug: 'your-ais/gemini-cli',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Gemini CLI',
       title: 'Gemini CLI',
@@ -149,7 +149,7 @@ ${note('Some features use their own connection: Computer use stays off for Gemin
     },
     {
       slug: 'your-ais/other-agents',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'ZCode, Antigravity and other agents',
       title: 'ZCode, Antigravity and other agents',
@@ -186,7 +186,7 @@ ${p(`${ui('Manual agent (ACP)')} connects any ACP agent: choose its executable, 
     },
     {
       slug: 'your-ais/api-keys',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'API keys',
       title: 'API keys',
@@ -223,7 +223,7 @@ ${p(`Use ${ui('Add another account or key')} to add a second key for the same pr
     },
     {
       slug: 'your-ais/multiple-accounts',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Several accounts',
       title: 'Several accounts for one AI',
@@ -247,7 +247,7 @@ ${p('Removing a connection makes Codevalanche forget it and its model choices. Y
     },
     {
       slug: 'your-ais/usage-limits',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Usage limits',
       title: 'Usage limits',

@@ -4,8 +4,72 @@ export const app = {
   title: 'The app',
   pages: [
     {
+      slug: 'app/arcade',
+      version: '1.1.93',
+      platforms: 'Windows, Linux',
+      nav: 'Arcade',
+      title: 'Arcade: play while your agents work',
+      seoTitle: 'Codevalanche Arcade: play while your AI agents work',
+      description: '12 games that work offline, a daily challenge, and a workshop where your agent builds a puzzle from your idea. Your scores stay on your device.',
+      body: `
+${p('Arcade is in the left bar. Open it while an agent works on something long, or whenever you want a break.')}
+${h2('games', 'The games')}
+${list([
+  '12 games come with the app: Bloomfall, Bubble Grove, Block Harbor, Reef, Dice Hunt, Supernova, Merge Reactor, Companion Express, Pocket Golf, Cloud Mail, Two Poles and Fireflies. All of them work offline.',
+  'Each game has its own page with pictures, how to play and the controls.',
+  'A daily challenge brings three short rounds each day.',
+  'Your progress, favourites and scores are kept on this device only.',
+  'Sound is off until you turn it on.',
+])}
+${h2('while', 'While an agent works')}
+${p(`A game pauses when you leave it. ${ui('Keep in corner')} keeps it small beside your work. Arcade tells you when the agent has a question, needs an approval or has finished.`)}
+${h2('create', 'Create a game')}
+${steps([
+  [`Press ${ui('Create a game')}.`, 'Pick one of six templates, or write your own idea.'],
+  ['Choose the world, the hero and the difficulty.', 'The preview plays itself, so you see how the game can be won.'],
+  [`Press ${ui('Send to your agent')}.`, 'This sends one normal message, which uses your subscription or key.'],
+  ['Play it.', 'Before a game is accepted, a solver checks that it can be won. Then you can edit the board or ask the agent for changes.'],
+])}
+${note('The workshop makes small turn-based board games. It does not make racing, shooting or multiplayer games.')}`,
+    },
+    {
+      slug: 'app/video-editor',
+      version: '1.1.93',
+      platforms: 'Windows, Linux',
+      nav: 'Video editor',
+      title: 'The video editor',
+      seoTitle: 'A video editor for your launch clip, inside Codevalanche',
+      description: 'Cut a video inside your project: layers, titles, captions, sound and effects, with edits proposed by an agent and an MP4 made on your computer.',
+      body: `
+${p(`Open ${ui('Video')} in a project’s right bar, or start a new project of the type Video. The editor stays beside the conversation.`)}
+${h2('edit', 'What you can do')}
+${table([
+  ['Layers', 'Video, pictures, sound, titles and effects, each on its own track, with opacity and six blend modes.'],
+  ['Cut', 'Split, trim, reorder and change the speed. You can undo up to 100 steps.'],
+  ['Effects', 'Black and white, warm, vivid and vignette. Crossfade, or dip to black or white.'],
+  ['Sound', 'Volume, fades and automatic level. The sound editor finds pauses and exports WAV.'],
+  ['Captions', 'Write them or import an SRT file. On Windows, speech can be turned into captions on your computer.'],
+  ['Record my app', 'Records one window you choose, up to 5 minutes. Windows only.'],
+])}
+${h2('agent', 'Edit with an agent')}
+${list([
+  'An agent’s edits appear beside your own version. You apply them or take them back one at a time.',
+  `Mark what must stay as it is with ${ui('Protect from AI')}.`,
+  'Your video and audio stay on your computer. If you use an online model, it gets only the text you approved.',
+])}
+${h2('export', 'Export')}
+${p('On Windows, the MP4 is made on your computer at 30 frames per second: 1080 × 1920 for TikTok, Reels and Shorts, or 1920 × 1080 for YouTube.')}
+${note('On Linux you can edit, but MP4 export and some effects may be missing in this version.')}
+${h2('limits', 'Limits')}
+${list([
+  'A video can be up to 5 minutes long, with up to 320 MiB of files.',
+  'H.264 MP4 files work best. MOV and WebM work where your system can read them.',
+])}
+${p('A project is saved on your computer, also when the app closes.')}`,
+    },
+    {
       slug: 'app/languages',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: '66 languages',
       title: 'Use Codevalanche in 66 languages',
@@ -50,7 +114,7 @@ ${note('This website is available in 17 of them, from the language menu at the b
     },
     {
       slug: 'app/updates',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Updates',
       title: 'Updates',
@@ -77,7 +141,7 @@ ${p('Your installed app stays as it was. If a new version fails to start twice i
     },
     {
       slug: 'app/account',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Your account',
       title: 'Your Codevalanche account',
@@ -98,7 +162,7 @@ ${p('Your email address, display name, optional short bio and sign-in method. Ne
     },
     {
       slug: 'app/import',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Import conversations',
       title: 'Import conversations from other AI apps',
@@ -121,7 +185,7 @@ ${note('Continuing an imported conversation keeps your local changes; it continu
     },
     {
       slug: 'app/shortcuts',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Keyboard shortcuts',
       title: 'Keyboard shortcuts',
@@ -180,7 +244,7 @@ export const privacy = {
   pages: [
     {
       slug: 'privacy',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Where your code goes',
       title: 'Where your code goes',
@@ -216,7 +280,7 @@ ${p('Full details are in the <a href="/privacy.html">privacy policy</a>. For how
     },
     {
       slug: 'privacy/details',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Privacy and permissions in detail',
       title: 'Privacy and permissions in detail',

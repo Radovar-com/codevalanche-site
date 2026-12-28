@@ -5,7 +5,7 @@ export default {
   pages: [
     {
       slug: 'agents/conversations',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Conversations and the composer',
       title: 'Conversations and the message box',
@@ -36,15 +36,21 @@ ${h2('follow', 'Follow the work')}
 ${list([
   'Progress, commands and file changes appear as the agent works.',
   'When an agent starts its own helper agents (subagents), each appears in the conversation with what it returned. For a Codex helper, the card also shows its report; Codex does not share the text of the task it was given.',
+  `The ${ui('Agents')} panel on the right lists the helpers. You can write to a Codex helper or stop it; a Claude helper can only be read.`,
+  'An agent can suggest a follow-up task. Start it here or in a new chat, or dismiss it.',
   `${ui('Changes')} (${keys('Ctrl', '2')}) shows every changed file. ${ui('Files')} (${keys('Ctrl', '1')}), ${ui('Browser')} (${keys('Ctrl', '3')}), ${ui('Terminal')} (${keys('Ctrl', '4')}) and the side chat (${keys('Ctrl', '5')}) open beside the conversation.`,
   `${keys('Ctrl', 'Shift', 'A')} opens the next conversation that needs you: questions and approvals first, then new results, across all projects.`,
 ])}
+${h2('edit', 'Edit a sent message')}
+${p('With Claude Code and Codex, you can edit a message you already sent and send it again. You choose whether the files it changed go back too. The earlier conversation is kept.')}
+${h2('reactions', 'Reactions')}
+${p('You and the agent can put an emoji under a message, with Claude Code, Codex and most other agents.')}
 ${h2('archive', 'Archive and delete')}
 ${p('Archived conversations are kept read-only under Archived chats; restore one to continue it. Deleting a chat cannot be undone; files already saved in your project stay on disk.')}`,
     },
     {
       slug: 'agents/attachments',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Attachments and annotations',
       title: 'Attachments and annotations',
@@ -63,6 +69,7 @@ ${list([
   'Old Word <code>.doc</code> files are not supported; save as DOCX or PDF.',
   'Figma <code>.fig</code> files cannot be read directly; export the frame as PNG, SVG or PDF.',
   'If the selected model cannot read the attached files, the app tells you before sending.',
+  `${ui('Annotate image')} lets you put arrows, boxes, points and text on a picture before you send it. In a video, you can do the same on a single frame.`,
 ])}
 ${h2('annotate', 'Annotate your running app')}
 ${p(`When your project runs in the ${ui('Browser')} pane, you can point at the exact thing to change instead of describing it.`)}
@@ -76,7 +83,7 @@ ${tip(`${keys('Esc')} clears the picked element, or closes the note without send
     },
     {
       slug: 'agents/approvals',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Approvals and permissions',
       title: 'Approvals and permissions',
@@ -112,7 +119,7 @@ ${p(`By default the Coordinator and its agents run in ${ui('Autonomous')} mode: 
     },
     {
       slug: 'agents/undo',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Undo changes',
       title: 'Undo an agent’s changes',
@@ -144,7 +151,7 @@ ${p('Undo snapshots are kept with the AI tools’ sessions. Settings › Data & 
     },
     {
       slug: 'agents/steering',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Steer and queue messages',
       title: 'Steer the agent and queue messages',
@@ -167,7 +174,7 @@ ${p(`${keys('Esc')} in the message box stops the run. Waiting messages are pause
     },
     {
       slug: 'agents/side-chats',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Side chats, forks and handoffs',
       title: 'Side chats, forks and handoffs',
@@ -193,7 +200,7 @@ ${note('Save or discard your unsaved file edits, and send or clear your message,
     },
     {
       slug: 'agents/voice',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Voice conversation',
       title: 'Voice: dictation and voice conversation',
@@ -224,13 +231,14 @@ ${list([
   'You speak; a short pause ends your turn. You can set how long that pause is.',
   `${ui('Read replies aloud')} reads the agent’s answers.`,
   `${ui('Natural voices')} (female and male) are generated on this computer. Download them once to use them offline; reply audio stays on this computer. They speak 31 languages; in others, such as Chinese, the reply stays on the screen.`,
+  'In a project with a Coordinator, you can talk with the Coordinator while it works.',
 ])}
 ${h2('microphone', 'Microphone')}
 ${p('Choose the microphone from the voice menu. If it does not open, check that Windows allows the app to use it: Windows Settings › Privacy › Microphone.')}`,
     },
     {
       slug: 'agents/automations',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Automations',
       title: 'Automations',
@@ -238,6 +246,7 @@ ${p('Choose the microphone from the voice menu. If it does not open, check that 
       description: 'Schedule agent tasks such as dependency checks or test runs. Learn how runs, retries, missed runs and reviews work.',
       body: `
 ${p('An automation runs an agent task on a schedule in a project: check outdated dependencies every Monday, add tests to new files, summarize a branch.')}
+${p('The Automations page in the left bar shows the automations of every project as cards. Each one has its own page with its recent runs.')}
 ${h2('create', 'Create an automation')}
 ${steps([
   ['Open the project’s automations.', ''],
@@ -258,7 +267,7 @@ ${p('Only a failed or canceled run can be retried. A run waiting for your review
     },
     {
       slug: 'agents/computer-use',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows',
       nav: 'Computer use',
       title: 'Computer use',
@@ -280,8 +289,32 @@ ${p('Settings › Tools & Plugins › Computer use lists the apps you always all
 ${note('Computer use is not offered through Gemini CLI.')}`,
     },
     {
+      slug: 'agents/your-browser',
+      version: '1.1.93',
+      platforms: 'Windows, Linux',
+      nav: 'Your own browser',
+      title: 'Let an agent work in your own browser',
+      seoTitle: 'Let AI agents work in your own Chrome, Edge or Brave',
+      description: 'Connect Chrome, Edge or Brave with the Codevalanche extension, so Claude Code, Codex or Gemini CLI can work on the sites you approve.',
+      body: `
+${p('The built-in browser is separate from yours. When a task needs a site where you are already signed in, you can connect your own Chrome, Edge or Brave. It works with Claude Code, Codex and Gemini CLI, in an ordinary conversation.')}
+${h2('connect', 'Connect it')}
+${steps([
+  [`In a conversation, open + and choose ${ui('Connect browser')}.`, `Press ${ui('Set up')} next to your browser. The app shows you the extension’s folder.`],
+  ['Load the extension.', 'On your browser’s extensions page, turn on Developer mode, choose “Load unpacked” and pick that folder.'],
+  [`Back in the app, press ${ui('Use this profile')}.`, 'Send your next message within five minutes.'],
+])}
+${h2('control', 'What you control')}
+${list([
+  'You approve each site in the extension before the agent works on it.',
+  'You type passwords and sign-in codes yourself.',
+  'You can stop the agent from the conversation or from the extension.',
+])}
+${warn('To work on the sites you approve, the extension needs access to all sites, and your browser warns you about it. If you do not want that, use the built-in browser.')}`,
+    },
+    {
       slug: 'agents/plugins',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Plugins, MCP and skills',
       title: 'Plugins, MCP servers and skills',

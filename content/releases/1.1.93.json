@@ -1,0 +1,516 @@
+{
+  "version": "1.1.93",
+  "date": "2026-12-29",
+  "copy": {
+    "en": {
+      "headline": "Play while your agents work. Then cut the launch video.",
+      "summary": "This version brings an arcade, a video editor and agents that can work in your own browser. The whole app also has a new, calmer look.",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "12 games that work offline, and a new challenge every day. You can also create your own: pick a template or write an idea, and your agent builds a small puzzle. A solver checks that it can be won before you play it."
+        },
+        {
+          "title": "A video editor",
+          "body": "Put video, pictures, sound, titles and effects on layers, inside your project. An agent’s edits appear beside your version, and you take them one at a time. On Windows, you can record your app and export an MP4 for TikTok, Reels, Shorts or YouTube."
+        },
+        {
+          "title": "Agents in your own browser",
+          "body": "Claude Code, Codex and Gemini CLI can work in your Chrome, Edge or Brave through an extension you connect. You approve the sites, and you type your passwords yourself."
+        },
+        {
+          "title": "One look, in your order",
+          "body": "Projects, Tasks, Pages, Arcade and Automations now look and work the same way. Drag them into the order you want. Tasks is new, and Pages shows the pages and videos of every project."
+        },
+        {
+          "title": "Projects that keep you in the loop",
+          "body": "See who received your message to the Coordinator, and talk with it while it works. A document opens where you stopped reading. A new project starts with what you want to make: code, a video, a game or a document."
+        },
+        {
+          "title": "Small things you will feel",
+          "body": "Put an emoji under a message. Edit a message you already sent, with Claude Code and Codex. Draw on a picture before you send it. On Windows, agents keep working when you close the window."
+        }
+      ]
+    },
+    "ro": {
+      "headline": "Joacă-te cât lucrează agenții. Apoi montează filmul de lansare.",
+      "summary": "Versiunea aceasta aduce un arcade, un editor video și agenți care pot lucra în browserul tău. Toată aplicația are și un aspect nou, mai liniștit.",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "12 jocuri care merg fără internet și o provocare nouă în fiecare zi. Poți face și jocul tău: alegi un șablon sau scrii o idee, iar agentul construiește un puzzle mic. Un rezolvitor verifică dacă poate fi câștigat înainte să-l joci."
+        },
+        {
+          "title": "Un editor video",
+          "body": "Pui video, imagini, sunet, titluri și efecte pe straturi, în proiectul tău. Modificările agentului apar lângă varianta ta și le iei pe rând. Pe Windows îți poți filma aplicația și poți exporta un MP4 pentru TikTok, Reels, Shorts sau YouTube."
+        },
+        {
+          "title": "Agenți în browserul tău",
+          "body": "Claude Code, Codex și Gemini CLI pot lucra în Chrome, Edge sau Brave printr-o extensie pe care o conectezi tu. Tu aprobi site-urile și tu scrii parolele."
+        },
+        {
+          "title": "Un singur aspect, în ordinea ta",
+          "body": "Proiecte, Sarcini, Pagini, Arcade și Automatizări arată și se folosesc acum la fel. Le tragi în ordinea dorită. Sarcini este o pagină nouă, iar Pagini arată paginile și videoclipurile tuturor proiectelor."
+        },
+        {
+          "title": "Proiecte care te țin la curent",
+          "body": "Vezi cine a primit mesajul tău către Coordonator și poți vorbi cu el în timp ce lucrează. Un document se deschide unde ai rămas cu cititul. Un proiect nou începe cu ce vrei să faci: cod, un videoclip, un joc sau un document."
+        },
+        {
+          "title": "Lucruri mici care se simt",
+          "body": "Pui un emoji sub un mesaj. Modifici un mesaj deja trimis, cu Claude Code și Codex. Desenezi pe o imagine înainte să o trimiți. Pe Windows, agenții lucrează mai departe când închizi fereastra."
+        }
+      ]
+    },
+    "de": {
+      "headline": "Spiel, während deine Agenten arbeiten. Dann schneide das Launch-Video.",
+      "summary": "Diese Version bringt ein Arcade, einen Videoeditor und Agenten, die in deinem eigenen Browser arbeiten können. Die ganze App sieht außerdem neu und ruhiger aus.",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "12 Spiele, die offline laufen, und jeden Tag eine neue Herausforderung. Du kannst auch dein eigenes erstellen: Nimm eine Vorlage oder schreibe eine Idee, und dein Agent baut ein kleines Puzzle. Ein Löser prüft, ob man es gewinnen kann, bevor du es spielst."
+        },
+        {
+          "title": "Ein Videoeditor",
+          "body": "Lege Video, Bilder, Ton, Titel und Effekte auf Ebenen, direkt in deinem Projekt. Die Änderungen eines Agenten erscheinen neben deiner Fassung, und du übernimmst sie einzeln. Unter Windows kannst du deine App aufnehmen und ein MP4 für TikTok, Reels, Shorts oder YouTube exportieren."
+        },
+        {
+          "title": "Agenten in deinem eigenen Browser",
+          "body": "Claude Code, Codex und Gemini CLI können über eine Erweiterung, die du verbindest, in deinem Chrome, Edge oder Brave arbeiten. Du gibst die Websites frei und gibst deine Passwörter selbst ein."
+        },
+        {
+          "title": "Ein Aussehen, deine Reihenfolge",
+          "body": "Projekte, Aufgaben, Seiten, Arcade und Automatisierungen sehen jetzt gleich aus und funktionieren gleich. Zieh sie in die Reihenfolge, die du willst. „Aufgaben“ ist neu, und „Seiten“ zeigt die Seiten und Videos aller Projekte."
+        },
+        {
+          "title": "Projekte, die dich auf dem Laufenden halten",
+          "body": "Du siehst, wer deine Nachricht an den Koordinator erhalten hat, und kannst mit ihm sprechen, während er arbeitet. Ein Dokument öffnet sich dort, wo du aufgehört hast zu lesen. Ein neues Projekt beginnt mit dem, was du machen willst: Code, ein Video, ein Spiel oder ein Dokument."
+        },
+        {
+          "title": "Kleine Dinge, die du merkst",
+          "body": "Setz ein Emoji unter eine Nachricht. Bearbeite eine schon gesendete Nachricht, mit Claude Code und Codex. Zeichne auf ein Bild, bevor du es sendest. Unter Windows arbeiten Agenten weiter, wenn du das Fenster schließt."
+        }
+      ]
+    },
+    "es": {
+      "headline": "Juega mientras tus agentes trabajan. Luego monta el vídeo de lanzamiento.",
+      "summary": "Esta versión trae un arcade, un editor de vídeo y agentes que pueden trabajar en tu propio navegador. Toda la app tiene además un aspecto nuevo y más sereno.",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "12 juegos que funcionan sin conexión y un reto nuevo cada día. También puedes crear el tuyo: elige una plantilla o escribe una idea, y tu agente crea un puzle pequeño. Un solucionador comprueba que se puede ganar antes de que lo juegues."
+        },
+        {
+          "title": "Un editor de vídeo",
+          "body": "Pon vídeo, imágenes, sonido, títulos y efectos en capas, dentro de tu proyecto. Los cambios de un agente aparecen junto a tu versión y los aceptas uno a uno. En Windows puedes grabar tu app y exportar un MP4 para TikTok, Reels, Shorts o YouTube."
+        },
+        {
+          "title": "Agentes en tu propio navegador",
+          "body": "Claude Code, Codex y Gemini CLI pueden trabajar en tu Chrome, Edge o Brave mediante una extensión que tú conectas. Tú apruebas los sitios y tú escribes tus contraseñas."
+        },
+        {
+          "title": "Un solo aspecto, en tu orden",
+          "body": "Proyectos, Tareas, Páginas, Arcade y Automatizaciones ahora se ven y funcionan igual. Arrástralas al orden que quieras. Tareas es nueva, y Páginas muestra las páginas y los vídeos de todos los proyectos."
+        },
+        {
+          "title": "Proyectos que te mantienen al tanto",
+          "body": "Ves quién recibió tu mensaje al Coordinador y hablas con él mientras trabaja. Un documento se abre donde dejaste de leer. Un proyecto nuevo empieza por lo que quieres hacer: código, un vídeo, un juego o un documento."
+        },
+        {
+          "title": "Pequeños detalles que se notan",
+          "body": "Pon un emoji debajo de un mensaje. Edita un mensaje ya enviado, con Claude Code y Codex. Dibuja en una imagen antes de enviarla. En Windows, los agentes siguen trabajando cuando cierras la ventana."
+        }
+      ]
+    },
+    "fr": {
+      "headline": "Jouez pendant que vos agents travaillent. Puis montez la vidéo de lancement.",
+      "summary": "Cette version apporte une salle d’arcade, un éditeur vidéo et des agents qui peuvent travailler dans votre propre navigateur. Toute l’app a aussi une nouvelle apparence, plus calme.",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "12 jeux qui marchent hors ligne et un nouveau défi chaque jour. Vous pouvez aussi créer le vôtre : prenez un modèle ou écrivez une idée, et votre agent crée un petit puzzle. Un solveur vérifie qu’on peut le gagner avant que vous y jouiez."
+        },
+        {
+          "title": "Un éditeur vidéo",
+          "body": "Placez vidéo, images, son, titres et effets sur des calques, dans votre projet. Les modifications d’un agent apparaissent à côté de votre version, et vous les prenez une par une. Sous Windows, vous pouvez filmer votre app et exporter un MP4 pour TikTok, Reels, Shorts ou YouTube."
+        },
+        {
+          "title": "Des agents dans votre propre navigateur",
+          "body": "Claude Code, Codex et Gemini CLI peuvent travailler dans votre Chrome, Edge ou Brave grâce à une extension que vous connectez. Vous approuvez les sites et vous saisissez vous-même vos mots de passe."
+        },
+        {
+          "title": "Une seule apparence, dans votre ordre",
+          "body": "Projets, Tâches, Pages, Arcade et Automatisations se ressemblent et fonctionnent maintenant de la même façon. Faites-les glisser dans l’ordre voulu. Tâches est nouveau, et Pages montre les pages et les vidéos de tous les projets."
+        },
+        {
+          "title": "Des projets qui vous tiennent au courant",
+          "body": "Vous voyez qui a reçu votre message au Coordinateur, et vous lui parlez pendant qu’il travaille. Un document s’ouvre là où vous aviez arrêté de lire. Un nouveau projet commence par ce que vous voulez créer : du code, une vidéo, un jeu ou un document."
+        },
+        {
+          "title": "De petites choses qui se sentent",
+          "body": "Mettez un emoji sous un message. Modifiez un message déjà envoyé, avec Claude Code et Codex. Dessinez sur une image avant de l’envoyer. Sous Windows, les agents continuent à travailler quand vous fermez la fenêtre."
+        }
+      ]
+    },
+    "it": {
+      "headline": "Gioca mentre i tuoi agenti lavorano. Poi monta il video di lancio.",
+      "summary": "Questa versione porta un arcade, un editor video e agenti che possono lavorare nel tuo browser. Tutta l’app ha anche un aspetto nuovo e più calmo.",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "12 giochi che funzionano offline e una nuova sfida ogni giorno. Puoi anche creare il tuo: scegli un modello o scrivi un’idea, e il tuo agente crea un piccolo puzzle. Un risolutore controlla che si possa vincere prima che tu ci giochi."
+        },
+        {
+          "title": "Un editor video",
+          "body": "Metti video, immagini, suono, titoli ed effetti su livelli, dentro il tuo progetto. Le modifiche di un agente appaiono accanto alla tua versione e le prendi una alla volta. Su Windows puoi registrare la tua app ed esportare un MP4 per TikTok, Reels, Shorts o YouTube."
+        },
+        {
+          "title": "Agenti nel tuo browser",
+          "body": "Claude Code, Codex e Gemini CLI possono lavorare nel tuo Chrome, Edge o Brave con un’estensione che colleghi tu. Tu approvi i siti e tu scrivi le password."
+        },
+        {
+          "title": "Un solo aspetto, nel tuo ordine",
+          "body": "Progetti, Attività, Pagine, Arcade e Automazioni ora hanno lo stesso aspetto e funzionano allo stesso modo. Trascinale nell’ordine che vuoi. Attività è nuova, e Pagine mostra le pagine e i video di tutti i progetti."
+        },
+        {
+          "title": "Progetti che ti tengono al corrente",
+          "body": "Vedi chi ha ricevuto il tuo messaggio al Coordinatore e parli con lui mentre lavora. Un documento si apre dove hai smesso di leggere. Un nuovo progetto parte da ciò che vuoi creare: codice, un video, un gioco o un documento."
+        },
+        {
+          "title": "Piccole cose che si notano",
+          "body": "Metti un’emoji sotto un messaggio. Modifica un messaggio già inviato, con Claude Code e Codex. Disegna su un’immagine prima di inviarla. Su Windows gli agenti continuano a lavorare quando chiudi la finestra."
+        }
+      ]
+    },
+    "pt-BR": {
+      "headline": "Jogue enquanto seus agentes trabalham. Depois monte o vídeo de lançamento.",
+      "summary": "Esta versão traz um arcade, um editor de vídeo e agentes que podem trabalhar no seu próprio navegador. O app inteiro também tem um visual novo e mais calmo.",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "12 jogos que funcionam offline e um novo desafio todo dia. Você também pode criar o seu: escolha um modelo ou escreva uma ideia, e seu agente cria um pequeno quebra-cabeça. Um solucionador confere se dá para vencer antes de você jogar."
+        },
+        {
+          "title": "Um editor de vídeo",
+          "body": "Coloque vídeo, imagens, som, títulos e efeitos em camadas, dentro do seu projeto. As edições de um agente aparecem ao lado da sua versão, e você aceita uma de cada vez. No Windows, você pode gravar seu app e exportar um MP4 para TikTok, Reels, Shorts ou YouTube."
+        },
+        {
+          "title": "Agentes no seu próprio navegador",
+          "body": "Claude Code, Codex e Gemini CLI podem trabalhar no seu Chrome, Edge ou Brave por uma extensão que você conecta. Você aprova os sites e digita suas próprias senhas."
+        },
+        {
+          "title": "Um só visual, na sua ordem",
+          "body": "Projetos, Tarefas, Páginas, Arcade e Automações agora têm a mesma aparência e funcionam do mesmo jeito. Arraste para a ordem que quiser. Tarefas é nova, e Páginas mostra as páginas e os vídeos de todos os projetos."
+        },
+        {
+          "title": "Projetos que mantêm você por dentro",
+          "body": "Veja quem recebeu sua mensagem ao Coordenador e fale com ele enquanto trabalha. Um documento abre onde você parou de ler. Um novo projeto começa pelo que você quer fazer: código, um vídeo, um jogo ou um documento."
+        },
+        {
+          "title": "Pequenas coisas que você vai notar",
+          "body": "Coloque um emoji abaixo de uma mensagem. Edite uma mensagem já enviada, com Claude Code e Codex. Desenhe em uma imagem antes de enviá-la. No Windows, os agentes continuam trabalhando quando você fecha a janela."
+        }
+      ]
+    },
+    "id": {
+      "headline": "Bermain saat agen Anda bekerja. Lalu potong video peluncurannya.",
+      "summary": "Versi ini menghadirkan arcade, editor video, dan agen yang bisa bekerja di browser Anda sendiri. Seluruh aplikasi juga punya tampilan baru yang lebih tenang.",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "12 game yang berjalan offline, dan tantangan baru setiap hari. Anda juga bisa membuat sendiri: pilih templat atau tulis ide, dan agen Anda membuat teka-teki kecil. Pemecah teka-teki memeriksa bahwa itu bisa dimenangkan sebelum Anda memainkannya."
+        },
+        {
+          "title": "Editor video",
+          "body": "Letakkan video, gambar, suara, judul, dan efek di lapisan, di dalam proyek Anda. Editan agen muncul di samping versi Anda, dan Anda mengambilnya satu per satu. Di Windows, Anda bisa merekam aplikasi dan mengekspor MP4 untuk TikTok, Reels, Shorts, atau YouTube."
+        },
+        {
+          "title": "Agen di browser Anda sendiri",
+          "body": "Claude Code, Codex, dan Gemini CLI bisa bekerja di Chrome, Edge, atau Brave Anda lewat ekstensi yang Anda hubungkan. Anda menyetujui situsnya, dan Anda mengetik kata sandi sendiri."
+        },
+        {
+          "title": "Satu tampilan, urutan Anda",
+          "body": "Proyek, Tugas, Halaman, Arcade, dan Otomatisasi kini tampil dan bekerja dengan cara yang sama. Seret ke urutan yang Anda mau. Tugas itu baru, dan Halaman menampilkan halaman serta video semua proyek."
+        },
+        {
+          "title": "Proyek yang terus mengabari Anda",
+          "body": "Lihat siapa yang menerima pesan Anda kepada Koordinator, dan bicaralah dengannya saat ia bekerja. Dokumen terbuka di tempat Anda berhenti membaca. Proyek baru dimulai dari apa yang ingin Anda buat: kode, video, game, atau dokumen."
+        },
+        {
+          "title": "Hal kecil yang terasa",
+          "body": "Beri emoji di bawah pesan. Edit pesan yang sudah terkirim, dengan Claude Code dan Codex. Gambar di atas foto sebelum mengirimnya. Di Windows, agen tetap bekerja saat Anda menutup jendela."
+        }
+      ]
+    },
+    "tr": {
+      "headline": "Ajanlarınız çalışırken oynayın. Sonra tanıtım videosunu kurgulayın.",
+      "summary": "Bu sürüm bir arcade, bir video düzenleyici ve kendi tarayıcınızda çalışabilen ajanlar getiriyor. Uygulamanın tamamı da yeni, daha sakin bir görünüme kavuştu.",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "Çevrimdışı çalışan 12 oyun ve her gün yeni bir görev. Kendi oyununuzu da yapabilirsiniz: bir şablon seçin veya bir fikir yazın, ajanınız küçük bir bulmaca yapsın. Siz oynamadan önce bir çözücü kazanılabilir olduğunu denetler."
+        },
+        {
+          "title": "Bir video düzenleyici",
+          "body": "Projenizin içinde video, görsel, ses, başlık ve efektleri katmanlara yerleştirin. Ajanın düzenlemeleri sürümünüzün yanında görünür ve onları tek tek alırsınız. Windows’ta uygulamanızı kaydedip TikTok, Reels, Shorts veya YouTube için MP4 dışa aktarabilirsiniz."
+        },
+        {
+          "title": "Kendi tarayıcınızda ajanlar",
+          "body": "Claude Code, Codex ve Gemini CLI, sizin bağladığınız bir uzantıyla Chrome, Edge veya Brave’inizde çalışabilir. Siteleri siz onaylar, parolalarınızı siz yazarsınız."
+        },
+        {
+          "title": "Tek görünüm, sizin sıranız",
+          "body": "Projeler, Görevler, Sayfalar, Arcade ve Otomasyonlar artık aynı görünür ve aynı şekilde çalışır. Onları istediğiniz sıraya sürükleyin. Görevler yenidir; Sayfalar ise tüm projelerin sayfalarını ve videolarını gösterir."
+        },
+        {
+          "title": "Sizi haberdar eden projeler",
+          "body": "Koordinatöre yazdığınız mesajı kimin aldığını görün ve o çalışırken onunla konuşun. Bir belge, okumayı bıraktığınız yerden açılır. Yeni bir proje, yapmak istediğiniz şeyle başlar: kod, video, oyun veya belge."
+        },
+        {
+          "title": "Fark edeceğiniz küçük şeyler",
+          "body": "Bir mesajın altına emoji koyun. Claude Code ve Codex ile gönderilmiş bir mesajı düzenleyin. Bir görseli göndermeden önce üzerine çizin. Windows’ta pencereyi kapattığınızda ajanlar çalışmaya devam eder."
+        }
+      ]
+    },
+    "ru": {
+      "headline": "Играйте, пока работают ваши агенты. Потом смонтируйте ролик к запуску.",
+      "summary": "В этой версии появились Arcade, видеоредактор и агенты, которые могут работать в вашем собственном браузере. Всё приложение также получило новый, более спокойный вид.",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "12 игр, которые работают без интернета, и новое испытание каждый день. Можно сделать и свою: выберите шаблон или напишите идею, и агент создаст небольшую головоломку. Решатель проверит, что её можно пройти, прежде чем вы начнёте играть."
+        },
+        {
+          "title": "Видеоредактор",
+          "body": "Размещайте видео, изображения, звук, титры и эффекты на слоях прямо в проекте. Правки агента появляются рядом с вашей версией, и вы принимаете их по одной. В Windows можно записать своё приложение и экспортировать MP4 для TikTok, Reels, Shorts или YouTube."
+        },
+        {
+          "title": "Агенты в вашем браузере",
+          "body": "Claude Code, Codex и Gemini CLI могут работать в вашем Chrome, Edge или Brave через расширение, которое подключаете вы. Вы одобряете сайты и сами вводите пароли."
+        },
+        {
+          "title": "Единый вид, ваш порядок",
+          "body": "Проекты, Задачи, Страницы, Arcade и Автоматизации теперь выглядят и работают одинаково. Перетащите их в нужном порядке. «Задачи» появились впервые, а «Страницы» показывают страницы и видео всех проектов."
+        },
+        {
+          "title": "Проекты, которые держат вас в курсе",
+          "body": "Видно, кто получил ваше сообщение Координатору, и с ним можно говорить, пока он работает. Документ открывается там, где вы остановились. Новый проект начинается с того, что вы хотите сделать: код, видео, игру или документ."
+        },
+        {
+          "title": "Мелочи, которые заметны",
+          "body": "Поставьте эмодзи под сообщением. Измените уже отправленное сообщение в Claude Code и Codex. Рисуйте на изображении перед отправкой. В Windows агенты продолжают работать, когда вы закрываете окно."
+        }
+      ]
+    },
+    "ar": {
+      "headline": "العب بينما يعمل وكلاؤك. ثم حرّر فيديو الإطلاق.",
+      "summary": "يجلب هذا الإصدار صالة ألعاب ومحرر فيديو ووكلاء يمكنهم العمل في متصفحك أنت. وللتطبيق كله أيضًا مظهر جديد أكثر هدوءًا.",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "12 لعبة تعمل دون اتصال وتحدٍّ جديد كل يوم. ويمكنك أيضًا صنع لعبتك: اختر قالبًا أو اكتب فكرة، فيصنع وكيلك لغزًا صغيرًا. ويتحقق برنامج حل من أن الفوز ممكن قبل أن تلعب."
+        },
+        {
+          "title": "محرر فيديو",
+          "body": "ضع الفيديو والصور والصوت والعناوين والمؤثرات على طبقات داخل مشروعك. تظهر تعديلات الوكيل بجانب نسختك وتأخذها واحدًا تلو الآخر. على Windows يمكنك تسجيل تطبيقك وتصدير MP4 لـ TikTok أو Reels أو Shorts أو YouTube."
+        },
+        {
+          "title": "وكلاء في متصفحك أنت",
+          "body": "يمكن لـ Claude Code وCodex وGemini CLI العمل في Chrome أو Edge أو Brave لديك عبر إضافة تربطها أنت. أنت توافق على المواقع وتكتب كلمات مرورك بنفسك."
+        },
+        {
+          "title": "مظهر واحد وبترتيبك",
+          "body": "أصبحت المشاريع والمهام والصفحات وArcade والأتمتة متشابهة في الشكل وطريقة العمل. اسحبها إلى الترتيب الذي تريده. «المهام» جديدة، وتعرض «الصفحات» صفحات كل المشاريع وفيديوهاتها."
+        },
+        {
+          "title": "مشاريع تبقيك على اطلاع",
+          "body": "شاهد من استلم رسالتك إلى المنسّق، وتحدّث إليه أثناء عمله. يُفتح المستند حيث توقفت عن القراءة. ويبدأ المشروع الجديد بما تريد صنعه: شيفرة أو فيديو أو لعبة أو مستند."
+        },
+        {
+          "title": "أشياء صغيرة ستلاحظها",
+          "body": "ضع رمزًا تعبيريًا أسفل رسالة. عدّل رسالة أرسلتها، مع Claude Code وCodex. ارسم على صورة قبل إرسالها. على Windows يواصل الوكلاء العمل عندما تغلق النافذة."
+        }
+      ]
+    },
+    "hi": {
+      "headline": "एजेंट काम करें, आप खेलें। फिर लॉन्च वीडियो बनाएँ।",
+      "summary": "यह संस्करण एक आर्केड, एक वीडियो एडिटर और ऐसे एजेंट लाता है जो आपके अपने ब्राउज़र में काम कर सकते हैं। पूरे ऐप का रूप भी नया और ज़्यादा शांत है।",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "ऑफ़लाइन चलने वाले 12 गेम और हर दिन नई चुनौती। आप अपना गेम भी बना सकते हैं: टेम्पलेट चुनें या विचार लिखें, और एजेंट एक छोटी पहेली बनाता है। आपके खेलने से पहले एक सॉल्वर जाँचता है कि उसे जीता जा सकता है।"
+        },
+        {
+          "title": "एक वीडियो एडिटर",
+          "body": "अपने प्रोजेक्ट के अंदर वीडियो, तस्वीरें, आवाज़, शीर्षक और इफ़ेक्ट लेयर पर रखें। एजेंट के बदलाव आपके संस्करण के पास दिखते हैं और आप उन्हें एक-एक करके लेते हैं। Windows पर आप अपना ऐप रिकॉर्ड कर सकते हैं और TikTok, Reels, Shorts या YouTube के लिए MP4 निर्यात कर सकते हैं।"
+        },
+        {
+          "title": "आपके अपने ब्राउज़र में एजेंट",
+          "body": "Claude Code, Codex और Gemini CLI आपके जोड़े हुए एक्सटेंशन से आपके Chrome, Edge या Brave में काम कर सकते हैं। साइटों को आप मंज़ूरी देते हैं, और पासवर्ड आप ख़ुद लिखते हैं।"
+        },
+        {
+          "title": "एक जैसा रूप, आपका क्रम",
+          "body": "प्रोजेक्ट, टास्क, पेज, Arcade और ऑटोमेशन अब एक जैसे दिखते और काम करते हैं। उन्हें खींचकर अपने क्रम में रखें। टास्क नया है, और पेज सभी प्रोजेक्ट के पेज और वीडियो दिखाता है।"
+        },
+        {
+          "title": "प्रोजेक्ट जो आपको बताते रहते हैं",
+          "body": "देखें कि कोऑर्डिनेटर को भेजा आपका संदेश किसे मिला, और उसके काम करते समय उससे बात करें। दस्तावेज़ वहीं खुलता है जहाँ आपने पढ़ना छोड़ा था। नया प्रोजेक्ट इस बात से शुरू होता है कि आप क्या बनाना चाहते हैं: कोड, वीडियो, गेम या दस्तावेज़।"
+        },
+        {
+          "title": "छोटी बातें जो महसूस होती हैं",
+          "body": "संदेश के नीचे इमोजी लगाएँ। Claude Code और Codex के साथ भेजा हुआ संदेश बदलें। भेजने से पहले तस्वीर पर बनाएँ। Windows पर विंडो बंद करने के बाद भी एजेंट काम करते रहते हैं।"
+        }
+      ]
+    },
+    "ja": {
+      "headline": "エージェントが働く間に遊ぼう。次はリリース動画の編集。",
+      "summary": "このバージョンには、アーケード、動画エディター、そして自分のブラウザで作業できるエージェントが加わりました。アプリ全体の見た目も新しく、より落ち着いたものになりました。",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "オフラインで遊べる 12 のゲームと、毎日の新しいチャレンジ。自分のゲームも作れます。テンプレートを選ぶかアイデアを書くと、エージェントが小さなパズルを作ります。遊ぶ前に、クリアできることをソルバーが確認します。"
+        },
+        {
+          "title": "動画エディター",
+          "body": "プロジェクトの中で、動画、画像、音、タイトル、効果をレイヤーに置けます。エージェントの編集はあなたの版の横に表示され、1 つずつ取り入れられます。Windows では自分のアプリを録画し、TikTok、Reels、Shorts、YouTube 向けの MP4 を書き出せます。"
+        },
+        {
+          "title": "自分のブラウザで働くエージェント",
+          "body": "Claude Code、Codex、Gemini CLI が、あなたが接続する拡張機能を通じて Chrome、Edge、Brave で作業できます。サイトの承認もパスワードの入力も、あなたが行います。"
+        },
+        {
+          "title": "見た目はひとつ、順番は自由",
+          "body": "プロジェクト、タスク、ページ、Arcade、自動化の見た目と使い方がそろいました。ドラッグして好きな順に並べられます。「タスク」は新しく加わり、「ページ」にはすべてのプロジェクトのページと動画が並びます。"
+        },
+        {
+          "title": "状況がわかるプロジェクト",
+          "body": "コーディネーターへのメッセージを誰が受け取ったかがわかり、作業中でも声で話しかけられます。文書は読み終えたところから開きます。新しいプロジェクトは、作りたいものを選ぶところから始まります：コード、動画、ゲーム、文書。"
+        },
+        {
+          "title": "小さくても気づく変化",
+          "body": "メッセージの下に絵文字を付けられます。Claude Code と Codex では送信済みのメッセージを編集できます。送る前の画像に描き込めます。Windows では、ウィンドウを閉じてもエージェントが作業を続けます。"
+        }
+      ]
+    },
+    "ko": {
+      "headline": "에이전트가 일하는 동안 플레이하세요. 그다음 출시 영상을 편집하세요.",
+      "summary": "이 버전에는 아케이드, 동영상 편집기, 그리고 내 브라우저에서 일할 수 있는 에이전트가 추가되었습니다. 앱 전체도 더 차분한 새 모습이 되었습니다.",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "오프라인으로 되는 게임 12개와 매일 새로운 도전이 있습니다. 직접 만들 수도 있습니다. 템플릿을 고르거나 아이디어를 쓰면 에이전트가 작은 퍼즐을 만듭니다. 플레이하기 전에 풀이 프로그램이 이길 수 있는지 확인합니다."
+        },
+        {
+          "title": "동영상 편집기",
+          "body": "프로젝트 안에서 동영상, 이미지, 소리, 제목, 효과를 레이어에 놓으세요. 에이전트의 편집은 내 버전 옆에 나타나고 하나씩 받아들입니다. Windows에서는 내 앱을 녹화하고 TikTok, Reels, Shorts, YouTube용 MP4를 내보낼 수 있습니다."
+        },
+        {
+          "title": "내 브라우저에서 일하는 에이전트",
+          "body": "Claude Code, Codex, Gemini CLI가 직접 연결한 확장 프로그램을 통해 내 Chrome, Edge, Brave에서 일할 수 있습니다. 사이트는 직접 승인하고 비밀번호도 직접 입력합니다."
+        },
+        {
+          "title": "하나의 모습, 내가 정한 순서",
+          "body": "프로젝트, 작업, 페이지, Arcade, 자동화가 이제 같은 모습으로 같은 방식으로 작동합니다. 원하는 순서로 끌어 놓으세요. 작업은 새로 생겼고, 페이지는 모든 프로젝트의 페이지와 동영상을 보여 줍니다."
+        },
+        {
+          "title": "상황을 알려 주는 프로젝트",
+          "body": "코디네이터에게 보낸 메시지를 누가 받았는지 보고, 일하는 동안 말로 이야기하세요. 문서는 읽다가 멈춘 곳에서 열립니다. 새 프로젝트는 만들고 싶은 것에서 시작합니다: 코드, 동영상, 게임 또는 문서."
+        },
+        {
+          "title": "작지만 느껴지는 변화",
+          "body": "메시지 아래에 이모지를 다세요. Claude Code와 Codex에서는 보낸 메시지를 수정하세요. 이미지를 보내기 전에 그 위에 그리세요. Windows에서는 창을 닫아도 에이전트가 계속 일합니다."
+        }
+      ]
+    },
+    "vi": {
+      "headline": "Chơi trong khi tác nhân làm việc. Rồi dựng video ra mắt.",
+      "summary": "Phiên bản này mang đến một arcade, một trình chỉnh sửa video và các tác nhân có thể làm việc trong trình duyệt của bạn. Toàn bộ ứng dụng cũng có giao diện mới, nhẹ nhàng hơn.",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "12 trò chơi chạy ngoại tuyến và thử thách mới mỗi ngày. Bạn cũng có thể tự tạo: chọn mẫu hoặc viết ý tưởng, và tác nhân tạo một câu đố nhỏ. Bộ giải kiểm tra rằng có thể thắng trước khi bạn chơi."
+        },
+        {
+          "title": "Trình chỉnh sửa video",
+          "body": "Đặt video, hình ảnh, âm thanh, tiêu đề và hiệu ứng lên các lớp, ngay trong dự án. Chỉnh sửa của tác nhân hiện bên cạnh phiên bản của bạn, và bạn nhận từng cái một. Trên Windows, bạn có thể ghi ứng dụng của mình và xuất MP4 cho TikTok, Reels, Shorts hoặc YouTube."
+        },
+        {
+          "title": "Tác nhân trong trình duyệt của bạn",
+          "body": "Claude Code, Codex và Gemini CLI có thể làm việc trong Chrome, Edge hoặc Brave của bạn qua tiện ích do bạn kết nối. Bạn duyệt các trang và tự nhập mật khẩu."
+        },
+        {
+          "title": "Một giao diện, theo thứ tự của bạn",
+          "body": "Dự án, Tác vụ, Trang, Arcade và Tự động hóa giờ trông và hoạt động giống nhau. Kéo chúng theo thứ tự bạn muốn. Tác vụ là mục mới, còn Trang hiển thị các trang và video của mọi dự án."
+        },
+        {
+          "title": "Dự án luôn cập nhật cho bạn",
+          "body": "Xem ai đã nhận tin nhắn bạn gửi Điều phối viên, và nói chuyện với nó trong khi nó làm việc. Tài liệu mở ra ở chỗ bạn đọc dở. Dự án mới bắt đầu từ thứ bạn muốn làm: mã, video, trò chơi hoặc tài liệu."
+        },
+        {
+          "title": "Những điều nhỏ mà bạn sẽ thấy",
+          "body": "Đặt emoji dưới một tin nhắn. Sửa tin nhắn đã gửi, với Claude Code và Codex. Vẽ lên hình trước khi gửi. Trên Windows, tác nhân vẫn làm việc khi bạn đóng cửa sổ."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "headline": "智能体工作时，你来玩。然后剪出发布视频。",
+      "summary": "这个版本带来了街机厅、视频编辑器，以及能在你自己浏览器里工作的智能体。整个应用也换上了更平和的新外观。",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "12 款可离线玩的游戏，每天还有一个新挑战。你也可以自己做：选一个模板或写下点子，智能体就会做出一个小谜题。求解器会在你开始玩之前检查它能否通关。"
+        },
+        {
+          "title": "视频编辑器",
+          "body": "在项目里把视频、图片、声音、标题和效果放到图层上。智能体的修改显示在你的版本旁边，由你逐条采纳。在 Windows 上，你可以录制自己的应用，并导出适合 TikTok、Reels、Shorts 或 YouTube 的 MP4。"
+        },
+        {
+          "title": "智能体在你自己的浏览器里工作",
+          "body": "Claude Code、Codex 和 Gemini CLI 可以通过你连接的扩展，在你的 Chrome、Edge 或 Brave 里工作。网站由你批准，密码由你自己输入。"
+        },
+        {
+          "title": "统一外观，顺序由你定",
+          "body": "项目、任务、页面、Arcade 和自动化现在外观一致，用法也一致。拖动即可按你想要的顺序排列。“任务”是新增的，“页面”会显示所有项目的页面和视频。"
+        },
+        {
+          "title": "让你随时了解进展的项目",
+          "body": "你可以看到谁收到了你发给协调者的消息，并在它工作时跟它说话。文档会在你上次读到的位置打开。新项目从你想做的内容开始：代码、视频、游戏或文档。"
+        },
+        {
+          "title": "小改动，感受得到",
+          "body": "在消息下方加表情。使用 Claude Code 和 Codex 时，可以编辑已发送的消息。发送图片前，可以在上面画标注。在 Windows 上，关闭窗口后智能体仍会继续工作。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "headline": "代理工作時，你來玩。然後剪出發表影片。",
+      "summary": "這個版本帶來了遊樂場、影片編輯器，以及能在你自己瀏覽器裡工作的代理。整個應用程式也換上了更平和的新外觀。",
+      "sections": [
+        {
+          "title": "Arcade",
+          "body": "12 款可離線玩的遊戲，每天還有一個新挑戰。你也可以自己做：選一個範本或寫下點子，代理就會做出一個小謎題。求解器會在你開始玩之前檢查它能否過關。"
+        },
+        {
+          "title": "影片編輯器",
+          "body": "在專案裡把影片、圖片、聲音、標題和效果放到圖層上。代理的修改顯示在你的版本旁邊，由你逐項採納。在 Windows 上，你可以錄製自己的應用程式，並匯出適合 TikTok、Reels、Shorts 或 YouTube 的 MP4。"
+        },
+        {
+          "title": "代理在你自己的瀏覽器裡工作",
+          "body": "Claude Code、Codex 和 Gemini CLI 可以透過你連接的擴充功能，在你的 Chrome、Edge 或 Brave 裡工作。網站由你核准，密碼由你自己輸入。"
+        },
+        {
+          "title": "統一外觀，順序由你定",
+          "body": "專案、任務、頁面、Arcade 和自動化現在外觀一致，用法也一致。拖曳即可按你想要的順序排列。「任務」是新增的，「頁面」會顯示所有專案的頁面和影片。"
+        },
+        {
+          "title": "讓你隨時掌握進展的專案",
+          "body": "你可以看到誰收到了你傳給協調者的訊息，並在它工作時跟它說話。文件會在你上次讀到的位置開啟。新專案從你想做的內容開始：程式碼、影片、遊戲或文件。"
+        },
+        {
+          "title": "小改動，感受得到",
+          "body": "在訊息下方加上表情符號。使用 Claude Code 和 Codex 時，可以編輯已傳送的訊息。傳送圖片前，可以在上面畫標註。在 Windows 上，關閉視窗後代理仍會繼續工作。"
+        }
+      ]
+    }
+  }
+}

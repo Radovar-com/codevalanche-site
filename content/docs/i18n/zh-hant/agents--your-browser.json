@@ -1,0 +1,8 @@
+{
+  "source": "c166bd445ba5a450",
+  "nav": "你自己的瀏覽器",
+  "title": "讓代理在你自己的瀏覽器裡工作",
+  "seoTitle": "讓 AI 代理在你自己的 Chrome、Edge 或 Brave 裡工作",
+  "description": "用 Codevalanche 擴充功能連接 Chrome、Edge 或 Brave，讓 Claude Code、Codex 或 Gemini CLI 在你核准的網站上工作。",
+  "body": "<p>內建瀏覽器與你自己的瀏覽器是分開的。當任務需要用到你已經登入的網站時，你可以連接自己的 Chrome、Edge 或 Brave。在一般對話中，它適用於 Claude Code、Codex 和 Gemini CLI。</p>\n<h2 id=\"connect\">連接</h2>\n<ol class=\"docs-steps\"><li><strong>在對話中開啟 +，選擇 <span class=\"ui-term\">連線瀏覽器</span>。</strong>按一下你的瀏覽器旁邊的 <span class=\"ui-term\">設定</span>。應用程式會顯示擴充功能所在的資料夾。</li><li><strong>載入擴充功能。</strong>在瀏覽器的擴充功能頁面開啟開發人員模式，選擇「Load unpacked」，然後選取該資料夾。</li><li><strong>回到應用程式，按一下 <span class=\"ui-term\">使用此設定檔</span>。</strong>請在五分鐘內傳送下一則訊息。</li></ol>\n<h2 id=\"control\">由你掌控</h2>\n<ul><li>代理在某個網站上工作之前，由你在擴充功能中核准該網站。</li><li>密碼和登入驗證碼由你自己輸入。</li><li>你可以在對話中或擴充功能中停止代理。</li></ul>\n<div class=\"docs-callout warn\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3 2 20h20zM12 10v4M12 17h.01\"/></svg><p>為了在你核准的網站上工作，擴充功能需要存取所有網站的權限，瀏覽器也會就此提醒你。如果你不想這樣，請使用內建瀏覽器。</p></div>"
+}

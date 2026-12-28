@@ -1,0 +1,8 @@
+{
+  "source": "e8a5806446ac5943",
+  "nav": "影片編輯器",
+  "title": "影片編輯器",
+  "seoTitle": "為發表影片準備的編輯器，就在 Codevalanche 裡",
+  "description": "在你的專案裡剪輯影片：圖層、標題、字幕、聲音和效果，代理可以提出修改，MP4 在你自己的電腦上產生。",
+  "body": "<p>在專案右側列開啟 <span class=\"ui-term\">影片</span>，或新增一個影片類型的專案。編輯器就在對話旁邊。</p>\n<h2 id=\"edit\">你可以做什麼</h2>\n<div class=\"docs-table-wrap\"><table class=\"docs-table\"><tbody><tr><td>圖層</td><td>影片、圖片、聲音、標題和效果各有自己的軌道，支援不透明度和六種混合模式。</td></tr><tr><td>剪輯</td><td>分割、裁剪、重新排序、調整速度。最多可以復原 100 步。</td></tr><tr><td>效果</td><td>黑白、暖色、鮮豔和暗角。交叉淡化，或經由黑色或白色轉場。</td></tr><tr><td>聲音</td><td>音量、淡入淡出和自動音量。聲音編輯器可以找出停頓，並匯出 WAV。</td></tr><tr><td>字幕</td><td>自己寫，或匯入 SRT 檔案。在 Windows 上，可以在你的電腦上把語音轉成字幕。</td></tr><tr><td>錄製我的應用程式</td><td>錄製你選擇的一個視窗，最長 5 分鐘。僅限 Windows。</td></tr></tbody></table></div>\n<h2 id=\"agent\">和代理一起剪輯</h2>\n<ul><li>代理的修改顯示在你的版本旁邊。你可以逐項套用或撤回。</li><li>用 <span class=\"ui-term\">禁止 AI 修改</span> 標記必須保持原樣的內容。</li><li>你的影片和音訊留在你的電腦上。如果使用線上模型，它只會收到你核准的文字。</li></ul>\n<h2 id=\"export\">匯出</h2>\n<p>在 Windows 上，MP4 在你的電腦上以每秒 30 格產生：TikTok、Reels 和 Shorts 用 1080 × 1920，YouTube 用 1920 × 1080。</p>\n<div class=\"docs-callout note\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 8h.01M11 12h1v5h1\"/></svg><p>在 Linux 上可以編輯，但這個版本可能沒有 MP4 匯出和部分效果。</p></div>\n<h2 id=\"limits\">額度</h2>\n<ul><li>影片最長 5 分鐘，檔案總量最多 320 MiB。</li><li>H.264 MP4 檔案效果最好。如果你的系統能讀取，MOV 和 WebM 也可以用。</li></ul>\n<p>專案儲存在你的電腦上，關閉應用程式時也會儲存。</p>"
+}
