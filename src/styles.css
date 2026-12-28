@@ -314,6 +314,7 @@ p { text-wrap: pretty; }
 :root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
 :root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 .footer-social { display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-soft); font-size: 13px; text-decoration: none; transition: color .2s var(--ease), border-color .2s var(--ease); }
+.footer-social svg { flex: none; }
 .footer-social:hover { border-color: var(--line-strong); color: var(--ink); }
 .lang-picker { position: relative; }
 .lang-picker summary { display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-soft); font-size: 13px; cursor: pointer; list-style: none; }
