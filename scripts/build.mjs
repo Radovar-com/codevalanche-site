@@ -19,7 +19,7 @@ import { DOCS_PAGES, allDocsPages, docsPagesFor, docsSearchIndex, localizeDocsLi
 import { checkLocale as checkDocsTranslation } from "./docs-i18n.mjs"
 import { hubIsCurrent } from "./docs-hub.mjs"
 import { GUIDE_PAGES, GUIDES_HEADER_LINK, checkGuideLinks, guidesForHome, removeEnglishOnly, renderGuidePage } from "./guides-render.mjs"
-import { COMPARE_PAGES, checkCompareLinks, compareFooterColumn, compareForHome, renderComparePage } from "./compare-render.mjs"
+import { COMPARE_PAGES, checkCompareLinks, compareFooterColumn, renderComparePage } from "./compare-render.mjs"
 import { describeRelease, downloadTranslations, fillDownload, linuxDownload, publicDownloadCount, redirectPage, selectDownloadVariant, windowsDownload } from "./download-page.mjs"
 await buildAnalytics()
 
@@ -52,7 +52,7 @@ for (const page of PAGES_WITH_NAVIGATION) {
   const html = await readFile(output, "utf8")
   const header = prepareMarketingPartial(sharedHeader, page.path)
   const footer = prepareMarketingPartial(sharedFooter, page.path)
-  await writeFile(output, html.replace("<!-- site-header -->", header).replace("<!-- site-footer -->", footer).replace("<!-- guides-home -->", `${compareForHome()}${guidesForHome()}`))
+  await writeFile(output, html.replace("<!-- site-header -->", header).replace("<!-- site-footer -->", footer).replace("<!-- guides-home -->", guidesForHome()))
 }
 
 // Only published versions appear; until the first one, the page says it is on its way.

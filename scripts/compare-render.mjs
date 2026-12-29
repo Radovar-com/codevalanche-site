@@ -7,7 +7,6 @@ import { APPS, COMPARE_UPDATED, OUR_VERSION, ROWS, US, tally } from '../content/
 import { SITE_ORIGIN } from './guides-render.mjs';
 
 export const compareFooterColumn = () => `<div class="footer-links" data-english-only><p class="footer-col-title">Compare</p>${APPS.map(app => `<a href="/compare/${app.slug}/">vs ${esc(app.name)}</a>`).join('')}<a href="/compare/">Find your app</a></div><!-- /english-only -->`;
-export const compareForHome = () => `<div class="home-guides rev" data-english-only><b>Compare</b>${['claude-desktop', 'codex-app', 'cursor'].map(slug => APPS.find(app => app.slug === slug)).map(app => `<a href="/compare/${app.slug}/"><small>Codevalanche vs</small>${esc(app.name)}</a>`).join('')}<a class="more" href="/compare/">Find your app</a></div><!-- /english-only -->`;
 
 const esc = value => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const strip = html => html.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&');
