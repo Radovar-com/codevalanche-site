@@ -1,5 +1,5 @@
 // Trust pages: every address the app talks to, and how to check our claims.
-// Facts come from the app's code (read 26 Dec 2026 for 1.1.92).
+// Facts come from the app's code (read 28 Dec 2026 for 1.1.93).
 // Write only what can be checked; no promise the code does not keep.
 import { h2, p, list, steps, table, ui, note, faq } from '../kit.mjs';
 
@@ -7,14 +7,14 @@ const ADDR = text => `<code>${text}</code>`;
 
 export const network = {
   slug: 'privacy/network',
-  version: '1.1.92',
+  version: '1.1.93',
   platforms: 'Windows, Linux',
   nav: 'What connects to the internet',
   title: 'What Codevalanche connects to',
   seoTitle: 'The internet connections Codevalanche makes',
   description: 'The addresses the Codevalanche desktop app contacts: when, why and what is sent. Error reports are off until you turn them on.',
   body: `
-${p('This page lists the addresses the Codevalanche desktop app contacts, as found in the app’s code on 26 December 2026, for version 1.1.92.')}
+${p('This page lists the addresses the Codevalanche desktop app contacts, as found in the app’s code on 28 December 2026, for version 1.1.93.')}
 ${list([
   'Error reports are off until you turn them on. The app sends no usage statistics.',
   'Your prompts, conversations, files and code do not pass through Codevalanche’s servers. They go from your PC to the AI provider you pick.',
@@ -45,7 +45,7 @@ ${h2('ai', 'The AI you choose')}
 ${p('Your messages and the files an agent reads go from your PC straight to the AI provider you picked. Codevalanche does not sit in the middle and keeps no copy on a server.')}
 ${table([
   ['Claude Code and Codex', 'Anthropic and OpenAI, through their own official apps', 'When you use them.', 'Whatever those apps send, under their own terms. Codevalanche runs them unchanged.'],
-  ['Your own API keys', `${ADDR('api.anthropic.com')}, ${ADDR('api.openai.com')}, ${ADDR('api.deepseek.com')}, ${ADDR('api.groq.com')}, ${ADDR('api.x.ai')}, ${ADDR('api.moonshot.ai')}, ${ADDR('api.z.ai')}, ${ADDR('api.meta.ai')}, ${ADDR('generativelanguage.googleapis.com')}, ${ADDR('auth.kimi.com')}`, 'Only for a provider whose key you added. The app also reads that provider’s list of models, about every 6 hours.', 'Your messages and the context of the task, to that provider only.'],
+  ['Your own API keys', `${ADDR('api.anthropic.com')}, ${ADDR('api.openai.com')}, ${ADDR('api.deepseek.com')}, ${ADDR('api.groq.com')}, ${ADDR('api.x.ai')}, ${ADDR('api.moonshot.ai')}, ${ADDR('api.z.ai')}, ${ADDR('api.meta.ai')}, ${ADDR('openrouter.ai')}, ${ADDR('generativelanguage.googleapis.com')}, ${ADDR('auth.kimi.com')}`, 'Only for a provider whose key you added. The app also reads that provider’s list of models, about every 6 hours.', 'Your messages and the context of the task, to that provider only.'],
   ['Voice dictation in the cloud', `${ADDR('api.groq.com')}, ${ADDR('api.openai.com')}`, 'Only if you added a Groq or OpenAI key, chose cloud voice and accepted the notice that names the provider.', 'The recorded audio, with your key, to your provider.'],
   ['Phone notifications', ADDR('exp.host'), 'Only if you paired a phone.', 'A short generic text, the conversation ID and the approval ID, through Expo, then Apple or Google.'],
   ['Chatting with a local model', 'No address', 'While you use it.', 'The model runs on your PC, so your messages stay there. Downloading a model is listed below.'],
@@ -69,6 +69,8 @@ ${list([
   `GitHub: ${ADDR('api.github.com')} for pull requests and activity, with your own account.`,
   'Connections (MCP) you add: only the address of each one, for example a database service.',
   'The built-in browser and preview: only the pages you open.',
+  'Your own browser, if you connect it: the pages the agent opens there load from your browser, on the sites you approved.',
+  'One-time private key card (Codex): if an agent asks for it and you enter a private key in the card, the app sends one HTTPS request, with that key, to the web address shown on the card. That site receives the key. The agent learns only whether the request succeeded.',
   'Videos in a chat: if a message contains a link to YouTube, Vimeo or a similar site, the player loads from that site.',
   'Images and charts in answers: an answer can show images hosted on other websites, which load automatically. Interactive charts may load code from jsDelivr, cdnjs or unpkg and fonts from Google Fonts.',
   'Link icons in answers: for a link in an answer, the app requests the small site icon directly from that website, not through another service.',
@@ -84,7 +86,7 @@ ${note('Want to check this list yourself? See <a href="/docs/privacy/check/">Che
 
 export const check = {
   slug: 'privacy/check',
-  version: '1.1.92',
+  version: '1.1.93',
   nav: 'Check it yourself',
   title: 'Check it yourself',
   seoTitle: 'How to check what Codevalanche sends',
@@ -127,7 +129,7 @@ ${list([
 ])}
 ${faq([
   ['Found something that does not match?', 'Write to <a href="mailto:security@radovar.com">security@radovar.com</a>. See <a href="/security/#report">Report a security issue</a>.'],
-  ['Which version does this describe?', 'Codevalanche 1.1.92, checked on 26 December 2026. When a release changes what the app sends, this page changes with it.'],
+  ['Which version does this describe?', 'Codevalanche 1.1.93, checked on 28 December 2026. When a release changes what the app sends, this page changes with it.'],
 ])}`,
 };
 

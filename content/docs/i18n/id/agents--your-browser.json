@@ -1,0 +1,8 @@
+{
+  "source": "c166bd445ba5a450",
+  "nav": "Browser Anda sendiri",
+  "title": "Biarkan agen bekerja di browser Anda sendiri",
+  "seoTitle": "Agen AI di Chrome, Edge, atau Brave Anda sendiri",
+  "description": "Hubungkan Chrome, Edge, atau Brave dengan ekstensi Codevalanche agar Claude Code, Codex, atau Gemini CLI bekerja di situs yang Anda setujui.",
+  "body": "<p>Browser bawaan terpisah dari browser Anda. Saat tugas membutuhkan situs tempat Anda sudah masuk, Anda bisa menghubungkan Chrome, Edge, atau Brave Anda sendiri. Ini berfungsi dengan Claude Code, Codex, dan Gemini CLI, dalam percakapan biasa.</p>\n<h2 id=\"connect\">Hubungkan</h2>\n<ol class=\"docs-steps\"><li><strong>Dalam percakapan, buka + dan pilih <span class=\"ui-term\">Hubungkan browser</span>.</strong> Tekan <span class=\"ui-term\">Siapkan</span> di samping browser Anda. Aplikasi menampilkan folder ekstensi.</li><li><strong>Muat ekstensi.</strong> Di halaman ekstensi browser, aktifkan mode developer, pilih “Load unpacked”, lalu pilih folder itu.</li><li><strong>Kembali di aplikasi, tekan <span class=\"ui-term\">Gunakan profil ini</span>.</strong> Kirim pesan berikutnya dalam lima menit.</li></ol>\n<h2 id=\"control\">Yang Anda kendalikan</h2>\n<ul><li>Anda menyetujui setiap situs di ekstensi sebelum agen bekerja di sana.</li><li>Kata sandi dan kode masuk Anda ketik sendiri.</li><li>Anda bisa menghentikan agen dari percakapan atau dari ekstensi.</li></ul>\n<div class=\"docs-callout warn\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3 2 20h20zM12 10v4M12 17h.01\"/></svg><p>Agar bisa bekerja di situs yang Anda setujui, ekstensi membutuhkan akses ke semua situs, dan browser memperingatkan Anda soal itu. Jika tidak mau, gunakan browser bawaan.</p></div>"
+}

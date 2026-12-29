@@ -7,7 +7,7 @@ export default {
   pages: [
     {
       slug: 'troubleshooting',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Fix a problem',
       title: 'Fix a problem',
@@ -46,7 +46,7 @@ ${p('You can also write to <a href="mailto:info@radovar.com" data-contact-id="in
     },
     {
       slug: 'troubleshooting/install-and-updates',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Install and updates',
       title: 'Install and update problems',
@@ -75,7 +75,7 @@ ${fix([
     },
     {
       slug: 'troubleshooting/ai-connections',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'AI connections',
       title: 'AI connection and sign-in problems',
@@ -109,7 +109,7 @@ ${fix([
     },
     {
       slug: 'troubleshooting/local-models',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Local models and voice',
       title: 'Local model and voice problems',
@@ -140,7 +140,7 @@ ${fix([
     },
     {
       slug: 'troubleshooting/agents',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Agents and runs',
       title: 'Agent and run problems',
@@ -165,7 +165,7 @@ ${p(`${keys('Esc')} in the message box stops a run at any time. Waiting messages
     },
     {
       slug: 'faq',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Questions',
       title: 'Questions',

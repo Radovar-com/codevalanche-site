@@ -1,10 +1,11 @@
 // Facts for /compare/. Everything about another product comes from its own pages
 // (the sources at the end of each entry), read on COMPARE_UPDATED.
-// Codevalanche cells describe the public version, 1.1.92.
+// Codevalanche cells describe the public version, 1.1.93.
+// The arcade and video rows were added on 28 December 2026, after reading the same apps’ pages again for them.
 //
 // A cell is [level, text]: y = yes, p = partly, n = no, u = not mentioned in the pages we read.
 export const COMPARE_UPDATED = '2026-12-24';
-export const OUR_VERSION = '1.1.92';
+export const OUR_VERSION = '1.1.93';
 
 // What the app does comes first, where it runs comes last.
 export const ROWS = [
@@ -17,6 +18,8 @@ export const ROWS = [
   { id: 'pick', name: 'Click a page element to change it', need: 'Click a page, ask for a change', group: 'How I work' },
   { id: 'worktrees', name: 'Separate copies (worktrees)' },
   { id: 'computer', name: 'Agents using desktop apps', need: 'Agents that use desktop apps', group: 'How I work' },
+  { id: 'arcade', name: 'Games while agents work', need: 'Something to play while agents work', group: 'How I work' },
+  { id: 'video', name: 'Video editor with tracks', need: 'A video editor in the app', group: 'How I work' },
   { id: 'price', name: 'Price of the app', need: 'A free app, no paid tier', group: 'Terms' },
   { id: 'source', name: 'Source code', need: 'Open source', group: 'Terms' },
   { id: 'telemetry', name: 'Usage data', need: 'No usage data unless I say so', group: 'Terms' },
@@ -46,6 +49,8 @@ export const US = {
     pick: ['y', 'Yes'],
     voice: ['y', 'Talks and listens, with a Claude Code model. Dictation for all.'],
     computer: ['p', 'Yes, on Windows'],
+    arcade: ['y', '12 games that work offline, and a workshop where your agent builds more'],
+    video: ['y', 'Layers, captions and edits by agents. MP4 export on Windows'],
     price: ['y', 'Free, no paid tier'],
     source: ['y', 'Open, Apache 2.0'],
     telemetry: ['y', 'None unless you turn it on'],
@@ -68,6 +73,7 @@ export const APPS = [
       team: ['y', 'Yes, with Claude subagents'], worktrees: ['y', 'Yes, a switch per session'],
       undo: ['u', 'Not described on the desktop pages we read'], pick: ['y', 'Yes, in the Browser pane'],
       voice: ['y', 'Voice calls, in beta on paid plans'], computer: ['p', 'macOS and Windows, on paid plans'],
+      arcade: UNKNOWN, video: ['p', 'Claude Motion makes animations, on Team and Enterprise plans'],
       price: ['n', 'Claude Code in it needs a paid plan'], source: ['n', 'Not open source'],
       telemetry: ['p', 'Claude Code sends usage metrics by default; can be turned off'],
     },
@@ -90,6 +96,7 @@ export const APPS = [
     sources: [
       ['Claude Code desktop', 'https://code.claude.com/docs/en/desktop'], ['Desktop quickstart and plans', 'https://code.claude.com/docs/en/desktop-quickstart'],
       ['Claude Desktop on Linux', 'https://code.claude.com/docs/en/desktop-linux'], ['Data usage', 'https://code.claude.com/docs/en/data-usage'],
+      ['Claude Motion', 'https://felloai.com/make-videos-with-claude/'],
     ],
   },
   {
@@ -107,6 +114,7 @@ export const APPS = [
       accounts: UNKNOWN, team: ['y', 'Yes, with Codex subagents'], worktrees: ['y', 'Yes, per chat'],
       undo: ['y', 'Revert a file, a part of it or the whole diff'], pick: ['y', 'Yes, with Annotate'],
       voice: ['y', 'Talks and listens, on paid plans. Dictation too.'], computer: ['p', 'macOS and Windows, in supported regions'],
+      arcade: UNKNOWN, video: UNKNOWN,
       price: ['p', 'In every ChatGPT plan; the free one is limited'], source: ['p', 'The command-line Codex is open; the app is not listed as open'],
       telemetry: ['u', 'See OpenAI’s privacy pages'],
     },
@@ -148,6 +156,7 @@ export const APPS = [
       remote: ['y', 'Cloud workspaces, on paid plans'], agents: ['y', 'Claude Code, Codex, Cursor, OpenCode, Muse Code and Antigravity'],
       local: UNKNOWN, accounts: UNKNOWN, team: UNKNOWN, worktrees: ['y', 'Yes, for every workspace'],
       undo: ['p', 'Keeps a checkpoint for each turn'], pick: UNKNOWN, voice: UNKNOWN, computer: UNKNOWN,
+      arcade: UNKNOWN, video: UNKNOWN,
       price: ['p', 'Cloud needs a paid plan; no prices on the pages we read'], source: UNKNOWN,
       telemetry: ['p', 'Sends analytics; the page we read names no off switch'],
     },
@@ -187,7 +196,8 @@ export const APPS = [
       remote: ['y', 'Your network, Tailscale or T3 Connect'], agents: ['y', 'Claude Code, Codex, OpenCode, Grok Build, Antigravity and others'],
       local: ['n', 'No; its FAQ says it focuses on frontier agents'], accounts: ['y', 'Yes'], team: ['y', 'Yes, agents can delegate'],
       worktrees: ['y', 'Yes, per thread'], undo: ['p', 'Yes, in threads with their own worktree'], pick: ['y', 'Yes'],
-      voice: ['p', 'Dictation, recordings and Read aloud'], computer: UNKNOWN, price: ['y', 'Free'], source: ['y', 'Open, MIT'],
+      voice: ['p', 'Dictation, recordings and Read aloud'], computer: UNKNOWN, arcade: UNKNOWN, video: UNKNOWN,
+      price: ['y', 'Free'], source: ['y', 'Open, MIT'],
       telemetry: ['p', 'On by default with hashed IDs; can be turned off'],
     },
     reasons: [
@@ -226,7 +236,8 @@ export const APPS = [
       remote: ['p', 'From another computer, with paid Alto'], agents: ['y', 'Claude Code, Codex, Cursor, OpenCode, Antigravity and others'],
       local: ['p', 'Through OpenCode or Pi, if you set them up there'], accounts: ['y', 'Yes'], team: ['y', 'Yes, hubs and swarms'],
       worktrees: ['y', 'Yes'], undo: ['y', 'Yes, checkpoints'], pick: ['y', 'Yes, annotations'], voice: ['p', 'Dictation'],
-      computer: ['p', 'Yes, on macOS, in beta'], price: ['p', 'Free; Alto adds features for $9.99 a month'], source: ['y', 'Open, MIT'],
+      computer: ['p', 'Yes, on macOS, in beta'], arcade: UNKNOWN, video: UNKNOWN,
+      price: ['p', 'Free; Alto adds features for $9.99 a month'], source: ['y', 'Open, MIT'],
       telemetry: ['p', 'On by default, with a notice; can be turned off'],
     },
     reasons: [
@@ -265,7 +276,8 @@ export const APPS = [
       remote: ['y', 'Cloud agents and SSH'], agents: ['p', 'Its own agent, with models from several makers'],
       local: UNKNOWN, accounts: UNKNOWN, team: ['y', 'Yes, in a Project'], worktrees: ['y', 'Yes'],
       undo: ['y', 'Yes, checkpoints'], pick: ['y', 'Yes, Design Mode'], voice: ['y', 'Talks and listens, through Grok Voice'],
-      computer: UNKNOWN, price: ['p', 'Limited free plan, then from $8 a month'], source: UNKNOWN,
+      computer: UNKNOWN, arcade: UNKNOWN, video: UNKNOWN,
+      price: ['p', 'Limited free plan, then from $8 a month'], source: UNKNOWN,
       telemetry: ['u', 'Has a Privacy Mode, on by default for teams'],
     },
     reasons: [
@@ -305,7 +317,8 @@ export const APPS = [
       remote: ['y', 'Orca servers, SSH hosts and cloud machines'], agents: ['y', 'Any agent that runs in a terminal'],
       local: UNKNOWN, accounts: ['y', 'Yes'], team: ['y', 'Yes'], worktrees: ['y', 'Yes, one of its core ideas'],
       undo: ['y', 'Rewind, with files when a snapshot exists'], pick: ['y', 'Yes, Design Mode'], voice: ['p', 'Dictation'],
-      computer: ['y', 'Yes, on all three systems'], price: ['y', 'Free'], source: ['y', 'Open, MIT'],
+      computer: ['y', 'Yes, on all three systems'], arcade: UNKNOWN, video: UNKNOWN,
+      price: ['y', 'Free'], source: ['y', 'Open, MIT'],
       telemetry: ['p', 'Collected with pseudonymous IDs; can be turned off'],
     },
     reasons: [

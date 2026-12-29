@@ -1,0 +1,8 @@
+{
+  "source": "c166bd445ba5a450",
+  "nav": "你自己的浏览器",
+  "title": "让智能体在你自己的浏览器里工作",
+  "seoTitle": "让 AI 智能体在你自己的 Chrome、Edge 或 Brave 里工作",
+  "description": "用 Codevalanche 扩展连接 Chrome、Edge 或 Brave，让 Claude Code、Codex 或 Gemini CLI 在你批准的网站上工作。",
+  "body": "<p>内置浏览器与你自己的浏览器是分开的。当任务需要用到你已经登录的网站时，你可以连接自己的 Chrome、Edge 或 Brave。在普通对话中，它适用于 Claude Code、Codex 和 Gemini CLI。</p>\n<h2 id=\"connect\">连接</h2>\n<ol class=\"docs-steps\"><li><strong>在对话中打开 +，选择 <span class=\"ui-term\">连接浏览器</span>。</strong>点击你的浏览器旁边的 <span class=\"ui-term\">设置</span>。应用会显示扩展所在的文件夹。</li><li><strong>加载扩展。</strong>在浏览器的扩展页面打开开发者模式，选择“Load unpacked”，然后选中该文件夹。</li><li><strong>回到应用，点击 <span class=\"ui-term\">使用此个人资料</span>。</strong>请在五分钟内发送下一条消息。</li></ol>\n<h2 id=\"control\">由你掌控</h2>\n<ul><li>智能体在某个网站上工作之前，由你在扩展中批准该网站。</li><li>密码和登录验证码由你自己输入。</li><li>你可以在对话中或扩展中停止智能体。</li></ul>\n<div class=\"docs-callout warn\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3 2 20h20zM12 10v4M12 17h.01\"/></svg><p>为了在你批准的网站上工作，扩展需要访问所有网站的权限，浏览器也会就此提醒你。如果你不想这样，请使用内置浏览器。</p></div>"
+}

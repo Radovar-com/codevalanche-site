@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 import { APPS, COMPARE_UPDATED, OUR_VERSION, ROWS, US, tally } from '../content/compare/apps.mjs';
-import { COMPARE_PAGES, compareFooterColumn, compareForHome, rank, renderComparePage } from './compare-render.mjs';
+import { COMPARE_PAGES, compareFooterColumn, rank, renderComparePage } from './compare-render.mjs';
 import { removeEnglishOnly } from './guides-render.mjs';
 
 test('every app answers every point, and names where it was read', () => {
@@ -46,5 +46,25 @@ test('the finder does not favour us', () => {
 });
 
 test('comparisons stay out of the other languages', () => {
-  assert.equal(removeEnglishOnly(`<i>${compareFooterColumn()}</i>${compareForHome()}<p>after</p>`), '<i></i><p>after</p>');
+  assert.equal(removeEnglishOnly(`<i>${compareFooterColumn()}</i><p>after</p>`), '<i></i><p>after</p>');
+});
+
+test('the home page says about the other apps only what the comparison pages say', () => {
+  const home = readFileSync(new URL('../src/index.html', import.meta.url), 'utf8');
+  const section = home.slice(home.indexOf('id="side-by-side"'), home.indexOf('id="agents"'));
+  const plain = html => html.replace(/<[^>]+>/g, '');
+  const cards = [...section.matchAll(/href="\/compare\/([a-z0-9-]+)\/"><small>Codevalanche vs<\/small><b translate="no">([^<]+)<\/b><span>([^<]+)<\/span>/g)].map(match => match.slice(1));
+  assert.deepEqual(cards, APPS.map(app => [app.slug, app.name, app.line]));
+  const lists = section.split('<ul class="sbs-roll">').slice(1).map(part => part.slice(0, part.indexOf('</ul>')));
+  for (const [index, row] of ['arcade', 'video'].entries()) {
+    const items = [...lists[index].matchAll(/<li(?: class="(\w+)")?><b translate="no">([^<]+)<\/b><span>([^<]+)<\/span>/g)];
+    assert.deepEqual(items.map(match => match[2]), [US, ...APPS].map(app => app.name));
+    for (const [at, app] of [US, ...APPS].entries()) {
+      const level = app.cells[row][0];
+      assert.equal(plain(items[at][3]) === 'Not mentioned', level === 'u', `${app.slug} ${row}`);
+      assert.equal(items[at][1] === 'part', level === 'p', `${app.slug} ${row}`);
+    }
+  }
+  // "First" is only ever said of the whole combination, and only as far as we know.
+  assert.equal((home.match(/\bthe first (?:coding )?app\b/g) ?? []).length, (home.match(/As far as we know, Codevalanche is the first coding app to put an arcade and a multi-track video editor next to your agents, with a Coordinator/g) ?? []).length);
 });

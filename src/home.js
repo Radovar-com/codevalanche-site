@@ -222,7 +222,6 @@
         all('.ar',ap).forEach(function(r){var k=r.dataset.kind2; r.hidden=!(f===''||(f==='doc'?k==='doc':k!=='doc'))}); return}
       if(b.classList.contains('ar')) return b.setAttribute('aria-expanded',b.getAttribute('aria-expanded')!=='true');
       if(b.classList.contains('sw')) return b.setAttribute('aria-checked',b.getAttribute('aria-checked')!=='true');
-      if('runnow' in b.dataset){var row=b.closest('.arow'), st=$('.ast',row), run=$('.arun',row), ok=$('.aok',row); st.hidden=true; ok.hidden=true; run.hidden=false; setTimeout(function(){run.hidden=true; ok.hidden=false},2200); return}
       if('na' in b.dataset) return note();
     });
     function sideSend(pn){var inp=$('.cvm-sin',pn), text=inp.value.trim(), sc=$('.sc',pn); if(!text) return; inp.value='';

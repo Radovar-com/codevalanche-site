@@ -72,6 +72,7 @@ export const roadmap = {
     ]),
     h2('done', 'Done recently'),
     table([
+      ['1.1.93', 'Arcade, with 12 games and a workshop where your agent builds your own. A video editor with layers. Agents in your own browser. One look for every section.'],
       ['1.1.92', '48 more languages. A project can ask you before it merges. New models appear without connecting again. Claude Code installs from the app on Linux.'],
       ['1.1.91', 'Pages with previews in the left menu. Tasks in columns. Stop from the first moment of an answer. A project whose folder was moved stays open.'],
       ['1.1.90', 'One list where you answer every waiting agent. A check that shows whether a repair really worked.'],

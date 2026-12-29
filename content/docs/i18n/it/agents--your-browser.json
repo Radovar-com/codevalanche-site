@@ -1,0 +1,8 @@
+{
+  "source": "c166bd445ba5a450",
+  "nav": "Il tuo browser",
+  "title": "Fai lavorare un agente nel tuo browser",
+  "seoTitle": "Agenti IA nel tuo Chrome, Edge o Brave",
+  "description": "Collega Chrome, Edge o Brave con l’estensione Codevalanche, così Claude Code, Codex o Gemini CLI lavorano sui siti che approvi.",
+  "body": "<p>Il browser integrato è separato dal tuo. Quando un’attività ha bisogno di un sito a cui hai già effettuato l’accesso, puoi collegare il tuo Chrome, Edge o Brave. Funziona con Claude Code, Codex e Gemini CLI, in una normale conversazione.</p>\n<h2 id=\"connect\">Collegalo</h2>\n<ol class=\"docs-steps\"><li><strong>In una conversazione, apri + e scegli <span class=\"ui-term\">Collega browser</span>.</strong> Premi <span class=\"ui-term\">Configura</span> accanto al tuo browser. L’app ti mostra la cartella dell’estensione.</li><li><strong>Carica l’estensione.</strong> Nella pagina delle estensioni del browser, attiva la modalità sviluppatore, scegli «Load unpacked» e indica quella cartella.</li><li><strong>Di nuovo nell’app, premi <span class=\"ui-term\">Usa questo profilo</span>.</strong> Invia il messaggio successivo entro cinque minuti.</li></ol>\n<h2 id=\"control\">Cosa controlli tu</h2>\n<ul><li>Approvi ogni sito nell’estensione prima che l’agente ci lavori.</li><li>Password e codici di accesso li scrivi tu.</li><li>Puoi fermare l’agente dalla conversazione o dall’estensione.</li></ul>\n<div class=\"docs-callout warn\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3 2 20h20zM12 10v4M12 17h.01\"/></svg><p>Per lavorare sui siti che approvi, l’estensione ha bisogno dell’accesso a tutti i siti, e il browser ti avvisa. Se non lo vuoi, usa il browser integrato.</p></div>"
+}

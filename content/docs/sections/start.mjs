@@ -5,7 +5,7 @@ export default {
   pages: [
     {
       slug: 'install',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Install Codevalanche',
       title: 'Install Codevalanche',
@@ -55,7 +55,7 @@ ${faq([
     },
     {
       slug: 'concepts',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Core ideas',
       title: 'Core ideas',
@@ -85,7 +85,7 @@ ${cards([
     },
     {
       slug: 'first-task',
-      version: '1.1.92',
+      version: '1.1.93',
       platforms: 'Windows, Linux',
       nav: 'Your first task',
       title: 'Your first task',

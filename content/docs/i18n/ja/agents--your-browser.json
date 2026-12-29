@@ -1,0 +1,8 @@
+{
+  "source": "c166bd445ba5a450",
+  "nav": "自分のブラウザ",
+  "title": "エージェントに自分のブラウザで作業してもらう",
+  "seoTitle": "自分の Chrome、Edge、Brave で動く AI エージェント",
+  "description": "Codevalanche の拡張機能で Chrome、Edge、Brave を接続すると、Claude Code、Codex、Gemini CLI が承認したサイトで作業できます。",
+  "body": "<p>内蔵ブラウザは、あなたのブラウザとは別のものです。すでにサインインしているサイトが必要なときは、自分の Chrome、Edge、Brave を接続できます。通常の会話で、Claude Code、Codex、Gemini CLI に対応しています。</p>\n<h2 id=\"connect\">接続する</h2>\n<ol class=\"docs-steps\"><li><strong>会話で + を開き、<span class=\"ui-term\">ブラウザーを接続</span> を選びます。</strong> 使うブラウザの横にある <span class=\"ui-term\">セットアップ</span> を押します。アプリが拡張機能のフォルダーを表示します。</li><li><strong>拡張機能を読み込みます。</strong> ブラウザの拡張機能ページでデベロッパーモードをオンにし、“Load unpacked” を選んで、そのフォルダーを指定します。</li><li><strong>アプリに戻り、<span class=\"ui-term\">このプロファイルを使用</span> を押します。</strong> 5 分以内に次のメッセージを送ってください。</li></ol>\n<h2 id=\"control\">あなたが決めること</h2>\n<ul><li>エージェントが作業する前に、サイトごとに拡張機能で承認します。</li><li>パスワードとサインインコードは自分で入力します。</li><li>会話からでも拡張機能からでも、エージェントを止められます。</li></ul>\n<div class=\"docs-callout warn\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3 2 20h20zM12 10v4M12 17h.01\"/></svg><p>承認したサイトで作業するために、拡張機能にはすべてのサイトへのアクセスが必要で、ブラウザもそのことを警告します。望まない場合は、内蔵ブラウザを使ってください。</p></div>"
+}

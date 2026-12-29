@@ -1,0 +1,8 @@
+{
+  "source": "caecc49ae230023a",
+  "nav": "Arcade",
+  "title": "Arcade：エージェントが働く間に遊ぼう",
+  "seoTitle": "Codevalanche Arcade：AI エージェントが働く間に遊ぼう",
+  "description": "オフラインで遊べる 12 のゲーム、毎日のチャレンジ、アイデアからエージェントがパズルを作る工房。スコアは端末に残ります。",
+  "body": "<p>Arcade は左のバーにあります。エージェントが長い作業をしている間や、ひと息つきたいときに開いてください。</p>\n<h2 id=\"games\">ゲーム</h2>\n<ul><li>アプリには 12 のゲームが入っています：Bloomfall、Bubble Grove、Block Harbor、Reef、Dice Hunt、Supernova、Merge Reactor、Companion Express、Pocket Golf、雲の上の郵便屋さん、ふたつの極、ホタル。すべてオフラインで遊べます。</li><li>ゲームごとに、画像、遊び方、操作をまとめた専用ページがあります。</li><li>毎日のチャレンジでは、短いラウンドが毎日 3 つ届きます。</li><li>進み具合、お気に入り、スコアはこの端末だけに保存されます。</li><li>オンにするまで音は鳴りません。</li></ul>\n<h2 id=\"while\">エージェントの作業中に</h2>\n<p>ゲームを離れると一時停止します。<span class=\"ui-term\">隅に表示</span> を使うと、作業の横に小さく表示しておけます。エージェントに質問があるとき、承認が必要なとき、完了したときは Arcade が知らせます。</p>\n<h2 id=\"create\">ゲームを作成</h2>\n<ol class=\"docs-steps\"><li><strong><span class=\"ui-term\">ゲームを作成</span> を押します。</strong> 6 つのテンプレートから選ぶか、自分のアイデアを書きます。</li><li><strong>世界、主人公、難しさを選びます。</strong> プレビューが自動で遊ぶので、クリアの仕方がわかります。</li><li><strong><span class=\"ui-term\">エージェントに送信</span> を押します。</strong> 通常のメッセージが 1 通送られ、あなたのサブスクリプションまたはキーが使われます。</li><li><strong>遊びます。</strong> ゲームが受け入れられる前に、クリアできることをソルバーが確認します。その後、盤面を編集したり、エージェントに変更を頼んだりできます。</li></ol>\n<div class=\"docs-callout note\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 8h.01M11 12h1v5h1\"/></svg><p>工房で作れるのは、ターン制の小さな盤面ゲームです。レース、シューティング、マルチプレイヤーのゲームは作れません。</p></div>"
+}

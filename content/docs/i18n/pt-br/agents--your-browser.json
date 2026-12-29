@@ -1,0 +1,8 @@
+{
+  "source": "c166bd445ba5a450",
+  "nav": "Seu próprio navegador",
+  "title": "Deixe um agente trabalhar no seu próprio navegador",
+  "seoTitle": "Agentes de IA no seu próprio Chrome, Edge ou Brave",
+  "description": "Conecte Chrome, Edge ou Brave com a extensão do Codevalanche para que Claude Code, Codex ou Gemini CLI trabalhem nos sites que você aprovar.",
+  "body": "<p>O navegador integrado é separado do seu. Quando uma tarefa precisa de um site em que você já entrou, você pode conectar seu próprio Chrome, Edge ou Brave. Funciona com Claude Code, Codex e Gemini CLI, em uma conversa comum.</p>\n<h2 id=\"connect\">Conecte</h2>\n<ol class=\"docs-steps\"><li><strong>Em uma conversa, abra + e escolha <span class=\"ui-term\">Conectar navegador</span>.</strong> Clique em <span class=\"ui-term\">Configurar</span> ao lado do seu navegador. O app mostra a pasta da extensão.</li><li><strong>Carregue a extensão.</strong> Na página de extensões do navegador, ative o modo do desenvolvedor, escolha “Load unpacked” e selecione essa pasta.</li><li><strong>De volta ao app, clique em <span class=\"ui-term\">Usar este perfil</span>.</strong> Envie a próxima mensagem em até cinco minutos.</li></ol>\n<h2 id=\"control\">O que você controla</h2>\n<ul><li>Você aprova cada site na extensão antes que o agente trabalhe nele.</li><li>Senhas e códigos de acesso são digitados por você.</li><li>Você pode parar o agente pela conversa ou pela extensão.</li></ul>\n<div class=\"docs-callout warn\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3 2 20h20zM12 10v4M12 17h.01\"/></svg><p>Para trabalhar nos sites que você aprova, a extensão precisa de acesso a todos os sites, e o navegador avisa sobre isso. Se não quiser, use o navegador integrado.</p></div>"
+}
