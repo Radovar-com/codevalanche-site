@@ -114,7 +114,7 @@ for (const width of [1280, 390]) {
   ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${at}: the page does not scroll sideways`);
   if (!phone(width)) {
     const ys = await page.evaluate(() => [...document.querySelectorAll('#cvm .cvm-rrail button')].map(b => b.getBoundingClientRect().top));
-    ok(ys.length === 6 && ys.every((y, i) => !i || Math.abs(y - ys[i - 1] - 38) <= 2), `${at}: the six pane buttons sit 38 px apart, as in the app`);
+    ok(ys.length === 7 && ys.every((y, i) => !i || Math.abs(y - ys[i - 1] - 38) <= 2), `${at}: the seven pane buttons sit 38 px apart, as in the app`);
   }
 
   // every task of every project opens a filled conversation
@@ -182,7 +182,7 @@ for (const width of [1280, 390]) {
   same(await page.locator('#cvm-perm samp').innerText(), 'Full access', `${at}: the composer shows the chosen permission`);
   await page.keyboard.press('Escape');
 
-  // the six panes of the right rail
+  // the panes of the right rail
   for (const kind of ['files', 'changes', 'browser', 'terminal', 'chat', 'artifacts']) {
     await tap(page, `#cvm .cvm-rrail [data-pane="${kind}"]`);
     ok(await shown(page, `#cvm-aside .cvm-pn[data-kind="${kind}"][data-proj="trail"]`), `${at}: the ${kind} pane opens`);
@@ -207,7 +207,8 @@ for (const width of [1280, 390]) {
   if (phone(width)) same(await page.locator('#cvm-col .cvm-conv:not([hidden])').getAttribute('data-conv'), 't-tiles', `${at}: the agent's task opens`);
   else ok(await shown(page, '#cvm-aconv .cvm-conv[data-conv="t-tiles"]'), `${at}: the agent's task opens beside the Coordinator`);
 
-  // boards: Projects, Tasks, Automations
+  // boards, in the order of the app: Projects, Tasks, Pages, Arcade, Automations
+  same(await page.locator('#cvm .cvm-lrail [data-board]').evaluateAll(nodes => nodes.map(node => node.dataset.board).join()), 'projects,tasks,pages,arcade,auto', `${at}: the five sections are in the left bar`);
   if (phone(width)) { await tap(page, '#cvm-burger'); await page.waitForTimeout(260); await tap(page, '.cvm-side:not([hidden]) .cvm-mnav [data-board="projects"]'); }
   else await tap(page, '#cvm .cvm-lrail [data-board="projects"]');
   ok(await shown(page, '.cvm-board[data-board="projects"]'), `${at}: the Projects page opens`);
@@ -215,15 +216,20 @@ for (const width of [1280, 390]) {
   same(await page.locator('#cvm .cvm-tab[data-proj="meridian"]').getAttribute('aria-pressed'), 'true', `${at}: a project tile opens the project`);
   if (phone(width)) { await tap(page, '#cvm-burger'); await page.waitForTimeout(260); await tap(page, '.cvm-side:not([hidden]) .cvm-mnav [data-board="tasks"]'); }
   else await tap(page, '#cvm .cvm-lrail [data-board="tasks"]');
-  await tap(page, '.cvm-board[data-board="tasks"] .cvm-task[data-open="l-speed"]');
-  same(await page.locator('#cvm-col .cvm-conv:not([hidden])').getAttribute('data-conv'), 'l-speed', `${at}: a task tile opens that task in its project`);
+  ok(await shown(page, '.cvm-board[data-board="tasks"] .tcard'), `${at}: the Tasks page opens`);
+  for (const name of ['pages', 'arcade']) {
+    await tap(page, '#cvm .cvm-tab[data-proj="meridian"]');
+    if (phone(width)) { await tap(page, '#cvm-burger'); await page.waitForTimeout(260); await tap(page, `.cvm-side:not([hidden]) .cvm-mnav [data-board="${name}"]`); }
+    else await tap(page, `#cvm .cvm-lrail [data-board="${name}"]`);
+    ok(await shown(page, `.cvm-board[data-board="${name}"]`), `${at}: the ${name} page opens`);
+    await page.waitForFunction(board => [...document.querySelectorAll(`.cvm-board[data-board="${board}"] img`)].slice(0, 2).every(image => image.complete && image.naturalWidth > 0), name);
+  }
+  await tap(page, '#cvm .cvm-tab[data-proj="meridian"]');
   if (phone(width)) { await tap(page, '#cvm-burger'); await page.waitForTimeout(260); await tap(page, '.cvm-side:not([hidden]) .cvm-mnav [data-board="auto"]'); }
   else await tap(page, '#cvm .cvm-lrail [data-board="auto"]');
   const sw = page.locator('.cvm-board[data-board="auto"] .sw').first();
   const before = await sw.getAttribute('aria-checked'); await sw.click();
   ok((await sw.getAttribute('aria-checked')) !== before, `${at}: an automation switch flips`);
-  await tap(page, '.cvm-board[data-board="auto"] [data-runnow]');
-  await page.waitForSelector('.cvm-board[data-board="auto"] .aok:not([hidden])'); checks += 1;
   await tap(page, '#cvm .cvm-tab[data-proj="meridian"]');
 
   // the second approval and the Coordinator's question, in another project

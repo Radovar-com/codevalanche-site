@@ -57,7 +57,7 @@ const SCENES = {
   team: ['Coordinator', `<div class="clip film"><video data-film muted playsinline preload="none" width="1600" height="1000" poster="/assets/clips/film.webp" aria-label="Film of the app: a request is split between three agents, a command waits for approval, tests pass and the changed lines are shown."><source src="/assets/clips/film.webm" type="video/webm"><source src="/assets/clips/film.mp4" type="video/mp4"></video><button class="film-btn" type="button" data-film-play hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg><span>Watch it work, 82 seconds</span></button></div>`, '/how-it-works/', 'How the Coordinator works', 'Recorded in the app with a model running on the PC. Edited, with the waiting cut short.'],
   local: ['Local models', localScene, '/local-ai/', 'Local AI in Codevalanche', 'Drawn from the app’s own screen, with sample models.'],
   voice: ['Voice conversation', voiceScene, '/docs/agents/voice/', 'How voice works', 'Drawn from the app’s own message box. Needs a Claude Code model.'],
-  pages: ['Pages', clip('pages', 'A page written by an agent, open in the app: a comment is added to one row and stays in the margin next to it.'), '/#pages', 'See it on the home page', 'Recorded in the app, with a sample project.'],
+  pages: ['Pages', clip('pages', 'A page written by an agent, open beside the conversation: a comment is pinned to one number, with a button that sends it to the agent.'), '/#pages', 'See it on the home page', 'Recorded in the app, with a sample project.'],
   private: ['Privacy', `<div class="cmp-art">${ART.privacy}</div>`, '/docs/privacy/check/', 'Check it yourself', 'Example of three tasks on three models.'],
 };
 
