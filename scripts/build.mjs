@@ -19,6 +19,8 @@ import { DOCS_PAGES, allDocsPages, docsPagesFor, docsSearchIndex, localizeDocsLi
 import { checkLocale as checkDocsTranslation } from "./docs-i18n.mjs"
 import { hubIsCurrent } from "./docs-hub.mjs"
 import { GUIDE_PAGES, GUIDES_HEADER_LINK, checkGuideLinks, guidesForHome, removeEnglishOnly, renderGuidePage } from "./guides-render.mjs"
+import { YEAR_CARD } from "../content/year/2026.mjs"
+import { YEAR_PAGE, renderYearPage } from "./year-render.mjs"
 import { COMPARE_PAGES, checkCompareLinks, compareFooterColumn, renderComparePage } from "./compare-render.mjs"
 import { describeRelease, downloadTranslations, fillDownload, linuxDownload, publicDownloadCount, redirectPage, selectDownloadVariant, windowsDownload } from "./download-page.mjs"
 await buildAnalytics()
@@ -52,7 +54,7 @@ for (const page of PAGES_WITH_NAVIGATION) {
   const html = await readFile(output, "utf8")
   const header = prepareMarketingPartial(sharedHeader, page.path)
   const footer = prepareMarketingPartial(sharedFooter, page.path)
-  await writeFile(output, html.replace("<!-- site-header -->", header).replace("<!-- site-footer -->", footer).replace("<!-- guides-home -->", guidesForHome()))
+  await writeFile(output, html.replace("<!-- site-header -->", header).replace("<!-- site-footer -->", footer).replace("<!-- guides-home -->", guidesForHome()).replace("<!-- year-film -->", YEAR_CARD))
 }
 
 // Only published versions appear; until the first one, the page says it is on its way.
@@ -182,10 +184,11 @@ for (const locale of docsLocales) {
   await writeFile(path.join(destination, locale.slug, "docs", "search-index.json"), JSON.stringify(docsSearchIndex(pages)))
 }
 // Guides are written in English only; their language menu leads to the home page.
-const guideTargets = new Set([...docsPaths, ...GUIDE_PAGES.map(page => page.path), ...COMPARE_PAGES.map(page => page.path), ...MARKETING_PAGES.map(page => page.path)])
-for (const page of GUIDE_PAGES) {
+const guideTargets = new Set([...docsPaths, ...GUIDE_PAGES.map(page => page.path), ...COMPARE_PAGES.map(page => page.path), YEAR_PAGE.path, ...MARKETING_PAGES.map(page => page.path)])
+// The yearly film page follows the same rule.
+for (const page of [...GUIDE_PAGES, YEAR_PAGE]) {
   checkGuideLinks(page, guideTargets)
-  let html = renderGuidePage(page)
+  let html = (page === YEAR_PAGE ? renderYearPage() : renderGuidePage(page))
     .replace("<!-- site-header -->", () => prepareMarketingPartial(sharedHeader, page.path))
     .replace("<!-- site-footer -->", () => prepareMarketingPartial(sharedFooter, page.path))
   html = rewriteFooterLanguageLinks(ensureLanguagePicker(html, languagePicker), "/", "en")
@@ -205,7 +208,7 @@ for (const page of COMPARE_PAGES) {
   await mkdir(path.dirname(output), { recursive: true })
   await writeFile(output, includeLocaleBootstrap(html))
 }
-const englishOnlyPages = [...GUIDE_PAGES, ...COMPARE_PAGES]
+const englishOnlyPages = [...GUIDE_PAGES, ...COMPARE_PAGES, YEAR_PAGE]
 const publishedDocsPages = englishPreviewOnly ? DOCS_PAGES : allDocsPages()
 await writeFile(path.join(destination, "sitemap.xml"), buildLocalizedSitemap(DOCS_PAGES, englishOnlyPages))
 for (const privateSource of ["en.json", "glossary.json", "runtime-strings.en.json"]) {

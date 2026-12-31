@@ -3,6 +3,7 @@
 // build leaves those out of the other languages.
 import { ART } from '../content/guides/art.mjs';
 import { GUIDES, GUIDES_UPDATED, HOME_GUIDES } from '../content/guides/pages.mjs';
+import { YEAR_CARD } from '../content/year/2026.mjs';
 
 export const SITE_ORIGIN = 'https://codevalanche.com';
 export const GUIDES_HEADER_LINK = '<a href="/guides/" data-english-only>Guides</a>';
@@ -48,10 +49,11 @@ function schema(page) {
   ] };
 }
 
-function shell(page, main) {
+export function shell(page, main) {
   const url = `${SITE_ORIGIN}${page.path}`;
   const title = `${page.seoTitle ?? page.title} | Codevalanche`;
-  const alt = 'The Codevalanche app with three tasks and an open conversation.';
+  const image = `${SITE_ORIGIN}${page.image ?? '/assets/codevalanche-link-card.png'}`;
+  const alt = page.imageAlt ?? 'The Codevalanche app with three tasks and an open conversation.';
   return `<!doctype html>
 <html lang="en" dir="ltr">
 <head>
@@ -64,7 +66,7 @@ function shell(page, main) {
   <meta property="og:url" content="${url}">
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(page.description)}">
-  <meta property="og:image" content="${SITE_ORIGIN}/assets/codevalanche-link-card.png">
+  <meta property="og:image" content="${image}">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -72,7 +74,7 @@ function shell(page, main) {
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${esc(title)}">
   <meta name="twitter:description" content="${esc(page.description)}">
-  <meta name="twitter:image" content="${SITE_ORIGIN}/assets/codevalanche-link-card.png">
+  <meta name="twitter:image" content="${image}">
   <meta name="twitter:image:alt" content="${alt}">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <script>(function(){document.documentElement.setAttribute("data-theme","dark");document.documentElement.classList.add("js")})()</script>
@@ -80,7 +82,7 @@ function shell(page, main) {
   <link rel="stylesheet" href="/product-pages.css">
   <link rel="stylesheet" href="/docs/docs.css">
   <link rel="stylesheet" href="/guides/guides.css">
-  <script type="application/ld+json">${JSON.stringify(schema(page))}</script>
+  <script type="application/ld+json">${JSON.stringify(page.schema ?? schema(page))}</script>
   <title>${esc(title)}</title>
 </head>
 <body>
@@ -105,6 +107,7 @@ function renderHub() {
     <p class="docs-lede">Short, practical and checked. When we mention someone else’s product, we link the page we read and say when we read it.</p></header>
     ${card(lead, true)}
     <div class="guide-grid">${rest.map(guide => card(guide)).join('')}</div>
+    ${YEAR_CARD}
     <p class="guides-foot">Looking for how a part of the app works? That is in the <a href="/docs/">documentation</a>. Want a guide that is not here? Write to <a href="mailto:info@radovar.com" data-contact-id="info">info@radovar.com</a>.</p>
   </main>`);
 }
