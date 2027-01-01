@@ -963,6 +963,9 @@ html:not(.js) .cvx .demo-hint{display:none}
 .cvx .film-btn[hidden]{display:none}
 .cvx .film-btn svg{width:22px;height:22px}
 .cvx .film-note{margin-top:16px;color:var(--dim);font-size:14px}
+.cvx .film-note a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.cvx .film-note a:hover{color:#fff}
+.cvx .film-link{margin-top:6px}
 @media (max-width:640px){.cvx .film-btn{font-size:14.5px;padding:12px 18px 12px 13px}}
 .cvx .feat-voice{margin-top:104px;text-align:center}
 .cvx h3 .lead{color:var(--lead)}

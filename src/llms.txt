@@ -4,6 +4,8 @@
 
 The desktop app is open source under the Apache 2.0 license: https://github.com/Radovar-com/Codevalanche
 
+Films of the app are on YouTube: https://www.youtube.com/@Codevalanche
+
 The English site is available at `/`. Localized versions are generated for the languages listed in the footer. Account and authentication routes are private service flows and are not part of the public discovery content.
 
 ## Local models (Codevalanche 1.1.93)
