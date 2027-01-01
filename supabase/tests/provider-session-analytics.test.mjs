@@ -4,12 +4,16 @@ import {createSqlFixture} from './sqlHarness.mjs';
 import {readAccountOutcomeReport} from '../functions/_shared/accountOutcomeReports.ts';
 import {validateContractDto} from '../functions/_shared/websiteAnalyticsContract.ts';
 
+// Sessions are recorded at the real current time, so the reported year must contain today.
+const day=offset=>{const date=new Date();date.setUTCHours(0,0,0,0);date.setUTCDate(date.getUTCDate()+offset);return date.toISOString();};
+const FROM=day(-364),TO=day(1);
+
 test('prospective trusted password sessions deduplicate, exclude recovery and keep unsupported concepts unknown',async()=>{
  const db=await createSqlFixture();try{
  const actor=crypto.randomUUID(),user=crypto.randomUUID(),sid=crypto.randomUUID();
  await db.query('insert into auth.users(id) values($1),($2)',[actor,user]);
  await db.query("insert into codevalanche_admin_memberships(user_id,role,active) values($1,'accounts_admin',true)",[actor]);
- const read=async(from='2026-01-01T00:00:00Z',to='2027-01-01T00:00:00Z')=>(await db.query("select wa_read_account_outcomes($1,$2,$3,'UTC') v",[actor,from,to])).rows[0].v;
+ const read=async(from=FROM,to=TO)=>(await db.query("select wa_read_account_outcomes($1,$2,$3,'UTC') v",[actor,from,to])).rows[0].v;
  let output=await read();
  assert.equal(output.rows.find(x=>x.concept==='login_succeeded').source,'provider_session_metadata');
  assert.equal(output.rows.find(x=>x.concept==='login_succeeded').count,null);
@@ -33,8 +37,8 @@ test('prospective trusted password sessions deduplicate, exclude recovery and ke
  await db.exec('delete from codevalanche_provider_event_cursor');output=await read();
  for(const name of ['login_failed','password_valid','password_invalid','token_refreshed','mfa_completed','app_admitted'])assert.equal(output.rows.find(x=>x.concept===name).count,null,name);
  const before=(await db.query('select installed_at from wa_provider_session_source')).rows[0].installed_at;
- assert.equal((await read('2026-01-01T00:00:00Z',new Date(before).toISOString())).rows.find(x=>x.concept==='login_succeeded').count,null);
- const report=await readAccountOutcomeReport({actorId:actor},{siteId:'codevalanche',from:'2026-01-01T00:00:00Z',to:'2027-01-01T00:00:00Z',timeZone:'UTC',granularity:'day',filters:{}},{rpc:async()=>({data:output,error:null})});
+ assert.equal((await read(FROM,new Date(before).toISOString())).rows.find(x=>x.concept==='login_succeeded').count,null);
+ const report=await readAccountOutcomeReport({actorId:actor},{siteId:'codevalanche',from:FROM,to:TO,timeZone:'UTC',granularity:'day',filters:{}},{rpc:async()=>({data:output,error:null})});
  assert.equal(validateContractDto('AccountOutcomeReport',report),true);assert.equal(report.sourceQuality.providerCoverage.find(x=>x.concept==='login_succeeded').source,'provider_session_metadata');
  assert.match(report.capabilities.find(x=>x.metricId==='login_succeeded').method,/provider_session/);
  for(const role of ['anon','authenticated','service_role']){
